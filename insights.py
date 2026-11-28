@@ -111,9 +111,6 @@ HEADER_CSS = """
     .sn-burger { display: inline-flex; flex-direction: column; gap: 4px; width: 18px; }
     .sn-burger i { display: block; height: 2px; background: #D9B867; border-radius: 2px; transition: transform .2s, opacity .2s; }
     .sn-cur { margin-left: auto; font-weight: 500; font-size: 14px; color: #C9D2DE; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-    .secnav.open .sn-burger i:nth-child(1) { transform: translateY(6px) rotate(45deg); }
-    .secnav.open .sn-burger i:nth-child(2) { opacity: 0; }
-    .secnav.open .sn-burger i:nth-child(3) { transform: translateY(-6px) rotate(-45deg); }
     .secnav.open .sn-wrap { display: flex; flex-direction: column; gap: 0; overflow: visible; padding: 4px 20px 14px; border-top: 1px solid rgba(255,255,255,0.12); }
     .secnav.open .sn-wrap a { height: auto; line-height: 1.3; padding: 15px 4px; font-size: 17px; border-bottom: 1px solid rgba(255,255,255,0.08); }
     .secnav.open .sn-wrap a:last-child { border-bottom: 0; }
