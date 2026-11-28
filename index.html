@@ -974,6 +974,7 @@
   .agv { margin: 6px 0 22px; }
   .agv-how { margin: 18px 0 8px; }
   .agv-dd { margin: 4px 0 26px; }
+  #watch-how { scroll-margin-top: calc(var(--secnav-h, 52px) + var(--ag-jump-h, 52px) + 24px); }
   .fwx-agv { margin: 18px 0 4px; }
   .agv-go { appearance: none; display: inline-flex; align-items: center; gap: 12px; min-height: 48px; padding: 8px 18px 8px 10px; background: rgba(255,255,255,0.08); border: 1px solid rgba(233,203,133,0.55); color: #fff; font: 600 16px/1.2 var(--sans); cursor: pointer; }
   .agv-go:hover { background: rgba(255,255,255,0.14); }
@@ -2203,7 +2204,7 @@
         <div class="kicker">Where Agents fit</div>
         <h2 id="hag-h">Agents do the work; people keep the authority.</h2>
         <p class="am-line">22 Agents across 124 functions. None acts alone: each reports to a named person.</p>
-        <a class="am-go" href="#agentic">See every Agent, with a 1 minute video<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2"/></svg></a>
+        <a class="am-go" href="#watch-how">See every Agent, with a 1 minute video<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2"/></svg></a>
       </div>
       <div class="hag2-figs">
         <dl class="hag2-big"><div><dt>22</dt><dd>Agents</dd></div><div><dt>124</dt><dd>functions</dd></div></dl>
@@ -2584,7 +2585,7 @@
         <div class="ag-bh">
           <div><div class="ag-k">1 &middot; How it works</div>
           <h3 class="ag-h3">Five steps. The Agent does the checking, a named person makes the decision.</h3></div>
-        <div class="agv agv-how"><button type="button" class="agv-go" aria-controls="agv-box-how" aria-expanded="false"><span class="agv-play" aria-hidden="true"></span><span class="agv-txt">Watch: how it works<span class="agv-t">1 minute, with sound</span></span></button>
+        <div class="agv agv-how" id="watch-how"><button type="button" class="agv-go" aria-controls="agv-box-how" aria-expanded="false"><span class="agv-play" aria-hidden="true"></span><span class="agv-txt">Watch: how it works<span class="agv-t">1 minute, with sound</span></span></button>
         <div class="agv-box" id="agv-box-how" hidden><video controls playsinline preload="none" poster="/media/how-it-works.jpg" width="1080" height="1080"><source src="/media/how-it-works.mp4" type="video/mp4"></video><p class="agv-note">Illustrative. Levels and counts are the author&rsquo;s proposals.</p></div></div>
           <div class="ag-seg" role="group" aria-label="Show the steps as">
             <button type="button" data-mode="model" aria-pressed="true">The model</button>
