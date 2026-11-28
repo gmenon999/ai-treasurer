@@ -153,7 +153,9 @@
   function label(){ var a = list.querySelector('a[aria-current]'); cur.textContent = a ? a.textContent : ''; }
   function set(open){ nav.classList.toggle('open', open); btn.setAttribute('aria-expanded', open ? 'true' : 'false'); var w = btn.querySelector('.sn-word'); if (w) w.textContent = open ? 'Close' : 'Menu'; }
   btn.addEventListener('click', function(){ set(!nav.classList.contains('open')); });
-  nav.addEventListener('click', function(e){ if (e.target.closest && e.target.closest('#sn-list a')) set(false); }, true);
+  // Listen on window in the capture phase: the section-view script stops the click at document level, so nav never sees it.
+  window.addEventListener('click', function(e){ if (e.target.closest && e.target.closest('#sn-list a')) set(false); }, true);
+  window.addEventListener('popstate', function(){ set(false); });
   nav.addEventListener('keydown', function(e){ if (e.key === 'Escape' && nav.classList.contains('open')) { set(false); btn.focus(); } });
   document.addEventListener('click', function(e){ if (nav.classList.contains('open') && !nav.contains(e.target)) set(false); });
   if ('MutationObserver' in window) new MutationObserver(label).observe(list, { subtree: true, attributes: true, attributeFilter: ['aria-current'] });
