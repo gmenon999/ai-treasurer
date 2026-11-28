@@ -973,6 +973,7 @@
   /* Tap-to-play explainer video (owner draft, 28 Nov 2026). Never autoplays. */
   .agv { margin: 6px 0 22px; }
   .agv-how { margin: 18px 0 8px; }
+  .fwx-agv { margin: 18px 0 4px; }
   .agv-go { appearance: none; display: inline-flex; align-items: center; gap: 12px; min-height: 48px; padding: 8px 18px 8px 10px; background: rgba(255,255,255,0.08); border: 1px solid rgba(233,203,133,0.55); color: #fff; font: 600 16px/1.2 var(--sans); cursor: pointer; }
   .agv-go:hover { background: rgba(255,255,255,0.14); }
   .agv-play { width: 32px; height: 32px; border-radius: 50%; background: var(--gold-light); position: relative; flex: none; }
@@ -3876,7 +3877,7 @@ document.querySelectorAll('.mk-fold .mk-tog').forEach(function(b){
     Govern: 'A register entry per AI use: owner, risk tier, intended use, limits and relevance to financial reporting.',
     Access: 'Each agent’s identity, the rights granted, who granted them, and the independent check on master-data changes.',
     Change: 'A change record: author, approver, test result and version, with the old and new versions retained.',
-    Monitor: 'Tracked volumes, overrides, validation failures, exception ageing and drift, plus a log of any stop-switch use.'
+    Monitor: 'Tracked volumes, overrides, validation failures, exception ageing and drift, plus a log of every time an Agent\u2019s access was removed.'
   };
 
   /* Illustrative scenarios. Names, amounts and references are invented. */
@@ -4172,6 +4173,21 @@ document.querySelectorAll('.mk-fold .mk-tog').forEach(function(b){
     c.appendChild(el('span', 'fwx-lab first', 'What it does')); c.appendChild(el('p', null, item.why));
     c.appendChild(el('span', 'fwx-lab', 'Evidence it leaves')); c.appendChild(el('p', null, ev));
     c.appendChild(el('span', 'fwx-lab', 'The auditor asks')); c.appendChild(el('p', 'aud', item.q));
+    // Tap-to-play explainer for this step or foundation (owner, 28 Nov 2026). Never autoplays.
+    var vk = String(item.name).toLowerCase();
+    if (/^(capture|match|flag|approve|post|govern|access|change|monitor)$/.test(vk)) {
+      var vw = el('div', 'agv fwx-agv'), vb = el('button', 'agv-go'); vb.type = 'button'; vb.setAttribute('aria-expanded', 'false');
+      vb.innerHTML = '<span class="agv-play" aria-hidden="true"></span><span class="agv-txt">Watch: ' + item.name + '<span class="agv-t">30 seconds, with sound</span></span>';
+      var vbox = el('div', 'agv-box'); vbox.hidden = true;
+      var vid = document.createElement('video'); vid.controls = true; vid.setAttribute('playsinline', ''); vid.preload = 'none';
+      vid.poster = '/media/ctrl-' + vk + '.jpg'; vid.src = '/media/ctrl-' + vk + '.mp4'; vid.width = 1080; vid.height = 1080;
+      vbox.appendChild(vid);
+      vb.addEventListener('click', function(){
+        var open = vbox.hidden; vbox.hidden = !open; vb.setAttribute('aria-expanded', open ? 'true' : 'false');
+        if (open) { try { var p = vid.play(); if (p && p.catch) p.catch(function(){}); } catch (e) {} } else { vid.pause(); }
+      });
+      vw.appendChild(vb); vw.appendChild(vbox); c.appendChild(vw);
+    }
     return c;
   }
   var GL = [[/Checking rules v[\d.]+/i, 'Checking rules: the fixed logic that checked this.'],
