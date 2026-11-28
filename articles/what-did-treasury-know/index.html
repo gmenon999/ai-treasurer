@@ -178,7 +178,7 @@
   </div>
 </header>
 <nav class="secnav" aria-label="Sections">
-  <button type="button" class="sn-toggle" aria-expanded="false" aria-controls="sn-list"><span class="sn-pill"><span class="sn-burger" aria-hidden="true"><i></i><i></i><i></i></span>Menu</span><span class="sn-cur"></span></button>
+  <button type="button" class="sn-toggle" aria-expanded="false" aria-controls="sn-list"><span class="sn-pill"><span class="sn-burger" aria-hidden="true"><i></i><i></i><i></i></span><span class="sn-word">Menu</span></span><span class="sn-cur"></span></button>
   <div class="sn-wrap" id="sn-list">
     <a href="/">Home</a>
     <a href="/insights/" aria-current="page">Insights</a>
@@ -206,7 +206,7 @@
   var nav = document.querySelector('.secnav'), btn = nav && nav.querySelector('.sn-toggle'); if (!btn) return;
   var list = document.getElementById('sn-list'), cur = btn.querySelector('.sn-cur');
   function label(){ var a = list.querySelector('a[aria-current]'); cur.textContent = a ? a.textContent : ''; }
-  function set(open){ nav.classList.toggle('open', open); btn.setAttribute('aria-expanded', open ? 'true' : 'false'); }
+  function set(open){ nav.classList.toggle('open', open); btn.setAttribute('aria-expanded', open ? 'true' : 'false'); var w = btn.querySelector('.sn-word'); if (w) w.textContent = open ? 'Close' : 'Menu'; }
   btn.addEventListener('click', function(){ set(!nav.classList.contains('open')); });
   nav.addEventListener('click', function(e){ if (e.target.closest && e.target.closest('#sn-list a')) set(false); }, true);
   nav.addEventListener('keydown', function(e){ if (e.key === 'Escape' && nav.classList.contains('open')) { set(false); btn.focus(); } });
