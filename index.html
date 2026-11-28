@@ -4192,7 +4192,7 @@ document.querySelectorAll('.mk-fold .mk-tog').forEach(function(b){
         var open = vbox.hidden; vbox.hidden = !open; vb.setAttribute('aria-expanded', open ? 'true' : 'false');
         if (open) { try { var p = vid.play(); if (p && p.catch) p.catch(function(){}); } catch (e) {} } else { vid.pause(); }
       });
-      vw.appendChild(vb); vw.appendChild(vbox); c.appendChild(vw);
+      vw.appendChild(vb); vw.appendChild(vbox); c.appendChild(vw); (function(){ function go(){ if (window.agvWarm) window.agvWarm(vb, vid); } if (window.agvWarm) go(); else document.addEventListener('DOMContentLoaded', go); })();
     }
     return c;
   }
@@ -4415,10 +4415,22 @@ document.querySelectorAll('.mk-fold .mk-tog').forEach(function(b){
 </script>
 <script>
 /* Explainer video: opens and plays only when the reader taps the button. */
+/* Warm-up: start downloading (never playing) when the button is near the screen or first touched, so play starts at once. */
+window.agvWarm = function(b, v){
+  var done = false;
+  function warm(){ if (done) return; done = true; v.preload = 'auto'; try { if (v.networkState === 0 || v.readyState === 0) v.load(); } catch (e) {} }
+  b.addEventListener('pointerdown', warm, { passive: true });
+  b.addEventListener('touchstart', warm, { passive: true });
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function(es){ es.forEach(function(e){ if (e.isIntersecting) { warm(); io.disconnect(); } }); }, { rootMargin: '300px 0px' });
+    io.observe(b);
+  }
+};
 (function(){
   document.querySelectorAll('.agv-go').forEach(function(b){
     var box = document.getElementById(b.getAttribute('aria-controls')), v = box && box.querySelector('video');
     if (!box || !v) return;
+    agvWarm(b, v);
     b.addEventListener('click', function(){
       var open = box.hidden; box.hidden = !open; b.setAttribute('aria-expanded', open ? 'true' : 'false');
       if (open) { try { var p = v.play(); if (p && p.catch) p.catch(function(){}); } catch (e) {} } else { v.pause(); }
