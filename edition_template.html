@@ -973,6 +973,7 @@
   /* Tap-to-play explainer video (owner draft, 28 Nov 2026). Never autoplays. */
   .agv { margin: 6px 0 22px; }
   .agv-how { margin: 18px 0 8px; }
+  .agv-dd { margin: 4px 0 26px; }
   .fwx-agv { margin: 18px 0 4px; }
   .agv-go { appearance: none; display: inline-flex; align-items: center; gap: 12px; min-height: 48px; padding: 8px 18px 8px 10px; background: rgba(255,255,255,0.08); border: 1px solid rgba(233,203,133,0.55); color: #fff; font: 600 16px/1.2 var(--sans); cursor: pointer; }
   .agv-go:hover { background: rgba(255,255,255,0.14); }
@@ -2181,6 +2182,8 @@
     <div class="wrap">
       <div class="kicker">Decide before you deploy</div>
       <h2 id="dd-h">The questions your Board will ask about AI. Answer them first.</h2>
+      <div class="agv agv-dd"><button type="button" class="agv-go" data-warm-touch aria-controls="agv-box-dd" aria-expanded="false"><span class="agv-play" aria-hidden="true"></span><span class="agv-txt">Watch: the three Board questions<span class="agv-t">1 minute, with sound</span></span></button>
+        <div class="agv-box" id="agv-box-dd" hidden><video controls playsinline preload="none" poster="/media/board-questions.jpg" width="1080" height="1080"><source src="/media/board-questions.mp4" type="video/mp4"></video><p class="agv-note">Illustrative. The author&rsquo;s framework.</p></div></div>
       <ol class="dd-flow">
         <li class="dd-stage"><h3><span class="dd-n">Question 1</span>Is it worth solving?</h3>
           <details><summary>What is this problem really costing you?</summary><p class="dd-a">Put a number on it: cash tied up, hours spent, errors, fees or risk. Name the person who owns it.</p><p class="dd-t">If the cost is small, the problem can wait.</p></details><details><summary>Do you know today&rsquo;s numbers?</summary><p class="dd-a">Set the baseline before anything changes: days to close the books, payments corrected or returned, hours spent on the cash forecast, idle cash and bank fees. Note who reports each figure and how often.</p><p class="dd-t">No baseline, no proof of value.</p></details><details><summary>Would a simpler fix do the job?</summary><p class="dd-a">Check whether a simpler process, a clearer policy or one more control would solve the problem before any technology is bought.</p><p class="dd-t">Automating a messy process only makes the mess faster.</p></details><details><summary>Would you sign off on this data?</summary><p class="dd-a">Check that bank, ledger and forecast data is complete, reconciled and owned.</p><p class="dd-t">If you would not sign a report built on it today, do not build on it tomorrow.</p></details></li>
@@ -4415,7 +4418,8 @@ window.agvWarm = function(b, v){
   function warm(){ if (done) return; done = true; v.preload = 'auto'; try { if (v.networkState === 0 || v.readyState === 0) v.load(); } catch (e) {} }
   b.addEventListener('pointerdown', warm, { passive: true });
   b.addEventListener('touchstart', warm, { passive: true });
-  if ('IntersectionObserver' in window) {
+  b.addEventListener('pointerenter', warm, { passive: true });
+  if ('IntersectionObserver' in window && !b.hasAttribute('data-warm-touch')) {
     var io = new IntersectionObserver(function(es){ es.forEach(function(e){ if (e.isIntersecting) { warm(); io.disconnect(); } }); }, { rootMargin: '300px 0px' });
     io.observe(b);
   }
