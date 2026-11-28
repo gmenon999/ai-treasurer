@@ -983,7 +983,7 @@
   .agv-go { text-align: left; }
   .agv-txt { display: flex; flex-direction: column; gap: 3px; }
   .agv-t { font-weight: 400; color: var(--on-dark-soft); font-size: 14px; }
-  .agv-box { margin-top: 14px; max-width: 560px; }
+  .agv-box { margin-top: 14px; max-width: 560px; scroll-margin-top: calc(var(--sn-h, 52px) + 16px); scroll-margin-bottom: 16px; }
   .agv-box video { display: block; width: 100%; height: auto; background: #05080F; }
   .agv-note { margin: 8px 0 0; font-size: 13px; color: var(--on-dark-soft); }
   .ag-gh span { font-family: var(--sans); font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--on-dark-soft); font-weight: 700; }
@@ -4188,7 +4188,7 @@ document.querySelectorAll('.mk-fold .mk-tog').forEach(function(b){
       vbox.appendChild(vid);
       vb.addEventListener('click', function(){
         var open = vbox.hidden; vbox.hidden = !open; vb.setAttribute('aria-expanded', open ? 'true' : 'false');
-        if (open) { try { var p = vid.play(); if (p && p.catch) p.catch(function(){}); } catch (e) {} } else { vid.pause(); }
+        if (open) { if (window.agvShow) window.agvShow(vbox); try { var p = vid.play(); if (p && p.catch) p.catch(function(){}); } catch (e) {} } else { vid.pause(); }
       });
       vw.appendChild(vb); vw.appendChild(vbox); c.appendChild(vw); (function(){ function go(){ if (window.agvWarm) window.agvWarm(vb, vid); } if (window.agvWarm) go(); else document.addEventListener('DOMContentLoaded', go); })();
     }
@@ -4425,6 +4425,11 @@ window.agvWarm = function(b, v){
     io.observe(b);
   }
 };
+window.agvShow = function(box){
+  // Bring an opened video fully on screen (owner, 28 Nov 2026): it opens below the button and was playing out of view.
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  requestAnimationFrame(function(){ try { box.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'nearest' }); } catch (e) { box.scrollIntoView(false); } });
+};
 (function(){
   document.querySelectorAll('.agv-go').forEach(function(b){
     var box = document.getElementById(b.getAttribute('aria-controls')), v = box && box.querySelector('video');
@@ -4432,7 +4437,7 @@ window.agvWarm = function(b, v){
     agvWarm(b, v);
     b.addEventListener('click', function(){
       var open = box.hidden; box.hidden = !open; b.setAttribute('aria-expanded', open ? 'true' : 'false');
-      if (open) { try { var p = v.play(); if (p && p.catch) p.catch(function(){}); } catch (e) {} } else { v.pause(); }
+      if (open) { window.agvShow(box); try { var p = v.play(); if (p && p.catch) p.catch(function(){}); } catch (e) {} } else { v.pause(); }
     });
   });
 })();
