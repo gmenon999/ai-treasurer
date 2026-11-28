@@ -661,6 +661,25 @@
     .secnav a { font-size: 11.5px; letter-spacing: 0.06em; }
     .tabs { position: static; }
   }
+
+  /* Menu that reads as a menu (owner feedback, 28 Nov 2026): larger sentence-case items on desktop; a labelled Menu button on phones. */
+  .secnav a { font-size: 15px; font-weight: 600; letter-spacing: 0; text-transform: none; color: #DCE3EC; padding: 0 12px; border-radius: 0; }
+  .secnav a:hover { color: #FFFFFF; background: rgba(255,255,255,0.07); }
+  .secnav .wrap { gap: 4px; }
+  .sn-toggle { display: none; }
+  @media (max-width: 720px) {
+    .secnav .wrap { display: none; }
+    .secnav .secnav-arrow, .secnav .sn-arrow { display: none !important; }
+    .sn-toggle { display: flex; align-items: center; gap: 12px; width: 100%; min-height: 52px; padding: 0 20px; border: 0; background: transparent; color: #FFFFFF; font: 700 16px/1 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; cursor: pointer; text-align: left; }
+    .sn-pill { display: inline-flex; align-items: center; gap: 10px; padding: 9px 16px 9px 12px; border: 1.5px solid #D9B867; border-radius: 999px; }
+    .sn-burger { display: inline-flex; flex-direction: column; gap: 4px; width: 18px; }
+    .sn-burger i { display: block; height: 2px; background: #D9B867; border-radius: 2px; transition: transform .2s, opacity .2s; }
+    .sn-cur { margin-left: auto; font-weight: 500; font-size: 14px; color: #C9D2DE; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .secnav.open .wrap { display: flex; flex-direction: column; gap: 0; overflow: visible; padding: 4px 20px 14px; border-top: 1px solid rgba(255,255,255,0.12); }
+    .secnav.open .wrap a { height: auto; line-height: 1.3; padding: 15px 4px; font-size: 17px; border-bottom: 1px solid rgba(255,255,255,0.08); }
+    .secnav.open .wrap a:last-child { border-bottom: 0; }
+    .secnav.open .wrap a[aria-current="true"] { color: #FFFFFF; border-left: 3px solid #B08D3C; padding-left: 12px; }
+  }
   /* Each subheading carries its topic name and position, so it reads as part of the chosen topic (owner, 27 Nov 2026 23:42). */
   .beat-k { display: block; font: 700 11.5px/1.3 var(--sans); letter-spacing: 0.14em; text-transform: uppercase; color: #5A430C; margin-bottom: 8px; }
   .beat.no-up .to-sections { display: none; }
@@ -2144,7 +2163,8 @@
   </div>
 </header>
 <nav class="secnav" aria-label="Sections">
-  <div class="wrap">
+  <button type="button" class="sn-toggle" aria-expanded="false" aria-controls="sn-list"><span class="sn-pill"><span class="sn-burger" aria-hidden="true"><i></i><i></i><i></i></span><span class="sn-word">Menu</span></span><span class="sn-cur"></span></button>
+  <div class="wrap" id="sn-list">
     <a href="#top" aria-current="true">Home</a>
     <a href="/insights/">Insights</a>
     <a href="#agentic">Agentic Automation</a>
@@ -3600,6 +3620,23 @@ document.querySelectorAll('.mk-fold .mk-tog').forEach(function(b){
   list.innerHTML = html;
   var d = document.querySelector('.briefing .sec-head .dateline'), out = document.querySelector('.today-date');
   if (d && out) out.textContent = (d.querySelector('b') || d).textContent.trim();
+})();
+</script>
+<script>
+/* Phone Menu button: opens the full list of sections; shows the current section beside it. */
+(function(){
+  var nav = document.querySelector('.secnav'), btn = nav && nav.querySelector('.sn-toggle'); if (!btn) return;
+  var list = document.getElementById('sn-list'), cur = btn.querySelector('.sn-cur');
+  function label(){ var a = list.querySelector('a[aria-current]'); cur.textContent = a ? a.textContent : ''; }
+  function set(open){ nav.classList.toggle('open', open); btn.setAttribute('aria-expanded', open ? 'true' : 'false'); var w = btn.querySelector('.sn-word'); if (w) w.textContent = open ? 'Close' : 'Menu'; }
+  btn.addEventListener('click', function(){ set(!nav.classList.contains('open')); });
+  // Listen on window in the capture phase: the section-view script stops the click at document level, so nav never sees it.
+  window.addEventListener('click', function(e){ if (e.target.closest && e.target.closest('#sn-list a')) set(false); }, true);
+  window.addEventListener('popstate', function(){ set(false); });
+  nav.addEventListener('keydown', function(e){ if (e.key === 'Escape' && nav.classList.contains('open')) { set(false); btn.focus(); } });
+  document.addEventListener('click', function(e){ if (nav.classList.contains('open') && !nav.contains(e.target)) set(false); });
+  if ('MutationObserver' in window) new MutationObserver(label).observe(list, { subtree: true, attributes: true, attributeFilter: ['aria-current'] });
+  label();
 })();
 </script>
 <script>
