@@ -98,6 +98,16 @@ HEADER_CSS = """
     .secnav a { font-size: 11.5px; letter-spacing: 0.06em; }
   }
 
+    /* Bottom tab bar on phones (owner, 28 Nov 2026): the five main sections always in view, within thumb reach. Markets and About stay in Menu. */
+  .tabbar { display: none; }
+  @media (max-width: 720px) {
+    .tabbar { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); position: fixed; left: 0; right: 0; bottom: 0; z-index: 30; background: #0D1A2C; border-top: 1px solid rgba(255,255,255,0.14); box-shadow: 0 -6px 18px rgba(5,20,36,0.22); padding-bottom: env(safe-area-inset-bottom, 0px); }
+    .tabbar a { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; min-height: 60px; color: #AEBBCC; text-decoration: none; font: 600 11.5px/1.1 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; -webkit-tap-highlight-color: transparent; }
+    .tabbar svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+    .tabbar a[aria-current] { color: #FFFFFF; }
+    .tabbar a[aria-current] svg { stroke: #D9B867; }
+    body { padding-bottom: calc(61px + env(safe-area-inset-bottom, 0px)); }
+  }
   /* Menu that reads as a menu (owner feedback, 28 Nov 2026): larger sentence-case items on desktop; a labelled Menu button on phones. */
   .secnav a { font-size: 15px; font-weight: 600; letter-spacing: 0; text-transform: none; color: #DCE3EC; padding: 0 12px; border-radius: 0; }
   .secnav a:hover { color: #FFFFFF; background: rgba(255,255,255,0.07); }
@@ -119,6 +129,18 @@ HEADER_CSS = """
 """
 
 
+TABS = [('Home', '/'), ('Insights', '/insights/'), ('Agents', '/#agentic'), ('Controls', '/#controls'), ('Today', '/#briefing')]
+TAB_ICONS = {'Home': '<path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/>', 'Insights': '<rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h4"/>', 'Agents': '<circle cx="12" cy="5" r="2.2"/><circle cx="5" cy="18" r="2.2"/><circle cx="19" cy="18" r="2.2"/><path d="M12 7.2v4.3M12 11.5l-5.6 4.7M12 11.5l5.6 4.7"/>', 'Controls': '<path d="M12 3l7 3v5c0 4.5-3 8.2-7 10-4-1.8-7-5.5-7-10V6z"/><path d="M8.8 12.2l2.2 2.2 4.2-4.4"/>', 'Today': '<rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/>'}
+
+
+def tabbar_html(current):
+    out = ['<nav class="tabbar" aria-label="Main sections">']
+    for label, href in TABS:
+        out.append('  <a href="%s"%s><svg viewBox="0 0 24 24" aria-hidden="true">%s</svg><span>%s</span></a>' % (href, ' aria-current="page"' if href == current else '', TAB_ICONS[label], label))
+    out.append('</nav>')
+    return '\n'.join(out) + '\n'
+
+
 def header_html(current):
     links = "\n".join('    <a href="%s"%s>%s</a>' % (h, ' aria-current="page"' if h == current else "", t) for h, t in MENU)
     return ("""
@@ -136,7 +158,7 @@ def header_html(current):
   <button type="button" class="sn-arrow prev" aria-label="Show earlier menu items"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.2"/></svg></button>
   <button type="button" class="sn-arrow next" aria-label="Show more menu items"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.2"/></svg></button>
 </nav>
-<script>
+%s<script>
 (function(){
   var nav = document.querySelector('.secnav'), row = nav.querySelector('.sn-wrap');
   function update(){ var max = row.scrollWidth - row.clientWidth; nav.classList.toggle('can-prev', row.scrollLeft > 4); nav.classList.toggle('can-next', max > 4 && row.scrollLeft < max - 4); }
@@ -162,7 +184,7 @@ def header_html(current):
   label();
 })();
 </script>
-""" % links)
+""" % (links, tabbar_html(current)))
 
 
 def with_header(text, current, name):
