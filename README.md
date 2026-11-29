@@ -16,15 +16,22 @@ and control in corporate Treasury, by Gopakumar Menon, CA, CPA, CTP.
 - `welcome.html` — retired earlier homepage; redirects to `/`.
 - `netlify.toml` — Netlify publishes the repo root as-is (no build step).
 
-## Market view
-Five short points of commentary sit directly under the Markets heading. `generate.py`
-writes them each morning from the official figures in `data/markets.json` (with
-four-week changes from `data/market_history.json`) and the day's Markets & Risk
-news. Every point cites its sources; any figure not in a cited fact fails a local
-check, then an independent model checks the rest. One redraft; if it still fails,
-the block is left out and Markets publishes as normal. Switch off with the
-repository variable `BRIEF_MARKET_VIEW=off`. Result and cost are logged in
-`editions/takes-log.json`.
+## Markets dashboard
+The Markets tab opens with a dashboard (redesigned 29 November 2026, Option A): a
+headline, "Where markets stand" commentary, a profile switch (Surplus cash, Qatar
+equities, Energy exporter, Energy importer) with one action, six key numbers with
+sparklines, a policy rate ladder, currencies against the dollar, an interactive
+weekly chart, the Crude and Hormuz timeline and a Qatar block. Figures load in the
+browser from `data/markets.json`, `market_history.json`, `policy_history.json` and
+`markets_extra.json`. The headline, commentary, profile texts and Qatar equities
+month to date and year to date lines are written into `index.html` and
+`edition_template.html` and are updated by hand until a daily step is added. The
+older charts, crude map and live ticker sit in a folded section below.
+
+The five point Market view was removed at Gopu's instruction on 29 November 2026.
+`generate.py` no longer writes it and the daily check for it is off; setting the
+repository variable `BRIEF_MARKET_VIEW=on` turns both back on, but the page no
+longer has a slot for it.
 
 ## Publishing
 Netlify is linked to this repo's `main` branch and republishes on every push,
@@ -38,7 +45,13 @@ dates shown and are not live market data. Nothing here is financial or
 professional advice.
 
 
-## Market view lock
+## Markets design history
 
-The Markets page Market view is locked as of 9 October 2026 (git tag and branch `market-view-v1`, `market-view-v1-locked`). That covers the layout, the headline and key figures strip, the chart under each point, the AI Treasurer view panels, the crude oil decision map with the Hormuz chart, and the Qatar section. On 9 October 2026, at Gopu's explicit instruction, the crude oil decision map gained a Crude importer / Crude exporter switch (data/markets_extra.json, `exporter` block on each card); the earlier version is the `market-view-v1` tag.
-No design or code changes without the owner's explicit instruction. On 29 November 2026, at Gopu's explicit instruction, the Hormuz chart's data (the `hormuz` block of data/markets_extra.json) is refreshed every day by `hormuz.py` in the daily workflow: it adds only Brent prices and strait events it can confirm on the source page, and leaves the chart untouched when nothing new is found. Only the daily content (the five points, their views, and the data files) is generated and refreshed. To restore the locked version: `git checkout market-view-v1-locked -- edition_template.html index.html`.
+The Market view lock of 9 October 2026 (git tag and branch `market-view-v1`,
+`market-view-v1-locked`) is superseded: on 29 November 2026, at Gopu's explicit
+instruction, the Markets tab was redesigned as the dashboard above and the Market
+view was removed. The dashboard as published is tagged `markets-dashboard-v1`.
+No design changes to the Markets tab without the owner's explicit instruction.
+The Hormuz data (the `hormuz` block of data/markets_extra.json) is refreshed every
+day by `hormuz.py` in the daily workflow and feeds the Crude and Hormuz timeline.
+To see the earlier locked version: `git checkout market-view-v1-locked -- edition_template.html index.html`.
