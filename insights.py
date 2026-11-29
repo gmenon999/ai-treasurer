@@ -111,6 +111,13 @@ HEADER_CSS = """
     .tb-more a:last-child { border-bottom: 0; }
     .tb-more a svg { stroke: #D9B867; }
     .tb-more a[aria-current] { box-shadow: inset 3px 0 0 #B08D3C; padding-left: 12px; }
+    /* More stands out (owner, 29 Nov 2026): gold icon and label, a daily dot until opened, and a one-time hint. */
+    .tabbar .tb-more-btn { position: relative; color: #E9CB85; }
+    .tabbar .tb-more-btn svg { stroke: #D9B867; }
+    .tb-dot { position: absolute; top: 10px; left: calc(50% + 10px); width: 10px; height: 10px; border-radius: 50%; background: #E9CB85; box-shadow: 0 0 0 2px #0D1A2C; }
+    .tb-dot[hidden] { display: none; }
+    .tb-hint { position: fixed; right: 10px; bottom: calc(76px + max(14px, env(safe-area-inset-bottom, 0px))); z-index: 32; max-width: 240px; border: 0; border-radius: 12px; padding: 12px 14px; background: #E9CB85; color: #0D1A2C; font: 600 14px/1.35 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; text-align: left; box-shadow: 0 8px 24px rgba(5,20,36,0.45); cursor: pointer; }
+    .tb-hint::after { content: ""; position: absolute; right: 28px; bottom: -7px; border: 7px solid transparent; border-bottom: 0; border-top-color: #E9CB85; }
     body { padding-bottom: calc(80px + env(safe-area-inset-bottom, 0px)); }
     /* The bottom bar (four tabs plus More) covers every section, so the top Menu row is hidden on phones to give the first screen its room back (owner, 29 Nov 2026). */
     .secnav { display: none; }
@@ -142,6 +149,7 @@ TAB_ICONS = {'Markets': '<path d="M4 19h16"/><path d="M5 15l4-4 3 3 6-7"/><path 
 
 MORE_JS = "<script>\n/* Bottom bar: mirror the current section from the menu; More opens Treasury Today, Markets and About. */\n(function(){\n  var bar = document.querySelector('.tabbar'), sheet = document.getElementById('tb-more'), btn = bar && bar.querySelector('.tb-more-btn'), list = document.getElementById('sn-list');\n  if (!bar || !sheet || !btn) return;\n  function key(h){ h = (h || '').replace(/^\\//, ''); return h === '' ? '#top' : h; }\n  function open(on){ sheet.hidden = !on; btn.setAttribute('aria-expanded', on ? 'true' : 'false'); }\n  function sync(){\n    if (!list) return;\n    var a = list.querySelector('a[aria-current]'), k = a ? key(a.getAttribute('href')) : '', inMore = false;\n    bar.querySelectorAll('a').forEach(function(t){ if (key(t.getAttribute('href')) === k) t.setAttribute('aria-current', 'page'); else t.removeAttribute('aria-current'); });\n    sheet.querySelectorAll('a').forEach(function(t){ if (key(t.getAttribute('href')) === k) { t.setAttribute('aria-current', 'page'); inMore = true; } else t.removeAttribute('aria-current'); });\n    if (inMore) btn.setAttribute('data-on', ''); else btn.removeAttribute('data-on');\n  }\n  btn.addEventListener('click', function(){ open(sheet.hidden); });\n  // Window capture: the section-view script stops in-page link clicks at document level.\n  window.addEventListener('click', function(e){\n    if (sheet.hidden) return;\n    var t = e.target;\n    if (t.closest && t.closest('#tb-more a')) { open(false); return; }\n    if (!sheet.contains(t) && !btn.contains(t)) open(false);\n  }, true);\n  document.addEventListener('keydown', function(e){ if (e.key === 'Escape' && !sheet.hidden) { open(false); btn.focus(); } });\n  window.addEventListener('popstate', function(){ open(false); });\n  if (list && 'MutationObserver' in window) new MutationObserver(sync).observe(list, { subtree: true, attributes: true, attributeFilter: ['aria-current'] });\n  sync();\n})();\n</script>\n"
 
+MORE_HINT_JS = "<script>\n/* More: a gold dot each day until opened, and a one-time hint on a reader's first visit. */\n(function(){\n  var btn = document.querySelector('.tb-more-btn'); if (!btn || !window.matchMedia || !window.matchMedia('(max-width: 720px)').matches) return;\n  var d = new Date(), today = d.getFullYear() + '-' + (d.getMonth() + 1) + '-' + d.getDate();\n  function get(k){ try { return localStorage.getItem(k); } catch (e) { return '1'; } }\n  function put(k, v){ try { localStorage.setItem(k, v); } catch (e) {} }\n  var dot = document.createElement('span'); dot.className = 'tb-dot'; dot.setAttribute('aria-hidden', 'true');\n  dot.hidden = get('ait-more-seen') === today; btn.appendChild(dot);\n  var hint = null;\n  function dropHint(){ if (hint) { hint.remove(); hint = null; } put('ait-more-hint', '1'); }\n  btn.addEventListener('click', function(){ dot.hidden = true; put('ait-more-seen', today); dropHint(); });\n  if (get('ait-more-hint') !== '1') {\n    hint = document.createElement('button'); hint.type = 'button'; hint.className = 'tb-hint';\n    hint.textContent = 'Treasury Today, Markets and About are under More';\n    hint.addEventListener('click', function(){ dropHint(); btn.click(); });\n    document.body.appendChild(hint);\n    setTimeout(dropHint, 8000);\n  }\n})();\n</script>\n"
 
 def tabbar_html(current):
     out = ['<nav class="tabbar" aria-label="Main sections">']
@@ -150,7 +158,7 @@ def tabbar_html(current):
     out.append('  <button type="button" class="tb-more-btn" aria-expanded="false" aria-controls="tb-more"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>More</span></button>')
     out.append('</nav>')
     out.append('<div class="tb-more" id="tb-more" hidden>\n  <a href="/#briefing"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><span>Treasury Today</span></a>\n  <a href="/#markets"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19h16"/><path d="M5 15l4-4 3 3 6-7"/><path d="M15 7h3v3"/></svg><span>Markets</span></a>\n  <a href="/#about"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.6"/><path d="M4.5 20c1.2-3.8 4-5.6 7.5-5.6s6.3 1.8 7.5 5.6"/></svg><span>About</span></a>\n</div>')
-    return '\n'.join(out) + '\n' + MORE_JS
+    return '\n'.join(out) + '\n' + MORE_JS + MORE_HINT_JS
 
 
 def header_html(current):
