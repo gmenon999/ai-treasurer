@@ -1080,11 +1080,22 @@
   /* Taller frame so the whole title card shows; play button below the title, clear of the text. */
   .framework .agv-fw > .agv-go { aspect-ratio: 4 / 3; }
   .framework .agv-fw > .agv-go .agv-play { top: 64%; }
+  /* Wide screens: a two-column grid, so the video's top meets the headline's top and its right edge
+     meets the page margin (the same line as Follow on LinkedIn), at any width or zoom. */
   @media (min-width: 1100px) {
-    .framework .agv-fw { position: absolute; top: 62px; right: 20px; width: 440px; max-width: 440px; margin: 0; z-index: 2; }
-    .framework .agv-fw:has(> .agv-go[aria-expanded="true"]) { max-width: 460px; width: 460px; }
-    .framework .agv-fw .agv-box { max-width: 460px; }
+    .framework > .wrap { display: grid; grid-template-columns: minmax(0, 1fr) 440px; column-gap: 56px; align-items: start; }
+    .framework > .wrap > * { grid-column: 1 / -1; }
+    .framework > .wrap > .kicker { grid-column: 1; grid-row: 1; }
+    .framework > .wrap > h2 { grid-column: 1; grid-row: 2; margin-top: 12px; }
+    .framework > .wrap > .sub { grid-column: 1; grid-row: 3; }
+    .framework .agv-fw { grid-column: 2; grid-row: 2 / span 2; align-self: start; width: 100%; max-width: none; margin: 18px 0 0; }
+    .framework .agv-fw:has(> .agv-go[aria-expanded="true"]) { max-width: none; }
+    .framework .agv-fw .agv-box { max-width: none; }
+    /* The opening video plays the five steps, so their separate clips are not repeated below (desktop only). */
+    .fwx-agv[data-clip="capture"], .fwx-agv[data-clip="match"], .fwx-agv[data-clip="flag"], .fwx-agv[data-clip="approve"], .fwx-agv[data-clip="post"] { display: none; }
   }
+  /* Phones and tablets keep the section as it was: no opening video, each step keeps its own clip (owner, 29 Nov 2026). */
+  @media (max-width: 1099px) { .framework .agv-fw { display: none; } }
   @media (max-width: 720px) { .agv { max-width: none; } }
   .agv:has(> .agv-go[aria-expanded="true"]) { max-width: 560px; }
   .ag-gh span { font-family: var(--sans); font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--on-dark-soft); font-weight: 700; }
@@ -4398,7 +4409,7 @@ document.querySelectorAll('.mk-fold .mk-tog').forEach(function(b){
     // Tap-to-play explainer for this step or foundation (owner, 28 Nov 2026). Never autoplays.
     var vk = String(item.name).toLowerCase();
     if (/^(capture|match|flag|approve|post|govern|access|change|monitor)$/.test(vk)) {
-      var vw = el('div', 'agv fwx-agv'), vb = el('button', 'agv-go'); vb.type = 'button'; vb.setAttribute('aria-expanded', 'false');
+      var vw = el('div', 'agv fwx-agv'), vb = el('button', 'agv-go'); vw.setAttribute('data-clip', vk); vb.type = 'button'; vb.setAttribute('aria-expanded', 'false');
       vb.innerHTML = '<span class="agv-play" aria-hidden="true"></span><span class="agv-txt">Watch: ' + item.name + '<span class="agv-t">30 seconds, with sound</span></span>';
       vb.style.backgroundImage = 'url(/media/ctrl-' + vk + '.jpg)';
       var vbox = el('div', 'agv-box'); vbox.hidden = true;
