@@ -1091,11 +1091,10 @@
     .framework .agv-fw { grid-column: 2; grid-row: 2 / span 2; align-self: start; width: 100%; max-width: none; margin: 18px 0 0; }
     .framework .agv-fw:has(> .agv-go[aria-expanded="true"]) { max-width: none; }
     .framework .agv-fw .agv-box { max-width: none; }
-    /* The opening video plays the five steps, so their separate clips are not repeated below (desktop only). */
-    .fwx-agv[data-clip="capture"], .fwx-agv[data-clip="match"], .fwx-agv[data-clip="flag"], .fwx-agv[data-clip="approve"], .fwx-agv[data-clip="post"] { display: none; }
   }
-  /* Phones and tablets keep the section as it was: no opening video, each step keeps its own clip (owner, 29 Nov 2026). */
-  @media (max-width: 1099px) { .framework .agv-fw { display: none; } }
+  /* The opening video plays the five steps, so their separate clips are not repeated below, on every screen size (owner, 29 Nov 2026). */
+  .fwx-agv[data-clip="capture"], .fwx-agv[data-clip="match"], .fwx-agv[data-clip="flag"], .fwx-agv[data-clip="approve"], .fwx-agv[data-clip="post"] { display: none; }
+  @media (max-width: 1099px) { .framework .agv-fw { max-width: 560px; } }
   @media (max-width: 720px) { .agv { max-width: none; } }
   .agv:has(> .agv-go[aria-expanded="true"]) { max-width: 560px; }
   .ag-gh span { font-family: var(--sans); font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--on-dark-soft); font-weight: 700; }
