@@ -1044,6 +1044,12 @@
   .agv-dd { margin: 4px 0 26px; }
   #watch-how { scroll-margin-top: calc(var(--secnav-h, 52px) + var(--ag-jump-h, 52px) + 24px); }
   .fwx-agv { margin: 18px 0 4px; }
+  /* Phones: each control's video sits right under its heading (owner, 29 Nov 2026). */
+  @media (max-width: 720px) {
+    .fwx-card { display: flex; flex-direction: column; }
+    .fwx-card > * { order: 4; }
+    .fwx-card > h3 { order: 1; } .fwx-card > .tag { order: 2; } .fwx-card > .fwx-agv { order: 3; margin: 16px 0 4px; }
+  }
   .agv-go { appearance: none; display: inline-flex; align-items: center; gap: 12px; min-height: 48px; padding: 8px 18px 8px 10px; background: rgba(255,255,255,0.08); border: 1px solid rgba(233,203,133,0.55); color: #fff; font: 600 16px/1.2 var(--sans); cursor: pointer; }
   .agv-go:hover { background: rgba(255,255,255,0.14); }
   .agv-play { width: 32px; height: 32px; border-radius: 50%; background: var(--gold-light); position: relative; flex: none; }
