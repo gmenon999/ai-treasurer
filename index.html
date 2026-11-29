@@ -4335,7 +4335,11 @@ document.querySelectorAll('.mk-fold .mk-tog').forEach(function(b){
     var nx = Math.max(0, Math.min(4, cur + (e.key === 'ArrowRight' ? 1 : -1)));
     e.preventDefault(); pickStep(nx); stepBtns[nx].focus();
   });
-  function pickStep(i){ if (mode === 'walk') { w = i; } else { sel = i; } render(true); nudge(); }
+  function pickStep(i){ if (mode === 'walk') { w = i; } else { sel = i; } render(true);
+    try { document.dispatchEvent(new CustomEvent('ait-step', { detail: { i: i } })); } catch (e) {}
+    // Keep the opening video in view if it is on screen; otherwise bring the step's details into view.
+    var hv = document.querySelector('.framework .agv-fw'), hr = hv && hv.offsetParent !== null ? hv.getBoundingClientRect() : null;
+    if (!(hr && hr.bottom > 60 && hr.top < window.innerHeight)) nudge(); }
 
   var foundRow = el('div', 'fwx-found'); foundRow.setAttribute('role', 'group'); foundRow.setAttribute('aria-label', 'The four foundations');
   foundRow.appendChild(el('div', 'cap', 'Around the whole system \u00b7 four foundations behind every step'));
@@ -4659,14 +4663,23 @@ window.agvWarm = function(b, v){
     io.observe(b);
   }
 };
-/* Video playlists: a video with data-playlist plays its clips in order (AI Controls: the five control steps). */
+/* Video playlists: a video with data-playlist plays its clips in order (AI Controls: the five control steps).
+   The AI Controls opening video also follows the step tabs: choosing a step switches the player to it (owner, 29 Nov 2026). */
 document.querySelectorAll('video[data-playlist]').forEach(function(v){
-  var list = v.getAttribute('data-playlist').split(','), i = 0;
-  v.addEventListener('ended', function(){
-    if (++i >= list.length) { i = 0; v.poster = '/media/ctrl-' + list[0] + '.jpg'; v.src = '/media/ctrl-' + list[0] + '.mp4'; return; }
-    v.poster = '/media/ctrl-' + list[i] + '.jpg'; v.src = '/media/ctrl-' + list[i] + '.mp4';
-    try { var p = v.play(); if (p && p.catch) p.catch(function(){}); } catch (e) {}
-  });
+  var list = v.getAttribute('data-playlist').split(','), names = ['Capture', 'Match', 'Flag', 'Approve', 'Post'];
+  var box = v.closest('.agv-box'), btn = box && document.querySelector('[aria-controls="' + box.id + '"]');
+  function load(i, play){
+    v.dataset.i = i; v.poster = '/media/ctrl-' + list[i] + '.jpg'; v.src = '/media/ctrl-' + list[i] + '.mp4';
+    if (btn) {
+      btn.style.setProperty('background-image', 'url(/media/ctrl-' + list[i] + '.jpg)', 'important');
+      var t = btn.querySelector('.agv-txt');
+      if (t) t.innerHTML = i === 0 ? 'Watch: the five controls<span class="agv-t">2.5 minutes, with sound</span>' : 'Watch: ' + names[i] + '<span class="agv-t">Step ' + (i + 1) + ' of 5, then the rest, with sound</span>';
+    }
+    if (play) { try { var p = v.play(); if (p && p.catch) p.catch(function(){}); } catch (e) {} }
+  }
+  v.dataset.i = 0;
+  v.addEventListener('ended', function(){ var i = +v.dataset.i + 1; if (i >= list.length) load(0, false); else load(i, true); });
+  document.addEventListener('ait-step', function(e){ var i = e.detail && e.detail.i; if (typeof i !== 'number' || i < 0 || i >= list.length) return; load(i, box && !box.hidden && !v.paused); });
 });
 window.agvShow = function(box){
   // Bring an opened video fully on screen (owner, 28 Nov 2026): it opens below the button and was playing out of view.
