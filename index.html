@@ -5067,5 +5067,22 @@ window.agvShow = function(box){
   if (more) more.addEventListener('toggle', function(){ if (more.open) window.dispatchEvent(new Event('resize')); });
 })();
 </script>
+<script>
+/* Videos stop when the reader moves to another tab or section (owner, 29 Nov 2026): any playing
+   video that is no longer on screen is paused, and it does not resume by itself. */
+(function(){
+  var t;
+  function stop(){ document.querySelectorAll('video').forEach(function(v){ if (!v.paused && v.offsetParent === null) v.pause(); }); }
+  function soon(){ clearTimeout(t); t = setTimeout(stop, 40); }
+  if ('MutationObserver' in window) {
+    var mo = new MutationObserver(soon);
+    mo.observe(document.documentElement, { attributes: true, attributeFilter: ['class'] });
+    document.querySelectorAll('[data-view]').forEach(function(el){ mo.observe(el, { attributes: true, attributeFilter: ['class', 'hidden'] }); });
+  }
+  window.addEventListener('hashchange', soon);
+  document.addEventListener('click', function(e){ if (e.target.closest && e.target.closest('.tabbar, .tb-more, .secnav, .ag-jump, nav')) soon(); }, true);
+  document.addEventListener('visibilitychange', function(){ if (document.hidden) document.querySelectorAll('video').forEach(function(v){ if (!v.paused) v.pause(); }); });
+})();
+</script>
 </body>
 </html>
