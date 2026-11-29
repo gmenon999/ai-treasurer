@@ -271,9 +271,9 @@
   ]
  },
  "hormuz": {
-  "title": "Crude has followed Hormuz headlines: about $72 before the war, under $75 at the June reopening, about $110 on 16 October",
+  "title": "Crude has followed Hormuz headlines: about $72 before the war, under $75 at the June reopening, about $95 on 27 November",
   "note": "Selected Brent prices as reported on the dates shown, from different sources and contracts (futures or intraday). Not a daily series and not a forecast. Shipping status is as reported; sources differ on whether the strait is fully closed today.",
-  "asof": "2026-10-20",
+  "asof": "2026-11-28",
   "view": "Budget crude-linked costs as a range that depends on whether ships can pass through the Strait of Hormuz, not as one price, and review the plan when the strait's status changes as well as when the price moves.",
   "points": [
    {
@@ -390,6 +390,33 @@
      "name": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/10/17/us-and-iran-both-claim-control-of-strait-of-hormuz-amid-attacks-on-vessels"
     }
+   },
+   {
+    "d": "2026-10-30",
+    "v": 117.64,
+    "label": "$117.64, December contract at expiry",
+    "src": {
+     "name": "Nation Thailand",
+     "url": "https://www.nationthailand.com/news/world/40072956"
+    }
+   },
+   {
+    "d": "2026-11-24",
+    "v": 91.4,
+    "label": "$91.40 after lowest since August",
+    "src": {
+     "name": "Nation Thailand",
+     "url": "https://www.nationthailand.com/news/world/40073886"
+    }
+   },
+   {
+    "d": "2026-11-27",
+    "v": 95.44,
+    "label": "$95.44, first weekly gain in November",
+    "src": {
+     "name": "Business Recorder (Reuters)",
+     "url": "https://www.brecorder.com/news/40451211/oil-notches-first-weekly-gain-in-november-on-supply-fears"
+    }
    }
   ],
   "events": [
@@ -464,6 +491,24 @@
      "name": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/10/17/us-and-iran-both-claim-control-of-strait-of-hormuz-amid-attacks-on-vessels"
     }
+   },
+   {
+    "d": "2026-11-02",
+    "t": "Iran offers to reopen the strait within two days if the US meets its conditions",
+    "kind": "closed",
+    "src": {
+     "name": "Associated Press (Washington Times)",
+     "url": "https://www.washingtontimes.com/news/2026/nov/2/iran-2-day-plan-reopen-strait-hormuz-resume-nuclear-talks-us/"
+    }
+   },
+   {
+    "d": "2026-11-11",
+    "t": "Iran says the strait stays shut until the US meets its seven conditions",
+    "kind": "closed",
+    "src": {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/11/11/iran-denies-talks-with-us-says-hormuz-will-stay-shut-until-demands-are-met"
+    }
    }
   ],
   "bands": [
@@ -489,7 +534,7 @@
    },
    {
     "from": "2026-07-14",
-    "to": "2026-10-20",
+    "to": "2026-11-28",
     "state": "closed"
    }
   ]
