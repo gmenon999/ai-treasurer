@@ -1077,6 +1077,14 @@
   .agv-go[aria-controls="agv-box-fw"] { background-image: url(/media/ctrl-capture.jpg) !important; }
   .agv-go[aria-controls="agv-box-case"] { background-image: url(/media/case-study.jpg?v=2) !important; }
   .agv-case { margin: 6px 0 22px; }
+  /* Desktop: the case study video takes the same slot as the five-controls video, same size and frame. */
+  @media (min-width: 1100px) {
+    .framework > .wrap > .agv-case.in-hero { grid-column: 2; grid-row: 2 / span 2; align-self: start; width: 100%; max-width: none; margin: 18px 0 0; }
+    .framework .agv-case.in-hero > .agv-go { aspect-ratio: 4 / 3; }
+    .framework .agv-case.in-hero > .agv-go .agv-play { top: 64%; }
+    .framework .agv-case.in-hero:has(> .agv-go[aria-expanded="true"]) { max-width: none; }
+    .framework .agv-case.in-hero .agv-box { max-width: none; }
+  }
   .framework > .wrap { position: relative; }
   .agv-fw { margin: 18px 0 22px; }
   /* Taller frame so the whole title card shows; play button below the title, clear of the text. */
@@ -4307,7 +4315,7 @@ document.querySelectorAll('.mk-fold .mk-tog').forEach(function(b){
   ];
   window.AIT_CASES = SC;
 
-  var mode = 'steps', sel = 0, fsel = 0, w = 0, si = 2, gaps = [false, false, false, false, false];
+  var mode = 'steps', sel = 0, fsel = 0, w = 0, si = 0, gaps = [false, false, false, false, false];
   function resetGaps(){ gaps = [false, false, false, false, false]; }
   var reduce = W_reduce();
   function W_reduce(){ try { return window.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) { return false; } }
@@ -4532,7 +4540,7 @@ document.querySelectorAll('.mk-fold .mk-tog').forEach(function(b){
     if (mode === 'steps') snext.textContent = sel < 4 ? 'Next: ' + steps[sel + 1].name + ' \u2192' : 'Next: See it on a real transaction \u2192';
     else if (isFound) snext.textContent = fsel < found.length - 1 ? 'Next: ' + found[fsel + 1].name + ' \u2192' : 'Next: See it on a real transaction \u2192';
     hint.textContent = '';
-    if (walk) { hint.appendChild(el('b', null, 'How this works. ')); hint.appendChild(document.createTextNode('Press Next step to watch an AI agent handle a supplier\u2019s request to change its bank account while the five controls build an audit trail. At any step, use the switch to remove that step\u2019s control and see what breaks. Step 5 shows whether the trail would stand up to an auditor.')); }
+    if (walk) { hint.appendChild(el('b', null, 'How this works. ')); hint.appendChild(document.createTextNode('Press Next step to watch an AI agent work through the chosen case while the five controls build an audit trail. At any step, use the switch to remove that step\u2019s control and see what breaks. Step 5 shows whether the trail would stand up to an auditor.')); }
     else if (isFound) { hint.appendChild(el('b', null, 'How this works. ')); hint.appendChild(document.createTextNode('Four foundations sit around the whole system, behind every step. Tap one to see what it covers, the evidence it leaves, and the question an auditor would ask.')); }
     else { hint.appendChild(el('b', null, 'How this works. ')); hint.appendChild(document.createTextNode('Tap any step to see what it does, the evidence it leaves, and the question an auditor would ask. To watch the five controls work on a real-looking transaction, choose Case study.')); }
     capSteps.textContent = walk ? 'Case study \u00b7 ' + S.label + ' \u00b7 step ' + (w + 1) + ' of 5' : 'For every transaction \u00b7 the control trail';
@@ -4686,13 +4694,31 @@ document.querySelectorAll('video[data-playlist]').forEach(function(v){
   v.addEventListener('ended', function(){ var i = +v.dataset.i + 1; if (i >= list.length) load(0, false); else load(i, true); });
   document.addEventListener('ait-step', function(e){ var i = e.detail && e.detail.i; if (typeof i !== 'number' || i < 0 || i >= list.length) return; load(i, box && !box.hidden && !v.paused); });
 });
-/* Case study video: shown only when Case study is chosen, under the case's introduction (owner, 29 Nov 2026). */
+/* Case study video (owner, 29 Nov 2026): one video slot. On desktop, choosing Case study with the Supplier payment
+   scenario swaps the five-controls video for the case study video beside the headline; any other view shows the
+   five-controls video. On phones the case video sits under the scenario text. Never two at once. */
 (function(){
-  var v = document.querySelector('.agv-case'), fx = document.getElementById('fwx'); if (!v || !fx) return;
+  var v = document.querySelector('.agv-case'), fw = document.querySelector('.framework .agv-fw'), fx = document.getElementById('fwx');
+  if (!v || !fx || !window.matchMedia) return;
   var scn = fx.querySelector('.fwx-scn'); if (!scn) return;
-  scn.parentNode.insertBefore(v, scn.nextSibling);
-  function sync(){ v.hidden = !!scn.hidden; if (scn.hidden) { var vid = v.querySelector('video'); if (vid && !vid.paused) vid.pause(); } }
-  sync(); if ('MutationObserver' in window) new MutationObserver(sync).observe(scn, { attributes: true, attributeFilter: ['hidden'] });
+  var wrap = fw ? fw.parentNode : v.parentNode, mq = window.matchMedia('(min-width: 1100px)');
+  function stop(box){ var x = box && box.querySelector('video'); if (x && !x.paused) x.pause(); }
+  function sync(){
+    var show = !scn.hidden && /Northgate/.test(scn.textContent);
+    if (mq.matches) {
+      if (fw && fw.nextSibling !== v) wrap.insertBefore(v, fw.nextSibling);
+      v.classList.add('in-hero');
+      if (fw) { fw.hidden = show; if (show) stop(fw); }
+    } else {
+      if (scn.nextSibling !== v) scn.parentNode.insertBefore(v, scn.nextSibling);
+      v.classList.remove('in-hero');
+      if (fw) fw.hidden = false;
+    }
+    v.hidden = !show; if (!show) stop(v);
+  }
+  sync();
+  if (mq.addEventListener) mq.addEventListener('change', sync); else if (mq.addListener) mq.addListener(sync);
+  if ('MutationObserver' in window) new MutationObserver(sync).observe(scn, { attributes: true, attributeFilter: ['hidden'], childList: true, characterData: true, subtree: true });
 })();
 window.agvShow = function(box){
   // Bring an opened video fully on screen (owner, 28 Nov 2026): it opens below the button and was playing out of view.
