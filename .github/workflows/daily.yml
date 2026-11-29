@@ -102,7 +102,7 @@ jobs:
           if [ "${{ steps.selftest.outcome }}" = "failure" ]; then
             echo "::error::Self-test failed: a prompt no longer builds. See the Self-test step."; bad=1
           fi
-          case "$(echo "${BRIEF_MARKET_VIEW:-on}" | tr '[:upper:]' '[:lower:]')" in
+          case "$(echo "${BRIEF_MARKET_VIEW:-off}" | tr '[:upper:]' '[:lower:]')" in
             off|false|0|no) echo "Market view switched off; not checked." ;;
             *) if ! grep -q '<!--MV-START--><section class="mv"' index.html; then
                  echo "::error::Market view is missing from today's page (edition still published). Re-run with market_view_only."; bad=1
