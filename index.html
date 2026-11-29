@@ -1810,6 +1810,95 @@
      Markets keeps its locked colours (market-view-v1). */
   :root { --on-dark: #E9EEF4; --on-dark-soft: #C9D2DE; --gold-light: #E9CB85; }
   .markets-sec { --on-dark: #DCE2EA; --on-dark-soft: #9FACBE; --gold-light: #D9B867; }
+  /* Markets dashboard (Option A, approved for preview 29 Nov 2026). Figures load from data/*.json; AI text is tagged. */
+  .mk2 { --p: #14263F; --ln: #24385A; --ln2: #3A4F73; --in: #0F2036; --t1: #fff; --t2: #DCE4F0; --t3: #AFC0D8; --up: #9DBBFA; --dn: #F0A35E; --gd: #D9B867; color: var(--t1); font-family: var(--sans); }
+  .mk2-kick { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; font-size: 13px; color: var(--t3); }
+  .mk2-kick b { font-size: 12px; letter-spacing: .09em; text-transform: uppercase; font-weight: 600; }
+  .mk2-dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: #7FA6F7; margin-right: 7px; vertical-align: middle; animation: mk2p 2s ease-out infinite; }
+  @keyframes mk2p { 0% { box-shadow: 0 0 0 0 rgba(127,166,247,.7); } 100% { box-shadow: 0 0 0 9px rgba(127,166,247,0); } }
+  .mk2 h2.mk2-hl { margin: 12px 0 0; font-family: var(--serif); font-size: clamp(30px, 5vw, 52px); line-height: 1.08; font-weight: 700; color: #fff; max-width: 900px; }
+  .mk2-tagline { margin-top: 10px; display: flex; align-items: center; gap: 10px; font-size: 13px; color: var(--t3); flex-wrap: wrap; }
+  .mk2-tag { display: inline-block; background: #E9EDF3; color: #0D1A2C; font-size: 11px; font-weight: 600; padding: 2px 8px; border-radius: 999px; }
+  .mk2-lbl { font-size: 12px; letter-spacing: .09em; text-transform: uppercase; color: var(--t3); font-weight: 600; }
+  .mk2-panel { background: var(--p); border: 1px solid var(--ln); border-radius: 14px; }
+  .mk2-prof { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 8px; margin-top: 10px; }
+  .mk2-prof button { min-height: 52px; border-radius: 10px; font: 600 15px var(--sans); text-align: left; padding: 0 16px; background: var(--p); color: #fff; border: 1px solid var(--ln2); cursor: pointer; }
+  .mk2-prof button[aria-pressed="true"] { background: var(--gd); color: #0D1A2C; border-color: var(--gd); }
+  .mk2-hero { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1.15fr); gap: 16px; margin-top: 16px; }
+  .mk2-hero .mk2-panel { padding: 22px 24px; }
+  .mk2-act { font-family: var(--serif); font-size: 24px; line-height: 1.25; margin-top: 10px; }
+  .mk2-hero ul { margin: 14px 0 0; padding-left: 20px; font-size: 15px; line-height: 1.55; color: var(--t2); display: grid; gap: 6px; }
+  .mk2-cta { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 16px; font-size: 12px; color: var(--t3); }
+  .mk2-btn { display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border-radius: 8px; background: var(--gd); color: #0D1A2C !important; font-weight: 700; font-size: 14px; text-decoration: none; }
+  .mk2-brief { margin-top: 12px; display: grid; gap: 12px; font-size: 15px; line-height: 1.5; }
+  .mk2-brief div { display: grid; grid-template-columns: 92px minmax(0,1fr); gap: 10px; }
+  .mk2-brief b { font-size: 12px; font-weight: 700; color: #fff; letter-spacing: .04em; text-transform: uppercase; padding-top: 2px; }
+  .mk2-brief span { color: var(--t2); }
+  .mk2-tiles { display: grid; grid-template-columns: repeat(6, minmax(0,1fr)); gap: 10px; margin-top: 28px; }
+  .mk2-tile { padding: 14px 14px 10px; display: flex; flex-direction: column; gap: 4px; }
+  .mk2-tile .n { font-size: 12px; color: var(--t3); font-weight: 600; }
+  .mk2-tile .v { font-size: 24px; font-weight: 700; font-variant-numeric: tabular-nums; }
+  .mk2-tile .c, .mk2 .up, .mk2 .dn, .mk2 .fl { font-size: 12px; font-weight: 700; }
+  .mk2 .up { color: var(--up); } .mk2 .dn { color: var(--dn); } .mk2 .fl { color: var(--t3); }
+  .mk2-tile svg { width: 100%; height: 34px; display: block; }
+  .mk2-src { font-size: 11px; color: #8EA2BF; }
+  .mk2-two { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 16px; margin-top: 16px; }
+  .mk2-box { padding: 20px 22px; }
+  .mk2 h3 { margin: 0; font-family: var(--serif); font-size: 22px; font-weight: 700; color: #fff; }
+  .mk2-sub { font-size: 12px; color: #8EA2BF; margin-top: 4px; }
+  .mk2-lad { position: relative; margin-top: 16px; }
+  .mk2-lad .row { display: grid; grid-template-columns: 110px minmax(0,1fr); align-items: center; gap: 10px; height: 40px; }
+  .mk2-lad .bk { font-size: 13px; font-weight: 600; line-height: 1.2; } .mk2-lad .bk i { display: block; font-style: normal; font-size: 11px; color: #8EA2BF; font-weight: 500; }
+  .mk2-lad .tr { position: relative; height: 40px; border-bottom: 1px solid var(--ln); }
+  .mk2-lad .bar { position: absolute; top: 17px; height: 8px; border-radius: 4px; background: #7FA6F7; }
+  .mk2-lad .rt { position: absolute; top: 1px; font-size: 11px; font-weight: 700; white-space: nowrap; }
+  .mk2-lad .sofr { position: absolute; top: 0; bottom: 22px; border-left: 1px dashed #7FA6F7; opacity: .7; }
+  .mk2-lad .ax { display: flex; justify-content: space-between; font-size: 11px; color: #8EA2BF; margin: 4px 0 0 120px; }
+  .mk2-fx { margin-top: 14px; display: grid; gap: 6px; }
+  .mk2-fx .row { display: grid; grid-template-columns: 44px minmax(0,1fr) 70px; align-items: center; gap: 10px; height: 30px; font-size: 13px; font-weight: 700; }
+  .mk2-fx .tr { position: relative; height: 30px; } .mk2-fx .tr:before { content: ""; position: absolute; left: 50%; top: 2px; bottom: 2px; border-left: 1px solid var(--ln2); }
+  .mk2-fx .bar { position: absolute; top: 9px; height: 12px; border-radius: 3px; }
+  .mk2-fx .r { text-align: right; font-variant-numeric: tabular-nums; }
+  .mk2-note { margin-top: 14px; background: var(--in); border-radius: 10px; padding: 12px 14px; font-size: 14px; line-height: 1.5; color: var(--t2); }
+  .mk2-note .mk2-tag { margin-right: 8px; }
+  .mk2-chart { margin-top: 16px; overflow: hidden; }
+  .mk2-ch-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 12px; padding: 20px 22px 0; }
+  .mk2-seg { display: inline-flex; background: var(--in); border-radius: 8px; padding: 3px; gap: 2px; }
+  .mk2-seg button { min-height: 44px; min-width: 48px; border: 0; border-radius: 6px; font: 600 13px var(--sans); background: transparent; color: var(--t3); cursor: pointer; padding: 0 12px; }
+  .mk2-seg button[aria-pressed="true"] { background: #fff; color: #0D1A2C; }
+  .mk2-tabs { display: grid; grid-template-columns: repeat(6, minmax(0,1fr)); margin-top: 14px; border-top: 1px solid var(--ln); }
+  .mk2-tabs button { min-height: 58px; border: 0; border-right: 1px solid var(--ln); border-bottom: 1px solid var(--ln); text-align: left; padding: 8px 14px; display: flex; flex-direction: column; gap: 1px; background: transparent; cursor: pointer; font-family: var(--sans); }
+  .mk2-tabs button span { font-size: 11px; color: var(--t3); } .mk2-tabs button b { font-size: 16px; color: #fff; font-variant-numeric: tabular-nums; }
+  .mk2-tabs button[aria-selected="true"] { background: #1B3152; box-shadow: inset 0 -3px 0 var(--gd); }
+  .mk2-plot { display: grid; grid-template-columns: 56px minmax(0,1fr); padding: 16px 22px 6px; }
+  .mk2-plot .yax { position: relative; } .mk2-plot .yax span { position: absolute; right: 8px; font-size: 11px; color: #8EA2BF; transform: translateY(-50%); font-variant-numeric: tabular-nums; }
+  .mk2-plot svg { width: 100%; display: block; overflow: visible; }
+  .mk2-xax { display: flex; justify-content: space-between; padding: 0 22px 16px 78px; font-size: 11px; color: #8EA2BF; } .mk2-xax b { color: #fff; }
+  .mk2-crude { margin-top: 16px; padding: 20px 22px; }
+  .mk2-leg { display: flex; gap: 14px; font-size: 12px; color: var(--t3); flex-wrap: wrap; } .mk2-leg i { display: inline-block; width: 12px; height: 12px; border-radius: 2px; vertical-align: -2px; margin-right: 6px; }
+  .mk2-crude .pt { cursor: pointer; }
+  .mk2-months { position: relative; height: 18px; font-size: 11px; color: #8EA2BF; margin-left: 44px; } .mk2-months span { position: absolute; }
+  .mk2-sel .v { font-size: 28px; font-weight: 700; color: #F0C674; font-variant-numeric: tabular-nums; } .mk2-sel .d { font-size: 13px; color: var(--t3); margin-top: 2px; } .mk2-sel .l { font-size: 15px; margin-top: 6px; color: var(--t2); }
+  .mk2-qat { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 16px; margin-top: 16px; }
+  .mk2-qat .mk2-panel { padding: 18px 20px; }
+  .mk2-qr { display: flex; gap: 18px; margin-top: 10px; } .mk2-qr span { display: block; font-size: 12px; color: #8EA2BF; } .mk2-qr b { font-size: 22px; font-variant-numeric: tabular-nums; }
+  .mk2-qimp { font-size: 14px; line-height: 1.5; color: var(--t2); display: grid; gap: 8px; } .mk2-qimp b { color: #fff; }
+  .mk2-sec { margin-top: 14px; display: grid; gap: 4px; }
+  .mk2-sec .row { display: grid; grid-template-columns: minmax(0,1.3fr) minmax(0,1fr) 62px; align-items: center; gap: 10px; height: 28px; font-size: 14px; color: var(--t2); }
+  .mk2-more { margin-top: 28px; border-top: 1px solid var(--ln); padding-top: 8px; }
+  .mk2-more > summary { min-height: 48px; display: flex; align-items: center; cursor: pointer; font-weight: 600; color: #fff; font-size: 15px; }
+  @media (max-width: 1000px) { .mk2-tiles { grid-template-columns: repeat(3, minmax(0,1fr)); } .mk2-qat { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 760px) {
+    .mk2-prof, .mk2-tiles { grid-template-columns: repeat(2, minmax(0,1fr)); }
+    .mk2-hero, .mk2-two, .mk2-qat { grid-template-columns: minmax(0,1fr); }
+    .mk2-hero .mk2-panel, .mk2-box, .mk2-crude { padding: 16px; }
+    .mk2-act { font-size: 20px; }
+    .mk2-tabs { grid-template-columns: repeat(3, minmax(0,1fr)); }
+    .mk2-lad .row { grid-template-columns: 86px minmax(0,1fr); } .mk2-lad .ax { margin-left: 96px; }
+    .mk2-plot { padding: 12px 14px 4px; grid-template-columns: 44px minmax(0,1fr); } .mk2-xax { padding: 0 14px 12px 58px; } .mk2-ch-head { padding: 16px 16px 0; }
+    .mk2-brief div { grid-template-columns: 1fr; gap: 2px; }
+  }
+  @media (prefers-reduced-motion: reduce) { .mk2-dot { animation: none; } }
   .fwx { --fwx-tile: rgba(255,255,255,0.07); --fwx-tile-hover: rgba(255,255,255,0.14); }
   .agentic.ag2 { --ag-tile: rgba(255,255,255,0.05); }
   .ag-who, .ag-m5 i { color: #DCE7F9; }
@@ -2589,14 +2678,82 @@
         </g>
       </svg>
       <div class="wrap">
-        <div class="numbers-head">
-          <div>
-            <div class="kicker">Markets</div>
-            <h2 id="mk-title">Rates, Money Markets and FX</h2>
+        <div class="mk2" id="mk2">
+          <div class="mk2-kick"><b>Rates, Money Markets and FX</b><span><span class="mk2-dot" aria-hidden="true"></span><span id="mk2-asof">Data refreshed every morning</span></span></div>
+          <h2 class="mk2-hl" id="mk-title">Rates rising, the dollar firmer, crude near $95.</h2>
+          <div class="mk2-tagline"><span class="mk2-tag">AI generated</span>Headline and summary written from the data of Sunday 29 November 2026. Not investment advice.</div>
+
+          <div class="mk2-lbl" style="margin-top:26px">Show me what matters if my business is</div>
+          <div class="mk2-prof" role="group" aria-label="Choose your view">
+            <button type="button" data-p="cash" aria-pressed="true">Surplus cash</button>
+            <button type="button" data-p="qeq" aria-pressed="false">Qatar equities</button>
+            <button type="button" data-p="exp" aria-pressed="false">Energy exporter</button>
+            <button type="button" data-p="imp" aria-pressed="false">Energy importer</button>
           </div>
-          <p class="disclaim">Policy rates, benchmark rates and FX reference rates from official sources, refreshed through the day. Each figure links to its source and shows its date. Not live market data and not investment advice.</p>
+          <div class="mk2-hero">
+            <div class="mk2-panel" aria-live="polite">
+              <div class="mk2-lbl" style="color:#D9B867">Your one action this week</div>
+              <div class="mk2-act" id="mk2-act"></div>
+              <div id="mk2-body"></div>
+              <div class="mk2-cta"><a class="mk2-btn" id="mk2-cta" href="#mk2-pol"></a><span class="mk2-tag">AI generated</span><span>Not investment advice.</span></div>
+            </div>
+            <div class="mk2-panel">
+              <div class="mk2-lbl" style="display:flex;align-items:center;gap:10px">This week <span class="mk2-tag" style="text-transform:none;letter-spacing:0">AI generated</span></div>
+              <div class="mk2-brief">
+                <div><b>Rates</b><span>The Fed, ECB, BoE and RBI each raised by 25bp at their last decision. QCB followed the Fed on 17 Sep.</span></div>
+                <div><b>Currencies</b><span>In four weeks the dollar rose against most currencies: AUD down 5.1%, GBP down 2.1%, EUR down 1.9%, JPY down 1.4%. The rupee rose 2.1%; the yuan was flat.</span></div>
+                <div><b>Riyal</b><span>Fixed at 3.64 to the dollar, so riyal costs follow dollar rates.</span></div>
+                <div><b>Crude</b><span>Brent was $95.44 on 27 Nov, below the $117.64 peak of 30 Oct and above about $72 before the war.</span></div>
+                <div><b>Qatar</b><span>QCB repo at 4.35% sits 40bp above SOFR at 3.95%. The QE index held near 10,000, down 0.42% in the week to 26 Nov.</span></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="mk2-tiles" id="mk2-tiles" aria-label="Key numbers"></div>
+
+          <div class="mk2-two">
+            <div class="mk2-panel mk2-box" id="mk2-pol"><h3>Policy rate ladder</h3><div class="mk2-sub">Where each central bank sits today. Dashed line: SOFR. Source: central bank releases.</div><div class="mk2-lad" id="mk2-lad"></div></div>
+            <div class="mk2-panel mk2-box" id="mk2-fxb"><h3>Currencies against the dollar</h3><div class="mk2-sub" id="mk2-fx-sub">Change in the last 4 weeks. Source: ECB reference rates.</div><div class="mk2-fx" id="mk2-fx"></div>
+              <div class="mk2-note"><span class="mk2-tag">AI generated</span>The dollar gained on most currencies, which raises the riyal cost of euro, sterling and yen payments. Rupee payables got cheaper. The riyal is fixed at 3.64.</div></div>
+          </div>
+
+          <div class="mk2-panel mk2-chart">
+            <div class="mk2-ch-head"><div><h3>Money markets, yields and FX</h3><div class="mk2-sub" id="mk2-ch-sub">Weekly closes.</div></div>
+              <div class="mk2-seg" role="group" aria-label="Range"><button type="button" data-r="13" aria-pressed="false">3M</button><button type="button" data-r="26" aria-pressed="true">6M</button><button type="button" data-r="52" aria-pressed="false">1Y</button></div></div>
+            <div class="mk2-tabs" role="tablist" aria-label="Series" id="mk2-tabs"></div>
+            <div class="mk2-plot"><div class="yax" id="mk2-yax"></div><svg id="mk2-svg" viewBox="0 0 760 220" preserveAspectRatio="none" role="img" aria-label="Weekly chart"></svg></div>
+            <div class="mk2-xax" id="mk2-xax"></div>
+          </div>
+
+          <div class="mk2-panel mk2-crude" id="mk2-crude">
+            <div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;align-items:flex-end">
+              <div><h3>Crude and Hormuz</h3><div class="mk2-sub" id="mk2-cr-sub">Brent at each reported turning point, against shipping status. Tap a point. Source: news reports.</div></div>
+              <div class="mk2-leg"><span><i style="background:#2F7A5B"></i>Ships passing</span><span><i style="background:#5A3A1E"></i>Closed or restricted</span></div>
+            </div>
+            <div class="mk2-plot" style="padding:16px 0 0;grid-template-columns:44px minmax(0,1fr)"><div class="yax" id="mk2-cr-yax"></div><svg id="mk2-cr" viewBox="0 0 760 240" preserveAspectRatio="none" role="img" aria-label="Brent price timeline with Hormuz shipping status"></svg></div>
+            <div class="mk2-months" id="mk2-months"></div>
+            <div class="mk2-two" style="margin-top:14px">
+              <div class="mk2-note mk2-sel" id="mk2-sel" style="margin-top:0" aria-live="polite"></div>
+              <div class="mk2-note" style="margin-top:0"><span class="mk2-tag">AI generated</span>Budget crude linked costs as a range tied to whether ships can pass through Hormuz, and review the plan when the strait's status changes, not only when the price moves.</div>
+            </div>
+          </div>
+
+          <div class="mk2-qat" id="mk2-qatar">
+            <div class="mk2-panel"><div class="mk2-lbl">QCB rates</div><div class="mk2-qr" id="mk2-qcb"></div><svg id="mk2-qcbs" viewBox="0 0 100 24" preserveAspectRatio="none" aria-hidden="true" style="width:100%;height:28px;display:block;margin-top:10px"></svg><div class="mk2-src" id="mk2-qcb-src" style="margin-top:6px"></div></div>
+            <div class="mk2-panel"><div class="mk2-lbl">QE index</div><div style="font-size:30px;font-weight:700;margin-top:8px;font-variant-numeric:tabular-nums">10,020</div><div class="dn" style="margin-top:4px">&#9660; 0.42% in the week to 26 Nov</div><div style="font-size:13px;color:#AFC0D8;margin-top:8px">Telecoms &#9650; 1.0% &middot; Transportation &#9660; 1.3% &middot; Insurance &#9660; 1.9%</div><div style="font-size:13px;color:#AFC0D8;margin-top:4px">Market cap <b style="color:#fff">QR 613.3bn</b> (24 Nov)</div><div class="mk2-src" style="margin-top:10px">Exchange data &middot; 26 Nov 2026</div></div>
+            <div class="mk2-panel mk2-qimp"><div class="mk2-lbl" style="display:flex;align-items:center;gap:8px">What it means for Qatar <span class="mk2-tag" style="text-transform:none;letter-spacing:0">AI generated</span></div>
+              <div><b>Riyal funding.</b> The peg means QCB rates move with the Fed. Time facility resets around Fed dates.</div>
+              <div><b>Cash placement.</b> QCB repo 4.35% is above SOFR 3.95%. Compare riyal and dollar deposit offers.</div>
+              <div><b>Foreign payments.</b> A firmer dollar raises the riyal cost of euro and sterling bills, and lowers it for rupee bills.</div></div>
+          </div>
         </div>
 
+        <!-- MARKET VIEW LOCKED 2026-10-09 (tag market-view-v1): design, layout, charts and implications panels are final (panel label renamed to "AI-generated implications" at the owner's instruction, 22 Oct 2026). Do not change without the owner's explicit instruction. Daily content is generated into the slot by generate.py. -->
+        <!--MV-START--><section class="mv" aria-labelledby="mv-h"><h4 id="mv-h">Market view<small>Five points for Treasury, Sunday, 29 November 2026</small></h4><ol><li><p><b>Euro rate outlook.</b> Overnight index swaps on 27 November priced a 94.4% probability of a 25bp ECB rise on 17 December, from a 2.50% deposit rate. Euro borrowing costs and returns on euro cash would both rise.</p><div class="mv-view" data-tone="bad"><div class="mv-vh"><b>AI-generated implications</b><span>Euro borrowing</span><span class="mv-eff">Cost up</span></div><p>Recalculate next year's interest cost on euro floating-rate loans assuming their benchmark rate is 25bp higher from 17 December.</p></div><span class="mv-src">Source: <a href="https://www.eunews.it/en/2026/11/27/the-ecb-set-to-raise-interest-rates-in-december/" target="_blank" rel="noopener">EUNews</a> and <a href="https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp260910~314e508016.en.html" target="_blank" rel="noopener">European Central Bank</a></span></li><li><p><b>Sterling policy rate.</b> The Bank of England raised Bank Rate by 25 bp to 4.00%, its first rise since August 2023, with eight of nine MPC members in favour. Sterling floating-rate borrowing now costs more.</p><div class="mv-view" data-tone="bad"><div class="mv-vh"><b>AI-generated implications</b><span>Sterling borrowing</span><span class="mv-eff">Cost up</span></div><p>Check whether the higher sterling interest charge brings any interest-cover covenant, the lender's minimum ratio of earnings to interest, closer to its limit.</p></div><span class="mv-src">Source: <a href="https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate" target="_blank" rel="noopener">Bank of England</a> and <a href="https://www.aib.ie/content/dam/aib/fxcentre/docs/forex-int-rate-outlook/forex-and-interest-rate-monthly-november-2026.pdf" target="_blank" rel="noopener">AIB Treasury Economic Research Unit</a></span></li><li><p><b>Curve shape.</b> The US 10-year yield closed at 4.94% on 27 November, 25 bp above the 2-year, after rising 9 bp on the day. Longer fixed-rate dollar borrowing now costs more than short-dated funding.</p><div class="mv-view" data-tone="watch"><div class="mv-vh"><b>AI-generated implications</b><span>Term borrowing</span><span class="mv-eff">Cost up</span></div><p>Compare the all-in cost of ten-year fixed-rate dollar debt with repeatedly renewing shorter loans before any new dollar borrowing is agreed.</p></div><span class="mv-src">Source: <a href="https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve" target="_blank" rel="noopener">US Treasury</a></span></li><li><p><b>Bill yields.</b> The US 3-month bill yield rose 19 bp between 30 October and 27 November to 4.35%, while SOFR held at 3.95%. Short-dated government bills now pay more than overnight rates on surplus dollars.</p><div class="mv-view" data-tone="good"><div class="mv-vh"><b>AI-generated implications</b><span>Surplus cash</span><span class="mv-eff">Yield up</span></div><p>Compare what surplus dollar cash earns in overnight bank deposits with the 4.35% three-month bill yield, allowing for when the cash is needed.</p></div><span class="mv-src">Source: <a href="https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve" target="_blank" rel="noopener">US Treasury</a> and <a href="https://www.newyorkfed.org/markets/reference-rates/sofr" target="_blank" rel="noopener">Federal Reserve Bank of New York</a></span></li><li><p><b>Australian dollar slide.</b> The Australian dollar fell 5.1% against the US dollar between 30 October and 27 November, to 0.6668. Dollar-reporting groups with Australian earnings or net assets face a lower translated value.</p><div class="mv-view" data-tone="bad"><div class="mv-vh"><b>AI-generated implications</b><span>FX translation</span><span class="mv-eff">Value down</span></div><p>Recalculate the dollar value of Australian net assets at 0.6668 as an indicative estimate, not the year-end closing rate, which is set on the balance-sheet date.</p></div><span class="mv-src">Source: <a href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html" target="_blank" rel="noopener">ECB reference rates (USD crosses derived)</a></span></li></ol><p class="mv-note">AI-generated commentary on the official figures below, as published on the dates shown, checked by a second model and not reviewed by hand. Not a forecast and not investment advice.</p></section><!--MV-END-->
+
+        <details class="mk2-more" id="mk2-more">
+          <summary>All charts, rate history, crude map and live prices</summary>
+          <p class="disclaim">Policy rates, benchmark rates and FX reference rates from official sources, refreshed through the day. Each figure links to its source and shows its date. Not live market data and not investment advice.</p>
         <div class="live" aria-label="Live market prices from TradingView">
           <div class="live-tag"><div><i aria-hidden="true"></i>Live</div><span>Indices, commodities, crypto</span></div>
           <div class="live-feed">
@@ -2607,9 +2764,6 @@
             </div>
           </div>
         </div>
-
-        <!-- MARKET VIEW LOCKED 2026-10-09 (tag market-view-v1): design, layout, charts and implications panels are final (panel label renamed to "AI-generated implications" at the owner's instruction, 22 Oct 2026). Do not change without the owner's explicit instruction. Daily content is generated into the slot by generate.py. -->
-        <!--MV-START--><section class="mv" aria-labelledby="mv-h"><h4 id="mv-h">Market view<small>Five points for Treasury, Sunday, 29 November 2026</small></h4><ol><li><p><b>Euro rate outlook.</b> Overnight index swaps on 27 November priced a 94.4% probability of a 25bp ECB rise on 17 December, from a 2.50% deposit rate. Euro borrowing costs and returns on euro cash would both rise.</p><div class="mv-view" data-tone="bad"><div class="mv-vh"><b>AI-generated implications</b><span>Euro borrowing</span><span class="mv-eff">Cost up</span></div><p>Recalculate next year's interest cost on euro floating-rate loans assuming their benchmark rate is 25bp higher from 17 December.</p></div><span class="mv-src">Source: <a href="https://www.eunews.it/en/2026/11/27/the-ecb-set-to-raise-interest-rates-in-december/" target="_blank" rel="noopener">EUNews</a> and <a href="https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp260910~314e508016.en.html" target="_blank" rel="noopener">European Central Bank</a></span></li><li><p><b>Sterling policy rate.</b> The Bank of England raised Bank Rate by 25 bp to 4.00%, its first rise since August 2023, with eight of nine MPC members in favour. Sterling floating-rate borrowing now costs more.</p><div class="mv-view" data-tone="bad"><div class="mv-vh"><b>AI-generated implications</b><span>Sterling borrowing</span><span class="mv-eff">Cost up</span></div><p>Check whether the higher sterling interest charge brings any interest-cover covenant, the lender's minimum ratio of earnings to interest, closer to its limit.</p></div><span class="mv-src">Source: <a href="https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate" target="_blank" rel="noopener">Bank of England</a> and <a href="https://www.aib.ie/content/dam/aib/fxcentre/docs/forex-int-rate-outlook/forex-and-interest-rate-monthly-november-2026.pdf" target="_blank" rel="noopener">AIB Treasury Economic Research Unit</a></span></li><li><p><b>Curve shape.</b> The US 10-year yield closed at 4.94% on 27 November, 25 bp above the 2-year, after rising 9 bp on the day. Longer fixed-rate dollar borrowing now costs more than short-dated funding.</p><div class="mv-view" data-tone="watch"><div class="mv-vh"><b>AI-generated implications</b><span>Term borrowing</span><span class="mv-eff">Cost up</span></div><p>Compare the all-in cost of ten-year fixed-rate dollar debt with repeatedly renewing shorter loans before any new dollar borrowing is agreed.</p></div><span class="mv-src">Source: <a href="https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve" target="_blank" rel="noopener">US Treasury</a></span></li><li><p><b>Bill yields.</b> The US 3-month bill yield rose 19 bp between 30 October and 27 November to 4.35%, while SOFR held at 3.95%. Short-dated government bills now pay more than overnight rates on surplus dollars.</p><div class="mv-view" data-tone="good"><div class="mv-vh"><b>AI-generated implications</b><span>Surplus cash</span><span class="mv-eff">Yield up</span></div><p>Compare what surplus dollar cash earns in overnight bank deposits with the 4.35% three-month bill yield, allowing for when the cash is needed.</p></div><span class="mv-src">Source: <a href="https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve" target="_blank" rel="noopener">US Treasury</a> and <a href="https://www.newyorkfed.org/markets/reference-rates/sofr" target="_blank" rel="noopener">Federal Reserve Bank of New York</a></span></li><li><p><b>Australian dollar slide.</b> The Australian dollar fell 5.1% against the US dollar between 30 October and 27 November, to 0.6668. Dollar-reporting groups with Australian earnings or net assets face a lower translated value.</p><div class="mv-view" data-tone="bad"><div class="mv-vh"><b>AI-generated implications</b><span>FX translation</span><span class="mv-eff">Value down</span></div><p>Recalculate the dollar value of Australian net assets at 0.6668 as an indicative estimate, not the year-end closing rate, which is set on the balance-sheet date.</p></div><span class="mv-src">Source: <a href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html" target="_blank" rel="noopener">ECB reference rates (USD crosses derived)</a></span></li></ol><p class="mv-note">AI-generated commentary on the official figures below, as published on the dates shown, checked by a second model and not reviewed by hand. Not a forecast and not investment advice.</p></section><!--MV-END-->
 
         <section class="pr" id="pr" aria-labelledby="pr-h">
           <h4 id="pr-h">Policy rates<small id="pr-since">Official decisions since January 2022</small></h4>
@@ -2652,6 +2806,7 @@
         </section>
 
         <div id="mx" aria-live="polite"></div>
+        </details>
 
         <div class="mk-foot">
           <p id="mk-note">The Qatari riyal is pegged at QAR 3.64 per USD. USD crosses are derived from ECB euro reference rates. Each exhibit shows its source and the date of its latest figure.</p>
@@ -4709,6 +4864,152 @@ window.agvShow = function(box){
       if (open) { window.agvShow(box); try { var p = v.play(); if (p && p.catch) p.catch(function(){}); } catch (e) {} } else { v.pause(); }
     });
   });
+})();
+</script>
+<script>
+/* Markets dashboard: renders figures from data/market_history.json, policy_history.json, markets.json and markets_extra.json. */
+(function(){
+  var root = document.getElementById('mk2'); if (!root) return;
+  var MO = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  function dd(s, y){ var p = String(s).split('-'); return (+p[2]) + ' ' + MO[+p[1]-1] + (y ? ' ' + p[0] : ''); }
+  function f(v, dp){ return Number(v).toLocaleString('en-US', {minimumFractionDigits: dp, maximumFractionDigits: dp}); }
+  function esc(s){ return String(s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+  function J(u){ return fetch(u, {cache:'no-store'}).then(function(r){ return r.ok ? r.json() : null; }).catch(function(){ return null; }); }
+  function short(n){ return String(n||'').replace('Federal Reserve Bank of New York','NY Fed').replace('European Central Bank','ECB').replace(/ECB euro reference rates.*$/,'ECB reference'); }
+  function path(vals, w, h, pad){
+    var lo = Math.min.apply(null, vals), hi = Math.max.apply(null, vals); if (hi - lo < 1e-9) { lo -= .5; hi += .5; }
+    var n = vals.length, pts = vals.map(function(v, i){ return [w*i/(n-1), pad + (h-2*pad)*(1-(v-lo)/(hi-lo))]; });
+    var line = 'M' + pts.map(function(p){ return p[0].toFixed(1) + ',' + p[1].toFixed(1); }).join(' L');
+    return { line: line, area: line + ' L' + w + ',' + h + ' L0,' + h + ' Z', lo: lo, hi: hi, last: pts[n-1] };
+  }
+
+  /* Profiles: AI generated text for the edition of 29 Nov 2026 */
+  var P = {
+    cash: { a: 'Move idle balances into short deposits, and spread them across the next Fed decision date.', c: 'See why: policy rates', h: '#mk2-pol', pts: ['QCB repo at 4.35% is 40bp above SOFR at 3.95%.', 'A deposit ladder keeps cash available while locking today’s rates.', 'Check counterparty limits before concentrating cash with one bank.'] },
+    qeq: { a: 'The QE index has held near 10,000 for three weeks after a 16% rebound from late October.', c: 'See the Qatar section', h: '#mk2-qatar', eq: true },
+    exp: { a: 'Plan where dollar inflows go before they arrive, and compare riyal and dollar deposit rates.', c: 'See why: crude and rates', h: '#mk2-crude', pts: ['Forecast crude linked receipts as a range tied to Hormuz shipping status.', 'QCB repo at 4.35% is above SOFR at 3.95%. Place surplus cash with that gap in mind.', 'Review credit limits for buyers on long payment terms.'] },
+    imp: { a: 'List unhedged import payments and check hedges match the next payment dates.', c: 'See why: crude and FX', h: '#mk2-fxb', pts: ['A firmer dollar raises the cost of euro, sterling and yen imports in riyal terms.', 'Bigger fuel and freight bills widen the working capital swing. Confirm credit lines cover it.', 'Check the cash held for margin calls on hedges, and who can approve top ups.'] }
+  };
+  var QE = [['2026-08-26',9785.1],['2026-09-24',9477.68],['2026-10-07',9209.53],['2026-10-22',8611],['2026-10-29',9151],['2026-11-05',10065.85],['2026-11-12',10028],['2026-11-19',10062],['2026-11-26',10020]];
+  var SEC = [['Telecoms',1.0],['Banks and financial services',null],['Industrials',null],['Real estate',null],['Consumer goods and services',null],['Transportation',-1.29],['Insurance',-1.9]];
+  function eqHtml(){
+    var p = path(QE.map(function(x){ return x[1]; }), 600, 110, 10);
+    var lab = [0,2,3,5,8].map(function(i){ return '<span style="left:' + (i/8*100).toFixed(1) + '%;transform:translateX(-50%);white-space:nowrap">' + dd(QE[i][0]) + '</span>'; }).join('');
+    var sec = SEC.map(function(s){ var v = s[1], w = v === null ? 0 : Math.min(Math.abs(v)/2.5*50, 50), cls = v === null ? 'dn' : v > 0 ? 'up' : 'dn', col = v > 0 ? '#9DBBFA' : '#F0A35E';
+      return '<div class="row"><span>' + s[0] + '</span><div style="position:relative;height:28px"><div style="position:absolute;left:50%;top:4px;bottom:4px;border-left:1px solid #3A4F73"></div>' + (v === null ? '' : '<div style="position:absolute;top:9px;height:10px;border-radius:3px;background:' + col + ';left:' + (v > 0 ? 50 : 50-w).toFixed(1) + '%;width:' + Math.max(w,1).toFixed(1) + '%"></div>') + '</div><span class="' + cls + '" style="text-align:right">' + (v === null ? '&#9660; fell' : (v > 0 ? '&#9650; ' : '&#9660; ') + Math.abs(v).toFixed(1) + '%') + '</span></div>'; }).join('');
+    return '<div class="mk2-sec"><div class="mk2-src" style="font-size:12px">QE index, selected closes, 26 Aug to 26 Nov 2026. Source: exchange data.</div>'
+      + '<svg viewBox="0 0 600 110" preserveAspectRatio="none" role="img" aria-label="QE index from 9,785 on 26 August to 8,611 on 22 October, then 10,020 on 26 November" style="width:100%;height:110px;display:block;margin-top:6px;overflow:visible"><path d="' + p.area + '" fill="#7FA6F7" fill-opacity=".14"/><path d="' + p.line + '" fill="none" stroke="#7FA6F7" stroke-width="2" vector-effect="non-scaling-stroke"/></svg>'
+      + '<div class="mk2-months" style="margin-left:0;height:16px">' + lab + '</div>'
+      + '<ul style="margin:10px 0 6px"><li>Up 16.4% from the 22 Oct weekly close of 8,611, and 2.4% above 26 Aug.</li><li>Most of the rise came in two weeks: up 6.3% to 29 Oct and 10.0% to 5 Nov.</li><li>Since then it has held between 10,020 and 10,066 for three weeks.</li><li>Market cap rose from QR 556.0bn (29 Oct) to QR 613.3bn (24 Nov).</li></ul>'
+      + '<div class="mk2-src" style="font-size:12px">Sector indices, week to 26 Nov 2026. Source: exchange data.</div>' + sec + '</div>';
+  }
+  function pick(k){
+    var p = P[k];
+    root.querySelectorAll('.mk2-prof button').forEach(function(b){ b.setAttribute('aria-pressed', b.getAttribute('data-p') === k ? 'true' : 'false'); });
+    document.getElementById('mk2-act').textContent = p.a;
+    document.getElementById('mk2-body').innerHTML = p.eq ? eqHtml() : '<ul>' + p.pts.map(function(t){ return '<li>' + esc(t) + '</li>'; }).join('') + '</ul>';
+    var c = document.getElementById('mk2-cta'); c.textContent = p.c; c.setAttribute('href', p.h);
+  }
+  root.querySelectorAll('.mk2-prof button').forEach(function(b){ b.addEventListener('click', function(){ pick(b.getAttribute('data-p')); }); });
+  pick('cash');
+
+  Promise.all([J('/data/market_history.json'), J('/data/policy_history.json'), J('/data/markets.json'), J('/data/markets_extra.json')]).then(function(r){
+    var H = r[0] && r[0].series || {}, PH = r[1] && r[1].series || {}, M = r[2] || {}, X = r[3] || {};
+    if (M.generated_utc) { var t = new Date(M.generated_utc); document.getElementById('mk2-asof').textContent = 'Data as of ' + t.toLocaleString('en-GB', {timeZone:'Asia/Qatar', day:'numeric', month:'short', hour:'2-digit', minute:'2-digit'}) + ' Doha time'; }
+
+    /* Key number tiles: last 26 weekly closes, change over 4 weeks */
+    var T = [['effr','Fed funds effective'],['ust10y','US 10Y'],['sofr','SOFR'],['eurusd','EUR/USD'],['usdinr','USD/INR'],['estr','€STR']];
+    document.getElementById('mk2-tiles').innerHTML = T.filter(function(t){ return H[t[0]]; }).map(function(t){
+      var s = H[t[0]], pts = s.points.slice(-26), v = pts.map(function(p){ return p[1]; }), last = v[v.length-1], prev = s.points[s.points.length-5][1], dp = s.dp || 2, pc = s.unit === '%';
+      var ch = pc ? Math.round((last - prev)*100) : Math.round((last/prev - 1)*1000)/10, cls = ch > 0 ? 'up' : ch < 0 ? 'dn' : 'fl';
+      var txt = (ch > 0 ? '&#9650; ' : ch < 0 ? '&#9660; ' : '&#9679; ') + (pc ? Math.abs(ch) + 'bp' : Math.abs(ch).toFixed(1) + '%') + ' 4w', p = path(v, 120, 36, 3);
+      return '<div class="mk2-panel mk2-tile"><div class="n">' + t[1] + '</div><div class="v">' + f(last, dp) + (pc ? '%' : '') + '</div><div class="' + cls + '">' + txt + '</div>'
+        + '<svg viewBox="0 0 120 36" preserveAspectRatio="none" aria-hidden="true"><path d="' + p.area + '" fill="#7FA6F7" fill-opacity=".14"/><path d="' + p.line + '" fill="none" stroke="#7FA6F7" stroke-width="1.6" vector-effect="non-scaling-stroke"/></svg>'
+        + '<div class="mk2-src">' + esc(short(s.source_name)) + ' &middot; ' + dd(pts[pts.length-1][0], 1) + '</div></div>';
+    }).join('');
+
+    /* Policy rate ladder: 2% to 6% scale */
+    var L = function(v){ return Math.max(0, Math.min(100, (v-2)/4*100)); }, NAMES = {fed:'Fed', ecb:'ECB', boe:'BoE', rbi:'RBI', pboc:'PBOC', qcb:'QCB'};
+    var rows = (M.policy || []).filter(function(it){ return NAMES[it.id]; }).map(function(it){
+      var nums = (String(it.value).match(/\d+(\.\d+)?/g) || []).map(Number), lo = Math.min.apply(null, nums), hi = Math.max.apply(null, nums);
+      var hs = PH[it.id] && PH[it.id].points, mv = '', dt = '';
+      if (hs && hs.length > 1) { var a = hs[hs.length-2], b = hs[hs.length-1], bp = Math.round((b[1]-a[1])*100); mv = (bp > 0 ? '&#9650; ' : '&#9660; ') + Math.abs(bp) + 'bp'; dt = dd(b[0], b[0].slice(0,4) !== '2026'); }
+      return { k: it.id, lo: lo, hi: hi, rate: lo === hi ? f(lo,2) + '%' : f(lo,2) + ' to ' + f(hi,2) + '%', mv: mv, dt: dt };
+    }).sort(function(a, b){ return a.lo - b.lo; });
+    var sofr = (M.money || []).filter(function(x){ return x.id === 'sofr'; })[0], sv = sofr ? parseFloat(sofr.value) : null;
+    document.getElementById('mk2-lad').innerHTML = (sv ? '<div class="sofr" style="left:calc(120px + (100% - 120px) * ' + (L(sv)/100).toFixed(4) + ')" title="SOFR ' + f(sv,2) + '%"></div>' : '') + rows.map(function(x){
+      return '<div class="row"><div class="bk">' + NAMES[x.k] + '<i>' + x.mv + (x.dt ? ' &middot; ' + x.dt : '') + '</i></div><div class="tr"><div class="bar" style="left:' + Math.min(L(x.lo), 88).toFixed(2) + '%;width:' + Math.max(L(x.hi)-L(x.lo), 1.6).toFixed(2) + '%"></div><div class="rt" style="left:' + Math.min(L(x.lo), 80).toFixed(2) + '%">' + x.rate + '</div></div></div>';
+    }).join('') + '<div class="ax"><span>2%</span><span>3%</span><span>4%</span><span>5%</span><span>6%</span></div>';
+
+    /* Currencies against the dollar, 4 weeks */
+    var FX = [['eurusd','EUR',0],['gbpusd','GBP',0],['usdjpy','JPY',1],['usdinr','INR',1],['usdcny','CNY',1],['audusd','AUD',0]], fr = [], d0, d1;
+    FX.forEach(function(x){ var s = H[x[0]]; if (!s) return; var p = s.points, a = p[p.length-5], b = p[p.length-1]; d0 = a[0]; d1 = b[0]; fr.push([x[1], x[2] ? (a[1]/b[1]-1)*100 : (b[1]/a[1]-1)*100]); });
+    fr.push(['QAR', 0]); fr.sort(function(a, b){ return b[1] - a[1]; });
+    if (d0) document.getElementById('mk2-fx-sub').textContent = 'Change in the last 4 weeks, ' + dd(d0) + ' to ' + dd(d1, 1) + '. Source: ECB reference rates. QAR is pegged.';
+    document.getElementById('mk2-fx').innerHTML = fr.map(function(x){ var v = x[1], w = Math.min(Math.abs(v)/6*50, 50), cls = v > .05 ? 'up' : v < -.05 ? 'dn' : 'fl', col = v > .05 ? '#9DBBFA' : v < -.05 ? '#F0A35E' : '#AFC0D8';
+      return '<div class="row"><span>' + x[0] + '</span><div class="tr"><div class="bar" style="background:' + col + ';left:' + (v >= 0 ? 50 : 50-w).toFixed(2) + '%;width:' + Math.max(w, .6).toFixed(2) + '%"></div></div><span class="r ' + cls + '">' + (cls === 'up' ? '&#9650; ' : cls === 'dn' ? '&#9660; ' : '&#9679; ') + Math.abs(v).toFixed(1) + '%</span></div>'; }).join('');
+
+    /* Interactive weekly chart */
+    var S = [['sofr','SOFR'],['estr','€STR'],['ust2y','US 2Y'],['ust10y','US 10Y'],['eurusd','EUR/USD'],['usdinr','USD/INR']].filter(function(x){ return H[x[0]]; }), cur = 'sofr', rng = 26;
+    function val(k, v){ var s = H[k]; return f(v, s.dp || 2) + (s.unit === '%' ? '%' : ''); }
+    var tabs = document.getElementById('mk2-tabs');
+    tabs.innerHTML = S.map(function(x){ var p = H[x[0]].points; return '<button type="button" role="tab" data-k="' + x[0] + '" aria-selected="' + (x[0] === cur) + '"><span>' + x[1] + '</span><b>' + val(x[0], p[p.length-1][1]) + '</b></button>'; }).join('');
+    function draw(){
+      var s = H[cur], pts = s.points.slice(-rng), v = pts.map(function(p){ return p[1]; }), p = path(v, 760, 220, 12), dp = s.dp || 2, nm = S.filter(function(x){ return x[0] === cur; })[0][1];
+      var ticks = [0,1,2,3].map(function(i){ return { y: 12 + 196*(1-i/3), t: f(p.lo + (p.hi-p.lo)*i/3, dp) }; });
+      document.getElementById('mk2-svg').innerHTML = ticks.map(function(k){ return '<line x1="0" x2="760" y1="' + k.y + '" y2="' + k.y + '" stroke="#24385A" stroke-dasharray="3 4" vector-effect="non-scaling-stroke"/>'; }).join('')
+        + '<path d="' + p.area + '" fill="#7FA6F7" fill-opacity=".14"/><path d="' + p.line + '" fill="none" stroke="#7FA6F7" stroke-width="2" vector-effect="non-scaling-stroke"/>';
+      document.getElementById('mk2-svg').setAttribute('aria-label', nm + ' weekly, last ' + val(cur, v[v.length-1]));
+      document.getElementById('mk2-yax').innerHTML = ticks.map(function(k){ return '<span style="top:' + (k.y/220*100).toFixed(1) + '%">' + k.t + '</span>'; }).join('');
+      document.getElementById('mk2-xax').innerHTML = '<span>' + dd(pts[0][0], 1) + '</span><b>' + nm + ' ' + val(cur, v[v.length-1]) + '</b><span>' + dd(pts[pts.length-1][0], 1) + '</span>';
+      document.getElementById('mk2-ch-sub').textContent = 'Weekly closes. Source: ' + short(s.source_name) + '. Last reading ' + dd(pts[pts.length-1][0], 1) + '.';
+      tabs.querySelectorAll('button').forEach(function(b){ b.setAttribute('aria-selected', b.getAttribute('data-k') === cur ? 'true' : 'false'); });
+      root.querySelectorAll('.mk2-seg button').forEach(function(b){ b.setAttribute('aria-pressed', +b.getAttribute('data-r') === rng ? 'true' : 'false'); });
+    }
+    tabs.addEventListener('click', function(e){ var b = e.target.closest('button'); if (b) { cur = b.getAttribute('data-k'); draw(); } });
+    root.querySelectorAll('.mk2-seg button').forEach(function(b){ b.addEventListener('click', function(){ rng = +b.getAttribute('data-r'); draw(); }); });
+    if (S.length) draw();
+
+    /* Crude and Hormuz timeline */
+    var hz = X.hormuz;
+    if (hz && hz.points && hz.points.length) {
+      var t0 = Date.parse('2026-02-01'), t1 = Date.parse(hz.asof || '2026-11-30') + 2*864e5, lo = 60, hi = 125;
+      var X0 = function(d){ return (Date.parse(d) - t0)/(t1 - t0)*760; }, Y0 = function(v){ return 8 + 184*(1-(v-lo)/(hi-lo)); };
+      var cp = hz.points.map(function(p){ return { x: X0(p.d), y: Y0(p.v), v: (p.approx ? 'about ' : '') + '$' + (p.v % 1 ? p.v.toFixed(2) : p.v), d: dd(p.d, 1), l: p.label }; });
+      var sel = cp.length - 1, svg = document.getElementById('mk2-cr');
+      function crude(){
+        svg.innerHTML = [70,85,100,115].map(function(v){ return '<line x1="0" x2="760" y1="' + Y0(v) + '" y2="' + Y0(v) + '" stroke="#24385A" stroke-dasharray="3 4" vector-effect="non-scaling-stroke"/>'; }).join('')
+          + (hz.bands || []).map(function(b){ return '<rect x="' + X0(b.from).toFixed(1) + '" y="214" width="' + Math.max(X0(b.to)-X0(b.from), 3).toFixed(1) + '" height="14" fill="' + (b.state === 'open' ? '#2F7A5B' : '#5A3A1E') + '"/>'; }).join('')
+          + '<path d="M' + cp.map(function(p){ return p.x.toFixed(1) + ',' + p.y.toFixed(1); }).join(' L') + '" fill="none" stroke="#F0C674" stroke-width="2.2" vector-effect="non-scaling-stroke"/>'
+          + cp.map(function(p, i){ return '<circle class="pt" data-i="' + i + '" cx="' + p.x.toFixed(1) + '" cy="' + p.y.toFixed(1) + '" r="' + (i === sel ? 7 : 4.5) + '" fill="' + (i === sel ? '#F0C674' : '#14263F') + '" stroke="#F0C674" stroke-width="2" vector-effect="non-scaling-stroke"><title>' + esc(p.v + ', ' + p.d) + '</title></circle>'; }).join('');
+        var s = cp[sel]; document.getElementById('mk2-sel').innerHTML = '<div class="v">' + esc(s.v) + '</div><div class="d">' + esc(s.d) + '</div><div class="l">' + esc(s.l) + '</div>';
+      }
+      svg.addEventListener('click', function(e){ var c = e.target.closest('circle'); if (c) { sel = +c.getAttribute('data-i'); crude(); } });
+      crude();
+      document.getElementById('mk2-cr-yax').innerHTML = [70,85,100,115].map(function(v){ return '<span style="top:' + (Y0(v)/240*100).toFixed(1) + '%">$' + v + '</span>'; }).join('');
+      var ms = ''; for (var m = 1; m < 11; m++) { var dm = '2026-' + (m+1 < 10 ? '0' : '') + (m+1) + '-01'; ms += '<span style="left:' + (X0(dm)/760*100).toFixed(1) + '%">' + MO[m] + '</span>'; }
+      document.getElementById('mk2-months').innerHTML = ms;
+      document.getElementById('mk2-cr-sub').textContent = 'Brent at each reported turning point, against shipping status. Tap a point. As of ' + dd(hz.asof, 1) + '. Source: news reports.';
+    } else { document.getElementById('mk2-crude').hidden = true; }
+
+    /* Qatar: QCB rates and deposit rate trend */
+    var q = (X.qatar && X.qatar.rates) || [], by = {}; q.forEach(function(x){ by[x.id] = x; });
+    if (by.qcb_dep) {
+      document.getElementById('mk2-qcb').innerHTML = [['qcb_dep','Deposit'],['qcb_repo','Repo'],['qcb_lend','Lending']].map(function(x){ return by[x[0]] ? '<div><span>' + x[1] + '</span><b>' + f(by[x[0]].value, 2) + '%</b></div>' : ''; }).join('');
+      document.getElementById('mk2-qcb-src').innerHTML = 'Deposit rate since Jun 2025 &middot; Qatar Central Bank &middot; ' + dd(by.qcb_dep.asof, 1);
+    }
+    if (PH.qcb) {
+      var ts = Date.parse('2025-06-01'), te = Date.now(), qp = PH.qcb.points, cv = qp.filter(function(p){ return Date.parse(p[0]) <= ts; }).pop(), seq = [[ts, cv ? cv[1] : qp[0][1]]].concat(qp.filter(function(p){ return Date.parse(p[0]) > ts; }).map(function(p){ return [Date.parse(p[0]), p[1]]; }));
+      var vs = seq.map(function(s){ return s[1]; }), a = Math.min.apply(null, vs), b = Math.max.apply(null, vs); if (b - a < 1e-9) { a -= .25; b += .25; }
+      var YY = function(v){ return 3 + 18*(1-(v-a)/(b-a)); }, XX = function(t){ return 100*(t-ts)/(te-ts); }, d = 'M0,' + YY(seq[0][1]).toFixed(1), py = YY(seq[0][1]);
+      seq.slice(1).forEach(function(s){ d += ' L' + XX(s[0]).toFixed(1) + ',' + py.toFixed(1) + ' L' + XX(s[0]).toFixed(1) + ',' + YY(s[1]).toFixed(1); py = YY(s[1]); });
+      document.getElementById('mk2-qcbs').innerHTML = '<path d="' + d + ' L100,' + py.toFixed(1) + '" fill="none" stroke="#7FA6F7" stroke-width="1.6" vector-effect="non-scaling-stroke"/>';
+    }
+  });
+
+  /* Charts in the folded section measure their width when opened */
+  var more = document.getElementById('mk2-more');
+  if (more) more.addEventListener('toggle', function(){ if (more.open) window.dispatchEvent(new Event('resize')); });
 })();
 </script>
 </body>
