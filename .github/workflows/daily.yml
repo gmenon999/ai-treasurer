@@ -15,7 +15,7 @@ on:
         type: boolean
         default: false
       market_view_only:
-        description: "Refresh the Market view (5 points under Markets) on today's edition; news unchanged"
+        description: "Market view was removed on 29 Nov 2026; only runs if BRIEF_MARKET_VIEW=on"
         type: boolean
         default: false
       preview:
