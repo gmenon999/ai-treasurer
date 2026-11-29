@@ -1057,7 +1057,8 @@
   /* Main videos as thumbnails (owner, 29 Nov 2026): the video's own still frame, a white play button and a
      duration chip, placed under the heading it explains. Gold stays off it so it does not blend with labels.
      Tapping plays the video in place. The 30-second control-step clips keep the small button. */
-  .agv:not(.fwx-agv) > .agv-go { display: block; position: relative; width: min(100%, 360px); aspect-ratio: 16 / 9; padding: 0; overflow: hidden; border: 1px solid rgba(255,255,255,0.28); border-radius: 6px; background: #05080F center / cover no-repeat; box-shadow: 0 10px 28px rgba(0,0,0,0.35); cursor: pointer; }
+  .agv:not(.fwx-agv) { width: 100%; max-width: 360px; align-self: flex-start; }
+  .agv:not(.fwx-agv) > .agv-go { display: block; position: relative; width: 100%; aspect-ratio: 16 / 9; padding: 0; overflow: hidden; border: 1px solid rgba(255,255,255,0.28); border-radius: 6px; background: #05080F center / cover no-repeat; box-shadow: 0 10px 28px rgba(0,0,0,0.35); cursor: pointer; }
   .agv-go[aria-controls="agv-box-dd"] { background-image: url(/media/board-questions.jpg) !important; }
   .agv-go[aria-controls="agv-box-how"] { background-image: url(/media/how-it-works.jpg) !important; }
   .agv-go[aria-controls="agv-box"] { background-image: url(/media/how-an-agent-works.jpg) !important; }
@@ -1072,7 +1073,8 @@
   /* 'How it works': the video sits under its heading, then the model / worked example switch. */
   .ag-bh { flex-direction: column; align-items: flex-start; justify-content: flex-start; }
   .ag-bh .agv { margin: 4px 0 6px; }
-  @media (max-width: 720px) { .agv:not(.fwx-agv) > .agv-go { width: 100%; } }
+  @media (max-width: 720px) { .agv:not(.fwx-agv) { max-width: none; } }
+  .agv:not(.fwx-agv):has(> .agv-go[aria-expanded="true"]) { max-width: 560px; }
   .ag-gh span { font-family: var(--sans); font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--on-dark-soft); font-weight: 700; }
   .ag-cards { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
   .ag-card { display: flex; flex-direction: column; height: 100%; padding: 14px 16px; background: var(--ag-tile); color: var(--white); text-decoration: none; border-left: 3px solid transparent; transition: background .2s, border-color .2s; }
