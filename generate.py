@@ -878,7 +878,8 @@ def save_takes_log(log, edition_cost):
 # Local number check + independent model check; one redraft; if it still fails the block is simply left out.
 MARKETS_JSON = os.path.join(HERE, "data", "markets.json")
 MARKET_HISTORY = os.path.join(HERE, "data", "market_history.json")
-MV_ON = (os.environ.get("BRIEF_MARKET_VIEW") or "on").strip().lower() not in ("off", "false", "0", "no")
+# Market view removed from the Markets tab at the owner's instruction (29 Nov 2026); off unless BRIEF_MARKET_VIEW=on.
+MV_ON = (os.environ.get("BRIEF_MARKET_VIEW") or "off").strip().lower() not in ("off", "false", "0", "no")
 MV_START, MV_END = "<!--MV-START-->", "<!--MV-END-->"
 
 
@@ -1659,7 +1660,9 @@ def selftest():
     prompt_of("fill_empty prompt", lambda: fill_empty({"beats": {}, "events": []}, "Thursday, 15 October 2026", {"days": []}))
     prompt_of("fill_events prompt", lambda: fill_events({"beats": {}, "events": []}, "Thursday, 15 October 2026"))
     prompt_of("editorial prompt", lambda: editorial(dict(full_res), "Thursday, 15 October 2026", {"days": []}))
+    _mv_was = globals()["MV_ON"]; globals()["MV_ON"] = True  # still check the prompt builds while the block is off
     prompt_of("market view prompt (full)", lambda: market_view(dict(full_res), "Thursday, 15 October 2026"))
+    globals()["MV_ON"] = _mv_was
 
     for name, p in seen.items():
         if p is None or len(p) < 200:
