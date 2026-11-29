@@ -54,15 +54,35 @@
     .secnav a { font-size: 11.5px; letter-spacing: 0.06em; }
   }
 
-    /* Bottom tab bar on phones (owner, 28 Nov 2026): the six main sections always in view, within thumb reach. About stays in Menu. */
-  .tabbar { display: none; }
+    /* Bottom tab bar on phones (owner, 29 Nov 2026), LinkedIn pattern: full width, four sections plus More (Treasury Today, Markets, About); a line marks the current tab. */
+  .tabbar, .tb-more { display: none; }
   @media (max-width: 720px) {
-    .tabbar { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); position: fixed; left: 0; right: 0; bottom: 0; z-index: 30; background: #0D1A2C; border-top: 1px solid rgba(255,255,255,0.14); box-shadow: 0 -6px 18px rgba(5,20,36,0.22); padding-bottom: env(safe-area-inset-bottom, 0px); }
-    .tabbar a { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; min-height: 60px; color: #AEBBCC; text-decoration: none; font: 600 11.5px/1.1 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; -webkit-tap-highlight-color: transparent; }
-    .tabbar svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
-    .tabbar a[aria-current] { color: #FFFFFF; }
-    .tabbar a[aria-current] svg { stroke: #D9B867; }
-    body { padding-bottom: calc(61px + env(safe-area-inset-bottom, 0px)); }
+    .tabbar { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); position: fixed; left: 0; right: 0; bottom: 0; z-index: 30; background: #0D1A2C; border-top: 1px solid rgba(255,255,255,0.14); box-shadow: 0 -6px 18px rgba(5,20,36,0.22); padding: 0 max(10px, env(safe-area-inset-left, 0px)) max(14px, env(safe-area-inset-bottom, 0px)); }
+    .tabbar a, .tabbar button { appearance: none; border: 0; background: none; cursor: pointer; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; min-height: 66px; color: #AEBBCC; text-decoration: none; font: 600 12.5px/1.1 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; -webkit-tap-highlight-color: transparent; box-shadow: inset 0 3px 0 transparent; }
+    .tabbar svg, .tb-more svg { width: 26px; height: 26px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+    .tabbar a[aria-current], .tabbar button[data-on] { color: #FFFFFF; box-shadow: inset 0 3px 0 #D9B867; }
+    .tabbar a[aria-current] svg, .tabbar button[data-on] svg { stroke: #D9B867; }
+    .tb-more:not([hidden]) { display: block; position: fixed; left: 0; right: 0; bottom: calc(66px + max(14px, env(safe-area-inset-bottom, 0px))); z-index: 31; background: #0D1A2C; border-top: 1px solid rgba(217,184,103,0.45); box-shadow: 0 -10px 24px rgba(5,20,36,0.4); padding: 6px 20px 8px; }
+    .tb-more a { display: flex; align-items: center; gap: 14px; min-height: 58px; color: #FFFFFF; text-decoration: none; font: 600 17px/1.2 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; border-bottom: 1px solid rgba(255,255,255,0.08); }
+    .tb-more a:last-child { border-bottom: 0; }
+    .tb-more a svg { stroke: #D9B867; }
+    .tb-more a[aria-current] { box-shadow: inset 3px 0 0 #B08D3C; padding-left: 12px; }
+    /* More stands out (owner, 29 Nov 2026): plain like the other tabs, so gold keeps meaning 'you are here'; a gold dot each day until opened, and a one-time hint. */
+    .tabbar .tb-more-btn { position: relative; }
+    .tabbar a.tb-press { color: #FFFFFF; box-shadow: inset 0 3px 0 #D9B867; }
+    .tabbar a.tb-press svg { stroke: #D9B867; }
+    .tb-more-h { margin: 6px 0 2px; font: 700 12px/1.2 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; letter-spacing: 0.1em; text-transform: uppercase; color: #D9B867; }
+    .tb-date:not(:empty)::before { content: " \00B7 "; }
+    .tb-dot { position: absolute; top: 10px; left: calc(50% + 10px); width: 10px; height: 10px; border-radius: 50%; background: #E9CB85; box-shadow: 0 0 0 2px #0D1A2C; }
+    .tb-dot[hidden] { display: none; }
+    .tb-hint { position: fixed; right: 10px; bottom: calc(76px + max(14px, env(safe-area-inset-bottom, 0px))); z-index: 32; max-width: 240px; border: 0; border-radius: 12px; padding: 12px 14px; background: #E9CB85; color: #0D1A2C; font: 600 14px/1.35 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; text-align: left; box-shadow: 0 8px 24px rgba(5,20,36,0.45); cursor: pointer; }
+    .tb-hint::after { content: ""; position: absolute; right: 28px; bottom: -7px; border: 7px solid transparent; border-bottom: 0; border-top-color: #E9CB85; }
+    body { padding-bottom: calc(80px + env(safe-area-inset-bottom, 0px)); }
+    /* The bottom bar (four tabs plus More) covers every section, so the top Menu row is hidden on phones to give the first screen its room back (owner, 29 Nov 2026). */
+    .secnav { display: none; }
+    /* With the menu row hidden, frozen bars (briefing topics, Agents jump bar) pin to the very top: no strip of moving text above them (owner, 29 Nov 2026). */
+    :root { --secnav-h: 0px; }
+    html body .tabs { top: 0; }
   }
   /* Menu that reads as a menu (owner feedback, 28 Nov 2026): larger sentence-case items on desktop; a labelled Menu button on phones. */
   .secnav a { font-size: 15px; font-weight: 600; letter-spacing: 0; text-transform: none; color: #DCE3EC; padding: 0 12px; border-radius: 0; }
@@ -151,9 +171,81 @@
   <a href="/insights/" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h4"/></svg><span>Insights</span></a>
   <a href="/#agentic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="5" r="2.2"/><circle cx="5" cy="18" r="2.2"/><circle cx="19" cy="18" r="2.2"/><path d="M12 7.2v4.3M12 11.5l-5.6 4.7M12 11.5l5.6 4.7"/></svg><span>Agents</span></a>
   <a href="/#controls"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.2-7 10-4-1.8-7-5.5-7-10V6z"/><path d="M8.8 12.2l2.2 2.2 4.2-4.4"/></svg><span>Controls</span></a>
-  <a href="/#briefing"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><span>Today</span></a>
-  <a href="/#markets"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19h16"/><path d="M5 15l4-4 3 3 6-7"/><path d="M15 7h3v3"/></svg><span>Markets</span></a>
+  <button type="button" class="tb-more-btn" aria-expanded="false" aria-controls="tb-more"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><span>Today</span></button>
 </nav>
+<div class="tb-more" id="tb-more" hidden>
+  <p class="tb-more-h">Today<span class="tb-date"></span></p>
+  <a href="/#briefing"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><span>Treasury Today</span></a>
+  <a href="/#markets"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19h16"/><path d="M5 15l4-4 3 3 6-7"/><path d="M15 7h3v3"/></svg><span>Markets</span></a>
+</div>
+<script>
+/* Bottom bar: mirror the current section from the menu; More opens Treasury Today, Markets and About. */
+(function(){
+  var bar = document.querySelector('.tabbar'), sheet = document.getElementById('tb-more'), btn = bar && bar.querySelector('.tb-more-btn'), list = document.getElementById('sn-list');
+  if (!bar || !sheet || !btn) return;
+  function key(h){ h = (h || '').replace(/^\//, ''); return h === '' ? '#top' : h; }
+  function open(on){ sheet.hidden = !on; btn.setAttribute('aria-expanded', on ? 'true' : 'false'); }
+  function sync(){
+    if (!list) return;
+    var a = list.querySelector('a[aria-current]'), k = a ? key(a.getAttribute('href')) : '', inMore = false;
+    bar.querySelectorAll('a').forEach(function(t){ if (key(t.getAttribute('href')) === k) t.setAttribute('aria-current', 'page'); else t.removeAttribute('aria-current'); });
+    sheet.querySelectorAll('a').forEach(function(t){ if (key(t.getAttribute('href')) === k) { t.setAttribute('aria-current', 'page'); inMore = true; } else t.removeAttribute('aria-current'); });
+    if (inMore) btn.setAttribute('data-on', ''); else btn.removeAttribute('data-on');
+  }
+  btn.addEventListener('click', function(){ open(sheet.hidden); });
+  // Window capture: the section-view script stops in-page link clicks at document level.
+  window.addEventListener('click', function(e){
+    if (sheet.hidden) return;
+    var t = e.target;
+    if (t.closest && t.closest('#tb-more a')) { open(false); return; }
+    if (!sheet.contains(t) && !btn.contains(t)) open(false);
+  }, true);
+  document.addEventListener('keydown', function(e){ if (e.key === 'Escape' && !sheet.hidden) { open(false); btn.focus(); } });
+  window.addEventListener('popstate', function(){ open(false); });
+  if (list && 'MutationObserver' in window) new MutationObserver(sync).observe(list, { subtree: true, attributes: true, attributeFilter: ['aria-current'] });
+  sync();
+})();
+</script>
+<script>
+/* Today tab: a gold dot each day until opened (a new briefing is published daily), and a one-time hint on a reader's first visit. */
+(function(){
+  var btn = document.querySelector('.tb-more-btn'); if (!btn || !window.matchMedia || !window.matchMedia('(max-width: 720px)').matches) return;
+  var d = new Date(), today = d.getFullYear() + '-' + (d.getMonth() + 1) + '-' + d.getDate();
+  function get(k){ try { return localStorage.getItem(k); } catch (e) { return '1'; } }
+  function put(k, v){ try { localStorage.setItem(k, v); } catch (e) {} }
+  var dot = document.createElement('span'); dot.className = 'tb-dot'; dot.setAttribute('aria-hidden', 'true');
+  dot.hidden = get('ait-more-seen') === today; btn.appendChild(dot);
+  var dl = document.querySelector('.tb-date'); if (dl) { try { dl.textContent = new Date().toLocaleDateString('en-GB', { day: 'numeric', month: 'short' }); } catch (e) {} }
+  var hint = null;
+  function dropHint(){ if (hint) { hint.remove(); hint = null; } put('ait-more-hint', '1'); }
+  btn.addEventListener('click', function(){ dot.hidden = true; put('ait-more-seen', today); dropHint(); });
+  if (get('ait-more-hint') !== '1') {
+    hint = document.createElement('button'); hint.type = 'button'; hint.className = 'tb-hint';
+    hint.textContent = 'Today’s briefing and Markets are under Today';
+    hint.addEventListener('click', function(){ dropHint(); btn.click(); });
+    document.body.appendChild(hint);
+    setTimeout(dropHint, 8000);
+  }
+})();
+</script>
+<script>
+/* Faster tab switches (owner, 29 Nov 2026): the tapped tab lights up at once, and the other page
+   (Home or Insights) is fetched quietly in the background so opening it is quicker. */
+(function(){
+  var bar = document.querySelector('.tabbar'); if (!bar) return;
+  bar.addEventListener('pointerdown', function(e){
+    var a = e.target.closest && e.target.closest('a'); if (!a || (a.getAttribute('href') || '').charAt(0) === '#') return;
+    bar.querySelectorAll('a').forEach(function(t){ t.classList.toggle('tb-press', t === a); });
+  }, { passive: true });
+  window.addEventListener('pageshow', function(){ bar.querySelectorAll('.tb-press').forEach(function(t){ t.classList.remove('tb-press'); }); });
+  var c = navigator.connection; if (c && (c.saveData || /2g/.test(c.effectiveType || ''))) return;
+  var onHome = location.pathname === '/' || location.pathname === '/index.html';
+  var warm = {}; function get(u){ if (warm[u]) return; warm[u] = 1; try { fetch(u, { credentials: 'same-origin' }).catch(function(){}); } catch (e) {} }
+  bar.addEventListener('touchstart', function(e){ var a = e.target.closest && e.target.closest('a'); if (a && /^\/(insights\/)?$/.test(a.getAttribute('href') || '')) get(a.getAttribute('href')); }, { passive: true });
+  function idle(){ get(onHome ? '/insights/' : '/'); }
+  window.addEventListener('load', function(){ setTimeout(function(){ ('requestIdleCallback' in window) ? requestIdleCallback(idle, { timeout: 4000 }) : idle(); }, 1500); });
+})();
+</script>
 <script>
 (function(){
   var nav = document.querySelector('.secnav'), row = nav.querySelector('.sn-wrap');
@@ -243,7 +335,7 @@
   <div class="wrap"><a href="/#agentic"><span class="nb-copy"><span class="kicker">Next</span><span class="nb-t">Agentic Automation</span><span class="nb-d">Where AI agents fit in Treasury and Finance, and the control that keeps each one safe.</span></span><span class="nb-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></a></div>
 </aside>
 <footer>
-  <div class="wrap"><p>&copy; The AI Treasurer &middot; Views are personal and not financial or professional advice &middot; <a href="/">theaitreasurer.com</a></p></div>
+  <div class="wrap"><p><a href="/#about">About the author</a> &middot; &copy; The AI Treasurer &middot; Views are personal and not financial or professional advice &middot; <a href="/">theaitreasurer.com</a></p></div>
 </footer>
 </body>
 </html>
