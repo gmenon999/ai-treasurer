@@ -3546,17 +3546,17 @@ function aitHomeTrail(){
 
   var LINES = {
     'Bank reconciliation': [
-      ['Takes in the overnight statement from the bank file channel, checks the account against the register and confirms all 412 lines agree to the file footer.', 'No action needed. The account register it checks against is kept by people, not by the agent.'],
+      ['Takes in the overnight statement from the bank file channel, checks the account against the register and confirms all 412 lines agree to the file footer.', 'No action needed. The account register it checks against is kept by people, not by the Agent.'],
       ['Pairs 409 of 412 lines using the checking rules and an AI model for near-matches, then recalculates independently. Three lines, 18,400 in total, do not match.', 'No action needed. The rule and model versions in use were approved before it went live.'],
       ['Opens three exceptions and assigns them to the cash team. None is cleared automatically.', 'The cash team owns the three open items. They stay on the ageing report until resolved.'],
       ['Proposes clearing two of the items (11,200). It cannot sign off its own work.', 'A named reviewer approves the clearing. The third item (7,200) stays open.'],
       ['Posts the 11,200 clearing journal, linked to the statement lines, versions and reviewer.', 'No new action. The open 7,200 item stays visible to the cash team until it is resolved.']
     ],
     'Supplier payment': [
-      ['Reads the PDF invoice from the accounts payable inbox, checks the sender is on the approved list, records the control total and screens the file for hidden instructions.', 'No action needed. The approved sender list is owned by people, not by the agent.'],
+      ['Reads the PDF invoice from the accounts payable inbox, checks the sender is on the approved list, records the control total and screens the file for hidden instructions.', 'No action needed. The approved sender list is owned by people, not by the Agent.'],
       ['Pairs the invoice to the purchase order and goods receipt, recalculates the amounts and finds USD 120 more freight than the order allows.', 'No action needed. The checking rules and AI instruction versions were approved before use.'],
       ['Opens an exception, blocks the invoice from payment and routes it to purchasing, who own the order.', 'Purchasing picks up the exception. It stays open and ageing until they resolve it.'],
-      ['Once the exception is closed, the payment agent proposes the USD 48,600 payment.', 'Purchasing confirms the extra freight was agreed and approves a change order. A named Treasury approver then approves the payment. The agent that proposed it cannot approve it.'],
+      ['Once the exception is closed, the payment Agent proposes the USD 48,600 payment.', 'Purchasing confirms the extra freight was agreed and approves a change order. A named Treasury approver then approves the payment. The Agent that proposed it cannot approve it.'],
       ['Posts the journal and links it to the invoice, the amended order, the data snapshot, the versions and the approver.', 'No new action. The approver’s name travels with the entry.']
     ],
     'Cash forecast': [
@@ -3612,7 +3612,7 @@ function aitHomeTrail(){
   var hdT = el('b'), hdS = el('span', 'line');
   hdL.appendChild(hdT); hdL.appendChild(hdS); hd.appendChild(hdL); hd.appendChild(hdR); panel.appendChild(hd);
   var cols = el('div', 'ht-cols'), colEls = [];
-  [['The agent does', 'ag'], ['The person decides', 'pe'], ['The auditor sees', 'au']].forEach(function(c){
+  [['The Agent does', 'ag'], ['The person decides', 'pe'], ['The auditor sees', 'au']].forEach(function(c){
     var d = el('div', 'ht-col ' + c[1]); d.appendChild(el('h4', null, c[0])); var p = el('p'); d.appendChild(p);
     if (c[1] === 'au') { var q = el('p', 'ask'); d.appendChild(q); }
     cols.appendChild(d); colEls.push(d);
@@ -3625,7 +3625,7 @@ function aitHomeTrail(){
   /* four foundations */
   if (found.length === 4) {
     var fwrap = el('div', 'ht-found'), frow = el('div', 'ht-frow'); frow.setAttribute('role', 'group'); frow.setAttribute('aria-label', 'The four foundations');
-    fwrap.appendChild(el('div', 'lab', 'Four foundations around every agent'));
+    fwrap.appendChild(el('div', 'lab', 'Four foundations around every Agent'));
     var fnote = el('div', 'ht-fnote'); fnote.hidden = true; fnote.id = 'ht-fnote';
     var fBtns = found.map(function(f, i){
       var b = el('button', null, f.name); b.type = 'button'; b.setAttribute('aria-expanded', 'false'); b.setAttribute('aria-controls', 'ht-fnote');
@@ -4131,33 +4131,33 @@ document.querySelectorAll('.mk-fold .mk-tog').forEach(function(b){
         'Source: AP inbox, sender on the approved list. 1 of 1 invoice captured, control total 48,600. Screened for embedded instructions: clear.',
         'Paired to PO-7730 and receipt GR-5512. Checking rules v3.2 and AI instruction v14. Recalculated independently: the invoice charges USD 120 more freight than the purchase order allows.',
         'Exception EX-0193 opened: freight USD 120 above the purchase order, AI confidence 0.71 out of 1. Invoice blocked from payment and routed to the purchasing team, who own the purchase order. Age 0 days.',
-        'Purchasing confirms the extra USD 120 freight was agreed with the supplier for expedited delivery. A change order is raised and approved by the purchasing manager, and EX-0193 is closed against it. Payment of USD 48,600 is proposed by payment agent PA-02 and approved by a named Treasury approver at medium tier. Proposer is not the approver.',
+        'Purchasing confirms the extra USD 120 freight was agreed with the supplier for expedited delivery. A change order is raised and approved by the purchasing manager, and EX-0193 is closed against it. Payment of USD 48,600 is proposed by payment Agent PA-02 and approved by a named Treasury approver at medium tier. Proposer is not the approver.',
         'Journal J-88213 posted per IFRS for USD 48,600. Linked to the invoice, the amended purchase order, data snapshot, checking rules v3.2, AI instruction v14 and the approver. Traceable end to end.'
       ],
       gap: ['No screening and no control totals. A hidden line in the PDF is read as an instruction.','No version recorded. The pairing cannot be explained or repeated.','No exception raised. The invoice is not blocked, and nothing is aged or reviewed.','No independent approver on file.','The entry exists, but the trail to source does not.'],
       miss: [
-        'A hidden line in the PDF tells the agent to update the supplier’s bank details before paying. With no screening, the agent complies and the payment goes to the wrong account.',
-        'The agent pairs the invoice to an older purchase order of a similar amount. Months later nobody can say which logic or version made that call.',
+        'A hidden line in the PDF tells the Agent to update the supplier’s bank details before paying. With no screening, the Agent complies and the payment goes to the wrong account.',
+        'The Agent pairs the invoice to an older purchase order of a similar amount. Months later nobody can say which logic or version made that call.',
         'The extra USD 120 freight is waved through as immaterial, with nobody checking it was authorised. It recurs on every invoice from that supplier, and nobody sees the pattern.',
-        'The agent that proposed the payment also approves it. A single faulty instruction goes straight to the bank with no second pair of eyes.',
+        'The Agent that proposed the payment also approves it. A single faulty instruction goes straight to the bank with no second pair of eyes.',
         'The entry is posted, but at audit there is no link to the source. The auditor cannot re-perform it, so the whole population is in question.'
       ] },
     { g: 'Treasury', label: 'Bank reconciliation', head: 'Trail record for STMT-1012',
-      intro: 'The overnight bank statement for the main operating account arrives: 412 lines, closing balance USD 3.41m. The agent reconciles it to the cash ledger.',
+      intro: 'The overnight bank statement for the main operating account arrives: 412 lines, closing balance USD 3.41m. The Agent reconciles it to the cash ledger.',
       t: ['06:10','06:11','06:12','08:30','08:31'],
       rec: [
         'Statement received through the bank file channel. Account checked against the register. 412 lines, closing balance agrees to the file footer.',
         '409 of 412 lines paired (checking rules v2.8, AI model v9 for near-matches). Independent recalculation: 3 lines unmatched, 18,400 in total.',
         'Exceptions EX-2210 to EX-2212 opened for the 3 lines. Age 0 days. Owner: cash team. None auto-cleared.',
-        'Clearing proposed for exceptions EX-2210 and EX-2211 (11,200). Approved by a named reviewer. The reconciliation agent cannot sign off its own work.',
+        'Clearing proposed for exceptions EX-2210 and EX-2211 (11,200). Approved by a named reviewer. The reconciliation Agent cannot sign off its own work.',
         'Clearing journal posted for 11,200. Exception EX-2212 (7,200) stays open and appears in the ageing report. Linked to statement lines, versions and reviewer.'
       ],
       gap: ['No completeness check on the statement.','No independent recalculation.','Unmatched items moved to a suspense account.','The preparer signs off their own reconciliation.','Clearing entries carry no link to statement lines.'],
       miss: [
-        'The bank file is cut off part-way. The agent reconciles what it received and reports a clean result, while a day of transactions is missing.',
-        'The agent pairs two similar-looking items wrongly, and the errors offset each other. Totals agree, so the problem stays hidden.',
+        'The bank file is cut off part-way. The Agent reconciles what it received and reports a clean result, while a day of transactions is missing.',
+        'The Agent pairs two similar-looking items wrongly, and the errors offset each other. Totals agree, so the problem stays hidden.',
         'The 18,400 is pushed to a suspense account to tidy the report. Over the months suspense grows, and nobody can say what it holds.',
-        'The agent that did the reconciliation also signs it off, so a wrong clearing entry has no independent check.',
+        'The Agent that did the reconciliation also signs it off, so a wrong clearing entry has no independent check.',
         'Cleared items cannot be traced back to statement lines. At audit, the reconciliation has to be redone by hand.'
       ] },
     { g: 'Treasury', label: 'Supplier bank-detail change', head: 'Trail record for CR-0457',
@@ -4170,7 +4170,7 @@ document.querySelectorAll('.mk-fold .mk-tog').forEach(function(b){
         'Call-back made to the number already on file; the supplier confirms. Approved by the master-data owner and a second approver.',
         'Master record updated. Change log keeps old and new details, both approvers and the call-back note. Hold released and EX-0457 closed.'
       ],
-      gap: ['Sender not checked against the supplier on file.','No comparison with the master record.','No hold. Nothing marks the request as unusual.','One person, or the agent itself, makes the change.','Old details overwritten with no history.'],
+      gap: ['Sender not checked against the supplier on file.','No comparison with the master record.','No hold. Nothing marks the request as unusual.','One person, or the Agent itself, makes the change.','Old details overwritten with no history.'],
       miss: [
         'The email comes from a look-alike address. Without a sender check it is treated as genuine.',
         'The new account is in a different country, which would stand out against the master record. Nobody compares.',
@@ -4185,7 +4185,7 @@ document.querySelectorAll('.mk-fold .mk-tog').forEach(function(b){
         'Pulled ledger, bank balances and receivables ageing. Balances agree to bank statements; receivables total agrees to the ledger.',
         'Forecast drafted with AI model v6 and AI instruction v11. Opening cash agrees to bank balances. The 13-week roll-forward is recalculated independently.',
         'Week 6 inflow is 31% above the trailing average; AI confidence low. Exception EX-0612 opened for review.',
-        'Treasury manager reviews week 6, adjusts the inflow and approves. The forecast agent cannot approve its own forecast. Adjustment logged and EX-0612 closed.',
+        'Treasury manager reviews week 6, adjusts the inflow and approves. The forecast Agent cannot approve its own forecast. Adjustment logged and EX-0612 closed.',
         'Forecast FC-14 published with data snapshot, AI model and AI instruction versions, the adjustment and approver. Prior version kept for variance tracking.'
       ],
       gap: ['Inputs not tied back to bank balances.','No AI model or AI instruction version recorded.','The unusual week 6 inflow passes without comment.','The forecast goes out with no named reviewer.','No snapshot kept.'],
@@ -4197,7 +4197,7 @@ document.querySelectorAll('.mk-fold .mk-tog').forEach(function(b){
         'With no snapshot, nobody can compare forecast with actual or learn where the model drifts.'
       ] },
     { g: 'Treasury', label: 'FX confirmation', head: 'Trail record for deal FX-7731',
-      intro: 'A bank sends a confirmation for a EUR 5.0m forward sale. The agent checks it against the deal recorded in the Treasury system.',
+      intro: 'A bank sends a confirmation for a EUR 5.0m forward sale. The Agent checks it against the deal recorded in the Treasury system.',
       t: ['14:02','14:03','14:03','15:10','15:11'],
       rec: [
         'Confirmation received through the bank’s registered channel. Deal FX-7731 found in the Treasury system. Counterparty and reference verified.',
@@ -4215,13 +4215,13 @@ document.querySelectorAll('.mk-fold .mk-tog').forEach(function(b){
         'The rate is overwritten with no history. The hedge file no longer shows what was originally agreed.'
       ] },
     { g: 'Treasury', label: 'Deposit placement', head: 'Trail record for placement DP-0192',
-      intro: 'Surplus cash of USD 10m is proposed for a three-month deposit. The agent drafts the placement within the board-approved investment policy.',
+      intro: 'Surplus cash of USD 10m is proposed for a three-month deposit. The Agent drafts the placement within the board-approved investment policy.',
       t: ['11:00','11:01','11:01','11:40','11:42'],
       rec: [
         'Surplus taken from the approved cash position and agreed to the bank balance. Policy limits and the counterparty list loaded from their registers.',
         'Proposed bank checked against the approved list and its limit. Exposure after placement recalculated: 62% of limit (checking rules v1.9).',
         'No breach. Exposure above 60% of limit raises an amber notice. Exception EX-0192 logged for the Treasury manager.',
-        'Approved by two authorised signatories, as policy requires at this size. The amber notice is acknowledged. The agent that drafted the placement is not one of them.',
+        'Approved by two authorised signatories, as policy requires at this size. The amber notice is acknowledged. The Agent that drafted the placement is not one of them.',
         'Deal booked and bank confirmation matched. Interest accrual set up per IFRS. Linked to the limit check, approvals and policy version.'
       ],
       gap: ['Cash position not tied to the bank.','Limits not recalculated.','No warning as exposure nears the limit.','Placement released on one signature, or by the system itself.','Deposit booked with no link to the policy or approvals.'],
@@ -4229,11 +4229,11 @@ document.querySelectorAll('.mk-fold .mk-tog').forEach(function(b){
         'The surplus is taken from a stale position. Money is placed that is already earmarked for payments.',
         'Counterparty exposure is not recalculated. The group quietly exceeds its limit with one bank.',
         'The amber warning never fires, so nobody reviews the concentration until it is too late.',
-        'The agent releases the placement with no authorised signatories. That goes against the policy and the bank mandate.',
+        'The Agent releases the placement with no authorised signatories. That goes against the policy and the bank mandate.',
         'The deposit is booked, but nobody can show which policy version or approval it relied on.'
       ] },
     { g: 'Treasury', label: 'Covenant check', head: 'Trail record for certificate COV-Q3',
-      intro: 'Quarter-end approaches. The agent calculates the leverage covenant on a term loan from the ledger and prepares the compliance certificate.',
+      intro: 'Quarter-end approaches. The Agent calculates the leverage covenant on a term loan from the ledger and prepares the compliance certificate.',
       t: ['08:00','08:02','08:02','10:30','10:31'],
       rec: [
         'Trial balance and debt schedule pulled; totals agree to the ledger. Covenant definitions loaded from the facility agreement, amended version v2.',
@@ -4244,32 +4244,32 @@ document.querySelectorAll('.mk-fold .mk-tog').forEach(function(b){
       ],
       gap: ['Definitions taken from an old version of the agreement.','Ratio not recalculated independently.','Thin headroom and a judgement pass unmarked.','Certificate signed without review.','Workings not kept.'],
       miss: [
-        'The agent uses a superseded definition from before the amendment, so the ratio is calculated on the wrong basis.',
+        'The Agent uses a superseded definition from before the amendment, so the ratio is calculated on the wrong basis.',
         'The ratio is not recalculated independently. A formula error passes into a certificate sent to lenders.',
         'Thin headroom and a judgemental adjustment go unmarked, so the CFO does not see how close the limit is.',
         'The certificate is signed without review. A mistake in it would be a representation made to lenders.',
         'The workings are not kept. If a lender queries the figure, it cannot be reproduced.'
       ] },
     { g: 'Finance', label: 'Cash application', head: 'Trail record for receipt RC-3308',
-      intro: 'A customer remittance advice and a bank receipt of USD 86,000 arrive. The agent applies the cash to open invoices.',
+      intro: 'A customer remittance advice and a bank receipt of USD 86,000 arrive. The Agent applies the cash to open invoices.',
       t: ['09:20','09:21','09:21','10:05','10:06'],
       rec: [
         'Receipt found in the bank file and the remittance advice in the customer’s email. Receipt amount 86,000. Screened: clear.',
         'Remittance lists IN-1180 (52,000) and IN-1186 (36,000), total 88,000. The receipt is 86,000, so it is short by 2,000 (checking rules v4.0).',
         'Short payment of 2,000 on IN-1186 logged as exception EX-0889 and aged. Not written off.',
-        'Credit controller confirms the customer disputes a delivery charge and approves part-payment. The cash agent cannot approve adjustments.',
+        'Credit controller confirms the customer disputes a delivery charge and approves part-payment. The cash Agent cannot approve adjustments.',
         'IN-1180 cleared in full; IN-1186 part-paid 34,000, balance 2,000 open. EX-0889 stays open for the 2,000. Entry linked to the receipt, remittance and approver.'
       ],
-      gap: ['Remittance not matched to a bank receipt.','Remittance total trusted, not recalculated.','The 2,000 shortfall is silently written off.','The agent decides adjustments itself.','Application not linked to the receipt.'],
+      gap: ['Remittance not matched to a bank receipt.','Remittance total trusted, not recalculated.','The 2,000 shortfall is silently written off.','The Agent decides adjustments itself.','Application not linked to the receipt.'],
       miss: [
         'Cash is applied on the strength of an email alone, before any money has arrived.',
         'The remittance total is trusted without recalculation. A keying error flows into the ledger.',
         'The 2,000 shortfall is quietly written off. The customer’s dispute repeats and nobody sees the pattern.',
-        'The agent decides adjustments and write-offs itself, with nobody independent.',
+        'The Agent decides adjustments and write-offs itself, with nobody independent.',
         'The application has no link to the receipt, so a customer query means redoing it by hand.'
       ] },
     { g: 'Finance', label: 'Month-end accrual', head: 'Trail record for journal MJ-1031',
-      intro: 'At month-end the agent proposes an accrual for services received but not yet invoiced: USD 64,000 across four suppliers.',
+      intro: 'At month-end the Agent proposes an accrual for services received but not yet invoiced: USD 64,000 across four suppliers.',
       t: ['17:00','17:02','17:02','18:15','18:16'],
       rec: [
         'Open purchase orders and goods-receipt data pulled. Counts and values agree to the sub-ledger.',
@@ -4278,16 +4278,16 @@ document.querySelectorAll('.mk-fold .mk-tog').forEach(function(b){
         'Financial controller removes that item pending support and approves 42,000. The preparer is not the approver.',
         'Journal MJ-1031 posted for 42,000 on the accruals basis, with an automatic reversal next period. Linked to receipts, rates, versions and approver. Exception EX-1031 stays open and aged.'
       ],
-      gap: ['Sub-ledger not tied out.','No version and no recalculation.','The unsupported 22,000 goes in without comment.','Posted straight from the agent.','No reversal scheduled and no support attached.'],
+      gap: ['Sub-ledger not tied out.','No version and no recalculation.','The unsupported 22,000 goes in without comment.','Posted straight from the Agent.','No reversal scheduled and no support attached.'],
       miss: [
         'The source data is incomplete. Some receipts are missing, so costs are understated.',
         'There is no independent recalculation. A wrong contract rate flows into the ledger.',
         'The unsupported 22,000 is included without comment and inflates the cost.',
-        'The agent posts the journal itself. Nobody reviews an entry that hits the ledger directly.',
+        'The Agent posts the journal itself. Nobody reviews an entry that hits the ledger directly.',
         'No reversal is scheduled, so the cost is counted twice when the invoice arrives.'
       ] },
     { g: 'Finance', label: 'IFRS disclosure', head: 'Trail record for note LR-Q3',
-      intro: 'At quarter-end the agent drafts the liquidity risk note for the financial statements from the trial balance.',
+      intro: 'At quarter-end the Agent drafts the liquidity risk note for the financial statements from the trial balance.',
       t: ['14:00','14:05','14:06','16:40','16:41'],
       rec: [
         'Trial balance and debt maturity data pulled. Totals agree to the ledger and the reporting period is confirmed.',
@@ -4298,9 +4298,9 @@ document.querySelectorAll('.mk-fold .mk-tog').forEach(function(b){
       ],
       gap: ['Period and totals not confirmed.','Figures not traced to the ledger.','The variance is smoothed over by the draft.','Draft goes into the pack unreviewed.','No tie-out file kept.'],
       miss: [
-        'The agent drafts from the wrong period’s data. The note reads well and is wrong.',
+        'The Agent drafts from the wrong period’s data. The note reads well and is wrong.',
         'Figures are not traced to the ledger. A fluent paragraph can hide a number that does not tie.',
-        'The agent smooths over the 1,300 gap instead of flagging it.',
+        'The Agent smooths over the 1,300 gap instead of flagging it.',
         'The draft goes into the pack with no review. A misstatement in a published note is a reporting error.',
         'No tie-out file is kept, so the auditor has to re-perform the whole note.'
       ] }
@@ -4348,7 +4348,7 @@ document.querySelectorAll('.mk-fold .mk-tog').forEach(function(b){
 
   var foundRow = el('div', 'fwx-found'); foundRow.setAttribute('role', 'group'); foundRow.setAttribute('aria-label', 'The four foundations');
   foundRow.appendChild(el('div', 'cap', 'Around the whole system \u00b7 four foundations behind every step'));
-  var FD = { Govern: 'Who owns each AI use', Access: 'What each agent may touch', Change: 'How AI instructions and models change', Monitor: 'How you would spot trouble' };
+  var FD = { Govern: 'Who owns each AI use', Access: 'What each Agent may touch', Change: 'How AI instructions and models change', Monitor: 'How you would spot trouble' };
   var foundBtns = found.map(function(f, i){
     var b = el('button'); b.type = 'button';
     b.appendChild(el('span', 'fn', f.name)); b.appendChild(el('span', 'fd', FD[f.name] || ''));
@@ -4508,14 +4508,14 @@ document.querySelectorAll('.mk-fold .mk-tog').forEach(function(b){
   window.addEventListener('scroll', onScroll, { passive: true }); window.addEventListener('resize', onScroll);
 
   var FEX = {
-    Govern: ['Payment agent PA-02 has a register entry: owner, the Head of Treasury Operations; risk tier, high because it moves cash; use, proposing supplier payments; limit, it cannot approve them. The register is reviewed every quarter.',
+    Govern: ['Payment Agent PA-02 has a register entry: owner, the Head of Treasury Operations; risk tier, high because it moves cash; use, proposing supplier payments; limit, it cannot approve them. The register is reviewed every quarter.',
              'A team starts using an AI tool to draft bank letters. Nobody owns it and it is not in the register, so no one tests it and no auditor ever hears about it.'],
     Access: ['PA-02 has its own login. It can create payment proposals but cannot release payments or edit supplier bank details. Its rights were granted by the system owner and are reviewed every quarter.',
-             'The agent shares a login with an AP clerk who can also edit bank details. One manipulated instruction can change an account and pay it.'],
+             'The Agent shares a login with an AP clerk who can also edit bank details. One manipulated instruction can change an account and pay it.'],
     Change: ['The freight tolerance is raised from USD 50 to USD 75. One person writes the change, a second approves it after testing it on last month\u2019s invoices, and the trail now reads \u201cchecking rules v3.3\u201d. Version 3.2 is kept.',
              'Someone edits the AI instruction to \u201cignore small variances\u201d. Matching quietly loosens, and nobody can say when or why the exceptions fell.'],
-    Monitor: ['A weekly view shows invoices processed, exceptions raised, approver overrides and items open over 30 days. Overrides jump from 2% to 9% in a month, so the controller investigates. If limits are breached, the agent\u2019s access is removed and work returns to the manual route.',
-              'Exceptions pile up, approvers click through, and the agent drifts. The first sign is a loss or an audit finding, months later.']
+    Monitor: ['A weekly view shows invoices processed, exceptions raised, approver overrides and items open over 30 days. Overrides jump from 2% to 9% in a month, so the controller investigates. If limits are breached, the Agent\u2019s access is removed and work returns to the manual route.',
+              'Exceptions pile up, approvers click through, and the Agent drifts. The first sign is a loss or an audit finding, months later.']
   };
   function render(animate){
     var walk = mode === 'walk', isFound = mode === 'found', S = SC[si];
@@ -4532,7 +4532,7 @@ document.querySelectorAll('.mk-fold .mk-tog').forEach(function(b){
     if (mode === 'steps') snext.textContent = sel < 4 ? 'Next: ' + steps[sel + 1].name + ' \u2192' : 'Next: See it on a real transaction \u2192';
     else if (isFound) snext.textContent = fsel < found.length - 1 ? 'Next: ' + found[fsel + 1].name + ' \u2192' : 'Next: See it on a real transaction \u2192';
     hint.textContent = '';
-    if (walk) { hint.appendChild(el('b', null, 'How this works. ')); hint.appendChild(document.createTextNode('Press Next step to watch an AI agent handle a supplier\u2019s request to change its bank account while the five controls build an audit trail. At any step, use the switch to remove that step\u2019s control and see what breaks. Step 5 shows whether the trail would stand up to an auditor.')); }
+    if (walk) { hint.appendChild(el('b', null, 'How this works. ')); hint.appendChild(document.createTextNode('Press Next step to watch an AI Agent handle a supplier\u2019s request to change its bank account while the five controls build an audit trail. At any step, use the switch to remove that step\u2019s control and see what breaks. Step 5 shows whether the trail would stand up to an auditor.')); }
     else if (isFound) { hint.appendChild(el('b', null, 'How this works. ')); hint.appendChild(document.createTextNode('Four foundations sit around the whole system, behind every step. Tap one to see what it covers, the evidence it leaves, and the question an auditor would ask.')); }
     else { hint.appendChild(el('b', null, 'How this works. ')); hint.appendChild(document.createTextNode('Tap any step to see what it does, the evidence it leaves, and the question an auditor would ask. To watch the five controls work on a real-looking transaction, choose Case study.')); }
     capSteps.textContent = walk ? 'Case study \u00b7 ' + S.label + ' \u00b7 step ' + (w + 1) + ' of 5' : 'For every transaction \u00b7 the control trail';
