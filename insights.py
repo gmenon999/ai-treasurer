@@ -241,15 +241,16 @@ def home_cards(arts):
 
 
 def spotlight(arts):
-    # First screen strip: every article, newest first, number and title only (swipe, no automatic movement)
+    # First screen strip: the latest three articles, newest first, then an All Insights card; number and title only (swipe, no automatic movement)
     order = {a["slug"]: i + 1 for i, a in enumerate(sorted(arts, key=lambda a: (a["_d"], a["slug"])))}
     arrow = '<svg class="sp-arr" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>'
     lis = []
-    for a in arts:
+    for a in arts[:3]:  # latest three, then an end card to the full list (owner, 29 Nov 2026)
         ico = TOPIC_ICONS.get(a["topic"], "")
         ico = ('<span class="sp-ico" aria-hidden="true">%s</span>' % ico) if ico else ""
         lis.append('<li><a class="sp%s" href="/articles/%s/">%s<span class="sp-c"><span class="sp-k">Article %02d</span><span class="sp-t">%s</span></span>%s</a></li>'
                    % (" has-ico" if ico else "", e(a["slug"]), ico, order[a["slug"]], e(a["title"]), arrow))
+    lis.append('<li><a class="sp sp-end" href="/insights/"><span class="sp-c"><span class="sp-k">All Insights</span><span class="sp-t">See all %d articles</span></span>%s</a></li>' % (len(arts), arrow))
     return ('\n        <div class="spot" aria-labelledby="spot-h"><div class="spot-top"><h2 id="spot-h" class="spot-h">Spotlight</h2><a class="spot-all" href="/insights/">See all insights</a></div>'
             '<div class="sp-wrap"><ul class="sp-row">' + "".join(lis) + '</ul>'
             '<button type="button" class="sp-nav prev" aria-label="Previous articles" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>'
