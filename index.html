@@ -699,16 +699,15 @@
     .secnav { display: none; }
     /* Home opening ends above the bottom bar, so the gold Board button is never covered (owner, 29 Nov 2026). */
     html body section#top.intro { min-height: calc(100vh - var(--chrome-h, 113px) - var(--tb-h, 80px)); min-height: calc(100svh - var(--chrome-h, 113px) - var(--tb-h, 80px)); }
-    /* Tighter opening on phones so the headline, Board button and Spotlight all fit above the bar (owner, 29 Nov 2026). */
-    html body section#top.intro .wrap { padding-top: 14px; padding-bottom: 10px; }
-    html body section#top.intro h1 { margin: 6px 0 10px; }
-    html body section#top.intro .lede { margin-bottom: 10px; line-height: 1.45; }
-    html body section#top.intro .hero-by { margin: 0 0 12px; }
-    html body section#top.intro .spot { margin-top: 14px; padding-bottom: 4px; }
-    html body section#top.intro .spot-top { margin-bottom: 8px; }
-    html body section#top.intro h1 { font-size: min(34px, 8.2vw); }
-    html body section#top.intro .lede { font-size: 16px; line-height: 1.42; }
-    html body section#top.intro .cta-main { min-height: 48px; }
+    /* Calmer opening on phones (owner, 29 Nov 2026): one line of context, quieter byline and button, room between blocks. Spotlight starts just below. */
+    html body section#top.intro .wrap { padding-top: 24px; padding-bottom: 16px; }
+    html body section#top.intro .kicker { font-size: 11.5px; letter-spacing: 0.1em; }
+    html body section#top.intro h1 { font-size: min(34px, 8.2vw); margin: 10px 0 14px; }
+    html body section#top.intro .lede { font-size: 16.5px; line-height: 1.5; margin-bottom: 24px; }
+    html body section#top.intro .hero-by { margin: 0 0 24px; font-size: 14px; }
+    html body section#top.intro .hero-face { width: 36px; height: 36px; }
+    html body section#top.intro .cta-main { min-height: 50px; font-size: 16.5px; font-weight: 600; }
+    html body section#top.intro .spot { margin-top: 32px; padding-bottom: 8px; }
   }
   /* Each subheading carries its topic name and position, so it reads as part of the chosen topic (owner, 27 Nov 2026 23:42). */
   .beat-k { display: block; font: 700 11.5px/1.3 var(--sans); letter-spacing: 0.14em; text-transform: uppercase; color: #5A430C; margin-bottom: 8px; }
@@ -2230,7 +2229,7 @@
     <div class="wrap">
       <div class="kicker">AI &middot; Treasury &middot; Finance</div>
       <h1 id="front-h"><span class="nw">Delegate the workflow,</span> <span class="nw">never the authority.</span></h1>
-      <p class="lede">AI can do more. Where will it matter most?<br>Questions to decide where AI belongs in Treasury and Finance, and what should remain in human hands.</p>
+      <p class="lede">Practical guidance on AI for Treasury and Finance leaders. Move faster, stay in control.</p>
       <p class="hero-by"><img class="hero-face" src="/img/ait-gopakumar-headshot.jpg" alt="Gopakumar Menon" width="44" height="44"><span class="hb-t"><a href="#about">Gopakumar Menon, CA, CPA, CTP</a><span class="hb-s">Two decades in Finance and Treasury</span></span></p>
       <div class="actions">
         <a class="cta-main cta-down" href="#decisions">See what your Board will ask<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2"/></svg></a>
