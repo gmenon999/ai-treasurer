@@ -69,6 +69,8 @@
     .tb-more a[aria-current] { box-shadow: inset 3px 0 0 #B08D3C; padding-left: 12px; }
     /* More stands out (owner, 29 Nov 2026): plain like the other tabs, so gold keeps meaning 'you are here'; a gold dot each day until opened, and a one-time hint. */
     .tabbar .tb-more-btn { position: relative; }
+    .tabbar a.tb-press { color: #FFFFFF; box-shadow: inset 0 3px 0 #D9B867; }
+    .tabbar a.tb-press svg { stroke: #D9B867; }
     .tb-more-h { margin: 6px 0 2px; font: 700 12px/1.2 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; letter-spacing: 0.1em; text-transform: uppercase; color: #D9B867; }
     .tb-date:not(:empty)::before { content: " \00B7 "; }
     .tb-dot { position: absolute; top: 10px; left: calc(50% + 10px); width: 10px; height: 10px; border-radius: 50%; background: #E9CB85; box-shadow: 0 0 0 2px #0D1A2C; }
@@ -273,6 +275,24 @@
     document.body.appendChild(hint);
     setTimeout(dropHint, 8000);
   }
+})();
+</script>
+<script>
+/* Faster tab switches (owner, 29 Nov 2026): the tapped tab lights up at once, and the other page
+   (Home or Insights) is fetched quietly in the background so opening it is quicker. */
+(function(){
+  var bar = document.querySelector('.tabbar'); if (!bar) return;
+  bar.addEventListener('pointerdown', function(e){
+    var a = e.target.closest && e.target.closest('a'); if (!a) return;
+    bar.querySelectorAll('a').forEach(function(t){ t.classList.toggle('tb-press', t === a); });
+  }, { passive: true });
+  window.addEventListener('pageshow', function(){ bar.querySelectorAll('.tb-press').forEach(function(t){ t.classList.remove('tb-press'); }); });
+  var c = navigator.connection; if (c && (c.saveData || /2g/.test(c.effectiveType || ''))) return;
+  var onHome = location.pathname === '/' || location.pathname === '/index.html';
+  var warm = {}; function get(u){ if (warm[u]) return; warm[u] = 1; try { fetch(u, { credentials: 'same-origin' }).catch(function(){}); } catch (e) {} }
+  bar.addEventListener('touchstart', function(e){ var a = e.target.closest && e.target.closest('a'); if (a && /^\/(insights\/)?$/.test(a.getAttribute('href') || '')) get(a.getAttribute('href')); }, { passive: true });
+  function idle(){ get(onHome ? '/insights/' : '/'); }
+  window.addEventListener('load', function(){ setTimeout(function(){ ('requestIdleCallback' in window) ? requestIdleCallback(idle, { timeout: 4000 }) : idle(); }, 1500); });
 })();
 </script>
 <script>
