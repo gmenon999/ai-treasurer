@@ -1061,6 +1061,8 @@
   .agv > .agv-go { display: block; position: relative; width: 100%; aspect-ratio: 16 / 9; padding: 0; overflow: hidden; border: 1px solid rgba(255,255,255,0.28); border-radius: 6px; background: #05080F center / cover no-repeat; box-shadow: 0 10px 28px rgba(0,0,0,0.35); cursor: pointer; }
   .agv-go[aria-controls="agv-box-dd"] { background-image: url(/media/board-questions.jpg) !important; }
   .agv-go[aria-controls="agv-box-how"] { background-image: url(/media/how-it-works.jpg) !important; }
+  .agv-go[aria-controls="agv-box-we"] { background-image: url(/media/worked-example.jpg) !important; }
+  .ag-how[data-mode="case"] #watch-how, .ag-how[data-mode="model"] .agv-we { display: none; }
   .agv-go[aria-controls="agv-box"] { background-image: url(/media/how-an-agent-works.jpg) !important; }
   .agv-go[aria-controls="agv-box-ready"] { background-image: url(/media/readiness.jpg) !important; }
   .agv > .agv-go .agv-play { position: absolute; right: 22px; top: 50%; width: 60px; height: 60px; margin-top: -38px; background: #FFFFFF; box-shadow: 0 4px 16px rgba(0,0,0,0.45); transition: transform .15s ease; }
@@ -2911,6 +2913,8 @@
           <h3 class="ag-h3">Five steps. The Agent does the checking, a named person makes the decision.</h3></div>
         <div class="agv agv-how" id="watch-how"><button type="button" class="agv-go" aria-controls="agv-box-how" aria-expanded="false"><span class="agv-play" aria-hidden="true"></span><span class="agv-txt">Watch: how it works<span class="agv-t">1 minute, with sound</span></span></button>
         <div class="agv-box" id="agv-box-how" hidden><video controls playsinline preload="none" poster="/media/how-it-works.jpg" width="1080" height="1080"><source src="/media/how-it-works.mp4?v=2" type="video/mp4"></video><p class="agv-note">Illustrative. Levels and counts are the author&rsquo;s proposals.</p></div></div>
+        <div class="agv agv-how agv-we"><button type="button" class="agv-go" aria-controls="agv-box-we" aria-expanded="false"><span class="agv-play" aria-hidden="true"></span><span class="agv-txt">Watch: the worked example<span class="agv-t">1.5 minutes, with sound</span></span></button>
+        <div class="agv-box" id="agv-box-we" hidden><video controls playsinline preload="none" poster="/media/worked-example.jpg" width="1080" height="1080"><source src="/media/worked-example.mp4?v=2" type="video/mp4"></video><p class="agv-note">Illustrative example: a fake request to change a supplier&rsquo;s bank details, stopped by the five steps.</p></div></div>
           <div class="ag-seg" role="group" aria-label="Show the steps as">
             <button type="button" data-mode="model" aria-pressed="true">The model</button>
             <button type="button" data-mode="case" aria-pressed="false">A worked example</button>
@@ -3014,6 +3018,7 @@
   root.querySelectorAll('.ag-seg button').forEach(function (b) {
     b.addEventListener('click', function () {
       how.setAttribute('data-mode', b.getAttribute('data-mode'));
+      how.querySelectorAll('.agv video').forEach(function (v) { if (v.offsetParent === null && !v.paused) v.pause(); });
       root.querySelectorAll('.ag-seg button').forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
     });
   });
