@@ -4354,7 +4354,10 @@ document.querySelectorAll('.mk-fold .mk-tog').forEach(function(b){
   var foundBtns = found.map(function(f, i){
     var b = el('button'); b.type = 'button';
     b.appendChild(el('span', 'fn', f.name)); b.appendChild(el('span', 'fd', FD[f.name] || ''));
-    b.addEventListener('click', function(){ fsel = i; render(true); nudge(); });
+    b.addEventListener('click', function(){ fsel = i; render(true);
+      // Same rule as the steps: keep the opening video in view if it is on screen (owner, 29 Nov 2026).
+      var hv = document.querySelector('.framework .agv-fw'), hr = hv && hv.offsetParent !== null ? hv.getBoundingClientRect() : null;
+      if (!(hr && hr.bottom > 60 && hr.top < window.innerHeight)) nudge(); });
     foundRow.appendChild(b); return b;
   });
 
