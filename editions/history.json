@@ -1,177 +1,6 @@
 {
  "days": [
   {
-   "date": "2026-11-14",
-   "note_headline": "Costlier hedging and slower customer payments make working-capital resilience the Finance priority",
-   "note_opening": "Working capital is becoming harder and dearer to defend across Treasury and Finance. Only 38% of CFOs polled by PYMNTS report better customer payment behaviour, against 73% a year earlier. Sikich found 48% of 183 Finance",
-   "items": [
-    {
-     "headline": "Trovata deploys autonomous Treasury agents on Amazon Bedrock and AgentCore",
-     "urls": [
-      "https://aws.amazon.com/blogs/machine-learning/autonomous-treasury-agents-how-trovata-built-an-ai-native-solution-on-amazon-bedrock-and-agentcore/"
-     ],
-     "beat": "ai_agentic",
-     "summary": "Trovata has put autonomous agents to work in Treasury operations on Amazon's Bedrock and AgentCore platforms, covering cash forecasting, variance analysis and anomaly detection without extra development work. The question for treasurers is who reviews agent decisions before they shape cash positions.",
-     "sources": [
-      {
-       "name": "AWS Machine Learning Blog",
-       "url": "https://aws.amazon.com/blogs/machine-learning/autonomous-treasury-agents-how-trovata-built-an-ai-native-solution-on-amazon-bedrock-and-agentcore/"
-      }
-     ]
-    },
-    {
-     "headline": "Kyriba Open APIs connect live Treasury data to 1,000+ banks and ERPs",
-     "urls": [
-      "https://www.kyriba.com/use-cases/api-integration/"
-     ],
-     "beat": "treasury_tech",
-     "summary": "Kyriba's Open APIs feed live Treasury data and financial workflows straight into enterprise applications, with a Developer Portal offering 1,000+ bank integrations, ERP and partner links, a full API catalogue and an App Marketplace. More connections mean more access rights for treasurers to govern.",
-     "sources": [
-      {
-       "name": "Kyriba",
-       "url": "https://www.kyriba.com/use-cases/api-integration/"
-      }
-     ]
-    },
-    {
-     "headline": "Only 38% of CFOs see better customer payment behaviour, down from 73%",
-     "urls": [
-      "https://www.pymnts.com/back-office/cfo/2026/5-ways-the-cfos-cash-playbook-is-being-rewritten/"
-     ],
-     "beat": "cash",
-     "summary": "A PYMNTS survey finds just 38% of CFOs report improved customer payment behaviour, against 73% a year earlier, as procurement teams use extended terms as a competitive tool. Treasurers are moving from optimising cash towards building working-capital resilience against volatility.",
-     "sources": [
-      {
-       "name": "PYMNTS",
-       "url": "https://www.pymnts.com/back-office/cfo/2026/5-ways-the-cfos-cash-playbook-is-being-rewritten/"
-      }
-     ]
-    },
-    {
-     "headline": "Rate volatility and working capital each worry 48% of Finance leaders",
-     "urls": [
-      "https://www.cfo.com/news/interest-rates-remain-top-of-mind-for-finance-chiefs-at-2026s-end-sikich-survey/"
-     ],
-     "beat": "cash",
-     "summary": "Sikich surveyed 183 Finance leaders in August–September 2026: 48% named interest-rate volatility and 48% named working-capital optimisation as top Treasury concerns, while 42% worried about access to capital. The results frame 2027 funding plans around rate risk and liquidity.",
-     "sources": [
-      {
-       "name": "CFO.com",
-       "url": "https://www.cfo.com/news/interest-rates-remain-top-of-mind-for-finance-chiefs-at-2026s-end-sikich-survey/"
-      }
-     ]
-    },
-    {
-     "headline": "FedNow adds ISO 20022 cross-border capability and payee name verification",
-     "urls": [
-      "https://www.pymnts.com/real-time-payments/2026/fednow-service-readies-cross-border-capabilities-and-request-for-payment-pilot/"
-     ],
-     "beat": "payments",
-     "summary": "The FedNow Service has launched an ISO 20022 message format capability and a payee name verification API to support cross-border pilot operations. It lays groundwork for instant payments across jurisdictions, and name checks give treasurers an extra control against misdirected funds.",
-     "sources": [
-      {
-       "name": "PYMNTS",
-       "url": "https://www.pymnts.com/real-time-payments/2026/fednow-service-readies-cross-border-capabilities-and-request-for-payment-pilot/"
-      }
-     ]
-    },
-    {
-     "headline": "IAASB publishes first quality management guide for AI-enabled audit tools",
-     "urls": [
-      "https://www.iaasb.org/news-events/2026-11/iaasb-publishes-first-guide-quality-management-ai-enabled-technological-tools"
-     ],
-     "beat": "regulation",
-     "summary": "The IAASB has released its first quality management guidance for AI-enabled tools in audit and assurance engagements, answering global calls for consistency as firms apply AI to high-stakes financial judgements. For controllers, it sets the bar audit firms must meet when AI touches their numbers.",
-     "sources": [
-      {
-       "name": "IAASB",
-       "url": "https://www.iaasb.org/news-events/2026-11/iaasb-publishes-first-guide-quality-management-ai-enabled-technological-tools"
-      }
-     ]
-    },
-    {
-     "headline": "RBI's 20% cash reserve on FX derivatives makes Indian dollar hedging dearer",
-     "urls": [
-      "https://economictimes.indiatimes.com/markets/forex/fcnrb-interest-bill-to-keep-dollar-hedging-costs-high/"
-     ],
-     "beat": "risk",
-     "summary": "India's RBI introduced a foreign-exchange risk reserve (FERR) on 10 October 2026, requiring banks to hold a 20% cash reserve against eligible FX derivative contracts. One-year forward premia reached 4.85% by mid-October before easing to 3.91%, making dollar hedging dearer for treasurers.",
-     "sources": [
-      {
-       "name": "Economic Times",
-       "url": "https://economictimes.indiatimes.com/markets/forex/fcnrb-interest-bill-to-keep-dollar-hedging-costs-high/"
-      }
-     ]
-    },
-    {
-     "headline": "Banque de France outlines private clearing for tokenised deposits via Pontes",
-     "urls": [
-      "https://www.tokenpost.com/news/technology/52928"
-     ],
-     "beat": "digital",
-     "summary": "Banque de France First Deputy Governor Denis Beau set out a hypothetical private-sector clearing mechanism for tokenised bank deposits that would settle through the Pontes wholesale service. The aim is to keep central-bank money central in Europe as dollar stablecoins grow.",
-     "sources": [
-      {
-       "name": "TokenPost",
-       "url": "https://www.tokenpost.com/news/technology/52928"
-      }
-     ]
-    },
-    {
-     "headline": "All 71 economists expect ECB to lift deposit rate to 2.75% in December",
-     "urls": [
-      "https://www.investing.com/news/economy-news/ecb-set-for-last-rate-hike-in-december-but-inflation-risks-keep-door-open-for-one-more-reuters-poll-5021053"
-     ],
-     "beat": "markets_macro",
-     "summary": "All 71 economists Reuters polled on November 10–12 expected the ECB to raise its deposit rate to 2.75% in December; over one-third see another hike in Q1 2027. With eurozone inflation at 4%, treasurers must plan for diverging euro and dollar rate paths.",
-     "sources": [
-      {
-       "name": "Reuters",
-       "url": "https://www.investing.com/news/economy-news/ecb-set-for-last-rate-hike-in-december-but-inflation-risks-keep-door-open-for-one-more-reuters-poll-5021053"
-      }
-     ]
-    },
-    {
-     "headline": "OFAC extends Cuba sanctions to electronics, manufacturing, marine and technology sectors",
-     "urls": [
-      "https://www.steptoe.com/en/news-publications/international-compliance-blog/weekly-sanctions-update-november-9-2026.html",
-      "https://ofac.treasury.gov/recent-actions/20261104"
-     ],
-     "beat": "financial_crime",
-     "summary": "On 4 November 2026, OFAC expanded Executive Order 14404 authority to Cuba's electronics, manufacturing, marine and technology sectors, allowing designation of foreign persons active there. Coverage already spanned energy, defence, metals, mining, financial services and security, so counterparty screening scope must widen.",
-     "sources": [
-      {
-       "name": "Steptoe Weekly Sanctions Update",
-       "url": "https://www.steptoe.com/en/news-publications/international-compliance-blog/weekly-sanctions-update-november-9-2026.html"
-      },
-      {
-       "name": "OFAC Recent Actions",
-       "url": "https://ofac.treasury.gov/recent-actions/20261104"
-      }
-     ]
-    },
-    {
-     "headline": "SEC Enforcement to test AI disclosure accuracy in 2027 examinations",
-     "urls": [
-      "https://www.mcguirewoods.com/client-resources/alerts/2026/11/the-sec-is-watching-what-heightened-ai-disclosure-scrutiny-and-the-2027-examination-priorities-mean-for-your-company/",
-      "https://www.sec.gov/newsroom/press-releases/2026-109-sec-announces-fiscal-year-2027-examination-priorities"
-     ],
-     "beat": "reporting",
-     "summary": "On 30 October 2026, SEC Enforcement Director Woodcock signalled closer scrutiny of whether firms' AI use matches Form ADV disclosures and marketing materials. Examinations in 2027 will test the accuracy of claims, operations against disclosures and whether algorithms advise in line with investor profiles.",
-     "sources": [
-      {
-       "name": "McGuireWoods",
-       "url": "https://www.mcguirewoods.com/client-resources/alerts/2026/11/the-sec-is-watching-what-heightened-ai-disclosure-scrutiny-and-the-2027-examination-priorities-mean-for-your-company/"
-      },
-      {
-       "name": "SEC",
-       "url": "https://www.sec.gov/newsroom/press-releases/2026-109-sec-announces-fiscal-year-2027-examination-priorities"
-      }
-     ]
-    }
-   ]
-  },
-  {
    "date": "2026-11-15",
    "note_headline": "Dollar strength and hike bets now reward Finance Teams that hedge fast with controls",
    "note_opening": "Hedging speed has become a control capability for Treasury and Finance. Two-year yields jumped 34 basis points in the week to 4.87% as December Fed hike odds reached 86-90%. JPMorgan shows agents queuing hedges for a 9-s",
@@ -2126,6 +1955,187 @@
       {
        "name": "IFRS",
        "url": "https://www.ifrs.org/news-and-events/updates/issb/2026/issb-update-november-2026/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-11-29",
+   "note_headline": "Regulators are writing mandates for Treasury agents faster than Finance is setting limits",
+   "note_opening": "Central banks are now defining how AI agents may move corporate cash, and Finance controls lag behind. Singapore's MAS will sandbox agents that shift tokenised deposits within digitally signed mandates, while the HKMA's ",
+   "items": [
+    {
+     "headline": "HKMA's Project SAGE targets agentic Finance in B2B Treasury and procurement",
+     "urls": [
+      "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261102-4/"
+     ],
+     "beat": "ai_agentic",
+     "summary": "In early November 2026 the Hong Kong Monetary Authority formed an expert group on agentic Finance for B2B Treasury and procurement. AI agents could manage cross-border liquidity and payments under corporate mandate within bank-set controls, signalling how supervisors expect delegation to work.",
+     "sources": [
+      {
+       "name": "HKMA",
+       "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261102-4/"
+      }
+     ]
+    },
+    {
+     "headline": "MAS sandbox to test AI agents moving tokenised deposits for corporate Treasury",
+     "urls": [
+      "https://www.cryptopolitan.com/ai-agents-treasury-tests-singapore-sandbox/"
+     ],
+     "beat": "ai_agentic",
+     "summary": "On 18 November, MAS and the Future of Finance Institute announced a sandbox for AI agents using programmable money in corporate Treasury and payments. Agents will monitor liquidity and move tokenised deposits within company-approved, digitally signed mandates, with banks setting the controls.",
+     "sources": [
+      {
+       "name": "Cryptopolitan",
+       "url": "https://www.cryptopolitan.com/ai-agents-treasury-tests-singapore-sandbox/"
+      }
+     ]
+    },
+    {
+     "headline": "Embat uses JPMorgan's BAS API to cut account onboarding from months to days",
+     "urls": [
+      "https://www.embat.io/blog/embat-jp-morgan-payments-bank-connectivity",
+      "https://www.pymnts.com/partnerships/2026/embat-turns-to-j-p-morgan-for-better-bank-treasury-connectivity/"
+     ],
+     "beat": "treasury_tech",
+     "summary": "On 4 November 2026, Embat deployed JPMorgan Payments' Banking Authorization Service API, connecting client accounts to its TMS in seconds. Manual onboarding disappears and real-time data flows into ERP systems, a gain for multi-entity organisations chasing faster cash visibility.",
+     "sources": [
+      {
+       "name": "Embat Blog",
+       "url": "https://www.embat.io/blog/embat-jp-morgan-payments-bank-connectivity"
+      },
+      {
+       "name": "PYMNTS",
+       "url": "https://www.pymnts.com/partnerships/2026/embat-turns-to-j-p-morgan-for-better-bank-treasury-connectivity/"
+      }
+     ]
+    },
+    {
+     "headline": "ING's Stable Pricing Cash Pool lets treasurers fix pool rates for set windows",
+     "urls": [
+      "https://wporigin.euromoney.com/article/8jm8dyato7swocks8c08o0w0w/europes-best-new-treasury-innovation-2026-ing-bank-stable-pricing-cash-pool/"
+     ],
+     "beat": "cash",
+     "summary": "ING has expanded its Stable Pricing Cash Pool, letting clients agree fixed interest rates for periods such as one week, with rate exposure isolated through internal hedging. Treasurers can hedge cash pool rate risk over finite windows instead of absorbing full market volatility.",
+     "sources": [
+      {
+       "name": "Euromoney",
+       "url": "https://wporigin.euromoney.com/article/8jm8dyato7swocks8c08o0w0w/europes-best-new-treasury-innovation-2026-ing-bank-stable-pricing-cash-pool/"
+      }
+     ]
+    },
+    {
+     "headline": "PNC Bank pilots incoming USDC payments for corporate clients with Coinbase",
+     "urls": [
+      "https://pnc.mediaroom.com/2026-11-09-PNC-Bank-Launches-Incoming-Stablecoin-Payments-for-Corporate-and-Institutional-Banking-Clients"
+     ],
+     "beat": "payments",
+     "summary": "On 9 November, PNC Bank began accepting incoming USDC payments for corporate and institutional clients, using Coinbase Payment products. Funds convert 1-to-1 into US dollars and land in designated accounts. The pilot is limited to eligible clients, but gives receivables teams a bank-led stablecoin route.",
+     "sources": [
+      {
+       "name": "PNC Bank Newsroom",
+       "url": "https://pnc.mediaroom.com/2026-11-09-PNC-Bank-Launches-Incoming-Stablecoin-Payments-for-Corporate-and-Institutional-Banking-Clients"
+      }
+     ]
+    },
+    {
+     "headline": "COSO 2026 exposes AI control gaps as only 17% can auto-slow agents",
+     "urls": [
+      "https://www.bain.com/insights/ai-agents-are-spending-are-cfos-in-control"
+     ],
+     "beat": "regulation",
+     "summary": "COSO's 2026 framework requires evidence of AI-assisted judgments to be documented in-period, not after the fact. Only 40% of companies have approval controls for higher-risk AI actions, 30% have spending limits and 17% can auto-slow agents, leaving controllers redesigning for auditability.",
+     "sources": [
+      {
+       "name": "Bain & Company",
+       "url": "https://www.bain.com/insights/ai-agents-are-spending-are-cfos-in-control"
+      }
+     ]
+    },
+    {
+     "headline": "BoE lifts Bank Rate to 4.0%, first hike since August 2023",
+     "urls": [
+      "https://www.aib.ie/content/dam/aib/fxcentre/docs/forex-int-rate-outlook/forex-and-interest-rate-monthly-november-2026.pdf",
+      "https://committees.parliament.uk/event/28810/"
+     ],
+     "beat": "risk",
+     "summary": "On 7 November, the Bank of England raised Bank Rate by 25bp to 4.0%, with eight of nine MPC members in favour. The first rise since August 2023 signals potential further tightening into 2027, lifting forward rate expectations for corporate funding and interest-rate hedging.",
+     "sources": [
+      {
+       "name": "AIB Treasury Economic Research Unit",
+       "url": "https://www.aib.ie/content/dam/aib/fxcentre/docs/forex-int-rate-outlook/forex-and-interest-rate-monthly-november-2026.pdf"
+      },
+      {
+       "name": "UK Parliament Committees",
+       "url": "https://committees.parliament.uk/event/28810/"
+      }
+     ]
+    },
+    {
+     "headline": "EY finds corporate stablecoin use doubled to 18% live in production",
+     "urls": [
+      "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/insights/financial-services/documents/ey-gl-blockchain-based-payments-survey-10-2026.pdf"
+     ],
+     "beat": "digital",
+     "summary": "An EY survey shows corporate stablecoin use rising from 9% in 2025 to 18% now live in one or more use cases. Firms exploring without concrete plans fell from 57% to 23%, and 34% favour both stablecoins and tokenised deposits, pointing to multi-rail payments.",
+     "sources": [
+      {
+       "name": "EY",
+       "url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/insights/financial-services/documents/ey-gl-blockchain-based-payments-survey-10-2026.pdf"
+      }
+     ]
+    },
+    {
+     "headline": "Swaps price 94.4% odds of 25bp ECB hike on 17 December",
+     "urls": [
+      "https://www.eunews.it/en/2026/11/27/the-ecb-set-to-raise-interest-rates-in-december/",
+      "https://www.marketpulse.com/markets/hawkish-ecb-minutes-reinforce-expectations-of-a-december-rate-hike/"
+     ],
+     "beat": "markets_macro",
+     "summary": "On 27 November 2026, overnight index swaps implied a 94.4% probability of a 25bp ECB rate rise on 17 December. Governing Council sources point clearly towards tightening amid persistent eurozone inflation, putting euro funding costs and hedging plans in focus.",
+     "sources": [
+      {
+       "name": "EUNews",
+       "url": "https://www.eunews.it/en/2026/11/27/the-ecb-set-to-raise-interest-rates-in-december/"
+      },
+      {
+       "name": "MarketPulse by OANDA Group",
+       "url": "https://www.marketpulse.com/markets/hawkish-ecb-minutes-reinforce-expectations-of-a-december-rate-hike/"
+      }
+     ]
+    },
+    {
+     "headline": "OFAC's Operation Economic Outcast widens Iran secondary sanctions risk across five sectors",
+     "urls": [
+      "https://ofac.treasury.gov/media/937091/download"
+     ],
+     "beat": "financial_crime",
+     "summary": "On 24 August 2026, OFAC widened secondary sanctions risk under Executive Order 13902 to those supporting five Iranian sectors: digital assets and technology, plus gold, aviation and shipping. Banks face designation without advance notice if Iran dealings continue, putting counterparty screening under pressure.",
+     "sources": [
+      {
+       "name": "OFAC Alert",
+       "url": "https://ofac.treasury.gov/media/937091/download"
+      }
+     ]
+    },
+    {
+     "headline": "IASB opens IFRS 9 hedge accounting review, with comments due 26 January 2027",
+     "urls": [
+      "https://www.ifrs.org/projects/work-plan/post-implementation-review-of-ifrs-9-hedge-accounting/",
+      "https://www.ey.com/en_gl/technical/ifrs-technical-resources/ifrs-developments-252-iasb-seeks-feedback-on-ifrs-9-hedge-accounting"
+     ],
+     "beat": "reporting",
+     "summary": "On 28 September 2026, the IASB issued a Request for Information on its post-implementation review of IFRS 9 hedge accounting and IFRS 7 disclosures. The 120-day comment period closes 26 January 2027, giving treasurers and controllers a say on whether the rules work as intended.",
+     "sources": [
+      {
+       "name": "IFRS",
+       "url": "https://www.ifrs.org/projects/work-plan/post-implementation-review-of-ifrs-9-hedge-accounting/"
+      },
+      {
+       "name": "EY Technical Resources",
+       "url": "https://www.ey.com/en_gl/technical/ifrs-technical-resources/ifrs-developments-252-iasb-seeks-feedback-on-ifrs-9-hedge-accounting"
       }
      ]
     }

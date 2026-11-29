@@ -2719,6 +2719,75 @@
     "cost_usd": 0.3779
    },
    "edition_cost_usd": 1.9571
+  },
+  {
+   "date": "2026-11-29",
+   "items": [
+    {
+     "headline": "ING's Stable Pricing Cash Pool lets treasurers fix pool rates for set windows",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "BoE lifts Bank Rate to 4.0%, first hike since August 2023",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "EY finds corporate stablecoin use doubled to 18% live in production",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "OFAC's Operation Economic Outcast widens Iran secondary sanctions risk across five sectors",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "HKMA's Project SAGE targets agentic Finance in B2B Treasury and procurement",
+     "status": "dropped",
+     "lens": "Regulation & compliance",
+     "reasons": "The claim that HKMA 'has published no rules or deadlines' and that Treasury teams 'face no new obligation yet' is not in the source. The source only says the framework is to be 'in place', so the take infers it from silence. Describing the framework as one 'Project SAGE is building' also goes beyond"
+    },
+    {
+     "headline": "MAS sandbox to test AI agents moving tokenised deposits for corporate Treasury",
+     "status": "published",
+     "lens": "Controls & audit"
+    },
+    {
+     "headline": "Embat uses JPMorgan's BAS API to cut account onboarding from months to days",
+     "status": "published",
+     "lens": "Payments & operations"
+    },
+    {
+     "headline": "PNC Bank pilots incoming USDC payments for corporate clients with Coinbase",
+     "status": "published",
+     "lens": "Payments & operations"
+    },
+    {
+     "headline": "COSO 2026 exposes AI control gaps as only 17% can auto-slow agents",
+     "status": "published",
+     "lens": "Controls & audit"
+    },
+    {
+     "headline": "Swaps price 94.4% odds of 25bp ECB hike on 17 December",
+     "status": "published",
+     "lens": "Risk"
+    },
+    {
+     "headline": "IASB opens IFRS 9 hedge accounting review, with comments due 26 January 2027",
+     "status": "dropped",
+     "lens": "Accounting & reporting",
+     "reasons": "The statement that a post-implementation review is 'the main formal moment when the IASB asks whether hedge accounting works in practice' is not in the source and is overstated. The source only reports the Request for Information, the 26 January 2027 deadline and the IFRS 7 scope, so the focus rests"
+    }
+   ],
+   "cost_usd": 0.3598,
+   "market_view": {
+    "status": "published",
+    "reasons": "",
+    "cost_usd": 0.2043
+   },
+   "edition_cost_usd": 1.8855
   }
  ]
 }
