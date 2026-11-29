@@ -1075,6 +1075,8 @@
   .ag-bh .agv { margin: 4px 0 6px; }
   /* AI Controls opening: the five-controls video sits beside the headline on wide screens, so it is seen without scrolling (owner, 29 Nov 2026). */
   .agv-go[aria-controls="agv-box-fw"] { background-image: url(/media/ctrl-capture.jpg) !important; }
+  .agv-go[aria-controls="agv-box-case"] { background-image: url(/media/case-study.jpg) !important; }
+  .agv-case { margin: 6px 0 22px; max-width: 520px; }
   .framework > .wrap { position: relative; }
   .agv-fw { margin: 18px 0 22px; }
   /* Taller frame so the whole title card shows; play button below the title, clear of the text. */
@@ -2675,6 +2677,8 @@
       <p class="sub">Five steps for every transaction, four foundations around the system. The test for any AI or automation in Treasury and Finance: can each stage be explained, evidenced and reversed? If not, the speed is borrowed against the next audit.</p>
       <div class="agv agv-fw"><button type="button" class="agv-go" aria-controls="agv-box-fw" aria-expanded="false"><span class="agv-play" aria-hidden="true"></span><span class="agv-txt">Watch: the five controls<span class="agv-t">2.5 minutes, with sound</span></span></button>
         <div class="agv-box" id="agv-box-fw" hidden><video controls playsinline preload="none" poster="/media/ctrl-capture.jpg" width="1080" height="1080" data-playlist="capture,match,flag,approve,post"><source src="/media/ctrl-capture.mp4" type="video/mp4"></video><p class="agv-note">Plays the five control steps in order: Capture, Match, Flag, Approve, Post. Illustrative framework, aligned with COSO.</p></div></div>
+      <div class="agv agv-case" hidden><button type="button" class="agv-go" aria-controls="agv-box-case" aria-expanded="false"><span class="agv-play" aria-hidden="true"></span><span class="agv-txt">Watch: the case study<span class="agv-t">75 seconds, with sound</span></span></button>
+        <div class="agv-box" id="agv-box-case" hidden><video controls playsinline preload="none" poster="/media/case-study.jpg" width="1080" height="1080"><source src="/media/case-study.mp4" type="video/mp4"></video><p class="agv-note">Illustrative example: one supplier payment through the five controls.</p></div></div>
       <div class="fwx" id="fwx" hidden></div>
       <div class="fw-static">
       <div class="fw-label"><span>For every transaction</span><b>The control trail</b><small>COSO: control activities &middot; information &amp; communication</small></div>
@@ -4677,6 +4681,14 @@ document.querySelectorAll('video[data-playlist]').forEach(function(v){
   v.addEventListener('ended', function(){ var i = +v.dataset.i + 1; if (i >= list.length) load(0, false); else load(i, true); });
   document.addEventListener('ait-step', function(e){ var i = e.detail && e.detail.i; if (typeof i !== 'number' || i < 0 || i >= list.length) return; load(i, box && !box.hidden && !v.paused); });
 });
+/* Case study video: shown only when Case study is chosen, under the case's introduction (owner, 29 Nov 2026). */
+(function(){
+  var v = document.querySelector('.agv-case'), fx = document.getElementById('fwx'); if (!v || !fx) return;
+  var scn = fx.querySelector('.fwx-scn'); if (!scn) return;
+  scn.parentNode.insertBefore(v, scn.nextSibling);
+  function sync(){ v.hidden = !!scn.hidden; if (scn.hidden) { var vid = v.querySelector('video'); if (vid && !vid.paused) vid.pause(); } }
+  sync(); if ('MutationObserver' in window) new MutationObserver(sync).observe(scn, { attributes: true, attributeFilter: ['hidden'] });
+})();
 window.agvShow = function(box){
   // Bring an opened video fully on screen (owner, 28 Nov 2026): it opens below the button and was playing out of view.
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
