@@ -667,6 +667,13 @@
   .secnav a:hover { color: #FFFFFF; background: rgba(255,255,255,0.07); }
   .secnav .wrap { gap: 4px; }
   .sn-toggle { display: none; }
+  /* Desktop menu sized for a large screen (owner, 29 Nov 2026). */
+  @media (min-width: 900px) {
+    :root { --secnav-h: 58px; }
+    .secnav a { font-size: 17px; padding: 0 16px; height: 58px; line-height: 58px; }
+    .secnav .wrap, .secnav .sn-wrap { gap: 14px; }
+    .secnav a { color: #EEF2F7; }
+  }
   @media (max-width: 720px) {
     .secnav .wrap { display: none; }
     .secnav .secnav-arrow, .secnav .sn-arrow { display: none !important; }
@@ -1701,6 +1708,28 @@
     section#top.intro h1 { font-size: clamp(38px, 4.6vw, 60px); margin: 12px 0 clamp(16px, 2.6vh, 28px); }
     section#top.intro .lede { margin-bottom: clamp(18px, 3vh, 32px); }
     section#top.intro .hero-by { margin-bottom: clamp(18px, 3vh, 32px); }
+  }
+  /* Desktop opening (owner, 29 Nov 2026): even rhythm between blocks, so spare room is not piled above and below. */
+  @media (min-width: 900px) {
+    section#top.intro .wrap { padding-top: 40px; padding-bottom: 40px; }
+    section#top.intro h1 { margin: 18px 0 28px; }
+    section#top.intro .lede { margin-bottom: 36px; }
+    section#top.intro .hero-by { margin: 0 0 36px; }
+    section#top.intro .spot { margin-top: 72px; }
+    /* Author byline carries the site's credibility: larger photo and name on desktop (owner, 29 Nov 2026). */
+    section#top.intro .hero-by { gap: 16px; }
+    section#top.intro .hero-face { width: 56px; height: 56px; }
+    section#top.intro .hero-by .hb-t a { font-size: 17px; }
+    section#top.intro .hb-s { font-size: 15px; }
+  }
+  /* Wide screens: the three latest articles and a slimmer All Insights card in one row, no side arrow. */
+  @media (min-width: 1100px) {
+    section#top.intro .sp-row { grid-auto-flow: row; grid-template-columns: repeat(3, minmax(0, 1fr)) 172px; overflow: visible; }
+    section#top.intro .sp-ico { display: none; }
+    section#top.intro .sp.has-ico { grid-template-columns: minmax(0, 1fr) auto; }
+    section#top.intro .sp-t { -webkit-line-clamp: 4; font-size: 16.5px; }
+    section#top.intro .sp-end .sp-k { white-space: nowrap; }
+    section#top.intro .sp-nav { display: none !important; }
   }
   @media (max-width: 720px) {
     .sp-row { grid-auto-columns: 80%; scroll-padding-left: 0; }

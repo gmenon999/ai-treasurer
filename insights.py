@@ -133,6 +133,13 @@ HEADER_CSS = """
   .secnav a:hover { color: #FFFFFF; background: rgba(255,255,255,0.07); }
   .secnav .sn-wrap { gap: 4px; }
   .sn-toggle { display: none; }
+  /* Desktop menu sized for a large screen (owner, 29 Nov 2026). */
+  @media (min-width: 900px) {
+    :root { --secnav-h: 58px; }
+    .secnav a { font-size: 17px; padding: 0 16px; height: 58px; line-height: 58px; }
+    .secnav .wrap, .secnav .sn-wrap { gap: 14px; }
+    .secnav a { color: #EEF2F7; }
+  }
   @media (max-width: 720px) {
     .secnav .sn-wrap { display: none; }
     .secnav .secnav-arrow, .secnav .sn-arrow { display: none !important; }
