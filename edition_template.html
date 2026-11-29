@@ -707,6 +707,9 @@
     body { padding-bottom: calc(80px + env(safe-area-inset-bottom, 0px)); }
     /* The bottom bar (four tabs plus More) covers every section, so the top Menu row is hidden on phones to give the first screen its room back (owner, 29 Nov 2026). */
     .secnav { display: none; }
+    /* With the menu row hidden, frozen bars (briefing topics, Agents jump bar) pin to the very top: no strip of moving text above them (owner, 29 Nov 2026). */
+    :root { --secnav-h: 0px; }
+    html body .tabs { top: 0; }
     /* Home opening ends above the bottom bar, so the gold Board button is never covered (owner, 29 Nov 2026). */
     html body section#top.intro { min-height: calc(100vh - var(--chrome-h, 113px) - var(--tb-h, 80px)); min-height: calc(100svh - var(--chrome-h, 113px) - var(--tb-h, 80px)); }
     /* Calmer opening on phones (owner, 29 Nov 2026): one line of context, quieter byline and button, room between blocks. Spotlight starts just below. */
@@ -3721,7 +3724,7 @@ document.querySelectorAll('.mk-fold .mk-tog').forEach(function(b){
 (function(){
   var bar = document.querySelector('.tabbar'); if (!bar) return;
   bar.addEventListener('pointerdown', function(e){
-    var a = e.target.closest && e.target.closest('a'); if (!a) return;
+    var a = e.target.closest && e.target.closest('a'); if (!a || (a.getAttribute('href') || '').charAt(0) === '#') return;
     bar.querySelectorAll('a').forEach(function(t){ t.classList.toggle('tb-press', t === a); });
   }, { passive: true });
   window.addEventListener('pageshow', function(){ bar.querySelectorAll('.tb-press').forEach(function(t){ t.classList.remove('tb-press'); }); });
