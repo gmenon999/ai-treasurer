@@ -695,6 +695,8 @@
     .tb-more a svg { stroke: #D9B867; }
     .tb-more a[aria-current] { box-shadow: inset 3px 0 0 #B08D3C; padding-left: 12px; }
     body { padding-bottom: calc(80px + env(safe-area-inset-bottom, 0px)); }
+    /* Home opening ends above the bottom bar, so the gold Board button is never covered (owner, 29 Nov 2026). */
+    html body section#top.intro { min-height: calc(100vh - var(--chrome-h, 113px) - var(--tb-h, 80px)); min-height: calc(100svh - var(--chrome-h, 113px) - var(--tb-h, 80px)); }
   }
   /* Each subheading carries its topic name and position, so it reads as part of the chosen topic (owner, 27 Nov 2026 23:42). */
   .beat-k { display: block; font: 700 11.5px/1.3 var(--sans); letter-spacing: 0.14em; text-transform: uppercase; color: #5A430C; margin-bottom: 8px; }
@@ -3659,6 +3661,8 @@ document.querySelectorAll('.mk-fold .mk-tog').forEach(function(b){
     sheet.querySelectorAll('a').forEach(function(t){ if (key(t.getAttribute('href')) === k) { t.setAttribute('aria-current', 'page'); inMore = true; } else t.removeAttribute('aria-current'); });
     if (inMore) btn.setAttribute('data-on', ''); else btn.removeAttribute('data-on');
   }
+  function measure(){ document.documentElement.style.setProperty('--tb-h', (bar.offsetHeight || 0) + 'px'); }
+  measure(); window.addEventListener('resize', measure);
   btn.addEventListener('click', function(){ open(sheet.hidden); });
   // Window capture: the section-view script stops in-page link clicks at document level.
   window.addEventListener('click', function(e){
