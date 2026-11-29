@@ -98,15 +98,20 @@ HEADER_CSS = """
     .secnav a { font-size: 11.5px; letter-spacing: 0.06em; }
   }
 
-    /* Bottom tab bar on phones (owner, 28 Nov 2026): the six main sections always in view, within thumb reach. About stays in Menu. */
-  .tabbar { display: none; }
+    /* Bottom tab bar on phones (owner, 29 Nov 2026), LinkedIn pattern: full width, four sections plus More (Treasury Today, Markets, About); a line marks the current tab. */
+  .tabbar, .tb-more { display: none; }
   @media (max-width: 720px) {
-    .tabbar { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); position: fixed; left: 0; right: 0; bottom: 0; z-index: 30; background: #0D1A2C; border-top: 1px solid rgba(255,255,255,0.14); box-shadow: 0 -6px 18px rgba(5,20,36,0.22); padding-bottom: env(safe-area-inset-bottom, 0px); }
-    .tabbar a { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; min-height: 60px; color: #AEBBCC; text-decoration: none; font: 600 11.5px/1.1 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; -webkit-tap-highlight-color: transparent; }
-    .tabbar svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
-    .tabbar a[aria-current] { color: #FFFFFF; }
-    .tabbar a[aria-current] svg { stroke: #D9B867; }
-    body { padding-bottom: calc(61px + env(safe-area-inset-bottom, 0px)); }
+    .tabbar { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); position: fixed; left: 0; right: 0; bottom: 0; z-index: 30; background: #0D1A2C; border-top: 1px solid rgba(255,255,255,0.14); box-shadow: 0 -6px 18px rgba(5,20,36,0.22); padding: 0 max(10px, env(safe-area-inset-left, 0px)) max(14px, env(safe-area-inset-bottom, 0px)); }
+    .tabbar a, .tabbar button { appearance: none; border: 0; background: none; cursor: pointer; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; min-height: 66px; color: #AEBBCC; text-decoration: none; font: 600 12.5px/1.1 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; -webkit-tap-highlight-color: transparent; box-shadow: inset 0 3px 0 transparent; }
+    .tabbar svg, .tb-more svg { width: 26px; height: 26px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+    .tabbar a[aria-current], .tabbar button[data-on] { color: #FFFFFF; box-shadow: inset 0 3px 0 #D9B867; }
+    .tabbar a[aria-current] svg, .tabbar button[data-on] svg { stroke: #D9B867; }
+    .tb-more:not([hidden]) { display: block; position: fixed; left: 0; right: 0; bottom: calc(66px + max(14px, env(safe-area-inset-bottom, 0px))); z-index: 31; background: #0D1A2C; border-top: 1px solid rgba(217,184,103,0.45); box-shadow: 0 -10px 24px rgba(5,20,36,0.4); padding: 6px 20px 8px; }
+    .tb-more a { display: flex; align-items: center; gap: 14px; min-height: 58px; color: #FFFFFF; text-decoration: none; font: 600 17px/1.2 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; border-bottom: 1px solid rgba(255,255,255,0.08); }
+    .tb-more a:last-child { border-bottom: 0; }
+    .tb-more a svg { stroke: #D9B867; }
+    .tb-more a[aria-current] { box-shadow: inset 3px 0 0 #B08D3C; padding-left: 12px; }
+    body { padding-bottom: calc(80px + env(safe-area-inset-bottom, 0px)); }
   }
   /* Menu that reads as a menu (owner feedback, 28 Nov 2026): larger sentence-case items on desktop; a labelled Menu button on phones. */
   .secnav a { font-size: 15px; font-weight: 600; letter-spacing: 0; text-transform: none; color: #DCE3EC; padding: 0 12px; border-radius: 0; }
@@ -129,16 +134,21 @@ HEADER_CSS = """
 """
 
 
-TABS = [('Home', '/'), ('Insights', '/insights/'), ('Agents', '/#agentic'), ('Controls', '/#controls'), ('Today', '/#briefing'), ('Markets', '/#markets')]
+TABS = [('Home', '/'), ('Insights', '/insights/'), ('Agents', '/#agentic'), ('Controls', '/#controls')]
 TAB_ICONS = {'Markets': '<path d="M4 19h16"/><path d="M5 15l4-4 3 3 6-7"/><path d="M15 7h3v3"/>', 'Home': '<path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/>', 'Insights': '<rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h4"/>', 'Agents': '<circle cx="12" cy="5" r="2.2"/><circle cx="5" cy="18" r="2.2"/><circle cx="19" cy="18" r="2.2"/><path d="M12 7.2v4.3M12 11.5l-5.6 4.7M12 11.5l5.6 4.7"/>', 'Controls': '<path d="M12 3l7 3v5c0 4.5-3 8.2-7 10-4-1.8-7-5.5-7-10V6z"/><path d="M8.8 12.2l2.2 2.2 4.2-4.4"/>', 'Today': '<rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/>'}
+
+
+MORE_JS = "<script>\n/* Bottom bar: mirror the current section from the menu; More opens Treasury Today, Markets and About. */\n(function(){\n  var bar = document.querySelector('.tabbar'), sheet = document.getElementById('tb-more'), btn = bar && bar.querySelector('.tb-more-btn'), list = document.getElementById('sn-list');\n  if (!bar || !sheet || !btn) return;\n  function key(h){ h = (h || '').replace(/^\\//, ''); return h === '' ? '#top' : h; }\n  function open(on){ sheet.hidden = !on; btn.setAttribute('aria-expanded', on ? 'true' : 'false'); }\n  function sync(){\n    if (!list) return;\n    var a = list.querySelector('a[aria-current]'), k = a ? key(a.getAttribute('href')) : '', inMore = false;\n    bar.querySelectorAll('a').forEach(function(t){ if (key(t.getAttribute('href')) === k) t.setAttribute('aria-current', 'page'); else t.removeAttribute('aria-current'); });\n    sheet.querySelectorAll('a').forEach(function(t){ if (key(t.getAttribute('href')) === k) { t.setAttribute('aria-current', 'page'); inMore = true; } else t.removeAttribute('aria-current'); });\n    if (inMore) btn.setAttribute('data-on', ''); else btn.removeAttribute('data-on');\n  }\n  btn.addEventListener('click', function(){ open(sheet.hidden); });\n  // Window capture: the section-view script stops in-page link clicks at document level.\n  window.addEventListener('click', function(e){\n    if (sheet.hidden) return;\n    var t = e.target;\n    if (t.closest && t.closest('#tb-more a')) { open(false); return; }\n    if (!sheet.contains(t) && !btn.contains(t)) open(false);\n  }, true);\n  document.addEventListener('keydown', function(e){ if (e.key === 'Escape' && !sheet.hidden) { open(false); btn.focus(); } });\n  window.addEventListener('popstate', function(){ open(false); });\n  if (list && 'MutationObserver' in window) new MutationObserver(sync).observe(list, { subtree: true, attributes: true, attributeFilter: ['aria-current'] });\n  sync();\n})();\n</script>\n"
 
 
 def tabbar_html(current):
     out = ['<nav class="tabbar" aria-label="Main sections">']
     for label, href in TABS:
         out.append('  <a href="%s"%s><svg viewBox="0 0 24 24" aria-hidden="true">%s</svg><span>%s</span></a>' % (href, ' aria-current="page"' if href == current else '', TAB_ICONS[label], label))
+    out.append('  <button type="button" class="tb-more-btn" aria-expanded="false" aria-controls="tb-more"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>More</span></button>')
     out.append('</nav>')
-    return '\n'.join(out) + '\n'
+    out.append('<div class="tb-more" id="tb-more" hidden>\n  <a href="/#briefing"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><span>Treasury Today</span></a>\n  <a href="/#markets"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19h16"/><path d="M5 15l4-4 3 3 6-7"/><path d="M15 7h3v3"/></svg><span>Markets</span></a>\n  <a href="/#about"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.6"/><path d="M4.5 20c1.2-3.8 4-5.6 7.5-5.6s6.3 1.8 7.5 5.6"/></svg><span>About</span></a>\n</div>')
+    return '\n'.join(out) + '\n' + MORE_JS
 
 
 def header_html(current):
