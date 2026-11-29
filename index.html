@@ -1077,10 +1077,13 @@
   .agv-go[aria-controls="agv-box-fw"] { background-image: url(/media/ctrl-capture.jpg) !important; }
   .framework > .wrap { position: relative; }
   .agv-fw { margin: 18px 0 22px; }
+  /* Taller frame so the whole title card shows; play button below the title, clear of the text. */
+  .framework .agv-fw > .agv-go { aspect-ratio: 4 / 3; }
+  .framework .agv-fw > .agv-go .agv-play { top: 64%; }
   @media (min-width: 1100px) {
-    .framework .agv-fw { position: absolute; top: 8px; right: 20px; width: 400px; max-width: 400px; margin: 0; z-index: 2; }
-    .framework .agv-fw:has(> .agv-go[aria-expanded="true"]) { max-width: 440px; width: 440px; }
-    .framework .agv-fw .agv-box { max-width: 440px; }
+    .framework .agv-fw { position: absolute; top: 62px; right: 20px; width: 440px; max-width: 440px; margin: 0; z-index: 2; }
+    .framework .agv-fw:has(> .agv-go[aria-expanded="true"]) { max-width: 460px; width: 460px; }
+    .framework .agv-fw .agv-box { max-width: 460px; }
   }
   @media (max-width: 720px) { .agv { max-width: none; } }
   .agv:has(> .agv-go[aria-expanded="true"]) { max-width: 560px; }
