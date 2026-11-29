@@ -3702,7 +3702,7 @@ document.querySelectorAll('.mk-fold .mk-tog').forEach(function(b){
 })();
 </script>
 <script>
-/* Today tab: a gold dot each day until opened (a new briefing is published daily), and a one-time hint on a reader's first visit. */
+/* Today tab: a gold dot each day until opened (a new briefing is published daily), and no pop-up hint (owner removed it); formerly a one-time hint on a reader's first visit. */
 (function(){
   var btn = document.querySelector('.tb-more-btn'); if (!btn || !window.matchMedia || !window.matchMedia('(max-width: 720px)').matches) return;
   var d = new Date(), today = d.getFullYear() + '-' + (d.getMonth() + 1) + '-' + d.getDate();
@@ -3714,13 +3714,6 @@ document.querySelectorAll('.mk-fold .mk-tog').forEach(function(b){
   var hint = null;
   function dropHint(){ if (hint) { hint.remove(); hint = null; } put('ait-more-hint', '1'); }
   btn.addEventListener('click', function(){ dot.hidden = true; put('ait-more-seen', today); dropHint(); });
-  if (get('ait-more-hint') !== '1') {
-    hint = document.createElement('button'); hint.type = 'button'; hint.className = 'tb-hint';
-    hint.textContent = 'Today’s briefing and Markets are under Today';
-    hint.addEventListener('click', function(){ dropHint(); btn.click(); });
-    document.body.appendChild(hint);
-    setTimeout(dropHint, 8000);
-  }
 })();
 </script>
 <script>
