@@ -1104,7 +1104,7 @@
   }
   /* Desktop: the opening video plays the five steps, so their separate clips are not repeated below.
      Phones and tablets: no opening video; each step keeps its own clip, as before (owner, 29 Nov 2026). */
-  @media (min-width: 1100px) { .fwx-agv[data-clip="capture"], .fwx-agv[data-clip="match"], .fwx-agv[data-clip="flag"], .fwx-agv[data-clip="approve"], .fwx-agv[data-clip="post"] { display: none; } }
+  @media (min-width: 1100px) { .fwx-agv[data-clip="capture"], .fwx-agv[data-clip="match"], .fwx-agv[data-clip="flag"], .fwx-agv[data-clip="approve"], .fwx-agv[data-clip="post"], .fwx-agv[data-clip="govern"], .fwx-agv[data-clip="access"], .fwx-agv[data-clip="change"], .fwx-agv[data-clip="monitor"] { display: none; } }
   @media (max-width: 1099px) { .framework .agv-fw { display: none; } }
   @media (max-width: 720px) { .agv { max-width: none; } }
   .agv:has(> .agv-go[aria-expanded="true"]) { max-width: 560px; }
@@ -4344,7 +4344,6 @@ document.querySelectorAll('.mk-fold .mk-tog').forEach(function(b){
     e.preventDefault(); pickStep(nx); stepBtns[nx].focus();
   });
   function pickStep(i){ if (mode === 'walk') { w = i; } else { sel = i; } render(true);
-    try { document.dispatchEvent(new CustomEvent('ait-step', { detail: { i: i } })); } catch (e) {}
     // Keep the opening video in view if it is on screen; otherwise bring the step's details into view.
     var hv = document.querySelector('.framework .agv-fw'), hr = hv && hv.offsetParent !== null ? hv.getBoundingClientRect() : null;
     if (!(hr && hr.bottom > 60 && hr.top < window.innerHeight)) nudge(); }
@@ -4521,6 +4520,7 @@ document.querySelectorAll('.mk-fold .mk-tog').forEach(function(b){
               'Exceptions pile up, approvers click through, and the agent drifts. The first sign is a loss or an audit finding, months later.']
   };
   function render(animate){
+    try { document.dispatchEvent(new CustomEvent('ait-fwx', { detail: { mode: mode, sel: sel, fsel: fsel, w: w } })); } catch (e) {}
     var walk = mode === 'walk', isFound = mode === 'found', S = SC[si];
     host.classList.toggle('walk', walk);
     bSteps.setAttribute('aria-pressed', String(mode === 'steps')); bFound.setAttribute('aria-pressed', String(isFound)); bWalk.setAttribute('aria-pressed', String(walk));
@@ -4671,23 +4671,31 @@ window.agvWarm = function(b, v){
     io.observe(b);
   }
 };
-/* Video playlists: a video with data-playlist plays its clips in order (AI Controls: the five control steps).
-   The AI Controls opening video also follows the step tabs: choosing a step switches the player to it (owner, 29 Nov 2026). */
+/* Video playlists: the AI Controls opening video follows the open tab (owner, 29 Nov 2026).
+   Control activities and Case study: the five steps (Capture to Post). COSO foundations: the four foundations
+   (Govern to Monitor). Choosing a step or foundation switches the player to it; playing runs to the end of the set. */
 document.querySelectorAll('video[data-playlist]').forEach(function(v){
-  var list = v.getAttribute('data-playlist').split(','), names = ['Capture', 'Match', 'Flag', 'Approve', 'Post'];
+  var SETS = { steps: { clips: ['capture', 'match', 'flag', 'approve', 'post'], names: ['Capture', 'Match', 'Flag', 'Approve', 'Post'], all: 'the five controls', len: '2.5 minutes', unit: 'Step' },
+               found: { clips: ['govern', 'access', 'change', 'monitor'], names: ['Govern', 'Access', 'Change', 'Monitor'], all: 'the four foundations', len: '2 minutes', unit: 'Foundation' } };
   var box = v.closest('.agv-box'), btn = box && document.querySelector('[aria-controls="' + box.id + '"]');
-  function load(i, play){
-    v.dataset.i = i; v.poster = '/media/ctrl-' + list[i] + '.jpg'; v.src = '/media/ctrl-' + list[i] + '.mp4';
+  var set = 'steps', idx = 0;
+  function load(s, i, play){
+    set = s; idx = i; var S = SETS[s], c = S.clips[i];
+    v.poster = '/media/ctrl-' + c + '.jpg'; v.src = '/media/ctrl-' + c + '.mp4';
     if (btn) {
-      btn.style.setProperty('background-image', 'url(/media/ctrl-' + list[i] + '.jpg)', 'important');
+      btn.style.setProperty('background-image', 'url(/media/ctrl-' + c + '.jpg)', 'important');
       var t = btn.querySelector('.agv-txt');
-      if (t) t.innerHTML = i === 0 ? 'Watch: the five controls<span class="agv-t">2.5 minutes, with sound</span>' : 'Watch: ' + names[i] + '<span class="agv-t">Step ' + (i + 1) + ' of 5, then the rest, with sound</span>';
+      if (t) t.innerHTML = i === 0 ? 'Watch: ' + S.all + '<span class="agv-t">' + S.len + ', with sound</span>'
+                                   : 'Watch: ' + S.names[i] + '<span class="agv-t">' + S.unit + ' ' + (i + 1) + ' of ' + S.clips.length + ', then the rest, with sound</span>';
     }
     if (play) { try { var p = v.play(); if (p && p.catch) p.catch(function(){}); } catch (e) {} }
   }
-  v.dataset.i = 0;
-  v.addEventListener('ended', function(){ var i = +v.dataset.i + 1; if (i >= list.length) load(0, false); else load(i, true); });
-  document.addEventListener('ait-step', function(e){ var i = e.detail && e.detail.i; if (typeof i !== 'number' || i < 0 || i >= list.length) return; load(i, box && !box.hidden && !v.paused); });
+  v.addEventListener('ended', function(){ var n = SETS[set].clips.length; if (idx + 1 >= n) load(set, 0, false); else load(set, idx + 1, true); });
+  document.addEventListener('ait-fwx', function(e){
+    var d = e.detail || {}, s = d.mode === 'found' ? 'found' : 'steps', i = s === 'found' ? d.fsel : (d.mode === 'walk' ? d.w : d.sel);
+    if (typeof i !== 'number' || i < 0 || i >= SETS[s].clips.length || (s === set && i === idx)) return;
+    load(s, i, box && !box.hidden && !v.paused);
+  });
 });
 /* Case study video (owner, 29 Nov 2026): one video slot. On desktop, choosing Case study with the Supplier payment
    scenario swaps the five-controls video for the case study video beside the headline; any other view shows the
