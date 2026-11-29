@@ -1073,6 +1073,15 @@
   /* 'How it works': the video sits under its heading, then the model / worked example switch. */
   .ag-bh { flex-direction: column; align-items: flex-start; justify-content: flex-start; }
   .ag-bh .agv { margin: 4px 0 6px; }
+  /* AI Controls opening: the five-controls video sits beside the headline on wide screens, so it is seen without scrolling (owner, 29 Nov 2026). */
+  .agv-go[aria-controls="agv-box-fw"] { background-image: url(/media/ctrl-capture.jpg) !important; }
+  .framework > .wrap { position: relative; }
+  .agv-fw { margin: 18px 0 22px; }
+  @media (min-width: 1100px) {
+    .framework .agv-fw { position: absolute; top: 8px; right: 20px; width: 400px; max-width: 400px; margin: 0; z-index: 2; }
+    .framework .agv-fw:has(> .agv-go[aria-expanded="true"]) { max-width: 440px; width: 440px; }
+    .framework .agv-fw .agv-box { max-width: 440px; }
+  }
   @media (max-width: 720px) { .agv { max-width: none; } }
   .agv:has(> .agv-go[aria-expanded="true"]) { max-width: 560px; }
   .ag-gh span { font-family: var(--sans); font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--on-dark-soft); font-weight: 700; }
@@ -2655,6 +2664,8 @@
       <div class="kicker">AI Controls</div>
       <h2 id="fw-h">Every automated step should leave a trail an auditor can follow</h2>
       <p class="sub">Five steps for every transaction, four foundations around the system. The test for any AI or automation in Treasury and Finance: can each stage be explained, evidenced and reversed? If not, the speed is borrowed against the next audit.</p>
+      <div class="agv agv-fw"><button type="button" class="agv-go" aria-controls="agv-box-fw" aria-expanded="false"><span class="agv-play" aria-hidden="true"></span><span class="agv-txt">Watch: the five controls<span class="agv-t">2.5 minutes, with sound</span></span></button>
+        <div class="agv-box" id="agv-box-fw" hidden><video controls playsinline preload="none" poster="/media/ctrl-capture.jpg" width="1080" height="1080" data-playlist="capture,match,flag,approve,post"><source src="/media/ctrl-capture.mp4" type="video/mp4"></video><p class="agv-note">Plays the five control steps in order: Capture, Match, Flag, Approve, Post. Illustrative framework, aligned with COSO.</p></div></div>
       <div class="fwx" id="fwx" hidden></div>
       <div class="fw-static">
       <div class="fw-label"><span>For every transaction</span><b>The control trail</b><small>COSO: control activities &middot; information &amp; communication</small></div>
@@ -4635,6 +4646,15 @@ window.agvWarm = function(b, v){
     io.observe(b);
   }
 };
+/* Video playlists: a video with data-playlist plays its clips in order (AI Controls: the five control steps). */
+document.querySelectorAll('video[data-playlist]').forEach(function(v){
+  var list = v.getAttribute('data-playlist').split(','), i = 0;
+  v.addEventListener('ended', function(){
+    if (++i >= list.length) { i = 0; v.poster = '/media/ctrl-' + list[0] + '.jpg'; v.src = '/media/ctrl-' + list[0] + '.mp4'; return; }
+    v.poster = '/media/ctrl-' + list[i] + '.jpg'; v.src = '/media/ctrl-' + list[i] + '.mp4';
+    try { var p = v.play(); if (p && p.catch) p.catch(function(){}); } catch (e) {}
+  });
+});
 window.agvShow = function(box){
   // Bring an opened video fully on screen (owner, 28 Nov 2026): it opens below the button and was playing out of view.
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
