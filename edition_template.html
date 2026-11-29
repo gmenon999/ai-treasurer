@@ -671,7 +671,8 @@
   @media (min-width: 900px) {
     :root { --secnav-h: 58px; }
     .secnav a { font-size: 17px; padding: 0 16px; height: 58px; line-height: 58px; }
-    .secnav .wrap, .secnav .sn-wrap { gap: 8px; }
+    .secnav .wrap, .secnav .sn-wrap { gap: 14px; }
+    .secnav a { color: #EEF2F7; }
   }
   @media (max-width: 720px) {
     .secnav .wrap { display: none; }
@@ -1715,6 +1716,11 @@
     section#top.intro .lede { margin-bottom: 36px; }
     section#top.intro .hero-by { margin: 0 0 36px; }
     section#top.intro .spot { margin-top: 72px; }
+    /* Author byline carries the site's credibility: larger photo and name on desktop (owner, 29 Nov 2026). */
+    section#top.intro .hero-by { gap: 16px; }
+    section#top.intro .hero-face { width: 56px; height: 56px; }
+    section#top.intro .hero-by .hb-t a { font-size: 17px; }
+    section#top.intro .hb-s { font-size: 15px; }
   }
   /* Wide screens: the three latest articles and a slimmer All Insights card in one row, no side arrow. */
   @media (min-width: 1100px) {
