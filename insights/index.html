@@ -68,6 +68,8 @@
     .tb-more a svg { stroke: #D9B867; }
     .tb-more a[aria-current] { box-shadow: inset 3px 0 0 #B08D3C; padding-left: 12px; }
     body { padding-bottom: calc(80px + env(safe-area-inset-bottom, 0px)); }
+    /* The bottom bar (four tabs plus More) covers every section, so the top Menu row is hidden on phones to give the first screen its room back (owner, 29 Nov 2026). */
+    .secnav { display: none; }
   }
   /* Menu that reads as a menu (owner feedback, 28 Nov 2026): larger sentence-case items on desktop; a labelled Menu button on phones. */
   .secnav a { font-size: 15px; font-weight: 600; letter-spacing: 0; text-transform: none; color: #DCE3EC; padding: 0 12px; border-radius: 0; }
