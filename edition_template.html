@@ -1718,7 +1718,11 @@
   }
   /* Wide screens: the three latest articles and a slimmer All Insights card in one row, no side arrow. */
   @media (min-width: 1100px) {
-    section#top.intro .sp-row { grid-auto-flow: row; grid-template-columns: repeat(3, minmax(0, 1fr)) minmax(170px, 0.55fr); overflow: visible; }
+    section#top.intro .sp-row { grid-auto-flow: row; grid-template-columns: repeat(3, minmax(0, 1fr)) 172px; overflow: visible; }
+    section#top.intro .sp-ico { display: none; }
+    section#top.intro .sp.has-ico { grid-template-columns: minmax(0, 1fr) auto; }
+    section#top.intro .sp-t { -webkit-line-clamp: 4; font-size: 16.5px; }
+    section#top.intro .sp-end .sp-k { white-space: nowrap; }
     section#top.intro .sp-nav { display: none !important; }
   }
   @media (max-width: 720px) {
