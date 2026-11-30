@@ -98,11 +98,11 @@ HEADER_CSS = """
     .secnav a { font-size: 11.5px; letter-spacing: 0.06em; }
   }
 
-    /* Bottom tab bar on phones (owner, 29 Nov 2026), LinkedIn pattern: full width, four sections plus More (Treasury Today, Markets, About); a line marks the current tab. */
+    /* Bottom tab bar on phones (owner, 29 Nov 2026), LinkedIn pattern: full width, five sections plus Today (Treasury Today, Markets); About is its own tab again (owner, 30 Nov 2026); a line marks the current tab. */
   .tabbar, .tb-more { display: none; }
   @media (max-width: 720px) {
-    .tabbar { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); position: fixed; left: 0; right: 0; bottom: 0; z-index: 30; background: #0D1A2C; border-top: 1px solid rgba(255,255,255,0.14); box-shadow: 0 -6px 18px rgba(5,20,36,0.22); padding: 0 max(10px, env(safe-area-inset-left, 0px)) max(14px, env(safe-area-inset-bottom, 0px)); }
-    .tabbar a, .tabbar button { appearance: none; border: 0; background: none; cursor: pointer; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; min-height: 66px; color: #AEBBCC; text-decoration: none; font: 600 12.5px/1.1 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; -webkit-tap-highlight-color: transparent; box-shadow: inset 0 3px 0 transparent; }
+    .tabbar { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); position: fixed; left: 0; right: 0; bottom: 0; z-index: 30; background: #0D1A2C; border-top: 1px solid rgba(255,255,255,0.14); box-shadow: 0 -6px 18px rgba(5,20,36,0.22); padding: 0 max(6px, env(safe-area-inset-left, 0px)) max(14px, env(safe-area-inset-bottom, 0px)); }
+    .tabbar a, .tabbar button { appearance: none; border: 0; background: none; cursor: pointer; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; min-height: 66px; color: #AEBBCC; text-decoration: none; font: 600 12px/1.1 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; -webkit-tap-highlight-color: transparent; box-shadow: inset 0 3px 0 transparent; }
     .tabbar svg, .tb-more svg { width: 26px; height: 26px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
     .tabbar a, .tabbar button { touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
     .tabbar a[aria-current], .tabbar button[data-on] { color: #FFFFFF; box-shadow: inset 0 3px 0 #D9B867; }
@@ -171,6 +171,7 @@ def tabbar_html(current):
     for label, href in TABS:
         out.append('  <a href="%s"%s><svg viewBox="0 0 24 24" aria-hidden="true">%s</svg><span>%s</span></a>' % (href, ' aria-current="page"' if href == current else '', TAB_ICONS[label], label))
     out.append('  <button type="button" class="tb-more-btn" aria-expanded="false" aria-controls="tb-more"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><span>Today</span></button>')
+    out.append('  <a href="/#about"%s><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx=\"12\" cy=\"8\" r=\"3.6\"/><path d=\"M5 20c1.2-3.7 3.9-5.6 7-5.6s5.8 1.9 7 5.6\"/></svg><span>About</span></a>' % (' aria-current="page"' if current == '/#about' else ''))
     out.append('</nav>')
     out.append('<div class="tb-more" id="tb-more" hidden>\n  <p class="tb-more-h">Today<span class="tb-date"></span></p>\n  <a href="/#briefing"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><span>Treasury Today</span></a>\n  <a href="/#markets"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19h16"/><path d="M5 15l4-4 3 3 6-7"/><path d="M15 7h3v3"/></svg><span>Markets</span></a>\n</div>')
     return '\n'.join(out) + '\n' + MORE_JS + MORE_HINT_JS + SPEED_JS
