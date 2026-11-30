@@ -47,3 +47,35 @@
   for = "/media/*"
   [headers.values]
     Cache-Control = "public, max-age=604800"
+
+# Typed or shared addresses go to the matching part of the site (owner, 30 Nov 2026).
+# No force: a real page added at one of these paths later takes precedence.
+[[redirects]]
+  from = "/about"
+  to = "/#about"
+  status = 302
+
+[[redirects]]
+  from = "/contact"
+  to = "/#dialogue"
+  status = 302
+
+[[redirects]]
+  from = "/agentic"
+  to = "/#agentic"
+  status = 302
+
+[[redirects]]
+  from = "/controls"
+  to = "/#controls"
+  status = 302
+
+[[redirects]]
+  from = "/markets"
+  to = "/#markets"
+  status = 302
+
+[[redirects]]
+  from = "/articles"
+  to = "/insights/"
+  status = 302

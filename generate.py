@@ -1180,10 +1180,21 @@ def _note_problems(data, recent):
 
 
 # ---------------------------------------------------------------- rendering
+# Some feeds give a publisher's internal host; readers should get the public address (30 Nov 2026).
+_PUBLIC_HOSTS = {"://www.euromoney.com": "://www.euromoney.com"}
+
+
+def _public_url(u):
+    u = u or "#"
+    for k, v in _PUBLIC_HOSTS.items():
+        u = u.replace(k, v)
+    return u
+
+
 def _sources_html(sources, prefix="Via "):
     links = []
     for s in sources:
-        name, url = esc(s.get("name")), s.get("url", "#")
+        name, url = esc(s.get("name")), _public_url(s.get("url", "#"))
         links.append('<a href="%s" target="_blank" rel="noopener">%s</a>' % (html.escape(url, quote=True), name))
     if not links:
         return ""
@@ -1260,7 +1271,7 @@ def render(content, date_human, edition_n, archive_entries):
         if src.get("url"):
             cite = ('<div class="cite" style="margin-top:6px;font-size:13px;color:var(--navy-soft);">Via '
                     '<a href="%s" target="_blank" rel="noopener" style="border-bottom:1px solid var(--gold);text-decoration:none;color:var(--navy);">%s</a></div>'
-                    % (html.escape(src.get("url"), quote=True), esc(src.get("name"))))
+                    % (html.escape(_public_url(src.get("url")), quote=True), esc(src.get("name"))))
         evs.append('<div class="event"><div class="when">%s<small>%s</small></div><div><h4>%s</h4><p>%s</p>%s</div></div>'
                    % (esc(e.get("when")), esc(e.get("place")), esc(e.get("title")), esc(e.get("blurb")), cite))
     if not evs:
