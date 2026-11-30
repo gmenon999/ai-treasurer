@@ -1091,6 +1091,8 @@
   .agv-go[aria-controls="agv-box-fw"] { background-image: url(/media/ctrl-capture.jpg) !important; }
   .agv-go[aria-controls="agv-box-case"] { background-image: url(/media/case-study.jpg?v=2) !important; }
   .agv-case { margin: 6px 0 22px; }
+  /* Phones and tablets: the case study video sits right under the Control activities / COSO foundations / Case study buttons (owner, 30 Nov 2026). */
+  @media (max-width: 1099px) { .fwx > .agv-case { order: 1; margin: 16px 0 18px; } }
   /* Desktop: the case study video takes the same slot as the five-controls video, same size and frame. */
   @media (min-width: 1100px) {
     .framework > .wrap > .agv-case.in-hero { grid-column: 2; grid-row: 2 / span 2; align-self: start; width: 100%; max-width: none; margin: 18px 0 0; }
