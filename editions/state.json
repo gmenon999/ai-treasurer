@@ -314,7 +314,14 @@
       "human": "Sunday, 29 November 2026",
       "month": "November 2026",
       "file": "/editions/2026-11-29.html"
+    },
+    {
+      "n": 46,
+      "date": "2026-11-30",
+      "human": "Monday, 30 November 2026",
+      "month": "November 2026",
+      "file": "/editions/2026-11-30.html"
     }
   ],
-  "last_n": 45
+  "last_n": 46
 }

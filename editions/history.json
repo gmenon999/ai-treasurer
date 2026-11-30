@@ -1,163 +1,6 @@
 {
  "days": [
   {
-   "date": "2026-11-15",
-   "note_headline": "Dollar strength and hike bets now reward Finance Teams that hedge fast with controls",
-   "note_opening": "Hedging speed has become a control capability for Treasury and Finance. Two-year yields jumped 34 basis points in the week to 4.87% as December Fed hike odds reached 86-90%. JPMorgan shows agents queuing hedges for a 9-s",
-   "items": [
-    {
-     "headline": "JPMorgan whitepaper shows Treasury agents hedging FX within a 9-second approval loop",
-     "urls": [
-      "https://treasurytoday.com/insight-and-analysis/a-glimpse-into-agentic-treasury-future/"
-     ],
-     "beat": "ai_agentic",
-     "summary": "JPMorgan's June 2026 whitepaper shows autonomous Treasury AI spotting FX mismatches, sourcing hedge proposals from three counterparty quotes via API and queuing them for human approval. A 9-second approval workflow with audit trails models delegation inside policy limits rather than escalation.",
-     "sources": [
-      {
-       "name": "Treasury Today",
-       "url": "https://treasurytoday.com/insight-and-analysis/a-glimpse-into-agentic-treasury-future/"
-      }
-     ]
-    },
-    {
-     "headline": "API-first TMS designs swap overnight batch files for live intraday bank feeds",
-     "urls": [
-      "https://trovata.io/blog/real-time-cash-visibility-how-an-api-first-tms-sees-global-cash-as-it-moves"
-     ],
-     "beat": "treasury_tech",
-     "summary": "Modern Treasury Management Systems now connect to banks through APIs first, normalising real-time balances and transactions across entities and currencies into live aggregated positions. Continuous refresh lets Treasury make intraday liquidity decisions without waiting for overnight batch files to land.",
-     "sources": [
-      {
-       "name": "Trovata",
-       "url": "https://trovata.io/blog/real-time-cash-visibility-how-an-api-first-tms-sees-global-cash-as-it-moves"
-      }
-     ]
-    },
-    {
-     "headline": "Hackett puts North American working capital opportunity at record $1.94 trillion",
-     "urls": [
-      "https://www.thehackettgroup.com/the-hackett-group-finds-record-1-94-trillion-working-capital-opportunity-among-north-americas-largest-companies/"
-     ],
-     "beat": "cash",
-     "summary": "Hackett Group's 5 October 2026 survey of North America's 1,000 largest companies found the working capital opportunity rose 12% to $1.94 trillion. Receivables jumped 29% to $773 billion as DSO worsened for a third year, with receivables growth of 11% outpacing 6% revenue growth.",
-     "sources": [
-      {
-       "name": "The Hackett Group",
-       "url": "https://www.thehackettgroup.com/the-hackett-group-finds-record-1-94-trillion-working-capital-opportunity-among-north-americas-largest-companies/"
-      }
-     ]
-    },
-    {
-     "headline": "SWIFT delays November 2026 structured-address mandate, revised timing due December",
-     "urls": [
-      "https://www.swift.com/standards/iso-20022/iso-20022-faqs/iso-20022-removal-unstructured-address",
-      "https://wholesale.banking.societegenerale.com/en/news-insights/all-news-insights/news-details/news/structured-addresses-swifts-temporary-postponement-is-no-reason-to-slow-down/"
-     ],
-     "beat": "payments",
-     "summary": "SWIFT has postponed the planned November 2026 switch-off of unstructured addresses after readiness gaps surfaced across the industry in August 2026. Banks and central banks are consulting on new timing before December 2026 guidance, and unstructured-address payments will still eventually be rejected.",
-     "sources": [
-      {
-       "name": "SWIFT",
-       "url": "https://www.swift.com/standards/iso-20022/iso-20022-faqs/iso-20022-removal-unstructured-address"
-      },
-      {
-       "name": "Société Générale Wholesale Banking",
-       "url": "https://wholesale.banking.societegenerale.com/en/news-insights/all-news-insights/news-details/news/structured-addresses-swifts-temporary-postponement-is-no-reason-to-slow-down/"
-      }
-     ]
-    },
-    {
-     "headline": "EY tells CFOs to wrap agents around TMS and ERP, not replace them",
-     "urls": [
-      "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-in/insights/ai/documents/ey-from-spreadsheet-heroics-to-autonomous-treasury-an-agentic-ai-adoption-playbook-for-cfos-and-treasurers.pdf"
-     ],
-     "beat": "regulation",
-     "summary": "EY's agentic AI playbook for CFOs sets four design principles: overlay agents on TMS and ERP via APIs, keep agents advisory with human approval, stand up a governance council and audit logging before scaling, and track cycle-time reduction, not accuracy alone.",
-     "sources": [
-      {
-       "name": "EY",
-       "url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-in/insights/ai/documents/ey-from-spreadsheet-heroics-to-autonomous-treasury-an-agentic-ai-adoption-playbook-for-cfos-and-treasurers.pdf"
-      }
-     ]
-    },
-    {
-     "headline": "Crown Agents Bank goes live on interest-rate swaps within four months",
-     "urls": [
-      "https://www.prnewswire.com/news-releases/crown-agents-bank-strengthens-interest-rate-risk-management-with-almis-302936736.html"
-     ],
-     "beat": "risk",
-     "summary": "Crown Agents Bank moved from vendor selection to live interest-rate hedging within four months, using the ALMIS Cobalt TMS with embedded hedge-accounting controls. The bank can now manage interest-rate risk in a structured way for the first time, with accounting controls built in.",
-     "sources": [
-      {
-       "name": "PR Newswire / Crown Agents Bank",
-       "url": "https://www.prnewswire.com/news-releases/crown-agents-bank-strengthens-interest-rate-risk-management-with-almis-302936736.html"
-      }
-     ]
-    },
-    {
-     "headline": "Visa adds Monad to its stablecoin settlement programme",
-     "urls": [
-      "https://monad.xyz/newsroom/press-releases/visa-stablecoin-settlement-monad"
-     ],
-     "beat": "digital",
-     "summary": "On 10 November, Visa added Monad as a settlement option for participating issuers and acquirers. The blockchain offers stablecoin settlement with sub-second finality and private settlement that shields commercially sensitive details while keeping full audit and regulator access intact.",
-     "sources": [
-      {
-       "name": "Monad Foundation",
-       "url": "https://monad.xyz/newsroom/press-releases/visa-stablecoin-settlement-monad"
-      }
-     ]
-    },
-    {
-     "headline": "Dollar hits 19-month high as December Fed hike odds reach 86-90%",
-     "urls": [
-      "https://live.euronext.com/en/financial-news/dollar-set-best-week-two-months-yen-weakens-toward-160",
-      "https://fxrecap.com/forex-news/top-stories/forex-week-review-usd-jpy-160-eur-usd-1-1052"
-     ],
-     "beat": "markets_macro",
-     "summary": "On 13 November, EUR/USD fell to 1.1052, its lowest since April 2025, as December Fed hike odds of 86-90% lifted Treasury yields; two-year yields rose 34 basis points in the week to 4.87%. The dollar index hit a 19-month high near 103.20.",
-     "sources": [
-      {
-       "name": "Reuters via Live Euronext",
-       "url": "https://live.euronext.com/en/financial-news/dollar-set-best-week-two-months-yen-weakens-toward-160"
-      },
-      {
-       "name": "FX Recap",
-       "url": "https://fxrecap.com/forex-news/top-stories/forex-week-review-usd-jpy-160-eur-usd-1-1052"
-      }
-     ]
-    },
-    {
-     "headline": "EU extends chemical weapons sanctions regime to 2031, listings reviewed annually",
-     "urls": [
-      "https://europeantimes.news/2026/11/eu-renews-chemical-weapons-sanctions-regime-through-2031/"
-     ],
-     "beat": "financial_crime",
-     "summary": "On 12 October 2026, the EU Council extended its chemical weapons sanctions framework to 30 October 2031, with individual listings under annual review until 30 October 2027. Nine non-EU countries will align, according to the High Representative, widening the screening footprint.",
-     "sources": [
-      {
-       "name": "European Times",
-       "url": "https://europeantimes.news/2026/11/eu-renews-chemical-weapons-sanctions-regime-through-2031/"
-      }
-     ]
-    },
-    {
-     "headline": "SEC 2027 exam priorities test whether AI use matches company disclosures",
-     "urls": [
-      "https://www.stblaw.com/about-us/publications/view/2026/11/09/sec-s-2027-examination-priorities-notable-developments-emerging-themes-and-recent-examination-insights"
-     ],
-     "beat": "reporting",
-     "summary": "On 9 November, the SEC Division of Examinations set 2027 priorities that test whether AI used in core operations, from investment analysis and fraud detection to back-office work, matches what public companies tell investors, with tighter oversight of AI-driven compliance and trading.",
-     "sources": [
-      {
-       "name": "SEC 2027 Examination Priorities",
-       "url": "https://www.stblaw.com/about-us/publications/view/2026/11/09/sec-s-2027-examination-priorities-notable-developments-emerging-themes-and-recent-examination-insights"
-      }
-     ]
-    }
-   ]
-  },
-  {
    "date": "2026-11-16",
    "note_headline": "Trapped cash is now the top Finance priority, and reporting rules are following",
    "note_opening": "Liquidity visibility has become the organising problem for Treasury and Finance. Citi Institute finds 72 per cent of global corporates now rank freeing trapped supply-chain liquidity as their leading priority, up from 66",
@@ -2136,6 +1979,214 @@
       {
        "name": "EY Technical Resources",
        "url": "https://www.ey.com/en_gl/technical/ifrs-technical-resources/ifrs-developments-252-iasb-seeks-feedback-on-ifrs-9-hedge-accounting"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "note_headline": "Agents are replacing Treasury spreadsheets just as AI in audits draws enforcement",
+   "note_opening": "Autonomous agents are taking over manual Treasury work while AI in audits gains its own enforcer. Trovata has deployed agents on Amazon Bedrock and AgentCore that forecast cash across multi-bank environments and summaris",
+   "items": [
+    {
+     "headline": "Trovata deploys autonomous Treasury agents on Amazon Bedrock and AgentCore",
+     "urls": [
+      "https://aws.amazon.com/blogs/machine-learning/autonomous-treasury-agents-how-trovata-built-an-ai-native-solution-on-amazon-bedrock-and-agentcore/"
+     ],
+     "beat": "ai_agentic",
+     "summary": "Trovata has put autonomous agents built on Amazon Bedrock and AgentCore into service, automating cash flow forecasting across multi-bank set-ups with scenario modelling and AI-powered reconciliation summaries for hundreds of accounts. Replacing spreadsheets this way puts review and audit trails centre stage.",
+     "sources": [
+      {
+       "name": "AWS Machine Learning Blog",
+       "url": "https://aws.amazon.com/blogs/machine-learning/autonomous-treasury-agents-how-trovata-built-an-ai-native-solution-on-amazon-bedrock-and-agentcore/"
+      }
+     ]
+    },
+    {
+     "headline": "HSBC Treasury APIs bring live balances and payment initiation into ERP and TMS",
+     "urls": [
+      "https://www.hsbcinnovationbanking.com/gb/en/products/treasury-api"
+     ],
+     "beat": "treasury_tech",
+     "summary": "HSBC Innovation Banking's Treasury APIs connect directly to ERP or TMS systems, giving treasurers instant access to balances, transaction details and payment status, and letting them initiate payments from those platforms. Better visibility sharpens forecasts, but in-system payments demand tight access controls.",
+     "sources": [
+      {
+       "name": "HSBC Innovation Banking",
+       "url": "https://www.hsbcinnovationbanking.com/gb/en/products/treasury-api"
+      }
+     ]
+    },
+    {
+     "headline": "ECB completes TIPS November 2026 release with new message schemas",
+     "urls": [
+      "https://www.ecb.europa.eu/paym/target/html/index.en.html"
+     ],
+     "beat": "treasury_tech",
+     "summary": "The ECB finished deploying the TIPS November release on 27 November 2026, activating new message schemas for inbound and outbound transactions. The upgrade sustains real-time euro instant payment settlement across markets, and schema changes are a prompt to confirm payment formats remain compatible.",
+     "sources": [
+      {
+       "name": "ECB TARGET Services",
+       "url": "https://www.ecb.europa.eu/paym/target/html/index.en.html"
+      }
+     ]
+    },
+    {
+     "headline": "HSBC builds customised cross-bank cash pooling for Indonesia's ISS",
+     "urls": [
+      "https://www.euromoney.com/article/2fm7kmbgzftwo4cwg8404scoc/indonesias-best-cash-management-deal-2026-hsbc-iss/"
+     ],
+     "beat": "cash",
+     "summary": "HSBC has delivered a highly customised solution for Indonesian business-services company ISS, combining automated cross-bank cash pooling, real-time liquidity visibility, payment standardisation and scalable virtual accounts. The aim is centralised Treasury operations, a template for groups seeking tighter control over dispersed cash.",
+     "sources": [
+      {
+       "name": "Euromoney",
+       "url": "https://www.euromoney.com/article/2fm7kmbgzftwo4cwg8404scoc/indonesias-best-cash-management-deal-2026-hsbc-iss/"
+      }
+     ]
+    },
+    {
+     "headline": "66% of Singapore firms report rising working capital needs, HSBC finds",
+     "urls": [
+      "https://www.businesstimes.com.sg/companies-markets/future-of-finance-2026/treasurys-next-test-keeping-pace-always-economy"
+     ],
+     "beat": "cash",
+     "summary": "HSBC's Global Trade Pulse survey found 66% of Singapore-based businesses cite rising working capital needs driven by trade and tariff uncertainty. Real-time automated cash pooling and surplus fund management stand out as Treasury priorities, signalling tighter liquidity discipline under trade stress.",
+     "sources": [
+      {
+       "name": "The Business Times",
+       "url": "https://www.businesstimes.com.sg/companies-markets/future-of-finance-2026/treasurys-next-test-keeping-pace-always-economy"
+      }
+     ]
+    },
+    {
+     "headline": "TIPS cross-currency service enables instant settlement beyond the euro",
+     "urls": [
+      "https://www.ecb.europa.eu/paym/target/target-professional-use-documents-links/tips/shared/pdf/tipsmeetdoc/ecb.tipsmeetdoc261020_Status-cross-border-payments.en.pdf"
+     ],
+     "beat": "payments",
+     "summary": "Since June 2026 the Eurosystem's TIPS cross-currency service has enabled instant settlement between the euro and other currencies, including Danish krone and Swedish krona, with end-to-end settlement and one-leg-out capability. Treasurers moving funds across these currencies gain faster settlement.",
+     "sources": [
+      {
+       "name": "ECB",
+       "url": "https://www.ecb.europa.eu/paym/target/target-professional-use-documents-links/tips/shared/pdf/tipsmeetdoc/ecb.tipsmeetdoc261020_Status-cross-border-payments.en.pdf"
+      }
+     ]
+    },
+    {
+     "headline": "PCAOB creates Super Intelligence Unit to pursue AI misconduct in audits",
+     "urls": [
+      "https://pcaobus.org/news-events/news-releases/news-release-detail/pcaob-announces-new-specialized-units-in-enforcement-division"
+     ],
+     "beat": "regulation",
+     "summary": "On 10 November 2026 the PCAOB set up a specialised Super Intelligence Unit inside its enforcement division to target emerging risks and possible misconduct from AI use in public company audits, while building its own AI tools. Controllers face sharper scrutiny of AI-touched evidence.",
+     "sources": [
+      {
+       "name": "PCAOB",
+       "url": "https://pcaobus.org/news-events/news-releases/news-release-detail/pcaob-announces-new-specialized-units-in-enforcement-division"
+      }
+     ]
+    },
+    {
+     "headline": "UK FX hedge ratios fall to 45% as hedge lengths shorten",
+     "urls": [
+      "https://treasury-management.com/blog/corporates-choosing-flexibility-on-fx-hedging-but-at-what-cost"
+     ],
+     "beat": "risk",
+     "summary": "UK corporate FX hedge ratios fell from 58% to 45%, and average hedge length dropped by 1.5 months to 5.35 months. Firms hedging only one to three months quadrupled to 19%, while seven-to-nine-month hedging halved, leaving earnings more exposed to sustained currency moves.",
+     "sources": [
+      {
+       "name": "Treasury Management International",
+       "url": "https://treasury-management.com/blog/corporates-choosing-flexibility-on-fx-hedging-but-at-what-cost"
+      }
+     ]
+    },
+    {
+     "headline": "Singapore FinTech Festival 2026 showcases tokenised deposits and stablecoins for Treasury",
+     "urls": [
+      "https://www.thecorporatetreasurer.com/article/sff-2026-tokenised-money-pushed-towards-corporate-treasury-use/508752"
+     ],
+     "beat": "digital",
+     "summary": "At Singapore FinTech Festival 2026, financial institutions showed how tokenised deposits, money market funds and stablecoins can support corporate liquidity and cross-border settlement outside conventional banking hours. Programmable liquidity was positioned as a near-term Treasury tool, raising governance and control questions.",
+     "sources": [
+      {
+       "name": "The Corporate Treasurer",
+       "url": "https://www.thecorporatetreasurer.com/article/sff-2026-tokenised-money-pushed-towards-corporate-treasury-use/508752"
+      }
+     ]
+    },
+    {
+     "headline": "Tokenised deposits gain ground for multinational liquidity within bank networks",
+     "urls": [
+      "https://www.ingwb.com/en/insights/news/switzerland/from-experimental-to-expected-stablecoins-tokenised-deposits-and-the-rise-of-programmable-liquidity-in-treasury"
+     ],
+     "beat": "digital",
+     "summary": "Tokenised deposits, commercial bank money liabilities embedded in banking networks, increasingly support liquidity movement and Treasury activity within connected environments. Stablecoins suit cross-network value transfer instead, while tokenised deposits fit the governance structures treasurers already know, easing policy and approval questions.",
+     "sources": [
+      {
+       "name": "ING Wholesale Banking",
+       "url": "https://www.ingwb.com/en/insights/news/switzerland/from-experimental-to-expected-stablecoins-tokenised-deposits-and-the-rise-of-programmable-liquidity-in-treasury"
+      }
+     ]
+    },
+    {
+     "headline": "Markets price 99.2% odds of a 25bp Fed hike on 9 December",
+     "urls": [
+      "https://www.investing.com/analysis/feds-december-rate-hike-is-priced-in-but-january-remains-uncertain-200692473"
+     ],
+     "beat": "markets_macro",
+     "summary": "Markets priced 99.2% odds of a 25bp Fed hike on 9 December, as of 27 November 2026, and 60.1% odds of two by the January 2027 meeting. In a Reuters poll, 56 of 101 economists see December ending the cycle; floating-rate costs rise.",
+     "sources": [
+      {
+       "name": "Investing.com",
+       "url": "https://www.investing.com/analysis/feds-december-rate-hike-is-priced-in-but-january-remains-uncertain-200692473"
+      }
+     ]
+    },
+    {
+     "headline": "Danske Bank forecasts Fed hikes in December, January and March",
+     "urls": [
+      "https://research.danskebank.com/link/ResearchUSFedUpdate181126/$file/Research_US_Fed_Update_181126.pdf"
+     ],
+     "beat": "markets_macro",
+     "summary": "Danske Bank now expects 25bp Fed hikes in December and January 2027, then March, taking the fed funds rate to 4.50-4.75% for the rest of 2027. Upside growth and a tight labour market let the Fed prioritise inflation, pointing to dearer funding.",
+     "sources": [
+      {
+       "name": "Danske Bank Research",
+       "url": "https://research.danskebank.com/link/ResearchUSFedUpdate181126/$file/Research_US_Fed_Update_181126.pdf"
+      }
+     ]
+    },
+    {
+     "headline": "OFAC widens Iran shadow banking sanctions to exchange houses and crypto platforms",
+     "urls": [
+      "https://home.treasury.gov/news/press-releases/sb0699"
+     ],
+     "beat": "financial_crime",
+     "summary": "On 23 November 2026 the U.S. Treasury designated over two dozen Iranian exchange houses, front companies and key personnel under Operation Economic Outcast, targeting Iran's shadow banking and trade financing networks. Counterparty and payment-route screening now carries higher stakes for Treasury.",
+     "sources": [
+      {
+       "name": "U.S. Department of the Treasury",
+       "url": "https://home.treasury.gov/news/press-releases/sb0699"
+      }
+     ]
+    },
+    {
+     "headline": "IASB opens IFRS 9 hedge accounting review, with comments due 26 January 2027",
+     "urls": [
+      "https://www.ifrs.org/news-and-events/news/2026/09/iasb-stakeholder-feedback-hedge-accounting-ifrs9-ifrs7/",
+      "https://www.ifrs.org/projects/work-plan/post-implementation-review-of-ifrs-9-hedge-accounting/"
+     ],
+     "beat": "reporting",
+     "summary": "On 22 September 2026 the IASB published a Request for Information starting its post-implementation review of IFRS 9 hedge accounting and IFRS 7 disclosures, with comments due 26 January 2027 after 120 days. It targets the 'highly probable' test and component-splitting costs.",
+     "sources": [
+      {
+       "name": "IFRS",
+       "url": "https://www.ifrs.org/news-and-events/news/2026/09/iasb-stakeholder-feedback-hedge-accounting-ifrs9-ifrs7/"
+      },
+      {
+       "name": "IFRS Project Summary",
+       "url": "https://www.ifrs.org/projects/work-plan/post-implementation-review-of-ifrs-9-hedge-accounting/"
       }
      ]
     }

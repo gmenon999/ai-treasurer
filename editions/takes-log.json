@@ -2788,6 +2788,89 @@
     "cost_usd": 0.2043
    },
    "edition_cost_usd": 1.8855
+  },
+  {
+   "date": "2026-11-30",
+   "items": [
+    {
+     "headline": "HSBC builds customised cross-bank cash pooling for Indonesia's ISS",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "TIPS cross-currency service enables instant settlement beyond the euro",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "PCAOB creates Super Intelligence Unit to pursue AI misconduct in audits",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "Tokenised deposits gain ground for multinational liquidity within bank networks",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "Markets price 99.2% odds of a 25bp Fed hike on 9 December",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "Danske Bank forecasts Fed hikes in December, January and March",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "Trovata deploys autonomous Treasury agents on Amazon Bedrock and AgentCore",
+     "status": "published",
+     "lens": "Controls & audit"
+    },
+    {
+     "headline": "HSBC Treasury APIs bring live balances and payment initiation into ERP and TMS",
+     "status": "published",
+     "lens": "Controls & audit"
+    },
+    {
+     "headline": "ECB completes TIPS November 2026 release with new message schemas",
+     "status": "published",
+     "lens": "Payments & operations"
+    },
+    {
+     "headline": "66% of Singapore firms report rising working capital needs, HSBC finds",
+     "status": "published",
+     "lens": "Cash & liquidity"
+    },
+    {
+     "headline": "UK FX hedge ratios fall to 45% as hedge lengths shorten",
+     "status": "published",
+     "lens": "Risk"
+    },
+    {
+     "headline": "Singapore FinTech Festival 2026 showcases tokenised deposits and stablecoins for Treasury",
+     "status": "published",
+     "lens": "Cash & liquidity"
+    },
+    {
+     "headline": "OFAC widens Iran shadow banking sanctions to exchange houses and crypto platforms",
+     "status": "dropped",
+     "lens": "Regulation & compliance",
+     "reasons": "The take names 'OFAC', but the source text only says the U.S. Department of the Treasury and never mentions OFAC, so the name is not supported by the source."
+    },
+    {
+     "headline": "IASB opens IFRS 9 hedge accounting review, with comments due 26 January 2027",
+     "status": "dropped",
+     "lens": "Accounting & reporting",
+     "reasons": "The deadline of 26 January 2027 does not appear anywhere in the source text, which gives no comment deadline. The claim that treasury teams 'hold that evidence' is also the checker's inference, not something the source says."
+    }
+   ],
+   "cost_usd": 0.3808,
+   "market_view": {
+    "status": "off",
+    "reasons": ""
+   },
+   "edition_cost_usd": 1.0962
   }
  ]
 }
