@@ -719,11 +719,11 @@
     :root { --secnav-h: 0px; }
     html body .tabs { top: 0; }
     /* Home opening ends above the bottom bar, so the gold Board button is never covered (owner, 29 Nov 2026). */
-    html body section#top.intro { min-height: calc(100vh - var(--chrome-h, 113px) - var(--tb-h, 80px)); min-height: calc(100svh - var(--chrome-h, 113px) - var(--tb-h, 80px)); }
+    html body section#top.intro { min-height: 0; }
     /* Calmer opening on phones (owner, 29 Nov 2026): one line of context, quieter byline and button, room between blocks. Spotlight starts just below. */
     html body section#top.intro .wrap { padding-top: 24px; padding-bottom: 16px; }
-    html body section#top.intro .kicker { font-size: 11.5px; letter-spacing: 0.1em; }
-    html body section#top.intro h1 { font-size: min(34px, 8.2vw); margin: 10px 0 14px; }
+    html body section#top.intro .kicker { font-size: 12px; letter-spacing: 0.1em; }
+    html body section#top.intro h1 { font-size: min(34px, 8.2vw); margin: 10px 0 16px; }
     html body section#top.intro .lede { font-size: 16.5px; line-height: 1.5; margin-bottom: 24px; }
     html body section#top.intro .hero-by { margin: 0 0 24px; font-size: 14px; }
     html body section#top.intro .hero-face { width: 36px; height: 36px; }
@@ -1715,9 +1715,9 @@
     /* gaps grow a little with screen height; the section fits its content (27 Nov 2026, 21:38) */
     /* fills the phone screen so the Board questions stay below it; the spare room is shared between the blocks
        (intro, byline, button, Spotlight), not piled above the label (owner, 27 Nov 2026 21:43) */
-    section#top.intro { min-height: calc(100vh - var(--chrome-h, 113px)); min-height: calc(100lvh - var(--chrome-h, 113px)); justify-content: flex-start; }
+    section#top.intro { justify-content: flex-start; }
     section#top.intro .wrap { flex: 1 1 auto; display: flex; flex-direction: column; }
-    section#top.intro .wrap > .lede, section#top.intro .wrap > .hero-by, section#top.intro .wrap > .actions, section#top.intro .wrap > .spot { margin-top: auto; }
+    section#top.intro .wrap > .hero-by { margin-top: clamp(8px, 1.5vh, 16px); } section#top.intro .wrap > .actions { margin-top: clamp(4px, 1vh, 12px); } section#top.intro .wrap > .spot { margin-top: clamp(28px, 5vh, 48px); }
     section#top.intro .wrap { padding-top: clamp(28px, 4vh, 56px); padding-bottom: clamp(16px, 3vh, 32px); }
     section#top.intro h1 { margin: 12px 0 clamp(16px, 2.6vh, 28px); }
     section#top.intro .lede { margin-bottom: clamp(18px, 3vh, 32px); }
