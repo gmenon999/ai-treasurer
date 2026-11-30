@@ -51,6 +51,8 @@
   }
   * { box-sizing: border-box; }
   html { scroll-behavior: smooth; }
+  /* iPhone Safari tints the status bar from the page background: keep it the header's navy so the top never shows a white blur (owner, 30 Nov 2026). */
+  html { background: #0D1A2C; }
   body { margin: 0; background: var(--white); color: var(--navy); font-family: var(--sans); font-size: 18px; line-height: 1.6; -webkit-font-smoothing: antialiased; }
   a { color: inherit; }
   a:focus-visible, button:focus-visible, input:focus-visible, .skip:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }

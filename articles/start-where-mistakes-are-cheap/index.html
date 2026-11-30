@@ -23,6 +23,8 @@
     --serif: Charter, "Bitstream Charter", "Sitka Text", Cambria, Georgia, serif;
     --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
   * { box-sizing: border-box; }
+  /* iPhone Safari tints the status bar from the page background: keep it the header's navy so the top never shows a white blur (owner, 30 Nov 2026). */
+  html { background: #0D1A2C; }
   body { margin: 0; background: var(--white); color: var(--navy); font-family: var(--serif); font-size: 19.5px; line-height: 1.62; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
   a { color: var(--navy); }
   a:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
