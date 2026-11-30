@@ -1066,6 +1066,8 @@
      Tapping plays the video in place. Same style for every video on the site, the 30-second control-step clips included. */
   .agv { width: 100%; max-width: 360px; align-self: flex-start; }
   .agv > .agv-go { display: block; position: relative; width: 100%; aspect-ratio: 16 / 9; padding: 0; overflow: hidden; border: 1px solid rgba(255,255,255,0.28); border-radius: 6px; background: #05080F center / cover no-repeat; box-shadow: 0 10px 28px rgba(0,0,0,0.35); cursor: pointer; }
+  /* Step and foundation video cards: show the top of the square thumbnail so its label line is never cut (owner, 30 Nov 2026). */
+  .fwx-agv > .agv-go { background-position: center 25%; }
   .agv-go[aria-controls="agv-box-dd"] { background-image: url(/media/board-questions.jpg) !important; }
   .agv-go[aria-controls="agv-box-how"] { background-image: url(/media/how-it-works.jpg) !important; }
   .agv-go[aria-controls="agv-box-we"] { background-image: url(/media/worked-example.jpg) !important; }
