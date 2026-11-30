@@ -4079,6 +4079,7 @@ document.querySelectorAll('.mk-fold .mk-tog').forEach(function(b){
         if (r.left < pr.left || r.right > pr.right) p.scrollTo({ left: a.offsetLeft - 16, behavior: 'smooth' });
       } else a.removeAttribute('aria-current');
     });
+    if (view !== current) { try { fetch('/t/' + view, { cache: 'no-store', keepalive: true }).catch(function(){}); } catch (e) {} }
     current = view;
     if (view === 'markets') startTicker();
   }

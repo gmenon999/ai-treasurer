@@ -79,3 +79,22 @@
   from = "/articles"
   to = "/insights/"
   status = 302
+
+# Section view counter: the homepage pings /t/<section> when a tab opens, so tab views appear in Netlify's request logs.
+[[redirects]]
+  from = "/t/*"
+  to = "/t.txt"
+  status = 200
+  force = true
+
+[[headers]]
+  for = "/t/*"
+  [headers.values]
+    Cache-Control = "no-store"
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/t.txt"
+  [headers.values]
+    Cache-Control = "no-store"
+    X-Robots-Tag = "noindex"
