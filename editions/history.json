@@ -1,221 +1,6 @@
 {
  "days": [
   {
-   "date": "2026-11-16",
-   "note_headline": "Trapped cash is now the top Finance priority, and reporting rules are following",
-   "note_opening": "Liquidity visibility has become the organising problem for Treasury and Finance. Citi Institute finds 72 per cent of global corporates now rank freeing trapped supply-chain liquidity as their leading priority, up from 66",
-   "items": [
-    {
-     "headline": "Ripple's GSmart agents now span five Treasury workflow domains",
-     "urls": [
-      "https://treasury.ripple.com/solutions/ai/treasury-ai-agents"
-     ],
-     "beat": "ai_agentic",
-     "summary": "Ripple has extended its GSmart agentic platform across five domains: forecasting, liquidity, risk, reconciliation and reporting. Each agent runs on a schedule or trigger within policy limits set in Knowledge Studio, and treasurers set autonomy per workflow, making delegation a documented control choice.",
-     "sources": [
-      {
-       "name": "Ripple",
-       "url": "https://treasury.ripple.com/solutions/ai/treasury-ai-agents"
-      }
-     ]
-    },
-    {
-     "headline": "REST APIs and lakehouses bring real-time TMS data to Treasury",
-     "urls": [
-      "https://www.ingwb.com/en/payments-and-collections/treasury-apis",
-      "https://www.datalog-finance.com/en/payment-bank-communication/datalog-tms-restful-api-powering-real-time-integrated-and-scalable-treasury-management/",
-      "https://community.databricks.com/t5/technical-blog/from-kyriba-to-lakehouse-a-near-real-time-treasury-data-pipeline/ba-p/170328"
-     ],
-     "beat": "treasury_tech",
-     "summary": "Treasury integrations involving ING, Datalog and Databricks now rely on RESTful APIs to expose cash flows, balances and FX exposures in real time from TMS platforms such as Kyriba and Datalog. Near-real-time lakehouse pipelines feed AI and reporting, so data lineage becomes a control issue.",
-     "sources": [
-      {
-       "name": "ING",
-       "url": "https://www.ingwb.com/en/payments-and-collections/treasury-apis"
-      },
-      {
-       "name": "Datalog Finance",
-       "url": "https://www.datalog-finance.com/en/payment-bank-communication/datalog-tms-restful-api-powering-real-time-integrated-and-scalable-treasury-management/"
-      },
-      {
-       "name": "Databricks",
-       "url": "https://community.databricks.com/t5/technical-blog/from-kyriba-to-lakehouse-a-near-real-time-treasury-data-pipeline/ba-p/170328"
-      }
-     ]
-    },
-    {
-     "headline": "72 per cent of corporates now rank trapped liquidity as top priority, says Citi",
-     "urls": [
-      "https://www.citigroup.com/global/news/press-release/2026/citi-institute-supply-chain-financing-report-liquidity-takes-center-stage-as-supply-chain-disruption-becomes-norm"
-     ],
-     "beat": "cash",
-     "summary": "The Citi Institute Supply Chain Financing Report finds 72 per cent of global corporates rank freeing trapped liquidity as their leading priority for the next 12 months, up from 66 per cent. For 64 per cent, simply measuring supply-chain liquidity is the driver.",
-     "sources": [
-      {
-       "name": "Citigroup",
-       "url": "https://www.citigroup.com/global/news/press-release/2026/citi-institute-supply-chain-financing-report-liquidity-takes-center-stage-as-supply-chain-disruption-becomes-norm"
-      }
-     ]
-    },
-    {
-     "headline": "China opens cross-border cash pooling to multinationals nationwide",
-     "urls": [
-      "https://jingpost.com/news/china-roll-out-cross-border-cash-pooling"
-     ],
-     "beat": "cash",
-     "summary": "China is rolling out cross-border cash pooling nationwide, letting multinational groups concentrate onshore and offshore subsidiary cash in one virtual account. Fewer bilateral FX transactions and simpler group-level liquidity deployment could ease trapped-cash constraints for Treasury teams.",
-     "sources": [
-      {
-       "name": "JingPost",
-       "url": "https://jingpost.com/news/china-roll-out-cross-border-cash-pooling"
-      }
-     ]
-    },
-    {
-     "headline": "SWIFT postpones SR2026, pushing cross-border payment changes to 2027 or later",
-     "urls": [
-      "https://www.jpmorgan.com/insights/payments/fx-cross-border/iso-20022-migration",
-      "https://www.nordea.com/en/news/navigating-payment-changes-iso-20022-and-address-requirements-in-2026"
-     ],
-     "beat": "payments",
-     "summary": "SWIFT has postponed Standards Release 2026 (SR2026), originally due 14 November. A partial SR2026 covering all MT messages and most ISO 20022 categories is planned for June 2027, while MT Category 1, CBPR+ and SCORE+ changes move to Standards Release 2027 or later.",
-     "sources": [
-      {
-       "name": "JPMorgan",
-       "url": "https://www.jpmorgan.com/insights/payments/fx-cross-border/iso-20022-migration"
-      },
-      {
-       "name": "Nordea",
-       "url": "https://www.nordea.com/en/news/navigating-payment-changes-iso-20022-and-address-requirements-in-2026"
-      }
-     ]
-    },
-    {
-     "headline": "OCC framework grades bank super intelligence use across 16 components and six pillars",
-     "urls": [
-      "https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-54.html",
-      "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-97a.pdf"
-     ],
-     "beat": "regulation",
-     "summary": "OCC Bulletin 2026-54, issued on 10 November 2026, sets how examiners will assess banks' use of super intelligence. Its 16 components sit in six pillars, from Purpose to Assurance, and risk tiers depend on consequences and transfer of agency, not technical sophistication.",
-     "sources": [
-      {
-       "name": "Office of the Comptroller of the Currency",
-       "url": "https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-54.html"
-      },
-      {
-       "name": "OCC News Release",
-       "url": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-97a.pdf"
-      }
-     ]
-    },
-    {
-     "headline": "State Street sees geopolitical and tariff risks lifting FX volatility into 2027",
-     "urls": [
-      "https://www.ssga.com/us/en/institutional/insights/currency-market-commentary-november-2026"
-     ],
-     "beat": "risk",
-     "summary": "State Street expects FX risk to stay elevated as political uncertainty in major economies shapes tariff policy and Fed policy diverges from other central banks. Trump administration policies could reshape 2027 FX volatility and, with it, corporate currency exposure.",
-     "sources": [
-      {
-       "name": "State Street",
-       "url": "https://www.ssga.com/us/en/institutional/insights/currency-market-commentary-november-2026"
-      }
-     ]
-    },
-    {
-     "headline": "Tokenised deposits suit internal pooling; stablecoins lead on cross-border flows",
-     "urls": [
-      "https://thepaypers.com/crypto-web3-and-cbdc/expert-views/tokenised-deposits-will-accelerate-stablecoin-adoption",
-      "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/insights/financial-services/documents/ey-gl-blockchain-based-payments-survey-10-2026.pdf"
-     ],
-     "beat": "digital",
-     "summary": "EY survey and The Paypers analysis find tokenised deposits efficient for instant internal sweeping and intercompany settlement within one banking ecosystem. Stablecoins keep an edge as neutral bridges for multi-bank and cross-border flows, with 67 per cent of corporate respondents prioritising lower transaction costs.",
-     "sources": [
-      {
-       "name": "The Paypers",
-       "url": "https://thepaypers.com/crypto-web3-and-cbdc/expert-views/tokenised-deposits-will-accelerate-stablecoin-adoption"
-      },
-      {
-       "name": "EY",
-       "url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/insights/financial-services/documents/ey-gl-blockchain-based-payments-survey-10-2026.pdf"
-      }
-     ]
-    },
-    {
-     "headline": "US two-year yield hits 4.88% as December Fed hike odds reach 88%",
-     "urls": [
-      "https://www.brecorder.com/news/40449075/us-treasuries-two-year-yields-headed-for-biggest-weekly-jump-in-two-years",
-      "https://www.cnbc.com/2026/11/15/fed-has-some-work-to-do-on-inflation-kansas-city-fed-chief-says.html"
-     ],
-     "beat": "markets_macro",
-     "summary": "Two-year Treasury yields reached 4.88% on 16 November 2026, with the biggest weekly jump in over two years. Markets price 88% odds of a December hike; the 10-year rose to 5.15% on 16 November 2026 and the dollar index hit 103.40.",
-     "sources": [
-      {
-       "name": "Business Recorder (Reuters)",
-       "url": "https://www.brecorder.com/news/40449075/us-treasuries-two-year-yields-headed-for-biggest-weekly-jump-in-two-years"
-      },
-      {
-       "name": "CNBC",
-       "url": "https://www.cnbc.com/2026/11/15/fed-has-some-work-to-do-on-inflation-kansas-city-fed-chief-says.html"
-      }
-     ]
-    },
-    {
-     "headline": "All 71 Reuters economists expect ECB to lift deposit rate to 2.75%",
-     "urls": [
-      "https://www.fxstreet.com/news/economists-agree-ecb-will-hike-rates-to-275-in-december-reuters-poll-shows-202611121202",
-      "https://www.globalbankingandfinance.com/ecb-set-last-rate-hike-december-inflation-risks-keep-door/"
-     ],
-     "beat": "markets_macro",
-     "summary": "All 71 economists polled by Reuters on 12 November 2026 expect a 25-basis-point ECB rise to 2.75% in December, with eurozone inflation at a three-year high of 4.0%. Most see this as the peak, but over one-third expect another hike in early 2027.",
-     "sources": [
-      {
-       "name": "FXStreet (Reuters)",
-       "url": "https://www.fxstreet.com/news/economists-agree-ecb-will-hike-rates-to-275-in-december-reuters-poll-shows-202611121202"
-      },
-      {
-       "name": "Global Banking and Finance",
-       "url": "https://www.globalbankingandfinance.com/ecb-set-last-rate-hike-december-inflation-risks-keep-door/"
-      }
-     ]
-    },
-    {
-     "headline": "FinCEN cuts MEXC Global off from US system over $16.7 billion Russia flows",
-     "urls": [
-      "https://www.federalregister.gov/documents/2026/11/10/2026-22962/imposition-of-special-measure-prohibiting-the-transmittal-of-funds-involving-mexc-global",
-      "https://www.fincen.gov/system/files/2026-11/MEXC-Section-9714.pdf"
-     ],
-     "beat": "financial_crime",
-     "summary": "FinCEN on 10 November 2026 named MEXC Global a primary money laundering concern tied to Russian illicit Finance, barring all US transmittals involving the exchange from 10 December 2026. It cites $16.7 billion in flows from May 2021 to May 2026 and AML/CFT non-compliance.",
-     "sources": [
-      {
-       "name": "Federal Register",
-       "url": "https://www.federalregister.gov/documents/2026/11/10/2026-22962/imposition-of-special-measure-prohibiting-the-transmittal-of-funds-involving-mexc-global"
-      },
-      {
-       "name": "FinCEN",
-       "url": "https://www.fincen.gov/system/files/2026-11/MEXC-Section-9714.pdf"
-      }
-     ]
-    },
-    {
-     "headline": "IASB moves to tighten IFRS 16 lease cash outflow disclosures",
-     "urls": [
-      "https://www.ifrs.org/news-and-events/updates/iasb/2026/iasb-update-october-2026/"
-     ],
-     "beat": "reporting",
-     "summary": "In October 2026 the IASB tentatively decided to amend IFRS 16 so lessees disclose total lease payment cash outflows separately and split amounts across operating, investing and financing activities. Treasury and controllers gain clearer sight of lease-driven liquidity calls.",
-     "sources": [
-      {
-       "name": "IFRS Foundation",
-       "url": "https://www.ifrs.org/news-and-events/updates/iasb/2026/iasb-update-october-2026/"
-      }
-     ]
-    }
-   ]
-  },
-  {
    "date": "2026-11-17",
    "note_headline": "Regulators are now grading AI autonomy, so Finance must prove every delegated decision",
    "note_opening": "Supervisors and auditors are building the rulebook for AI that acts, not just advises. The OCC now grades bank AI across 16 components in six pillars, weighing reversibility, autonomy and customer impact. On 10 November ",
@@ -2186,6 +1971,178 @@
       },
       {
        "name": "IFRS Project Summary",
+       "url": "https://www.ifrs.org/projects/work-plan/post-implementation-review-of-ifrs-9-hedge-accounting/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "note_headline": "Money now settles around the clock, and Finance controls must keep pace",
+   "note_opening": "Corporate money no longer waits for banking hours. DBS and JPMorgan Kinexys launched 24/7 USD tokenised deposit transfers between the US and Singapore on 16 November 2026, and the HKMA's CMU Digital Asset Platform began ",
+   "items": [
+    {
+     "headline": "Bottomline launches Bea, an AI agent for autonomous cash management",
+     "urls": [
+      "https://tradetreasurypayments.com/news/bottomline-to-launch-advanced-ai-agent-bea-for-cash-and-treasury-management"
+     ],
+     "beat": "ai_agentic",
+     "summary": "Bottomline has introduced Bea, an AI agent built to automate cash management and Treasury operations. The launch shows vendors racing to embed autonomous workflows in corporate Finance systems, so treasurers will need clear limits on what any agent may decide.",
+     "sources": [
+      {
+       "name": "Trade Treasury Payments",
+       "url": "https://tradetreasurypayments.com/news/bottomline-to-launch-advanced-ai-agent-bea-for-cash-and-treasury-management"
+      }
+     ]
+    },
+    {
+     "headline": "HSBCnio gives client AI tools read-only access to live Treasury data",
+     "urls": [
+      "https://www.about.hsbc.com.hk/-/media/hong-kong/en/news-and-media/261026-hsbc-launches-new-ai-enabled-solution-to-transform-transaction-banking-en.pdf"
+     ],
+     "beat": "treasury_tech",
+     "summary": "On 26 October 2026, HSBC launched HSBCnio, whose Model Context Protocol (MCP) link lets client AI applications query authorised balances and transactions. Access is read-only within existing permissions, and MCP cannot yet initiate payments, keeping agent risk to data rather than cash.",
+     "sources": [
+      {
+       "name": "HSBC Hong Kong",
+       "url": "https://www.about.hsbc.com.hk/-/media/hong-kong/en/news-and-media/261026-hsbc-launches-new-ai-enabled-solution-to-transform-transaction-banking-en.pdf"
+      }
+     ]
+    },
+    {
+     "headline": "DBS and JPMorgan Kinexys launch 24/7 USD tokenised transfers between US and Singapore",
+     "urls": [
+      "https://www.dbs.com/newsroom/DBS_and_Kinexys_by_JP_Morgan_launch_industry_first_247_interoperability_solution_for_cross_border_tokenised_deposit_transfers",
+      "https://www.straitstimes.com/business/dbs-jpmorgan-launch-us-singapore-tokenised-deposit-service-for-institutions"
+     ],
+     "beat": "cash",
+     "summary": "On 16 November 2026, DBS and JPMorgan Kinexys went live with interoperability for instant 24/7 USD transfers between blockchain-based accounts in the United States and Singapore, weekends included. Multinational treasurers can now deploy on-chain liquidity on demand across time zones.",
+     "sources": [
+      {
+       "name": "DBS Newsroom",
+       "url": "https://www.dbs.com/newsroom/DBS_and_Kinexys_by_JP_Morgan_launch_industry_first_247_interoperability_solution_for_cross_border_tokenised_deposit_transfers"
+      },
+      {
+       "name": "The Straits Times",
+       "url": "https://www.straitstimes.com/business/dbs-jpmorgan-launch-us-singapore-tokenised-deposit-service-for-institutions"
+      }
+     ]
+    },
+    {
+     "headline": "HKMA launches CMU Digital Asset Platform with 24-hour tokenised settlement",
+     "urls": [
+      "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261125-3/"
+     ],
+     "beat": "payments",
+     "summary": "On 25 November 2026, the Hong Kong Monetary Authority opened the CMU Digital Asset Platform, offering atomic delivery-versus-payment for tokenised securities and 24-hour multi-currency settlement in cash tokens. It links directly to RTGS systems and CBDCs including e-HKD, removing the gap between delivery and payment.",
+     "sources": [
+      {
+       "name": "Hong Kong Monetary Authority",
+       "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261125-3/"
+      }
+     ]
+    },
+    {
+     "headline": "COSO 2026 makes in-period AI documentation the evidence standard for ICFR",
+     "urls": [
+      "https://www.ey.com/en_us/cro-risk/coso-2026-and-the-shift-in-ai-governance"
+     ],
+     "beat": "regulation",
+     "summary": "COSO 2026 guidance requires CFOs to document AI-assisted controls and judgments as in-period evidence. Auditors reviewing financial reporting controls will apply a higher evidence bar, so controllers relying on undocumented AI work risk exposed documentation gaps.",
+     "sources": [
+      {
+       "name": "EY",
+       "url": "https://www.ey.com/en_us/cro-risk/coso-2026-and-the-shift-in-ai-governance"
+      }
+     ]
+    },
+    {
+     "headline": "ECB set for final 25bp hike on 17 December, taking deposit rate to 2.75%",
+     "urls": [
+      "https://generalassets.eu/insights/ecb-decision-december-2026",
+      "https://finance.yahoo.com/economy/policy/articles/ecb-governors-see-december-hike-153504372.html"
+     ],
+     "beat": "risk",
+     "summary": "ECB sources on 29 October called a 25bp hike on 17 December near-certain, lifting the deposit rate to 2.75%. Policymakers signalled a pause in 2027 as inflation stays broadly stable despite elevated energy prices, giving euro borrowers a likely ceiling for funding costs.",
+     "sources": [
+      {
+       "name": "General Assets",
+       "url": "https://generalassets.eu/insights/ecb-decision-december-2026"
+      },
+      {
+       "name": "Yahoo Finance (Reuters)",
+       "url": "https://finance.yahoo.com/economy/policy/articles/ecb-governors-see-december-hike-153504372.html"
+      }
+     ]
+    },
+    {
+     "headline": "MAS sandbox lets AI agents manage corporate liquidity through tokenised deposits",
+     "urls": [
+      "https://www.mas.gov.sg/news/speeches/2026/keynote-address-by-md-at-the-singapore-fintech-festival-2026"
+     ],
+     "beat": "digital",
+     "summary": "On 19 November, Singapore's Monetary Authority unveiled a Future of Finance sandbox letting AI agents monitor positions, decide fund movements and execute transactions via tokenised deposits. DBS and OCBC take part with Standard Chartered and UOB, with agents bound by corporate mandates and bank-set controls.",
+     "sources": [
+      {
+       "name": "Monetary Authority of Singapore",
+       "url": "https://www.mas.gov.sg/news/speeches/2026/keynote-address-by-md-at-the-singapore-fintech-festival-2026"
+      }
+     ]
+    },
+    {
+     "headline": "Markets price 98.4% odds of 9 December Fed hike as dollar hits 20-month high",
+     "urls": [
+      "https://chase-dream.cn/en/digests/fed_macro-20261201-am/",
+      "https://www.cnbc.com/2026/11/30/dollar-ai-federal-reserve-forex-currency-euro.html"
+     ],
+     "beat": "markets_macro",
+     "summary": "Markets priced 98.4% odds of a 25bp Fed hike on 9 December, with the 10-year Treasury yield at 4.94% on 1 December 2026. The dollar index neared 104.47, a 20-month high, the highest since March 2025, lifting dollar funding costs.",
+     "sources": [
+      {
+       "name": "Chase Dream / NightIndex",
+       "url": "https://chase-dream.cn/en/digests/fed_macro-20261201-am/"
+      },
+      {
+       "name": "CNBC",
+       "url": "https://www.cnbc.com/2026/11/30/dollar-ai-federal-reserve-forex-currency-euro.html"
+      }
+     ]
+    },
+    {
+     "headline": "OFAC expands Operation Economic Outcast against Iran's shadow banking networks",
+     "urls": [
+      "https://home.treasury.gov/news/press-releases/sb0699",
+      "https://ofac.treasury.gov/recent-actions/20261123"
+     ],
+     "beat": "financial_crime",
+     "summary": "On 23 November 2026, OFAC designated more than two dozen Iranian exchange houses, front companies and key personnel to disrupt Iran's global shadow banking infrastructure. Counterparty and payment-route screening must now reflect the updated SDN List designations, which reach foreign trade and financial sector operations.",
+     "sources": [
+      {
+       "name": "U.S. Department of the Treasury",
+       "url": "https://home.treasury.gov/news/press-releases/sb0699"
+      },
+      {
+       "name": "OFAC Recent Actions",
+       "url": "https://ofac.treasury.gov/recent-actions/20261123"
+      }
+     ]
+    },
+    {
+     "headline": "IASB opens IFRS 9 hedge accounting review, with feedback due 26 January 2027",
+     "urls": [
+      "https://www.ifrs.org/news-and-events/news/2026/09/iasb-stakeholder-feedback-hedge-accounting-ifrs9-ifrs7/",
+      "https://www.ifrs.org/projects/work-plan/post-implementation-review-of-ifrs-9-hedge-accounting/"
+     ],
+     "beat": "reporting",
+     "summary": "On 28 September 2026, the IASB issued a Request for Information on whether IFRS 9 hedge accounting and IFRS 7 disclosures work as intended, including initial and ongoing application costs. Treasurers and auditors carrying those costs have until 26 January 2027 to respond.",
+     "sources": [
+      {
+       "name": "IFRS",
+       "url": "https://www.ifrs.org/news-and-events/news/2026/09/iasb-stakeholder-feedback-hedge-accounting-ifrs9-ifrs7/"
+      },
+      {
+       "name": "IFRS Post-implementation Review Project Page",
        "url": "https://www.ifrs.org/projects/work-plan/post-implementation-review-of-ifrs-9-hedge-accounting/"
       }
      ]

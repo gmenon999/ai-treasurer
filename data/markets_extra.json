@@ -271,9 +271,9 @@
   ]
  },
  "hormuz": {
-  "title": "Crude has followed Hormuz headlines: about $72 before the war, under $75 at the June reopening, about $95 on 27 November",
+  "title": "Crude has followed Hormuz headlines: about $72 before the war, under $75 at the June reopening, about $96 on 30 November",
   "note": "Selected Brent prices as reported on the dates shown, from different sources and contracts (futures or intraday). Not a daily series and not a forecast. Shipping status is as reported; sources differ on whether the strait is fully closed today.",
-  "asof": "2026-11-28",
+  "asof": "2026-12-01",
   "view": "Budget crude-linked costs as a range that depends on whether ships can pass through the Strait of Hormuz, not as one price, and review the plan when the strait's status changes as well as when the price moves.",
   "points": [
    {
@@ -417,6 +417,15 @@
      "name": "Business Recorder (Reuters)",
      "url": "https://www.brecorder.com/news/40451211/oil-notches-first-weekly-gain-in-november-on-supply-fears"
     }
+   },
+   {
+    "d": "2026-11-30",
+    "v": 96.44,
+    "label": "Brent rises on fresh strait attacks",
+    "src": {
+     "name": "The Hormuz Strait",
+     "url": "https://thehormuzstrait.com/"
+    }
    }
   ],
   "events": [
@@ -509,6 +518,15 @@
      "name": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/11/11/iran-denies-talks-with-us-says-hormuz-will-stay-shut-until-demands-are-met"
     }
+   },
+   {
+    "d": "2026-11-29",
+    "t": "IRGC Navy claims three tankers hit mines",
+    "kind": "closed",
+    "src": {
+     "name": "Iran International",
+     "url": "https://www.iranintl.com/en/202611296557"
+    }
    }
   ],
   "bands": [
@@ -534,7 +552,7 @@
    },
    {
     "from": "2026-07-14",
-    "to": "2026-11-28",
+    "to": "2026-12-01",
     "state": "closed"
    }
   ]

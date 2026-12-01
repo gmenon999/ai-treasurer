@@ -2871,6 +2871,69 @@
     "reasons": ""
    },
    "edition_cost_usd": 1.0962
+  },
+  {
+   "date": "2026-12-01",
+   "items": [
+    {
+     "headline": "Bottomline launches Bea, an AI agent for autonomous cash management",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "HSBCnio gives client AI tools read-only access to live Treasury data",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "DBS and JPMorgan Kinexys launch 24/7 USD tokenised transfers between US and Singapore",
+     "status": "published",
+     "lens": "Cash & liquidity"
+    },
+    {
+     "headline": "HKMA launches CMU Digital Asset Platform with 24-hour tokenised settlement",
+     "status": "dropped",
+     "lens": "Cash & liquidity",
+     "reasons": "The source does not say 24-hour settlement covers coupons and redemptions. It lists coupon payment and redemption as part of the paperless process, and separately says the platform supports 24-hour multi-currency settlement in cash tokens. The take joins the two, which overstates the source. The cla"
+    },
+    {
+     "headline": "COSO 2026 makes in-period AI documentation the evidence standard for ICFR",
+     "status": "published",
+     "lens": "Controls & audit"
+    },
+    {
+     "headline": "ECB set for final 25bp hike on 17 December, taking deposit rate to 2.75%",
+     "status": "published",
+     "lens": "Risk"
+    },
+    {
+     "headline": "MAS sandbox lets AI agents manage corporate liquidity through tokenised deposits",
+     "status": "published",
+     "lens": "Controls & audit"
+    },
+    {
+     "headline": "Markets price 98.4% odds of 9 December Fed hike as dollar hits 20-month high",
+     "status": "published",
+     "lens": "Risk"
+    },
+    {
+     "headline": "OFAC expands Operation Economic Outcast against Iran's shadow banking networks",
+     "status": "dropped",
+     "lens": "Regulation & compliance",
+     "reasons": "copies wording from the source or summary"
+    },
+    {
+     "headline": "IASB opens IFRS 9 hedge accounting review, with feedback due 26 January 2027",
+     "status": "published",
+     "lens": "Accounting & reporting"
+    }
+   ],
+   "cost_usd": 0.429,
+   "market_view": {
+    "status": "off",
+    "reasons": ""
+   },
+   "edition_cost_usd": 1.8934
   }
  ]
 }
