@@ -437,6 +437,7 @@ PAGE = r'''<!DOCTYPE html>
 <footer>
   <div class="wrap"><p><a href="/#about">About the author</a> &middot; &copy; The AI Treasurer &middot; Views are personal and not financial or professional advice &middot; <a href="/">theaitreasurer.com</a></p></div>
 </footer>
+<script src="/rating.js" defer></script>
 </body>
 </html>
 '''

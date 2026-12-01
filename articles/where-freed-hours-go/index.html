@@ -428,5 +428,6 @@
 </footer>
 <script>(function(){var n=document.querySelector(".secnav");function m(){if(n)document.documentElement.style.setProperty("--sn-h",n.offsetHeight+"px")}m();addEventListener("resize",m);addEventListener("load",m)})();</script>
 <script>(function(){var ls=[].slice.call(document.querySelectorAll(".rail-toc a"));if(!ls.length||!("IntersectionObserver" in window))return;var hs=ls.map(function(a){return document.getElementById(a.getAttribute("href").slice(1))});function on(id){ls.forEach(function(a){a.classList.toggle("on",a.getAttribute("href")==="#"+id)})}var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)on(e.target.id)})},{rootMargin:"0px 0px -70% 0px"});hs.forEach(function(h){if(h)io.observe(h)})})();</script>
+<script src="/rating.js" defer></script>
 </body>
 </html>
