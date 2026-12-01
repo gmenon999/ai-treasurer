@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-11-30T22:32:03Z",
+ "generated_utc": "2026-12-01T16:02:43Z",
  "policy": [
   {
    "bank": "Fed",
@@ -10,8 +10,8 @@
    "value": "3.75–4.00%",
    "change_bp": 25,
    "since": "2026-09-17",
-   "checked": "2026-11-30",
-   "asof": "2026-11-30",
+   "checked": "2026-12-01",
+   "asof": "2026-12-01",
    "stale": false
   },
   {
@@ -23,8 +23,8 @@
    "value": "2.50 / 2.65%",
    "change_bp": 25,
    "since": "2026-09-10",
-   "checked": "2026-11-30",
-   "asof": "2026-11-30",
+   "checked": "2026-12-01",
+   "asof": "2026-12-01",
    "stale": false
   },
   {
@@ -36,8 +36,8 @@
    "value": "4.00%",
    "change_bp": 25,
    "since": "2026-11-05",
-   "checked": "2026-11-30",
-   "asof": "2026-11-30",
+   "checked": "2026-12-01",
+   "asof": "2026-12-01",
    "stale": false
   },
   {
@@ -83,9 +83,9 @@
  "money": [
   {
    "name": "SOFR",
-   "value": "3.98%",
-   "change_bp": 3,
-   "asof": "2026-11-27",
+   "value": "4.03%",
+   "change_bp": 5,
+   "asof": "2026-11-30",
    "source_name": "Federal Reserve Bank of New York",
    "source_url": "https://www.newyorkfed.org/markets/reference-rates/sofr",
    "id": "sofr",
@@ -93,9 +93,9 @@
   },
   {
    "name": "Fed funds effective",
-   "value": "3.88%",
-   "change_bp": 0,
-   "asof": "2026-11-27",
+   "value": "3.89%",
+   "change_bp": 1,
+   "asof": "2026-11-30",
    "source_name": "Federal Reserve Bank of New York",
    "source_url": "https://www.newyorkfed.org/markets/reference-rates/effr",
    "id": "effr",
@@ -103,9 +103,9 @@
   },
   {
    "name": "€STR",
-   "value": "2.443%",
+   "value": "2.445%",
    "change_bp": 0,
-   "asof": "2026-11-27",
+   "asof": "2026-11-30",
    "source_name": "European Central Bank",
    "source_url": "https://www.ecb.europa.eu/stats/financial_markets_and_interest_rates/euro_short-term_rate/html/index.en.html",
    "id": "estr",
@@ -145,9 +145,9 @@
  "fx": [
   {
    "name": "EUR/USD",
-   "value": "1.0894",
-   "change_pct": -0.57,
-   "asof": "2026-11-30",
+   "value": "1.0907",
+   "change_pct": 0.12,
+   "asof": "2026-12-01",
    "source_name": "ECB reference rates (USD crosses derived)",
    "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
    "id": "eurusd",
@@ -155,9 +155,9 @@
   },
   {
    "name": "GBP/USD",
-   "value": "1.3048",
-   "change_pct": -0.56,
-   "asof": "2026-11-30",
+   "value": "1.3056",
+   "change_pct": 0.06,
+   "asof": "2026-12-01",
    "source_name": "ECB reference rates (USD crosses derived)",
    "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
    "id": "gbpusd",
@@ -165,9 +165,9 @@
   },
   {
    "name": "USD/JPY",
-   "value": "159.64",
-   "change_pct": 0.06,
-   "asof": "2026-11-30",
+   "value": "159.87",
+   "change_pct": 0.14,
+   "asof": "2026-12-01",
    "source_name": "ECB reference rates (USD crosses derived)",
    "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
    "id": "usdjpy",
@@ -175,9 +175,9 @@
   },
   {
    "name": "USD/INR",
-   "value": "92.31",
-   "change_pct": -0.75,
-   "asof": "2026-11-30",
+   "value": "92.50",
+   "change_pct": 0.21,
+   "asof": "2026-12-01",
    "source_name": "ECB reference rates (USD crosses derived)",
    "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
    "id": "usdinr",
@@ -185,9 +185,9 @@
   },
   {
    "name": "USD/CNY",
-   "value": "6.6525",
-   "change_pct": -0.03,
-   "asof": "2026-11-30",
+   "value": "6.6646",
+   "change_pct": 0.18,
+   "asof": "2026-12-01",
    "source_name": "ECB reference rates (USD crosses derived)",
    "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
    "id": "usdcny",
@@ -195,9 +195,9 @@
   },
   {
    "name": "AUD/USD",
-   "value": "0.6611",
-   "change_pct": -0.86,
-   "asof": "2026-11-30",
+   "value": "0.6649",
+   "change_pct": 0.58,
+   "asof": "2026-12-01",
    "source_name": "ECB reference rates (USD crosses derived)",
    "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
    "id": "audusd",
