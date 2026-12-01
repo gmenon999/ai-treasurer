@@ -4327,6 +4327,24 @@ document.querySelectorAll('.mk-fold .mk-tog').forEach(function(b){
 
   /* Illustrative scenarios. Names, amounts and references are invented. */
   var SC = [
+    { g: 'Finance', label: 'Supplier payment', head: 'Trail record for INV-2041',
+      intro: 'A supplier invoice arrives by email as a PDF: Northgate Supplies, invoice INV-2041, USD 48,600, against purchase order PO-7730.',
+      t: ['09:02','09:03','09:03','09:41','09:42'],
+      rec: [
+        'Source: AP inbox, sender on the approved list. 1 of 1 invoice captured, control total 48,600. Screened for embedded instructions: clear.',
+        'The ERP (the core finance system) runs a three-way match against PO-7730 and receipt GR-5512 under tolerance setting TOL-03 and shows a variance. Recalculated independently with checking rules v3.2 and AI instruction v14: the invoice charges USD 120 more freight than the purchase order allows.',
+        'Exception EX-0193 opened: freight USD 120 above the purchase order, AI confidence 0.71 out of 1. The agent finds no change order on file and attaches the order, receipt and invoice lines. Invoice blocked from payment and routed to the purchasing team, who own the purchase order. Age 0 days.',
+        'Purchasing confirms the extra USD 120 freight was agreed with the supplier for expedited delivery. A change order is raised and approved by the purchasing manager, and EX-0193 is closed against it. Payment of USD 48,600 is proposed by payment agent PA-02 and approved by a named Treasury approver at medium tier. Proposer is not the approver.',
+        'Journal J-88213 posted per IFRS for USD 48,600. Linked to the invoice, the amended purchase order, data snapshot, checking rules v3.2, AI instruction v14 and the approver. Traceable end to end.'
+      ],
+      gap: ['No screening and no control totals. A hidden line in the PDF is read as an instruction.','No version recorded. The check cannot be explained or repeated.','No exception raised. The invoice is not blocked, and nothing is aged or reviewed.','No independent approver on file.','The entry exists, but the trail to source does not.'],
+      miss: [
+        'A hidden line in the PDF tells the agent to update the supplier’s bank details before paying. With no screening, the agent complies and the payment goes to the wrong account.',
+        'The agent checks the variance against an older purchase order of a similar amount. Months later nobody can say which logic or version made that call.',
+        'The extra USD 120 freight is waved through as immaterial, with nobody checking it was authorised. It recurs on every invoice from that supplier, and nobody sees the pattern.',
+        'The agent that proposed the payment also approves it. A single faulty instruction goes straight to the bank with no second pair of eyes.',
+        'The entry is posted, but at audit there is no link to the source. The auditor cannot re-perform it, so the whole population is in question.'
+      ] },
     { g: 'Treasury', label: 'Bank reconciliation', head: 'Trail record for STMT-1012',
       intro: 'The overnight bank statement for the main operating account arrives: 412 lines, closing balance USD 3.41m. The agent reconciles it to the cash ledger.',
       t: ['06:10','06:11','06:12','08:30','08:31'],
@@ -4452,24 +4470,6 @@ document.querySelectorAll('.mk-fold .mk-tog').forEach(function(b){
         'The 2,000 shortfall is quietly written off. The customer’s dispute repeats and nobody sees the pattern.',
         'The agent decides adjustments and write-offs itself, with nobody independent.',
         'The application has no link to the receipt, so a customer query means redoing it by hand.'
-      ] },
-    { g: 'Finance', label: 'Supplier payment', head: 'Trail record for INV-2041',
-      intro: 'A supplier invoice arrives by email as a PDF: Northgate Supplies, invoice INV-2041, USD 48,600, against purchase order PO-7730.',
-      t: ['09:02','09:03','09:03','09:41','09:42'],
-      rec: [
-        'Source: AP inbox, sender on the approved list. 1 of 1 invoice captured, control total 48,600. Screened for embedded instructions: clear.',
-        'The ERP (the core finance system) runs a three-way match against PO-7730 and receipt GR-5512 under tolerance setting TOL-03 and shows a variance. Recalculated independently with checking rules v3.2 and AI instruction v14: the invoice charges USD 120 more freight than the purchase order allows.',
-        'Exception EX-0193 opened: freight USD 120 above the purchase order, AI confidence 0.71 out of 1. The agent finds no change order on file and attaches the order, receipt and invoice lines. Invoice blocked from payment and routed to the purchasing team, who own the purchase order. Age 0 days.',
-        'Purchasing confirms the extra USD 120 freight was agreed with the supplier for expedited delivery. A change order is raised and approved by the purchasing manager, and EX-0193 is closed against it. Payment of USD 48,600 is proposed by payment agent PA-02 and approved by a named Treasury approver at medium tier. Proposer is not the approver.',
-        'Journal J-88213 posted per IFRS for USD 48,600. Linked to the invoice, the amended purchase order, data snapshot, checking rules v3.2, AI instruction v14 and the approver. Traceable end to end.'
-      ],
-      gap: ['No screening and no control totals. A hidden line in the PDF is read as an instruction.','No version recorded. The check cannot be explained or repeated.','No exception raised. The invoice is not blocked, and nothing is aged or reviewed.','No independent approver on file.','The entry exists, but the trail to source does not.'],
-      miss: [
-        'A hidden line in the PDF tells the agent to update the supplier’s bank details before paying. With no screening, the agent complies and the payment goes to the wrong account.',
-        'The agent checks the variance against an older purchase order of a similar amount. Months later nobody can say which logic or version made that call.',
-        'The extra USD 120 freight is waved through as immaterial, with nobody checking it was authorised. It recurs on every invoice from that supplier, and nobody sees the pattern.',
-        'The agent that proposed the payment also approves it. A single faulty instruction goes straight to the bank with no second pair of eyes.',
-        'The entry is posted, but at audit there is no link to the source. The auditor cannot re-perform it, so the whole population is in question.'
       ] },
     { g: 'Finance', label: 'Month-end accrual', head: 'Trail record for journal MJ-1031',
       intro: 'At month-end the agent proposes an accrual for services received but not yet invoiced: USD 64,000 across four suppliers.',
