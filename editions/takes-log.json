@@ -2939,7 +2939,7 @@
    "date": "2026-12-02",
    "items": [
     {
-     "headline": "FOMC reported holding at 3.75%-4.00%, with dissents for a 25bp hike",
+     "headline": "Fed held at 3.75%-4.00% on 28 October in a 10-2 vote, with two dissents for a hike",
      "status": "no source text",
      "reasons": "source not readable"
     },
@@ -2986,7 +2986,7 @@
      "lens": "Cash & liquidity"
     },
     {
-     "headline": "EY: 69% of CFOs fear AI governance skills gap, 47% bypassed controls",
+     "headline": "EY: 69% of senior AI executives fear an AI governance skills gap, 47% bypassed controls",
      "status": "published",
      "lens": "Controls & audit"
     },

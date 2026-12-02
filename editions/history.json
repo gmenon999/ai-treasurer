@@ -1929,7 +1929,7 @@
   {
    "date": "2026-12-02",
    "note_headline": "Finance Teams are bypassing their own AI controls while vendors design them in",
-   "note_opening": "Finance Teams are overriding AI governance just as the blueprint for governed agents arrives. EY finds 47% of organisations have bypassed their own AI governance processes for urgent deployments, while 69% of CFOs fear i",
+   "note_opening": "Finance Teams are overriding AI governance just as the blueprint for governed agents arrives. EY finds 47% of organisations have bypassed their own AI governance processes for urgent deployments, while 69% of surveyed senior AI executives w",
    "items": [
     {
      "headline": "MongoDB sets out four-part governance model for agentic Treasury",
@@ -2002,12 +2002,12 @@
      ]
     },
     {
-     "headline": "EY: 69% of CFOs fear AI governance skills gap, 47% bypassed controls",
+     "headline": "EY: 69% of senior AI executives fear an AI governance skills gap, 47% bypassed controls",
      "urls": [
       "https://www.ey.com/en_us/ey-center-for-executive-leadership/beyond-cost-and-returns-cfos-focusing-on-ai-governance"
      ],
      "beat": "regulation",
-     "summary": "EY's CFO research finds 69% of CFOs concerned about insufficient internal AI governance expertise, and 47% of organisations have bypassed their own AI governance processes for urgent deployments. Each workaround raises ICFR and audit-readiness risk that controllers and treasurers will have to evidence.",
+     "summary": "EY surveyed 202 senior AI executives at organisations with at least US$1 billion in annual revenue. 69% worry their organisation lacks the expertise to keep its AI governance controls up to date. Separately, 47% said their organisation had bypassed its governance process for urgent deployments. Each workaround raises ICFR and audit-readiness risk that controllers and treasurers will have to evidence.",
      "sources": [
       {
        "name": "EY",
@@ -2016,12 +2016,12 @@
      ]
     },
     {
-     "headline": "FOMC reported holding at 3.75%-4.00%, with dissents for a 25bp hike",
+     "headline": "Fed held at 3.75%-4.00% on 28 October in a 10-2 vote, with two dissents for a hike",
      "urls": [
       "https://www.newsquawk.com/content/research_sheets/production/original/000/042/792/Hawks___Doves___Federal_Reserve__Dec_2026___2_.pdf"
      ],
      "beat": "risk",
-     "summary": "The Federal Open Market Committee held the federal funds target range at 3.75%-4.00% in a 10-2 vote, with Cook and Hammack dissenting for a 25bp hike amid elevated inflation. The source dates this 9 December 2026, still ahead, so confirm before repricing USD funding.",
+     "summary": "The Federal Open Market Committee held the federal funds target range at 3.75%-4.00% on 28 October 2026 in a 10-2 vote. Lisa Cook and Beth Hammack dissented, preferring a 25bp hike. The next meeting is 8-9 December 2026.",
      "sources": [
       {
        "name": "NewsQuawk - Hawks & Doves Federal Reserve December 2026",
