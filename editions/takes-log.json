@@ -2934,6 +2934,79 @@
     "reasons": ""
    },
    "edition_cost_usd": 1.8934
+  },
+  {
+   "date": "2026-12-02",
+   "items": [
+    {
+     "headline": "FOMC reported holding at 3.75%-4.00%, with dissents for a 25bp hike",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "Money markets price 96-99% odds of 25bp ECB hike to 2.75%",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "ING separates tokenised deposits from stablecoins by Treasury use case",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "EU extends human rights sanctions framework to 2031, renews listings to 2027",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "MongoDB sets out four-part governance model for agentic Treasury",
+     "status": "dropped",
+     "lens": "Controls & audit",
+     "reasons": "copies wording from the source or summary"
+    },
+    {
+     "headline": "FedNow final rule lets participants route instant payments through intermediaries",
+     "status": "published",
+     "lens": "Payments & operations"
+    },
+    {
+     "headline": "SWIFT November 2026 release adds ISO 20022 schemas for richer payment data",
+     "status": "dropped",
+     "lens": "Payments & operations",
+     "reasons": "Overstates the source. The 14 September date covers Town/City only for saved beneficiaries, yet the implication says to check beneficiaries for 'city and country'. On 15 November, onscreen favourite templates require only Town/City. City and country together apply only to onscreen file-upload templa"
+    },
+    {
+     "headline": "59% lack full real-time cash visibility, and only 19% move cash 24/7",
+     "status": "published",
+     "lens": "Cash & liquidity"
+    },
+    {
+     "headline": "DBS and JPMorgan Kinexys go live with 24/7 USD tokenised deposit transfers",
+     "status": "published",
+     "lens": "Cash & liquidity"
+    },
+    {
+     "headline": "EY: 69% of CFOs fear AI governance skills gap, 47% bypassed controls",
+     "status": "published",
+     "lens": "Controls & audit"
+    },
+    {
+     "headline": "Derivatives price 93% odds of final 25bp ECB hike to 2.75%",
+     "status": "published",
+     "lens": "Risk"
+    },
+    {
+     "headline": "IASB moves to require lessees to disclose total lease cash outflows",
+     "status": "published",
+     "lens": "Accounting & reporting"
+    }
+   ],
+   "cost_usd": 0.3683,
+   "market_view": {
+    "status": "off",
+    "reasons": ""
+   },
+   "edition_cost_usd": 1.3642
   }
  ]
 }
