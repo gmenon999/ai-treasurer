@@ -271,9 +271,9 @@
   ]
  },
  "hormuz": {
-  "title": "Crude has followed Hormuz headlines: about $72 before the war, under $75 at the June reopening, about $95 on 1 December",
+  "title": "Crude has followed Hormuz headlines: about $72 before the war, under $75 at the June reopening, about $96 on 2 December",
   "note": "Selected Brent prices as reported on the dates shown, from different sources and contracts (futures or intraday). Not a daily series and not a forecast. Shipping status is as reported; sources differ on whether the strait is fully closed today.",
-  "asof": "2026-12-02",
+  "asof": "2026-12-03",
   "view": "Budget crude-linked costs as a range that depends on whether ships can pass through the Strait of Hormuz, not as one price, and review the plan when the strait's status changes as well as when the price moves.",
   "points": [
    {
@@ -435,6 +435,15 @@
      "name": "CNBC",
      "url": "https://www.cnbc.com/2026/12/01/oil-mideast-disruptions-supply-wti-brent-hormuz.html"
     }
+   },
+   {
+    "d": "2026-12-02",
+    "v": 96.2,
+    "label": "Brent tops 96 after Iran mine claims",
+    "src": {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Brent-Tops-96-as-Iran-Reports-Two-More-Tanker-Mine-Strikes.html"
+    }
    }
   ],
   "events": [
@@ -545,6 +554,15 @@
      "name": "UPI",
      "url": "https://www.upi.com/Top_News/World-News/2026/12/01/iran-hormuz-strait-oil-tankers-mines/9231796155567/"
     }
+   },
+   {
+    "d": "2026-12-02",
+    "t": "Iran reports tanker fire after striking mine on December 2",
+    "kind": "closed",
+    "src": {
+     "name": "Reuters via Internazionale",
+     "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/02/iran-says-tanker-catches-fire-after-hitting-sea-mine-in-strait-of-hormuz"
+    }
    }
   ],
   "bands": [
@@ -570,7 +588,7 @@
    },
    {
     "from": "2026-07-14",
-    "to": "2026-12-02",
+    "to": "2026-12-03",
     "state": "closed"
    }
   ]

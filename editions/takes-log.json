@@ -3007,6 +3007,82 @@
     "reasons": ""
    },
    "edition_cost_usd": 1.3642
+  },
+  {
+   "date": "2026-12-03",
+   "items": [
+    {
+     "headline": "ING Real-time Reporting API feeds live balances straight into Treasury systems",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "Moody's finds CFOs replacing excess cash with term financing matched to need",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "PCAOB amended AS 2201 requires AI controls testing in ICFR audits from 15 December",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "ING separates stablecoins from tokenised deposits as distinct liquidity tools",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "Ant International deploys autonomous AI agents across cross-border Treasury and payments",
+     "status": "published",
+     "lens": "Controls & audit"
+    },
+    {
+     "headline": "Airwallex Shadow Treasurer agent earns autonomy after 20 clean reconciliation cycles",
+     "status": "published",
+     "lens": "Controls & audit"
+    },
+    {
+     "headline": "Billtrust survey finds 82% of B2B Finance Teams see customers paying late",
+     "status": "published",
+     "lens": "Cash & liquidity"
+    },
+    {
+     "headline": "Federal Reserve approves FedNow rule letting intermediaries route instant payments",
+     "status": "published",
+     "lens": "Payments & operations"
+    },
+    {
+     "headline": "Corporates move to tranched FX hedging as 51-75% hedgers fall to 34%",
+     "status": "published",
+     "lens": "Risk"
+    },
+    {
+     "headline": "Dollar index hits 104.9, a 21-month high, as Fed hike odds rise",
+     "status": "published",
+     "lens": "Risk"
+    },
+    {
+     "headline": "ECB set for 17 December hike as eurozone inflation eases to 3.7%",
+     "status": "published",
+     "lens": "Risk"
+    },
+    {
+     "headline": "FinCEN moves to cut UBL UAE's US correspondent access over $775 million flows",
+     "status": "published",
+     "lens": "Regulation & compliance"
+    },
+    {
+     "headline": "IASB proposes lease cash-outflow disclosures after completing IFRS 16 review",
+     "status": "published",
+     "lens": "Accounting & reporting"
+    }
+   ],
+   "cost_usd": 0.2951,
+   "market_view": {
+    "status": "off",
+    "reasons": ""
+   },
+   "edition_cost_usd": 1.1155
   }
  ]
 }
