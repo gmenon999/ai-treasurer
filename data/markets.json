@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-03T17:17:21Z",
+ "generated_utc": "2026-12-04T09:40:16Z",
  "policy": [
   {
    "bank": "Fed",
@@ -10,8 +10,8 @@
    "value": "3.75–4.00%",
    "change_bp": 25,
    "since": "2026-09-17",
-   "checked": "2026-12-03",
-   "asof": "2026-12-03",
+   "checked": "2026-12-04",
+   "asof": "2026-12-04",
    "stale": false
   },
   {
@@ -23,8 +23,8 @@
    "value": "2.50 / 2.65%",
    "change_bp": 25,
    "since": "2026-09-10",
-   "checked": "2026-12-03",
-   "asof": "2026-12-03",
+   "checked": "2026-12-04",
+   "asof": "2026-12-04",
    "stale": false
   },
   {
@@ -36,8 +36,8 @@
    "value": "4.00%",
    "change_bp": 25,
    "since": "2026-11-05",
-   "checked": "2026-12-03",
-   "asof": "2026-12-03",
+   "checked": "2026-12-04",
+   "asof": "2026-12-04",
    "stale": false
   },
   {
@@ -103,9 +103,9 @@
   },
   {
    "name": "€STR",
-   "value": "2.444%",
+   "value": "2.445%",
    "change_bp": 0,
-   "asof": "2026-12-02",
+   "asof": "2026-12-03",
    "source_name": "European Central Bank",
    "source_url": "https://www.ecb.europa.eu/stats/financial_markets_and_interest_rates/euro_short-term_rate/html/index.en.html",
    "id": "estr",
@@ -113,9 +113,9 @@
   },
   {
    "name": "US Treasury 3M",
-   "value": "4.32%",
-   "change_bp": -3,
-   "asof": "2026-11-30",
+   "value": "4.34%",
+   "change_bp": 1,
+   "asof": "2026-12-03",
    "source_name": "US Treasury",
    "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
    "id": "ust3m",
@@ -123,9 +123,9 @@
   },
   {
    "name": "US Treasury 2Y",
-   "value": "4.74%",
-   "change_bp": 5,
-   "asof": "2026-11-30",
+   "value": "4.86%",
+   "change_bp": 0,
+   "asof": "2026-12-03",
    "source_name": "US Treasury",
    "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
    "id": "ust2y",
@@ -133,9 +133,9 @@
   },
   {
    "name": "US Treasury 10Y",
-   "value": "4.93%",
-   "change_bp": -1,
-   "asof": "2026-11-30",
+   "value": "5.08%",
+   "change_bp": 1,
+   "asof": "2026-12-03",
    "source_name": "US Treasury",
    "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
    "id": "ust10y",
@@ -206,10 +206,6 @@
  ],
  "notes": "Figures as published by the sources shown, on the dates shown. The Qatari riyal is pegged at QAR 3.64 per USD. Not live market data and not investment advice.",
  "errors": [
-  "ust3m: 404 Client Error: Not Found for url: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv",
-  "ust2y: 404 Client Error: Not Found for url: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv",
-  "ust10y: 404 Client Error: Not Found for url: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv",
-  "market history estr: 503 Server Error: Service Temporarily Unavailable for url: https://data-api.ecb.europa.eu/service/data/EST/B.EU000A2X2A25.WT?startPeriod=2026-10-19&format=csvdata",
-  "market history ust3m/ust2y/ust10y: 404 Client Error: Not Found for url: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv"
+  "market history estr: 503 Server Error: Service Temporarily Unavailable for url: https://data-api.ecb.europa.eu/service/data/EST/B.EU000A2X2A25.WT?startPeriod=2026-10-19&format=csvdata"
  ]
 }
