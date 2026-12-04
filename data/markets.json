@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-04T09:40:16Z",
+ "generated_utc": "2026-12-04T10:52:51Z",
  "policy": [
   {
    "bank": "Fed",
@@ -43,14 +43,14 @@
   {
    "bank": "RBI",
    "label": "Repo rate",
-   "source_name": "Upstox (RBI MPC, 7 Oct 2026)",
-   "source_url": "https://upstox.com/news/market-news/economy/rbi-mpc-meeting-october-7-2026-live-updates-governor-sanjay-malhotra-speech-repo-rate-hike-key-highlights/liveblog-201398/",
+   "source_name": "Business Standard (RBI MPC, 4 Dec 2026)",
+   "source_url": "https://www.business-standard.com/amp/finance/news/rbi-mpc-december-2026-repo-rate-hike-inflation-growth-gdp-sanjay-malhotra-126120400168_1.html",
    "id": "rbi",
-   "value": "5.50%",
-   "change_bp": 25,
-   "since": "2026-10-07",
-   "checked": "2026-11-09",
-   "asof": "2026-11-09",
+   "value": "6.00%",
+   "change_bp": 50,
+   "since": "2026-12-04",
+   "checked": "2026-12-04",
+   "asof": "2026-12-04",
    "stale": false
   },
   {
@@ -205,7 +205,5 @@
   }
  ],
  "notes": "Figures as published by the sources shown, on the dates shown. The Qatari riyal is pegged at QAR 3.64 per USD. Not live market data and not investment advice.",
- "errors": [
-  "market history estr: 503 Server Error: Service Temporarily Unavailable for url: https://data-api.ecb.europa.eu/service/data/EST/B.EU000A2X2A25.WT?startPeriod=2026-10-19&format=csvdata"
- ]
+ "errors": []
 }
