@@ -271,9 +271,9 @@
   ]
  },
  "hormuz": {
-  "title": "Crude has followed Hormuz headlines: about $72 before the war, under $75 at the June reopening, about $96 on 2 December",
+  "title": "Crude has followed Hormuz headlines: about $72 before the war, under $75 at the June reopening, about $93 on 3 December",
   "note": "Selected Brent prices as reported on the dates shown, from different sources and contracts (futures or intraday). Not a daily series and not a forecast. Shipping status is as reported; sources differ on whether the strait is fully closed today.",
-  "asof": "2026-12-03",
+  "asof": "2026-12-04",
   "view": "Budget crude-linked costs as a range that depends on whether ships can pass through the Strait of Hormuz, not as one price, and review the plan when the strait's status changes as well as when the price moves.",
   "points": [
    {
@@ -444,6 +444,15 @@
      "name": "OilPrice.com",
      "url": "https://oilprice.com/Latest-Energy-News/World-News/Brent-Tops-96-as-Iran-Reports-Two-More-Tanker-Mine-Strikes.html"
     }
+   },
+   {
+    "d": "2026-12-03",
+    "v": 92.94,
+    "label": "Brent falls as Gulf supply concerns offset US inventory",
+    "src": {
+     "name": "Reuters",
+     "url": "https://www.aol.com/articles/oil-rises-third-day-gulf-021317000.html"
+    }
    }
   ],
   "events": [
@@ -563,6 +572,15 @@
      "name": "Reuters via Internazionale",
      "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/02/iran-says-tanker-catches-fire-after-hitting-sea-mine-in-strait-of-hormuz"
     }
+   },
+   {
+    "d": "2026-12-03",
+    "t": "IRGC claims oil tanker exploded after hitting sea mine",
+    "kind": "war",
+    "src": {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/5f374b32b07b/world/middle-east/irans-revolutionary-guards-say-tanker-hit-sea-mine-strait-hormuz-2026-12-03/"
+    }
    }
   ],
   "bands": [
@@ -588,7 +606,7 @@
    },
    {
     "from": "2026-07-14",
-    "to": "2026-12-03",
+    "to": "2026-12-04",
     "state": "closed"
    }
   ]

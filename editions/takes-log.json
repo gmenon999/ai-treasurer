@@ -3083,6 +3083,70 @@
     "reasons": ""
    },
    "edition_cost_usd": 1.1155
+  },
+  {
+   "date": "2026-12-04",
+   "items": [
+    {
+     "headline": "TMS-ERP links move to APIs and webhooks for real-time reconciliation",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "Top corporates convert to cash in 24.2 days against 44.4 for laggards",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "SEC Chair says human judgment stays central to AI controls in reporting",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "ING separates tokenised deposits from stablecoins as distinct liquidity tools",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "Noah and Catena launch platform for autonomous AI agents in cross-border payments",
+     "status": "dropped",
+     "lens": "Controls & audit",
+     "reasons": "The claim 'Only payments outside those rules stop for a human' overstates the source. The source says Catena enforces 'human approvals' and 'approval thresholds' set by the business, so some payments inside the rules can still need human sign-off. The source says only that payments falling outside t"
+    },
+    {
+     "headline": "SWIFT delays SR2026 structured-address deadline as over 60% stay unstructured",
+     "status": "published",
+     "lens": "Payments & operations"
+    },
+    {
+     "headline": "Markets price 94% odds of 25bp Fed hike on 9 December",
+     "status": "published",
+     "lens": "Risk"
+    },
+    {
+     "headline": "Dollar index hits 105.10, highest since March 2025, on Fed hike bets",
+     "status": "dropped",
+     "lens": "Risk",
+     "reasons": "no verdict from checker"
+    },
+    {
+     "headline": "FinCEN moves to cut United Bank Limited's UAE branches from U.S. correspondent banking",
+     "status": "published",
+     "lens": "Regulation & compliance"
+    },
+    {
+     "headline": "IASB closes IFRS 16 review and proposes lease cash-outflow disclosure",
+     "status": "dropped",
+     "lens": "Accounting & reporting",
+     "reasons": "no verdict from checker"
+    }
+   ],
+   "cost_usd": 0.3109,
+   "market_view": {
+    "status": "off",
+    "reasons": ""
+   },
+   "edition_cost_usd": 1.282
   }
  ]
 }

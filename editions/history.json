@@ -1,173 +1,6 @@
 {
  "days": [
   {
-   "date": "2026-11-19",
-   "note_headline": "Treasury AI now pays for itself, and auditors are setting the evidence bar",
-   "note_opening": "AI in Treasury now delivers measurable returns, and audit oversight is moving as fast. Flex put $50 million of idle cash to work through Atlar AI agents, earning 5x ROI in year one. The PCAOB created a Super Intelligence",
-   "items": [
-    {
-     "headline": "Atlar AI agents put Flex's idle $50 million to work overnight",
-     "urls": [
-      "https://www.atlar.com/customer-stories/flex"
-     ],
-     "beat": "ai_agentic",
-     "summary": "Flex uses Atlar AI agents to move cash from operating funds into overnight liquidity funds each night, logging every transfer for treasurer review. The programme put $50 million of zero-yield balances to work and delivered 5x ROI in year one, with oversight intact.",
-     "sources": [
-      {
-       "name": "Atlar",
-       "url": "https://www.atlar.com/customer-stories/flex"
-      }
-     ]
-    },
-    {
-     "headline": "Google Treasury runs three AI agents across 60+ countries, piloting with HSBC",
-     "urls": [
-      "https://treasurytoday.com/insight-and-analysis/sibos26-google-treasury-shares-ai-end-uses/",
-      "https://conference.financialprofessionals.org/program/overview/pinnacle-award-finalist"
-     ],
-     "beat": "treasury_tech",
-     "summary": "Google Treasury has built a three-agent AI system that runs daily liquidity across 60+ countries, forecasting cash flows, collecting counterparty rates and recommending investments that managers approve. The HSBC pilot in India and Taiwan shows banks being drawn into agent workflows.",
-     "sources": [
-      {
-       "name": "Treasury Today",
-       "url": "https://treasurytoday.com/insight-and-analysis/sibos26-google-treasury-shares-ai-end-uses/"
-      },
-      {
-       "name": "AFP Conference",
-       "url": "https://conference.financialprofessionals.org/program/overview/pinnacle-award-finalist"
-      }
-     ]
-    },
-    {
-     "headline": "Citi finds 72% of corporates rank trapped liquidity release first",
-     "urls": [
-      "https://www.manilatimes.net/2026/10/13/news/national/firms-prioritizing-liquidity-cash-flow-management/2443952",
-      "https://eastandpartners.com/news/citi-institute-gps-the-world-rewired/"
-     ],
-     "beat": "cash",
-     "summary": "Citi research in October 2026 found 72% of global companies name releasing trapped liquidity as their top strategic priority for the next 12 months, up from 66% at the start of 2026. And 64% see supply-chain cash extraction as a key working-capital driver.",
-     "sources": [
-      {
-       "name": "The Manila Times",
-       "url": "https://www.manilatimes.net/2026/10/13/news/national/firms-prioritizing-liquidity-cash-flow-management/2443952"
-      },
-      {
-       "name": "East & Partners / Citi GPS",
-       "url": "https://eastandpartners.com/news/citi-institute-gps-the-world-rewired/"
-      }
-     ]
-    },
-    {
-     "headline": "HSBC launches HSBCnio, letting client AI tools reach account data via MCP",
-     "urls": [
-      "https://www.about.hsbc.com.sg/news-and-media/singapore-treasurers-shift-from-ai-experimentation-to-implementation-hsbc-report"
-     ],
-     "beat": "payments",
-     "summary": "HSBC rolled out HSBCnio in September 2026, linking banking services to corporate workflows through web, mobile and API channels. Its Model Context Protocol lets clients' AI tools access authorised account data under permission-based controls, making access rights a Treasury governance question.",
-     "sources": [
-      {
-       "name": "HSBC Singapore",
-       "url": "https://www.about.hsbc.com.sg/news-and-media/singapore-treasurers-shift-from-ai-experimentation-to-implementation-hsbc-report"
-      }
-     ]
-    },
-    {
-     "headline": "PCAOB sets up Super Intelligence Unit to police AI misconduct in audits",
-     "urls": [
-      "https://www.cpapracticeadvisor.com/2026/11/11/pcaob-creates-five-units-within-enforcement-division/193684/"
-     ],
-     "beat": "regulation",
-     "summary": "On 11 November 2026 the PCAOB created a Super Intelligence Unit inside its enforcement division, focused on emerging risks and possible misconduct from AI use in audits. Finance Teams using AI in close and reporting face sharper auditor scrutiny.",
-     "sources": [
-      {
-       "name": "CPA Practice Advisor",
-       "url": "https://www.cpapracticeadvisor.com/2026/11/11/pcaob-creates-five-units-within-enforcement-division/193684/"
-      }
-     ]
-    },
-    {
-     "headline": "Fed minutes point to further hikes, with 95% odds priced for December",
-     "urls": [
-      "https://www.cnbc.com/2026/11/18/fed-minutes-october-2026.html",
-      "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a1.htm"
-     ],
-     "beat": "risk",
-     "summary": "October minutes published 18 November 2026 show almost all Fed participants expect further increases to return inflation to 2%. Markets price a 95% chance of a December hike. The median projection is 4.1% at end-2026 and 2027, keeping Treasury planning on higher for longer.",
-     "sources": [
-      {
-       "name": "CNBC",
-       "url": "https://www.cnbc.com/2026/11/18/fed-minutes-october-2026.html"
-      },
-      {
-       "name": "Federal Reserve Board",
-       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a1.htm"
-      }
-     ]
-    },
-    {
-     "headline": "HKMA and SWIFT test tokenised deposits for 24/7 cross-border payments",
-     "urls": [
-      "https://www.coindesk.com/business/2026/11/17/hong-kong-swift-test-tokenized-deposits-as-banks-chase-stablecoin-style-speed"
-     ],
-     "beat": "digital",
-     "summary": "The Hong Kong Monetary Authority says HSBC, Standard Chartered and Bank of China are testing SWIFT's blockchain ledger with Project Ensemble for tokenised-asset and tokenised-deposit settlement. The exploratory project targets 24/7 cross-border payments using bank account-based tokens, at stablecoin speed without private-issuer risk.",
-     "sources": [
-      {
-       "name": "CoinDesk",
-       "url": "https://www.coindesk.com/business/2026/11/17/hong-kong-swift-test-tokenized-deposits-as-banks-chase-stablecoin-style-speed"
-      }
-     ]
-    },
-    {
-     "headline": "Dollar index hits 19-month high of 103.87 as Fed eyes December hike",
-     "urls": [
-      "https://www.cnbc.com/2026/11/18/dollar-holds-near-19-month-high-as-data-supports-case-for-rate-hikes.html",
-      "https://www.fxstreet.com/news/euro-remains-depressed-below-11000-following-mixed-eurozone-inflation-data-202611181035.html"
-     ],
-     "beat": "markets_macro",
-     "summary": "The US dollar index rose to 103.87 on 18 November, a 19-month peak, and EUR/USD slipped to 1.0965 after hawkish Fed inflation remarks and strong US data. Nearly all Fed officials expect a quarter-point December increase, lifting Treasury yields and repricing euro exposures.",
-     "sources": [
-      {
-       "name": "CNBC",
-       "url": "https://www.cnbc.com/2026/11/18/dollar-holds-near-19-month-high-as-data-supports-case-for-rate-hikes.html"
-      },
-      {
-       "name": "FX Street",
-       "url": "https://www.fxstreet.com/news/euro-remains-depressed-below-11000-following-mixed-eurozone-inflation-data-202611181035.html"
-      }
-     ]
-    },
-    {
-     "headline": "EU sanctions 113 more Russian individuals and entities, including financial institutions",
-     "urls": [
-      "https://www.consilium.europa.eu/en/press/press-releases/2026/11/16/ukraine-eu-lists-113-individuals-and-entities-to-further-restrict-russia-s-ability-to-finance-its-war-of-aggression/"
-     ],
-     "beat": "financial_crime",
-     "summary": "On 16 November 2026 the EU Council added restrictive measures on 113 individuals and entities, among them financial institutions and energy companies, to curb Russia's war financing and shadow fleet support. Screening lists and counterparty checks need updating promptly.",
-     "sources": [
-      {
-       "name": "Council of the European Union",
-       "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/11/16/ukraine-eu-lists-113-individuals-and-entities-to-further-restrict-russia-s-ability-to-finance-its-war-of-aggression/"
-      }
-     ]
-    },
-    {
-     "headline": "IAASB approves first quality management guide for AI-enabled audit tools",
-     "urls": [
-      "https://www.iaasb.org/news-events/2026-11/iaasb-publishes-first-guide-quality-management-ai-enabled-technological-tools"
-     ],
-     "beat": "reporting",
-     "summary": "On 28 October 2026 the IAASB approved the first in a series of guides applying audit quality standards to AI-enabled tools, with firm-level and engagement-level controls guidance due in early 2027. Controllers should expect tighter questions on AI-generated evidence.",
-     "sources": [
-      {
-       "name": "IAASB",
-       "url": "https://www.iaasb.org/news-events/2026-11/iaasb-publishes-first-guide-quality-management-ai-enabled-technological-tools"
-      }
-     ]
-    }
-   ]
-  },
-  {
    "date": "2026-11-24",
    "note_headline": "Money and agents now run around the clock, so Finance controls must too",
    "note_opening": "Treasury and Finance now operate on rails that never close, run by software agents. DBS and JPMorgan's Kinexys deployed instant 24/7 USD transfers between the United States and Singapore on 16 November 2026. Hyundai Card",
@@ -2107,6 +1940,163 @@
       {
        "name": "IASB Update November 2026",
        "url": "https://www.ifrs.org/news-and-events/updates/iasb/2026/iasb-update-november-2026/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "note_headline": "Costlier dollars and tighter disclosure make cash discipline Finance's first line of defence",
+   "note_opening": "Cash is getting dearer and more visible at once. Derivatives markets priced 94% odds of a 25-basis-point Fed hike on 9 December, lifting the range to 4.00%–4.25%, and the dollar index reached 105.10, its highest since Ma",
+   "items": [
+    {
+     "headline": "Noah and Catena launch platform for autonomous AI agents in cross-border payments",
+     "urls": [
+      "https://noah.com/blog/noah-agentic-finance-platform"
+     ],
+     "beat": "ai_agentic",
+     "summary": "Stablecoin infrastructure provider Noah launched its Agentic Finance Platform with Catena on 3 December 2026, letting autonomous AI agents run cross-border Treasury and digital payments with governance controls built in. The question for treasurers is whose limits apply when agents move cash.",
+     "sources": [
+      {
+       "name": "Noah",
+       "url": "https://noah.com/blog/noah-agentic-finance-platform"
+      }
+     ]
+    },
+    {
+     "headline": "TMS-ERP links move to APIs and webhooks for real-time reconciliation",
+     "urls": [
+      "https://www.embat.io/blog/api-driven-treasury-how-to-integrate-your-tms-with-erps-and-banks"
+     ],
+     "beat": "treasury_tech",
+     "summary": "Modern Treasury management systems now post to ERP systems through REST APIs, OData and webhooks, entering transactions immediately rather than via file exports. Treasurers can run cash, risk and payments from one interface, and controllers gain faster, cleaner reconciliation.",
+     "sources": [
+      {
+       "name": "Embat",
+       "url": "https://www.embat.io/blog/api-driven-treasury-how-to-integrate-your-tms-with-erps-and-banks"
+      }
+     ]
+    },
+    {
+     "headline": "Top corporates convert to cash in 24.2 days against 44.4 for laggards",
+     "urls": [
+      "https://www.pymnts.com/loans/working-capital/2026/chief-financial-officers-shift-working-capital-strategy-from-holding-cash-moving-it/"
+     ],
+     "beat": "cash",
+     "summary": "CFOs are moving working-capital strategy away from holding excess cash towards faster collections. Top performers turn investments and receivables into cash in 24.2 days versus 44.4 days for laggards, making invoicing speed and dispute resolution core cash-movement tools for treasurers.",
+     "sources": [
+      {
+       "name": "PYMNTS",
+       "url": "https://www.pymnts.com/loans/working-capital/2026/chief-financial-officers-shift-working-capital-strategy-from-holding-cash-moving-it/"
+      }
+     ]
+    },
+    {
+     "headline": "SWIFT delays SR2026 structured-address deadline as over 60% stay unstructured",
+     "urls": [
+      "https://thefintechlog.com/article/swift-defers-iso-20022-address-deadline-as-banks-struggle-with-structured-data/"
+     ],
+     "beat": "payments",
+     "summary": "SWIFT has postponed the mandatory structured-address requirement for ISO 20022 messages under SR2026 after finding over 60% of payment addresses remain unstructured. An industry consultation is under way, with a revised timeline due by December 2026, giving payments teams breathing room, not a reprieve.",
+     "sources": [
+      {
+       "name": "The Fintech Log",
+       "url": "https://thefintechlog.com/article/swift-defers-iso-20022-address-deadline-as-banks-struggle-with-structured-data/"
+      }
+     ]
+    },
+    {
+     "headline": "SEC Chair says human judgment stays central to AI controls in reporting",
+     "urls": [
+      "https://www.sec.gov/newsroom/speeches-statements/hohl-statement-responsible-use-of-super-intelligence-in-financial-reporting-the-guiding-principles-still-hold-120326"
+     ],
+     "beat": "regulation",
+     "summary": "In a 3 December 2026 statement on super-intelligence controls in financial reporting, the SEC Chair reaffirmed that management owns the precision controls preventing material misstatements. Entity-level, IT general and process-level controls must be tailored to AI-related risks, putting AI-assisted close processes in scope.",
+     "sources": [
+      {
+       "name": "SEC",
+       "url": "https://www.sec.gov/newsroom/speeches-statements/hohl-statement-responsible-use-of-super-intelligence-in-financial-reporting-the-guiding-principles-still-hold-120326"
+      }
+     ]
+    },
+    {
+     "headline": "Markets price 94% odds of 25bp Fed hike on 9 December",
+     "urls": [
+      "https://www.cnbc.com/2026/12/03/treasury-yields-bonds-fed.html",
+      "https://andramarkets.com/fed-rates/"
+     ],
+     "beat": "risk",
+     "summary": "On 3 December 2026, derivatives markets priced 94% odds of a 25bp Federal Reserve hike on 9 December, taking the policy range to 4.00%–4.25%. Treasury yields hit two-year highs and multiple further hikes are priced into early 2027, pressuring floating-rate corporate debt.",
+     "sources": [
+      {
+       "name": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/03/treasury-yields-bonds-fed.html"
+      },
+      {
+       "name": "Andra Markets",
+       "url": "https://andramarkets.com/fed-rates/"
+      }
+     ]
+    },
+    {
+     "headline": "ING separates tokenised deposits from stablecoins as distinct liquidity tools",
+     "urls": [
+      "https://www.ingwb.com/en/insights/news/switzerland/from-experimental-to-expected-stablecoins-tokenised-deposits-and-the-rise-of-programmable-liquidity-in-treasury"
+     ],
+     "beat": "digital",
+     "summary": "ING analysis argues tokenised deposits remain commercial bank money inside banking networks, suited to liquidity within connected environments, while stablecoins act as transferable settlement instruments between unconnected participants. The choice for treasurers depends on where counterparties actually sit.",
+     "sources": [
+      {
+       "name": "ING",
+       "url": "https://www.ingwb.com/en/insights/news/switzerland/from-experimental-to-expected-stablecoins-tokenised-deposits-and-the-rise-of-programmable-liquidity-in-treasury"
+      }
+     ]
+    },
+    {
+     "headline": "Dollar index hits 105.10, highest since March 2025, on Fed hike bets",
+     "urls": [
+      "https://www.cnbc.com/2026/12/03/dollar-rallies-on-us-growth-interest-rate-bets.html"
+     ],
+     "beat": "markets_macro",
+     "summary": "On 3 December the US dollar index rose to 105.10, its highest since March 2025, on expectations of a 25bp Fed hike on 9 December. The euro fell to 1.0805, sterling slipped below 1.30 and the yen weakened to near 161, leaving traders alert to intervention.",
+     "sources": [
+      {
+       "name": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/03/dollar-rallies-on-us-growth-interest-rate-bets.html"
+      }
+     ]
+    },
+    {
+     "headline": "FinCEN moves to cut United Bank Limited's UAE branches from U.S. correspondent banking",
+     "urls": [
+      "https://www.fincen.gov/news/news-releases/operation-economic-outcast-targets-uae-branches-pakistan-based-bank/",
+      "https://home.treasury.gov/news/press-releases/sb0702"
+     ],
+     "beat": "financial_crime",
+     "summary": "On 2 December 2026 FinCEN proposed cutting United Bank Limited's UAE branches from U.S. correspondent banking over $775 million in Iran-linked flows since January 2024. Alongside 30 exchange houses designated on 23 November, it identified $14.7 billion in suspected shadow banking, widening screening risk.",
+     "sources": [
+      {
+       "name": "U.S. Department of the Treasury / FinCEN",
+       "url": "https://www.fincen.gov/news/news-releases/operation-economic-outcast-targets-uae-branches-pakistan-based-bank/"
+      },
+      {
+       "name": "U.S. Department of the Treasury / FinCEN",
+       "url": "https://home.treasury.gov/news/press-releases/sb0702"
+      }
+     ]
+    },
+    {
+     "headline": "IASB closes IFRS 16 review and proposes lease cash-outflow disclosure",
+     "urls": [
+      "https://www.ifrs.org/news-and-events/news/2026/11/pir-ifrs-16-concludes-identifies-targeted-improvements/"
+     ],
+     "beat": "reporting",
+     "summary": "On 23 November 2026 the IASB completed its IFRS 16 post-implementation review, finding the standard works as intended but lease cash flows lack transparency. It tentatively decided lessees must disclose total cash outflow components in the Statement of Cash Flows, sharpening scrutiny of lease-driven cash.",
+     "sources": [
+      {
+       "name": "IFRS News",
+       "url": "https://www.ifrs.org/news-and-events/news/2026/11/pir-ifrs-16-concludes-identifies-targeted-improvements/"
       }
      ]
     }
