@@ -2101,6 +2101,182 @@
      ]
     }
    ]
+  },
+  {
+   "date": "2026-12-05",
+   "note_headline": "Treasury policy is becoming code, but the SEC keeps humans accountable for it",
+   "note_opening": "Written policy is turning into executable rules, while accountability stays with management. Atlar launched AI agents on 4 December 2026 that test cash sweeps and payments against machine-readable policy before human rev",
+   "items": [
+    {
+     "headline": "Atlar launches AI agents that test sweeps and payments against Treasury policy",
+     "urls": [
+      "https://www.atlar.com/blog/atlars-ai-agents-follow-your-treasury-policy"
+     ],
+     "beat": "ai_agentic",
+     "summary": "Atlar launched AI agents on 4 December 2026 that encode Treasury policies as machine-readable rules. Proposed cash sweeps and payments are tested against those rules before human review, and each action is logged against data, policy and approvals, creating a ready audit trail.",
+     "sources": [
+      {
+       "name": "Atlar Blog",
+       "url": "https://www.atlar.com/blog/atlars-ai-agents-follow-your-treasury-policy"
+      }
+     ]
+    },
+    {
+     "headline": "Federal Reserve finalises FedNow cross-border rule from 4 January 2027",
+     "urls": [
+      "https://www.frbservices.org/news/press-releases/fednow-enables-cross-border-capabilities/"
+     ],
+     "beat": "treasury_tech",
+     "summary": "The Federal Reserve approved a final rule on 30 November letting FedNow participants send instant payments internationally via correspondent banks from 4 January 2027. Enhanced ISO 20022 formats carry richer data, improving transparency and traceability for treasurers managing cross-border flows.",
+     "sources": [
+      {
+       "name": "Federal Reserve Financial Services",
+       "url": "https://www.frbservices.org/news/press-releases/fednow-enables-cross-border-capabilities/"
+      }
+     ]
+    },
+    {
+     "headline": "SWIFT extends ISO 20022 structured-address migration into 2027",
+     "urls": [
+      "https://paymentssignal.com/learn/cbpr-plus/iso-20022-migration-timeline"
+     ],
+     "beat": "treasury_tech",
+     "summary": "SWIFT confirmed in December 2026 that unstructured postal addresses remain technically accepted for ISO 20022 beyond the initial cutoff, after global banking groups requested more time. Hybrid and fully structured addresses are already supported, with full migration expected in 2027, easing address-data clean-up pressure.",
+     "sources": [
+      {
+       "name": "Payments Signal",
+       "url": "https://paymentssignal.com/learn/cbpr-plus/iso-20022-migration-timeline"
+      }
+     ]
+    },
+    {
+     "headline": "Top corporates convert to cash in 24.2 days versus 44.4 for laggards",
+     "urls": [
+      "https://www.pymnts.com/loans/working-capital/2026/top-cfos-are-78percent-more-likely-to-use-working-capital-for-growth/"
+     ],
+     "beat": "cash",
+     "summary": "The PYMNTS Growth Corporates Working Capital Index rose to 54.6 in 2025 from 49.1 in 2023. Best-in-class firms turn investments and receivables into cash in 24.2 days, against 44.4 for the bottom quartile, a gap that reflects Treasury execution.",
+     "sources": [
+      {
+       "name": "PYMNTS",
+       "url": "https://www.pymnts.com/loans/working-capital/2026/top-cfos-are-78percent-more-likely-to-use-working-capital-for-growth/"
+      }
+     ]
+    },
+    {
+     "headline": "Bank of America adds self-service account administration to CashPro",
+     "urls": [
+      "https://newsroom.bankofamerica.com/content/newsroom/press-releases/2026/12/bank-of-america-enhances-cashpro-with-new-features-to-simplify-a",
+      "https://www.pymnts.com/news/banking/2026/bank-of-america-adds-self-service-account-management-features-to-cashpro/"
+     ],
+     "beat": "payments",
+     "summary": "Bank of America enhanced CashPro on 2 December 2026 with guided deposit account opening and real-time application tracking, plus signer maintenance with authority-level management. API integration with Treasury and ERP systems aims to cut manual processes in bank account administration.",
+     "sources": [
+      {
+       "name": "Bank of America Newsroom",
+       "url": "https://newsroom.bankofamerica.com/content/newsroom/press-releases/2026/12/bank-of-america-enhances-cashpro-with-new-features-to-simplify-a"
+      },
+      {
+       "name": "PYMNTS",
+       "url": "https://www.pymnts.com/news/banking/2026/bank-of-america-adds-self-service-account-management-features-to-cashpro/"
+      }
+     ]
+    },
+    {
+     "headline": "SEC says human judgment stays central to AI controls over financial reporting",
+     "urls": [
+      "https://www.sec.gov/newsroom/speeches-statements/hohl-statement-responsible-use-of-super-intelligence-in-financial-reporting-the-guiding-principles-still-hold-120326"
+     ],
+     "beat": "regulation",
+     "summary": "SEC leadership reiterated on 3 December 2026 that management responsibility for ICFR controls remains paramount despite AI adoption. Human involvement is required at entity, IT and process levels, with risks calling for top-down, risk-based control design across Finance.",
+     "sources": [
+      {
+       "name": "SEC",
+       "url": "https://www.sec.gov/newsroom/speeches-statements/hohl-statement-responsible-use-of-super-intelligence-in-financial-reporting-the-guiding-principles-still-hold-120326"
+      }
+     ]
+    },
+    {
+     "headline": "Corporates shift to tranched FX hedging as average hedge ratio falls to 34%",
+     "urls": [
+      "https://treasurytoday.com/cash-liquidity-management/forwards-still-a-strong-option-for-hedging-fx-risk/"
+     ],
+     "beat": "risk",
+     "summary": "Milltech's Q2 2026 hedging monitor found hedge ratios and tenors at record lows, with the average ratio falling to 34% from 54%. Firms favour tactical, tranched cover over locked 12-month hedges, even though 88% report unhedged FX losses, leaving earnings more exposed.",
+     "sources": [
+      {
+       "name": "Treasury Today",
+       "url": "https://treasurytoday.com/cash-liquidity-management/forwards-still-a-strong-option-for-hedging-fx-risk/"
+      }
+     ]
+    },
+    {
+     "headline": "HSBC pilot shows 24/7 tokenised settlement into yield-bearing money market funds",
+     "urls": [
+      "https://www.about.us.hsbc.com/newsroom/press-releases/uber-completes-pilot-of-a-first-ever-on-chain-liquidity-and-settlement-solution-on-a-public-network"
+     ],
+     "beat": "digital",
+     "summary": "HSBC completed a pilot in November 2026 with Franklin Templeton, Tradeweb and Fireblocks in which treasurers used HSBC tokenised deposits to buy Franklin Templeton tokenised money market funds via delivery-versus-payment on Canton Network. Weekend liquidation points to 24/7 settlement while cash keeps earning yield.",
+     "sources": [
+      {
+       "name": "HSBC",
+       "url": "https://www.about.us.hsbc.com/newsroom/press-releases/uber-completes-pilot-of-a-first-ever-on-chain-liquidity-and-settlement-solution-on-a-public-network"
+      }
+     ]
+    },
+    {
+     "headline": "Dollar index breaks 105.00 for the first time since March 2025",
+     "urls": [
+      "https://www.cnbc.com/2026/12/03/dollar-rallies-on-us-growth-interest-rate-bets.html",
+      "https://www.fxstreet.com/news/united-states-dollar-index-strengthens-above-10500-ahead-of-us-nfp-data-202612040455"
+     ],
+     "beat": "markets_macro",
+     "summary": "The US Dollar Index broke through 105.00 on 3-4 December 2026, reaching 105.10, its first time above that level since March 2025. Markets priced a December Fed rate hike and further tightening into 2027, sharpening FX and dollar funding exposures.",
+     "sources": [
+      {
+       "name": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/03/dollar-rallies-on-us-growth-interest-rate-bets.html"
+      },
+      {
+       "name": "FXStreet",
+       "url": "https://www.fxstreet.com/news/united-states-dollar-index-strengthens-above-10500-ahead-of-us-nfp-data-202612040455"
+      }
+     ]
+    },
+    {
+     "headline": "OFAC sanctions 30 exchange houses over $14.7 billion Iran shadow banking flows",
+     "urls": [
+      "https://www.steptoe.com/en/news-publications/stepwise-risk-outlook/sanctions-update-december-1-2026.html"
+     ],
+     "beat": "financial_crime",
+     "summary": "OFAC designated 30 exchange houses, front companies and facilitators on 23 November 2026 under Operation Economic Outcast, alleging roles in Iran's shadow banking network. Targets sit mainly in Dubai, Hong Kong and Turkey and allegedly moved about $14.7 billion, sharpening screening risk on those corridors.",
+     "sources": [
+      {
+       "name": "Steptoe",
+       "url": "https://www.steptoe.com/en/news-publications/stepwise-risk-outlook/sanctions-update-december-1-2026.html"
+      }
+     ]
+    },
+    {
+     "headline": "ISSB begins balloting greenhouse gas taxonomy update ahead of April 2027 release",
+     "urls": [
+      "https://www.ifrs.org/news-and-events/updates/issb/2026/issb-update-november-2026/",
+      "https://www.ifrs.org/content/dam/ifrs/meetings/2026/november/issb/ap7-feedback-sustainability-disclosure-taxonomy-update.pdf"
+     ],
+     "beat": "reporting",
+     "summary": "The ISSB began pre-ballot review on 19 November 2026 of IFRS Sustainability Disclosure Taxonomy updates covering greenhouse gas emissions and financial activity types. Final publication is planned for April 2027, with amendments effective from 1 January 2027, leaving reporting teams little runway.",
+     "sources": [
+      {
+       "name": "IFRS",
+       "url": "https://www.ifrs.org/news-and-events/updates/issb/2026/issb-update-november-2026/"
+      },
+      {
+       "name": "IFRS Staff Paper",
+       "url": "https://www.ifrs.org/content/dam/ifrs/meetings/2026/november/issb/ap7-feedback-sustainability-disclosure-taxonomy-update.pdf"
+      }
+     ]
+    }
+   ]
   }
  ]
 }

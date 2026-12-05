@@ -3147,6 +3147,73 @@
     "reasons": ""
    },
    "edition_cost_usd": 1.282
+  },
+  {
+   "date": "2026-12-05",
+   "items": [
+    {
+     "headline": "Atlar launches AI agents that test sweeps and payments against Treasury policy",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "Federal Reserve finalises FedNow cross-border rule from 4 January 2027",
+     "status": "dropped",
+     "lens": "Payments & operations",
+     "reasons": "The source text is almost entirely CSS plus a page title, so it supports only the title claim that FedNow enables cross-border capability. The take says the page 'confirms that capability' and 'now' describes it, which overstates what was actually read. The action ('ask each of your banks in writing"
+    },
+    {
+     "headline": "SWIFT extends ISO 20022 structured-address migration into 2027",
+     "status": "published",
+     "lens": "Payments & operations"
+    },
+    {
+     "headline": "Top corporates convert to cash in 24.2 days versus 44.4 for laggards",
+     "status": "published",
+     "lens": "Cash & liquidity"
+    },
+    {
+     "headline": "Bank of America adds self-service account administration to CashPro",
+     "status": "published",
+     "lens": "Controls & audit"
+    },
+    {
+     "headline": "SEC says human judgment stays central to AI controls over financial reporting",
+     "status": "published",
+     "lens": "Controls & audit"
+    },
+    {
+     "headline": "Corporates shift to tranched FX hedging as average hedge ratio falls to 34%",
+     "status": "published",
+     "lens": "Risk"
+    },
+    {
+     "headline": "HSBC pilot shows 24/7 tokenised settlement into yield-bearing money market funds",
+     "status": "published",
+     "lens": "Cash & liquidity"
+    },
+    {
+     "headline": "Dollar index breaks 105.00 for the first time since March 2025",
+     "status": "published",
+     "lens": "Risk"
+    },
+    {
+     "headline": "OFAC sanctions 30 exchange houses over $14.7 billion Iran shadow banking flows",
+     "status": "published",
+     "lens": "Regulation & compliance"
+    },
+    {
+     "headline": "ISSB begins balloting greenhouse gas taxonomy update ahead of April 2027 release",
+     "status": "published",
+     "lens": "Accounting & reporting"
+    }
+   ],
+   "cost_usd": 0.5385,
+   "market_view": {
+    "status": "off",
+    "reasons": ""
+   },
+   "edition_cost_usd": 1.798
   }
  ]
 }
