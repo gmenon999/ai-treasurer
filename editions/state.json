@@ -356,7 +356,14 @@
       "human": "Saturday, 5 December 2026",
       "month": "December 2026",
       "file": "/editions/2026-12-05.html"
+    },
+    {
+      "n": 52,
+      "date": "2026-12-06",
+      "human": "Sunday, 6 December 2026",
+      "month": "December 2026",
+      "file": "/editions/2026-12-06.html"
     }
   ],
-  "last_n": 51
+  "last_n": 52
 }
