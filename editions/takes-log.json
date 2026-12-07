@@ -3300,6 +3300,78 @@
     "reasons": ""
    },
    "edition_cost_usd": 1.2743
+  },
+  {
+   "date": "2026-12-07",
+   "items": [
+    {
+     "headline": "Atlar agents test sweeps and payments against policy before treasurers approve",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "45% of Treasury leaders rank cash forecasting as top 2027 priority",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "PCAOB AS 2201 changes bring AI models into ICFR audits from 15 December",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "Dollar index crosses 105.00 for first time since March 2025",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "Deutsche Bank sees 2027 Treasury focus turning to internal liquidity",
+     "status": "published",
+     "lens": "Cash & liquidity"
+    },
+    {
+     "headline": "Bank of America sees Asia multinationals centralising surplus liquidity at headquarters",
+     "status": "published",
+     "lens": "Cash & liquidity"
+    },
+    {
+     "headline": "SWIFT shared ledger carries live tokenised deposits for 17 banks, 24/7",
+     "status": "published",
+     "lens": "Payments & operations"
+    },
+    {
+     "headline": "Fed priced at 97%+ odds of hiking 25bp to 4.00%-4.25%",
+     "status": "published",
+     "lens": "Risk"
+    },
+    {
+     "headline": "Standard Chartered runs 24/7 tokenised deposits on HKMA's EnsembleTX infrastructure",
+     "status": "published",
+     "lens": "Cash & liquidity"
+    },
+    {
+     "headline": "New York Fed research favours letting stablecoins and tokenised deposits compete",
+     "status": "published",
+     "lens": "Risk"
+    },
+    {
+     "headline": "FATF puts US in enhanced follow-up over beneficial ownership gaps",
+     "status": "published",
+     "lens": "Regulation & compliance"
+    },
+    {
+     "headline": "Auditors must test AI-involved ICFR controls under AS 2201 from 15 December",
+     "status": "dropped",
+     "lens": "Controls & audit",
+     "reasons": "'Under the Change foundation' appears nowhere in the source. It is invented, unexplained jargon and makes the sentence unclear, which fails tests 1 and 4. The implication also gives no timing for the check."
+    }
+   ],
+   "cost_usd": 0.4007,
+   "market_view": {
+    "status": "off",
+    "reasons": ""
+   },
+   "edition_cost_usd": 1.4788
   }
  ]
 }

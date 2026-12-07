@@ -271,9 +271,9 @@
   ]
  },
  "hormuz": {
-  "title": "Crude has followed Hormuz headlines: about $72 before the war, under $75 at the June reopening, about $92 on 4 December",
+  "title": "Crude has followed Hormuz headlines: about $72 before the war, under $75 at the June reopening, about $91 on 6 December",
   "note": "Selected Brent prices as reported on the dates shown, from different sources and contracts (futures or intraday). Not a daily series and not a forecast. Shipping status is as reported; sources differ on whether the strait is fully closed today.",
-  "asof": "2026-12-06",
+  "asof": "2026-12-07",
   "view": "Budget crude-linked costs as a range that depends on whether ships can pass through the Strait of Hormuz, not as one price, and review the plan when the strait's status changes as well as when the price moves.",
   "points": [
    {
@@ -462,6 +462,24 @@
      "name": "Business Recorder",
      "url": "https://www.brecorder.com/news/40452275"
     }
+   },
+   {
+    "d": "2026-12-05",
+    "v": 91.63,
+    "label": "Iran claims three tankers hit mines",
+    "src": {
+     "name": "MAK Times",
+     "url": "https://maktimes.com/strait-of-hormuz-tankers-iran-claims-three-more-oil-tankers-hit-mines-as-brent-crude-falls-to-91-63/"
+    }
+   },
+   {
+    "d": "2026-12-06",
+    "v": 91.44,
+    "label": "IRGC claims five tankers exploded",
+    "src": {
+     "name": "Investing.com",
+     "url": "https://www.investing.com/commodities/brent-oil-historical-data"
+    }
    }
   ],
   "events": [
@@ -599,6 +617,15 @@
      "name": "Reuters/The Hindu",
      "url": "https://www.thehindu.com/news/international/irans-revolutionary-guards-say-three-oil-tankers-hit-naval-mines-in-strait-of-hormuz/article71778585.ece"
     }
+   },
+   {
+    "d": "2026-12-05",
+    "t": "UKMTO reports tankers struck by projectiles near UAE",
+    "kind": "closed",
+    "src": {
+     "name": "HoundCreek Research",
+     "url": "https://houndcreekresearch.com/desk/read/market-moving-2026-12-05-oil-hormuz-aramco"
+    }
    }
   ],
   "bands": [
@@ -624,7 +651,7 @@
    },
    {
     "from": "2026-07-14",
-    "to": "2026-12-06",
+    "to": "2026-12-07",
     "state": "closed"
    }
   ]
