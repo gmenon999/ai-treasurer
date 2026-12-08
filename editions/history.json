@@ -2709,6 +2709,221 @@
      ]
     }
    ]
+  },
+  {
+   "date": "2026-12-08",
+   "note_headline": "Tokenised cash is reaching production just as rising rates make idle balances costly",
+   "note_opening": "Tokenised money is running in production at major banks. Lloyds became the first UK bank to let corporates tokenise deposits and trade tokenised money market funds atomically on 7 December, the day HKMA's EnsembleTX bega",
+   "items": [
+    {
+     "headline": "Noah and Catena launch agentic platform covering Treasury settlements and reconciliation",
+     "urls": [
+      "https://thepaypers.com/fintech/news/noah-launches-agentic-finance-platform-in-partnership-with-catena",
+      "https://ffnews.com/news/step-change-in-financial-services-through-agentic-finance-platform-launch-e4f980cd"
+     ],
+     "beat": "ai_agentic",
+     "summary": "Noah and Catena released an Agentic Finance Platform on 3 December 2026, letting autonomous AI agents run supplier onboarding, invoice processing, cross-border payroll and Treasury settlements. Finance leaders keep control through governance rules, limits and real-time monitoring, which Treasury must define in advance.",
+     "sources": [
+      {
+       "name": "The Paypers",
+       "url": "https://thepaypers.com/fintech/news/noah-launches-agentic-finance-platform-in-partnership-with-catena"
+      },
+      {
+       "name": "FFNews",
+       "url": "https://ffnews.com/news/step-change-in-financial-services-through-agentic-finance-platform-launch-e4f980cd"
+      }
+     ]
+    },
+    {
+     "headline": "DBS and JPMorgan Kinexys go live with 24/7 USD tokenised deposit transfers",
+     "urls": [
+      "https://www.dbs.com/newsroom/DBS_and_Kinexys_by_JP_Morgan_launch_industry_first_247_interoperability_solution_for_cross_border_tokenised_deposit_transfers"
+     ],
+     "beat": "treasury_tech",
+     "summary": "Since 16 November 2026, institutional clients of DBS and JPMorgan Kinexys can make instant USD transfers 24/7 between blockchain-based accounts in the United States and Singapore, weekends included, with no settlement delays. Treasurers can rebalance dollar liquidity across regions outside banking hours.",
+     "sources": [
+      {
+       "name": "DBS Newsroom",
+       "url": "https://www.dbs.com/newsroom/DBS_and_Kinexys_by_JP_Morgan_launch_industry_first_247_interoperability_solution_for_cross_border_tokenised_deposit_transfers"
+      }
+     ]
+    },
+    {
+     "headline": "HKMA's EnsembleTX starts 24/7 tokenised deposit settlement in central bank money",
+     "urls": [
+      "https://www.sc.com/en/press-release/standard-chartered-launches-tokenised-deposits-in-hong-kong/",
+      "https://coinsinsight.com/1111902831/Hong-Kong-Activates-247-Tokenized-Deposit-Settlement"
+     ],
+     "beat": "cash",
+     "summary": "On 7 December, the HKMA's EnsembleTX infrastructure began 24/7 settlement of tokenised deposits in central bank money. Standard Chartered and other major institutions are moving real-time intragroup liquidity outside conventional banking hours, so group cash positions can now shift overnight.",
+     "sources": [
+      {
+       "name": "Standard Chartered",
+       "url": "https://www.sc.com/en/press-release/standard-chartered-launches-tokenised-deposits-in-hong-kong/"
+      },
+      {
+       "name": "Coins Insight",
+       "url": "https://coinsinsight.com/1111902831/Hong-Kong-Activates-247-Tokenized-Deposit-Settlement"
+      }
+     ]
+    },
+    {
+     "headline": "Federal Reserve finalises FedNow cross-border rule, effective 4 January 2027",
+     "urls": [
+      "https://www.frbservices.org/news/press-releases/fednow-enables-cross-border-capabilities/",
+      "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm"
+     ],
+     "beat": "payments",
+     "summary": "The Federal Reserve Board finalised a rule on 1 December letting US banks and credit unions route FedNow instant payments for cross-border transactions through intermediaries, effective 4 January 2027. Correspondent banks carry the international leg, while enhanced ISO 20022 formats add richer data and traceability.",
+     "sources": [
+      {
+       "name": "Federal Reserve Financial Services",
+       "url": "https://www.frbservices.org/news/press-releases/fednow-enables-cross-border-capabilities/"
+      },
+      {
+       "name": "Federal Reserve Board",
+       "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm"
+      }
+     ]
+    },
+    {
+     "headline": "SEC Chief Accountant Kurt Hohl keeps humans accountable for AI in reporting",
+     "urls": [
+      "https://www.sec.gov/newsroom/speeches-statements/hohl-statement-responsible-use-of-super-intelligence-in-financial-reporting-the-guiding-principles-still-hold-120326",
+      "https://news.bloombergtax.com/financial-accounting/sec-warns-of-ai-risks-in-financial-reports-sets-guardrails"
+     ],
+     "beat": "regulation",
+     "summary": "On 3 December 2026, SEC Chief Accountant Kurt Hohl said human judgement must stay central to financial reporting even with AI and super-intelligence systems. He expects safeguards such as automated model-drift alerts, accuracy benchmarks, data-feed validation and human control over prompts and data sources.",
+     "sources": [
+      {
+       "name": "SEC",
+       "url": "https://www.sec.gov/newsroom/speeches-statements/hohl-statement-responsible-use-of-super-intelligence-in-financial-reporting-the-guiding-principles-still-hold-120326"
+      },
+      {
+       "name": "Bloomberg Tax",
+       "url": "https://news.bloombergtax.com/financial-accounting/sec-warns-of-ai-risks-in-financial-reports-sets-guardrails"
+      }
+     ]
+    },
+    {
+     "headline": "Mizuho pauses Asia-Pacific commodity trade financing after Radiant World exposure",
+     "urls": [
+      "https://www.miningweekly.com/article/mizuho-froze-some-commodity-financing-after-radiant-world-fallout-source-and-documents-say-2026-12-02"
+     ],
+     "beat": "risk",
+     "summary": "In early December 2026, Japan's Mizuho Bank paused a key type of commodity financing in Asia-Pacific for two months after fallout from its exposure to Singapore-based iron-ore trader Radiant World. The pause shows how quickly counterparty concentration can cut off commodity funding.",
+     "sources": [
+      {
+       "name": "Mining Weekly",
+       "url": "https://www.miningweekly.com/article/mizuho-froze-some-commodity-financing-after-radiant-world-fallout-source-and-documents-say-2026-12-02"
+      }
+     ]
+    },
+    {
+     "headline": "Fed priced at 95-98% odds to hike to 4.00%-4.25% on 9 December",
+     "urls": [
+      "https://kpmg.com/us/en/articles/2026/december-2026-fed-primer.html",
+      "https://www.itiger.com/news/1102810081"
+     ],
+     "beat": "risk",
+     "summary": "Futures markets show 95-98% odds that the Federal Reserve raises its benchmark rate by 25 basis points to 4.00%-4.25% on 9 December 2026. Dollar hedging costs sit at eight-month highs, with FX implied volatility above 8% for the first time since April.",
+     "sources": [
+      {
+       "name": "KPMG",
+       "url": "https://kpmg.com/us/en/articles/2026/december-2026-fed-primer.html"
+      },
+      {
+       "name": "Tiger Brokers",
+       "url": "https://www.itiger.com/news/1102810081"
+      }
+     ]
+    },
+    {
+     "headline": "Euroclear and Clearstream plan joint DLT network for tokenised assets, targeting 2028",
+     "urls": [
+      "https://www.euroclear.com/newsandinsights/en/press/2026/mr-34-euroclear-clearstream-digital-assets.html"
+     ],
+     "beat": "digital",
+     "summary": "Euroclear and Clearstream announced on 7 December that they will jointly build a European DLT-based network for digital and tokenised assets, aiming to launch in 2028 subject to regulatory approval. The €16 trillion Eurobond market is the first use case, relevant to issuers' funding.",
+     "sources": [
+      {
+       "name": "Euroclear",
+       "url": "https://www.euroclear.com/newsandinsights/en/press/2026/mr-34-euroclear-clearstream-digital-assets.html"
+      }
+     ]
+    },
+    {
+     "headline": "Lloyds launches first UK bank wallet linking tokenised deposits and money market funds",
+     "urls": [
+      "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds/lloyds-launch-private-digital-asset-wallet.html"
+     ],
+     "beat": "digital",
+     "summary": "On 7 December, Lloyds became the first UK bank to offer corporate and institutional clients a digital wallet that tokenises deposits from their Lloyds account and trades tokenised money market funds atomically. Payment and asset transfer settle together, removing delay in short-term cash investment.",
+     "sources": [
+      {
+       "name": "Lloyds Banking Group",
+       "url": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds/lloyds-launch-private-digital-asset-wallet.html"
+      }
+     ]
+    },
+    {
+     "headline": "US 10-year Treasury yield holds above 5% ahead of expected Fed hike",
+     "urls": [
+      "https://www.nuveen.com/global/insights/fixed-income/fixed-income-weekly-commentary",
+      "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all"
+     ],
+     "beat": "markets_macro",
+     "summary": "The 10-year US Treasury yield closed at 5.01% on 7 December 2026, holding above 5% after rising 8 basis points over the week to 5.08% on 3 December. Markets are positioning for a quarter-point Fed increase and $119 billion of Treasury auctions.",
+     "sources": [
+      {
+       "name": "Nuveen Fixed Income",
+       "url": "https://www.nuveen.com/global/insights/fixed-income/fixed-income-weekly-commentary"
+      },
+      {
+       "name": "US Treasury",
+       "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all"
+      }
+     ]
+    },
+    {
+     "headline": "FinCEN proposes cutting United Bank Limited UAE branches from US correspondent banking",
+     "urls": [
+      "https://www.fincen.gov/news/news-releases/operation-economic-outcast-targets-uae-branches-pakistan-based-bank",
+      "https://www.federalregister.gov/documents/2026/12/04/2026-24633/proposal-of-special-measure-regarding-united-bank-limited-uae-as-a-financial-institution-operating"
+     ],
+     "beat": "financial_crime",
+     "summary": "On 2 December 2026, FinCEN proposed severing the United Arab Emirates branches of Pakistan-based United Bank Limited from US correspondent banking, citing money laundering concerns tied to Operation Economic Outcast. Corporates paying through those branches face possible rerouting of US dollar flows.",
+     "sources": [
+      {
+       "name": "FinCEN",
+       "url": "https://www.fincen.gov/news/news-releases/operation-economic-outcast-targets-uae-branches-pakistan-based-bank"
+      },
+      {
+       "name": "Federal Register",
+       "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24633/proposal-of-special-measure-regarding-united-bank-limited-uae-as-a-financial-institution-operating"
+      }
+     ]
+    },
+    {
+     "headline": "IASB completes IFRS 16 review and proposes lease cash-outflow disclosures",
+     "urls": [
+      "https://www.iasplus.com/en/news/2026/11/iasb-meeting-notes",
+      "https://www.veridianconsultancy.com/knowledge-bank/iasb-november-2026-cryptoassets-ifrs-16-ifrs-17-ias-38"
+     ],
+     "beat": "reporting",
+     "summary": "The IASB completed its Post-implementation Review of IFRS 16 on 23 November 2026, finding the standard works as intended. It proposes that lessees disclose total cash outflows for lease payments and where they sit in the statement of cash flows, a fresh reconciliation task.",
+     "sources": [
+      {
+       "name": "Deloitte IAS Plus",
+       "url": "https://www.iasplus.com/en/news/2026/11/iasb-meeting-notes"
+      },
+      {
+       "name": "Veridian Consultancy",
+       "url": "https://www.veridianconsultancy.com/knowledge-bank/iasb-november-2026-cryptoassets-ifrs-16-ifrs-17-ias-38"
+      }
+     ]
+    }
+   ]
   }
  ]
 }
