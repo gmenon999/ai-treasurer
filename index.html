@@ -2722,7 +2722,7 @@
         <div class="mk2" id="mk2">
           <div class="mk2-kick"><b>Rates, Money Markets and FX</b><span><span class="mk2-dot" aria-hidden="true"></span><span id="mk2-asof">Data refreshed every morning</span></span></div>
           <h2 class="mk2-hl" id="mk-title">Rates rising, the dollar firmer, crude near $95.</h2>
-          <div class="mk2-tagline"><span class="mk2-tag">AI generated</span>Headline and summary written from the data of Sunday 29 November 2026. Not investment advice.</div>
+          <div class="mk2-tagline"><span class="mk2-tag">AI generated</span>Headline and summary written from the data of <span id="mk2-written">Sunday 29 November 2026</span>. Not investment advice.</div>
 
           <div class="mk2-lbl" style="margin-top:26px">Show me what matters if my business is</div>
           <div class="mk2-prof" role="group" aria-label="Choose your view">
@@ -2741,11 +2741,11 @@
             <div class="mk2-panel">
               <div class="mk2-lbl" style="display:flex;align-items:center;gap:10px">Where markets stand <span class="mk2-tag" style="text-transform:none;letter-spacing:0">AI generated</span></div>
               <div class="mk2-brief">
-                <div><b>Rates</b><span>The Fed, ECB, BoE and RBI each raised by 25bp at their last decision. QCB followed the Fed on 17 Sep.</span></div>
-                <div><b>Currencies</b><span>In four weeks the dollar rose against most currencies: AUD down 5.1%, GBP down 2.1%, EUR down 1.9%, JPY down 1.4%. The rupee rose 2.1%; the yuan was flat.</span></div>
+                <div data-row="rates"><b>Rates</b><span>The Fed, ECB, BoE and RBI each raised by 25bp at their last decision. QCB followed the Fed on 17 Sep.</span></div>
+                <div data-row="currencies"><b>Currencies</b><span>In four weeks the dollar rose against most currencies: AUD down 5.1%, GBP down 2.1%, EUR down 1.9%, JPY down 1.4%. The rupee rose 2.1%; the yuan was flat.</span></div>
                 <div><b>Riyal</b><span>Fixed at 3.64 to the dollar, so riyal costs follow dollar rates.</span></div>
-                <div><b>Crude</b><span>Brent was $95.44 on 27 Nov, below the $117.64 peak of 30 Oct and above about $72 before the war.</span></div>
-                <div><b>Qatar</b><span>QCB repo at 4.35% sits 40bp above SOFR at 3.95%. The QE index held near 10,000, down 0.42% in the week to 26 Nov.</span></div>
+                <div data-row="crude"><b>Crude</b><span>Brent was $95.44 on 27 Nov, below the $117.64 peak of 30 Oct and above about $72 before the war.</span></div>
+                <div data-row="qatar"><b>Qatar</b><span>QCB repo at 4.35% sits 40bp above SOFR at 3.95%. The QE index held near 10,000, down 0.42% in the week to 26 Nov.</span></div>
               </div>
             </div>
           </div>
@@ -4989,6 +4989,19 @@ window.agvShow = function(box){
   }
   root.querySelectorAll('.mk2-prof button').forEach(function(b){ b.addEventListener('click', function(){ pick(b.getAttribute('data-p')); }); });
   pick('cash');
+
+  /* Daily text (owner, 9 Dec 2026): market_view.py writes data/market_view.json each morning from the official
+     figures, checked by a second model. When the file loads, it replaces the headline, summary rows and the
+     surplus cash, exporter and importer actions above. If it is missing, the text written into the page stays. */
+  J('/data/market_view.json').then(function(V){
+    if (!V || !V.headline || !V.rows || !V.profiles) return;
+    document.getElementById('mk-title').textContent = V.headline;
+    if (V.written_from) document.getElementById('mk2-written').textContent = V.written_from;
+    root.querySelectorAll('.mk2-brief [data-row]').forEach(function(d){ var t = V.rows[d.getAttribute('data-row')]; if (t) d.querySelector('span').textContent = t; });
+    ['cash','exp','imp'].forEach(function(k){ var q = V.profiles[k]; if (q && q.a && q.pts && q.pts.length) { P[k].a = q.a; P[k].pts = q.pts; } });
+    var on = root.querySelector('.mk2-prof button[aria-pressed="true"]');
+    pick(on ? on.getAttribute('data-p') : 'cash');
+  });
 
   Promise.all([J('/data/market_history.json'), J('/data/policy_history.json'), J('/data/markets.json'), J('/data/markets_extra.json')]).then(function(r){
     var H = r[0] && r[0].series || {}, PH = r[1] && r[1].series || {}, M = r[2] || {}, X = r[3] || {};

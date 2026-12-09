@@ -43,7 +43,7 @@ jobs:
       - name: Self-test (prompts build; no API calls)
         id: selftest
         continue-on-error: true
-        run: python generate.py --selftest
+        run: python generate.py --selftest && python market_view.py --selftest
       - name: Build today's edition
         env:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
@@ -59,6 +59,14 @@ jobs:
         env:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
         run: python hormuz.py
+      - name: Refresh the Markets headline, summary and actions (writes only text that passes both checks; never blocks the briefing)
+        if: ${{ github.event.inputs.takes_only != 'true' }}
+        continue-on-error: true
+        timeout-minutes: 5
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          BRIEF_MK2_VIEW: ${{ vars.BRIEF_MK2_VIEW }}
+        run: python market_view.py
       - name: Push preview branch (never main)
         if: ${{ always() && github.event.inputs.preview == 'true' }}
         run: |
