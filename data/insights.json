@@ -11,6 +11,15 @@
   ],
   "articles": [
     {
+      "slug": "own-cash-before-borrowing",
+      "title": "Why borrow from a bank when your own subsidiaries are sitting on cash?",
+      "summary": "With borrowing costs expected to rise in 2027, what keeps a group's own cash in place, and five things to agree now to put it to work.",
+      "date": "2026-12-09",
+      "topic": "Cash and liquidity",
+      "minutes": 5,
+      "image": "/articles/own-cash-before-borrowing/card.png"
+    },
+    {
       "slug": "hk-tokenised-bonds",
       "title": "A Bond Trade Can Now Settle While Your Treasury Team Is Asleep",
       "summary": "What Hong Kong’s new bond platform changes for Treasury, and five questions to answer before your Treasury holds a tokenised bond.",

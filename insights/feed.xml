@@ -6,7 +6,15 @@
     <atom:link href="https://theaitreasurer.com/insights/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Practical views for CFOs and Treasurers, by Gopakumar Menon.</description>
     <language>en-gb</language>
-    <lastBuildDate>Thu, 26 Nov 2026 20:07:42 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 09:13:17 +0000</lastBuildDate>
+    <item>
+      <title>Why borrow from a bank when your own subsidiaries are sitting on cash?</title>
+      <link>https://theaitreasurer.com/articles/own-cash-before-borrowing/</link>
+      <guid isPermaLink="true">https://theaitreasurer.com/articles/own-cash-before-borrowing/</guid>
+      <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+      <category>Cash and liquidity</category>
+      <description>With borrowing costs expected to rise in 2027, what keeps a group&#x27;s own cash in place, and five things to agree now to put it to work.</description>
+    </item>
     <item>
       <title>A Bond Trade Can Now Settle While Your Treasury Team Is Asleep</title>
       <link>https://theaitreasurer.com/articles/hk-tokenised-bonds/</link>

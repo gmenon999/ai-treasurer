@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#14263F">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/icon-32.png">
+<link rel="apple-touch-icon" href="/icon-180.png">
+<title>Why borrow from a bank when your own subsidiaries are sitting on cash? | The AI Treasurer</title>
+<meta name="description" content="With borrowing costs expected to rise in 2027, test the group&rsquo;s own cash before adding external debt: what holds it in place, and what to agree now.">
+<link rel="canonical" href="https://theaitreasurer.com/articles/own-cash-before-borrowing/">
+<meta property="og:title" content="Why borrow from a bank when your own subsidiaries are sitting on cash?">
+<meta property="og:description" content="With borrowing costs expected to rise in 2027, test the group&rsquo;s own cash before adding external debt: what holds it in place, and what to agree now.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://theaitreasurer.com/articles/own-cash-before-borrowing/">
+<meta property="og:image" content="https://theaitreasurer.com/articles/own-cash-before-borrowing/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="627">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+  :root { --navy: #14263F; --navy-deep: #0D1A2C; --navy-soft: #3B4A60; --muted: #5A6779; --gold: #B08D3C; --gold-text: #8A6A22; --gold-light: #E9CB85; --blue: #2E6AF0; --pale: #8FA6C8; --line: #DDD8CE; --paper: #F6F3EC; --white: #FFFFFF;
+    --serif: Charter, "Bitstream Charter", "Sitka Text", Cambria, Georgia, serif;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+  * { box-sizing: border-box; }
+  /* iPhone Safari tints the status bar from the page background: keep it the header's navy so the top never shows a white blur (owner, 30 Nov 2026). */
+  html { background: #0D1A2C; }
+  body { margin: 0; background: var(--white); color: var(--navy); font-family: var(--serif); font-size: 19.5px; line-height: 1.62; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+  a { color: var(--navy); }
+  a:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+  .wrap { max-width: 680px; margin: 0 auto; padding: 0 22px; }
+  /*SITE-HEADER-CSS-START*/
+  .sh-band { background: #0D1A2C; color: #FFFFFF; border-bottom: 1px solid rgba(255,255,255,0.08); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+  .sh-wrap { max-width: 1240px; margin: 0 auto; padding: 16px 20px; display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+  .sh-mark { font-family: Charter, "Bitstream Charter", "Sitka Text", Cambria, Georgia, serif; font-size: 22px; color: #FFFFFF; text-decoration: none; display: inline-flex; align-items: center; gap: 10px; line-height: 1.2; }
+  .sh-mark svg { width: 32px; height: 32px; flex: none; }
+  .sh-cta { color: #0D1A2C; background: #E9CB85; padding: 8px 14px; font-weight: 700; font-size: 14px; text-decoration: none; white-space: nowrap; }
+  .sh-cta:hover { background: #FFFFFF; }
+  .secnav { position: sticky; top: 0; z-index: 20; background: #0D1A2C; border-bottom: 1px solid rgba(255,255,255,0.12); box-shadow: 0 6px 18px rgba(5,20,36,0.18); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+  .sn-wrap { max-width: 1240px; margin: 0 auto; padding: 0 20px; display: flex; gap: 30px; overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+  .sn-wrap::-webkit-scrollbar { display: none; }
+  .secnav a { flex: none; display: block; height: 50px; line-height: 50px; font-size: 12.5px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #C9D2DE; text-decoration: none; border-bottom: 3px solid transparent; white-space: nowrap; }
+  .secnav a:hover { color: #FFFFFF; }
+  .secnav a[aria-current="page"] { color: #FFFFFF; border-bottom-color: #B08D3C; }
+  .sn-arrow { display: none; position: absolute; top: 0; bottom: 0; width: 52px; border: 0; padding: 0; cursor: pointer; color: #E9CB85; align-items: center; }
+  .sn-arrow svg { width: 22px; height: 22px; }
+  .sn-arrow.next { right: 0; justify-content: flex-end; padding-right: 12px; background: linear-gradient(90deg, rgba(13,26,44,0) 0%, #0D1A2C 45%); }
+  .sn-arrow.prev { left: 0; justify-content: flex-start; padding-left: 10px; background: linear-gradient(270deg, rgba(13,26,44,0) 0%, #0D1A2C 45%); }
+  .secnav.can-next .sn-arrow.next, .secnav.can-prev .sn-arrow.prev { display: flex; }
+  @media (max-width: 720px) {
+    .sh-wrap { padding: 12px 20px; gap: 10px; }
+    .sh-mark { font-size: 18px; min-width: 0; }
+    .sh-mark svg { width: 30px; height: 30px; }
+    .sh-cta { font-size: 13px; padding: 8px 11px; }
+    .sn-wrap { gap: 20px; padding-right: 36px; }
+    .secnav a { font-size: 11.5px; letter-spacing: 0.06em; }
+  }
+
+    /* Bottom tab bar on phones (owner, 29 Nov 2026), LinkedIn pattern: full width, five sections plus Today (Treasury Today, Markets); About is its own tab again (owner, 30 Nov 2026); a line marks the current tab. */
+  .tabbar, .tb-more { display: none; }
+  @media (max-width: 720px) {
+    .tabbar { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); position: fixed; left: 0; right: 0; bottom: 0; z-index: 30; background: #0D1A2C; border-top: 1px solid rgba(255,255,255,0.14); box-shadow: 0 -6px 18px rgba(5,20,36,0.22); padding: 0 max(6px, env(safe-area-inset-left, 0px)) max(14px, env(safe-area-inset-bottom, 0px)); }
+    .tabbar a, .tabbar button { appearance: none; border: 0; background: none; cursor: pointer; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; min-height: 66px; color: #AEBBCC; text-decoration: none; font: 600 12px/1.1 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; -webkit-tap-highlight-color: transparent; box-shadow: inset 0 3px 0 transparent; }
+    .tabbar svg, .tb-more svg { width: 26px; height: 26px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+    .tabbar a, .tabbar button { touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
+    .tabbar a[aria-current], .tabbar button[data-on] { color: #FFFFFF; box-shadow: inset 0 3px 0 #D9B867; }
+    .tabbar a[aria-current] svg, .tabbar button[data-on] svg { stroke: #D9B867; }
+    .tb-more:not([hidden]) { display: block; position: fixed; left: 0; right: 0; bottom: calc(66px + max(14px, env(safe-area-inset-bottom, 0px))); z-index: 31; background: #0D1A2C; border-top: 1px solid rgba(217,184,103,0.45); box-shadow: 0 -10px 24px rgba(5,20,36,0.4); padding: 6px 20px 8px; }
+    .tb-more a { display: flex; align-items: center; gap: 14px; min-height: 58px; color: #FFFFFF; text-decoration: none; font: 600 17px/1.2 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; border-bottom: 1px solid rgba(255,255,255,0.08); }
+    .tb-more a:last-child { border-bottom: 0; }
+    .tb-more a svg { stroke: #D9B867; }
+    .tb-more a[aria-current] { box-shadow: inset 3px 0 0 #B08D3C; padding-left: 12px; }
+    /* More stands out (owner, 29 Nov 2026): plain like the other tabs, so gold keeps meaning 'you are here'; a gold dot each day until opened, and a one-time hint. */
+    .tabbar .tb-more-btn { position: relative; }
+    .tabbar a.tb-press { color: #FFFFFF; box-shadow: inset 0 3px 0 #D9B867; }
+    .tabbar a.tb-press svg { stroke: #D9B867; }
+    .tb-more-h { margin: 6px 0 2px; font: 700 12px/1.2 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; letter-spacing: 0.1em; text-transform: uppercase; color: #D9B867; }
+    .tb-date:not(:empty)::before { content: " \00B7 "; }
+    .tb-dot { position: absolute; top: 10px; left: calc(50% + 10px); width: 10px; height: 10px; border-radius: 50%; background: #E9CB85; box-shadow: 0 0 0 2px #0D1A2C; }
+    .tb-dot[hidden] { display: none; }
+    .tb-hint { position: fixed; right: 10px; bottom: calc(76px + max(14px, env(safe-area-inset-bottom, 0px))); z-index: 32; max-width: 240px; border: 0; border-radius: 12px; padding: 12px 14px; background: #E9CB85; color: #0D1A2C; font: 600 14px/1.35 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; text-align: left; box-shadow: 0 8px 24px rgba(5,20,36,0.45); cursor: pointer; }
+    .tb-hint::after { content: ""; position: absolute; right: 28px; bottom: -7px; border: 7px solid transparent; border-bottom: 0; border-top-color: #E9CB85; }
+    body { padding-bottom: calc(80px + env(safe-area-inset-bottom, 0px)); }
+    /* The bottom bar (four tabs plus More) covers every section, so the top Menu row is hidden on phones to give the first screen its room back (owner, 29 Nov 2026). */
+    .secnav { display: none; }
+    /* With the menu row hidden, frozen bars (briefing topics, Agents jump bar) pin to the very top: no strip of moving text above them (owner, 29 Nov 2026). */
+    :root { --secnav-h: 0px; }
+    html body .tabs { top: 0; }
+  }
+  /* Menu that reads as a menu (owner feedback, 28 Nov 2026): larger sentence-case items on desktop; a labelled Menu button on phones. */
+  .secnav a { font-size: 15px; font-weight: 600; letter-spacing: 0; text-transform: none; color: #DCE3EC; padding: 0 12px; border-radius: 0; }
+  .secnav a:hover { color: #FFFFFF; background: rgba(255,255,255,0.07); }
+  .secnav .sn-wrap { gap: 4px; }
+  .sn-toggle { display: none; }
+  /* Desktop menu sized for a large screen (owner, 29 Nov 2026). */
+  @media (min-width: 900px) {
+    :root { --secnav-h: 58px; }
+    .secnav a { font-size: 17px; padding: 0 16px; height: 58px; line-height: 58px; }
+    .secnav .wrap, .secnav .sn-wrap { gap: 14px; }
+    .secnav a { color: #EEF2F7; }
+  }
+  @media (max-width: 720px) {
+    .secnav .sn-wrap { display: none; }
+    .secnav .secnav-arrow, .secnav .sn-arrow { display: none !important; }
+    .sn-toggle { display: flex; align-items: center; gap: 12px; width: 100%; min-height: 52px; padding: 0 20px; border: 0; background: transparent; color: #FFFFFF; font: 700 16px/1 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; cursor: pointer; text-align: left; }
+    .sn-pill { display: inline-flex; align-items: center; gap: 10px; padding: 9px 16px 9px 12px; border: 1.5px solid #D9B867; border-radius: 999px; }
+    .sn-burger { display: inline-flex; flex-direction: column; gap: 4px; width: 18px; }
+    .sn-burger i { display: block; height: 2px; background: #D9B867; border-radius: 2px; transition: transform .2s, opacity .2s; }
+    .sn-cur { margin-left: auto; font-weight: 500; font-size: 14px; color: #C9D2DE; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .secnav.open .sn-wrap { display: flex; flex-direction: column; gap: 0; overflow: visible; padding: 4px 20px 14px; border-top: 1px solid rgba(255,255,255,0.12); }
+    .secnav.open .sn-wrap a { height: auto; line-height: 1.3; padding: 15px 4px; font-size: 17px; border-bottom: 1px solid rgba(255,255,255,0.08); }
+    .secnav.open .sn-wrap a:last-child { border-bottom: 0; }
+    .secnav.open .sn-wrap a[aria-current="page"] { color: #FFFFFF; border-left: 3px solid #B08D3C; padding-left: 12px; }
+  }
+/*SITE-HEADER-CSS-END*/
+
+  .art-head { padding: 52px 0 8px; }
+  .back-bar { position: sticky; top: var(--sn-h, 52px); z-index: 15; background: var(--white); border-bottom: 1px solid var(--line); }
+  .back-bar .wrap { padding-top: 6px; padding-bottom: 6px; }
+  .back-link { display: inline-flex; align-items: center; min-height: 44px; font-family: var(--sans); font-size: 15px; font-weight: 600; color: var(--navy); text-decoration: none; }
+  .back-link:hover { color: var(--gold-text); }
+  .kicker { font-family: var(--sans); font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; font-weight: 700; color: var(--gold-text); }
+  h1 { font-family: var(--serif); font-weight: 700; font-size: clamp(31px, 5vw, 44px); line-height: 1.1; letter-spacing: -0.012em; margin: 12px 0 14px; }
+  .dek { font-size: 21px; line-height: 1.45; color: var(--navy-soft); margin: 0 0 20px; }
+  .byline { font-family: var(--sans); font-size: 14px; color: var(--muted); margin: 0; padding-bottom: 26px; }
+  .byline span { white-space: nowrap; }
+  .byline .sep { margin: 0 6px; color: #A8B0BC; }
+
+  .glance { background: var(--paper); border-radius: 8px; padding: 24px 26px 22px; margin: 0 0 40px; }
+  .glance .kicker { margin: 0 0 10px; }
+  .glance .rule { font-size: 22px; line-height: 1.38; font-weight: 700; margin: 0 0 20px; }
+  .tiers { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+  .tiers li { background: var(--white); border-left: 6px solid; border-radius: 0 6px 6px 0; padding: 12px 16px 13px; font-family: var(--sans); }
+  .tiers .l { display: block; font-size: 16.5px; font-weight: 700; line-height: 1.3; }
+  .glance .note { margin: 12px 0 0; font-family: var(--sans); font-size: 13.5px; color: var(--muted); }
+  .tiers .t { display: block; font-size: 15px; line-height: 1.45; color: var(--muted); margin-top: 3px; }
+  .t1 { border-color: #5E86C2 !important; } .t2 { border-color: #2E5C9C !important; } .t3 { border-color: var(--navy) !important; }
+
+  .glance .keep-k { margin: 0 0 8px; font-family: var(--sans); font-size: 15px; font-weight: 700; }
+  ul.keep { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+  ul.keep li { background: var(--white); border-left: 6px solid #2E5C9C; border-radius: 0 6px 6px 0; padding: 10px 16px 11px; font-family: var(--sans); font-size: 16.5px; font-weight: 600; line-height: 1.35; }
+  .tag { display: inline-block; font-family: var(--sans); font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); margin: 0 0 8px; }
+  ol.num { margin: 0 0 18px; padding-left: 24px; }
+  ol.num > li { margin: 0 0 10px; padding-left: 4px; }
+  ol.num > li::marker { color: #2E5C9C; font-weight: 700; }
+  ul.dots { list-style: none; margin: 0 0 18px; padding: 0; }
+  ul.dots > li { position: relative; margin: 0 0 10px; padding-left: 22px; }
+  ul.dots > li::before { content: ""; position: absolute; left: 2px; top: 0.62em; width: 8px; height: 8px; border-radius: 50%; background: #2E5C9C; }
+  ul.dots ul { list-style: none; margin: 8px 0 8px; padding: 0; }
+  ul.dots ul li { position: relative; margin: 0 0 4px; padding-left: 20px; }
+  ul.dots ul li::before { content: ""; position: absolute; left: 2px; top: 0.7em; width: 7px; height: 2px; background: var(--gold); }
+  h2 { font-family: var(--serif); font-weight: 700; font-size: clamp(25px, 3.4vw, 30px); line-height: 1.2; margin: 52px 0 14px; letter-spacing: -0.005em; }
+  h3 { font-family: var(--sans); font-weight: 700; font-size: 18px; line-height: 1.3; margin: 30px 0 8px; padding-left: 14px; border-left: 5px solid; }
+  ul.tasks { list-style: none; margin: 0 0 14px; padding: 0 0 0 19px; }
+  ul.tasks li { position: relative; margin: 0 0 6px; padding-left: 18px; }
+  ul.tasks li::before { content: ""; position: absolute; left: 0; top: 0.62em; width: 8px; height: 8px; border-radius: 50%; background: currentColor; }
+  ul.tasks { border: 0 !important; }
+  ul.tasks.t1 li::before { background: #5E86C2; } ul.tasks.t2 li::before { background: #2E5C9C; } ul.tasks.t3 li::before { background: var(--navy); }
+  p { margin: 0 0 18px; }
+  ol { margin: 0 0 18px; padding-left: 26px; }
+  ol li { margin: 0 0 10px; padding-left: 4px; }
+  .key { font-style: italic; font-size: 23px; line-height: 1.42; color: var(--navy); margin: 36px 0; padding: 4px 0 4px 20px; border-left: 3px solid var(--gold-light); }
+  .box { background: var(--paper); border-radius: 8px; padding: 20px 24px 4px; margin: 40px 0 0; }
+  .box .kicker { margin-bottom: 8px; }
+  .follow { margin-top: 40px; padding: 22px 26px 12px; background: var(--navy-deep); color: var(--white); border-radius: 8px; font-family: var(--sans); font-size: 16px; line-height: 1.5; }
+  .follow p { margin: 0 0 12px; }
+  .follow a { display: inline-block; min-height: 44px; line-height: 44px; margin-right: 22px; font-weight: 600; color: var(--white); text-decoration: none; border-bottom: 2px solid var(--gold-light); }
+  .follow a:focus-visible { outline-color: var(--gold-light); }
+  .end { border-top: 1px solid var(--line); margin-top: 48px; padding: 18px 0 8px; font-family: var(--sans); font-size: 14px; line-height: 1.55; color: var(--muted); }
+  footer { border-top: 1px solid var(--line); padding: 20px 0 40px; font-family: var(--sans); font-size: 13px; color: var(--muted); }
+
+  @media (max-width: 600px) {
+    body { font-size: 18.5px; }
+    .art-head { padding-top: 34px; }
+    .dek { font-size: 19px; }
+    .glance { padding: 20px 18px 18px; margin-left: -6px; margin-right: -6px; }
+    .glance .rule { font-size: 20px; }
+    .key { font-size: 21px; }
+    .byline .who { display: block; margin-bottom: 2px; } .byline .sep.first { display: none; }
+  }
+  /* balanced line breaks: no single orphan word on a heading's last line */
+  h1, h2, h3 { text-wrap: balance; }
+  p { text-wrap: pretty; }
+
+  /* desktop layout on the site grid: text aligned under the logo, contents rail on the right */
+  .art-shell { max-width: 1240px; margin: 0 auto; padding: 0 20px; }
+  .art-main { max-width: 680px; margin: 0 auto; }
+  .art-rail { display: none; }
+  @media (min-width: 1100px) {
+    .back-bar .wrap, footer .wrap { max-width: 1240px; padding-left: 20px; padding-right: 20px; }
+    .art-shell { display: grid; grid-template-columns: minmax(0, 720px) 260px; justify-content: space-between; gap: 0 64px; }
+    .art-main { max-width: none; margin: 0; }
+    .art-rail { display: block; }
+    .rail-in { position: sticky; top: calc(var(--sn-h, 52px) + 64px); margin-top: 52px; padding-top: 16px; border-top: 3px solid var(--gold); font-family: var(--sans); }
+    .rail-k { margin: 0 0 12px; font-size: 12px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold-text); }
+    .rail-toc { list-style: none; margin: 0 0 22px; padding: 0; }
+    .rail-toc li { margin: 0; }
+    .rail-toc a { display: block; padding: 8px 0 8px 14px; border-left: 2px solid var(--line); font-size: 15px; line-height: 1.4; color: var(--muted); text-decoration: none; }
+    .rail-toc a:hover { color: var(--navy); }
+    .rail-toc a.on { color: var(--navy); font-weight: 600; border-left-color: var(--gold); }
+    .rail-back { font-size: 14px; font-weight: 600; text-decoration: none; color: var(--navy); }
+    .rail-back:hover { text-decoration: underline; text-decoration-color: var(--gold); text-underline-offset: 4px; }
+    h2[id] { scroll-margin-top: calc(var(--sn-h, 52px) + 60px); }
+  }
+  .fig { margin: 8px 0 30px; }
+  .fig svg { display: block; width: 100%; height: auto; }
+</style>
+<link rel="alternate" type="application/rss+xml" title="The AI Treasurer: Insights" href="/insights/feed.xml">
+</head>
+<body>
+
+<!--SITE-HEADER-START-->
+<header class="sh-band">
+  <div class="sh-wrap">
+    <a class="sh-mark" href="/"><svg viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="22" fill="#ffffff"/><polygon points="50,20 82,46 82,58 50,32 18,58 18,46" fill="#2E6AF0"/><polygon points="50,48 82,74 82,86 50,60 18,86 18,74" fill="#14263F"/></svg><span>The AI Treasurer</span></a>
+    <a class="sh-cta" href="https://www.linkedin.com/in/gopakumarmenon" target="_blank" rel="noopener">Follow on LinkedIn</a>
+  </div>
+</header>
+<nav class="secnav" aria-label="Sections">
+  <button type="button" class="sn-toggle" aria-expanded="false" aria-controls="sn-list"><span class="sn-pill"><span class="sn-burger" aria-hidden="true"><i></i><i></i><i></i></span><span class="sn-word">Menu</span></span><span class="sn-cur"></span></button>
+  <div class="sn-wrap" id="sn-list">
+    <a href="/">Home</a>
+    <a href="/insights/" aria-current="page">Insights</a>
+    <a href="/#agentic">Agentic Automation</a>
+    <a href="/#controls">AI Controls</a>
+    <a href="/#briefing">Treasury Today</a>
+    <a href="/#markets">Markets</a>
+    <a href="/#about">About</a>
+  </div>
+  <button type="button" class="sn-arrow prev" aria-label="Show earlier menu items"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.2"/></svg></button>
+  <button type="button" class="sn-arrow next" aria-label="Show more menu items"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.2"/></svg></button>
+</nav>
+<nav class="tabbar" aria-label="Main sections">
+  <a href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg><span>Home</span></a>
+  <a href="/insights/" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h4"/></svg><span>Insights</span></a>
+  <a href="/#agentic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="5" r="2.2"/><circle cx="5" cy="18" r="2.2"/><circle cx="19" cy="18" r="2.2"/><path d="M12 7.2v4.3M12 11.5l-5.6 4.7M12 11.5l5.6 4.7"/></svg><span>Agents</span></a>
+  <a href="/#controls"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.2-7 10-4-1.8-7-5.5-7-10V6z"/><path d="M8.8 12.2l2.2 2.2 4.2-4.4"/></svg><span>Controls</span></a>
+  <button type="button" class="tb-more-btn" aria-expanded="false" aria-controls="tb-more"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><span>Today</span></button>
+  <a href="/#about"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.6"/><path d="M5 20c1.2-3.7 3.9-5.6 7-5.6s5.8 1.9 7 5.6"/></svg><span>About</span></a>
+</nav>
+<div class="tb-more" id="tb-more" hidden>
+  <p class="tb-more-h">Today<span class="tb-date"></span></p>
+  <a href="/#briefing"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><span>Treasury Today</span></a>
+  <a href="/#markets"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19h16"/><path d="M5 15l4-4 3 3 6-7"/><path d="M15 7h3v3"/></svg><span>Markets</span></a>
+</div>
+<script>
+/* Bottom bar: mirror the current section from the menu; More opens Treasury Today, Markets and About. */
+(function(){
+  var bar = document.querySelector('.tabbar'), sheet = document.getElementById('tb-more'), btn = bar && bar.querySelector('.tb-more-btn'), list = document.getElementById('sn-list');
+  if (!bar || !sheet || !btn) return;
+  function key(h){ h = (h || '').replace(/^\//, ''); return h === '' ? '#top' : h; }
+  function open(on){ sheet.hidden = !on; btn.setAttribute('aria-expanded', on ? 'true' : 'false'); }
+  function sync(){
+    if (!list) return;
+    var a = list.querySelector('a[aria-current]'), k = a ? key(a.getAttribute('href')) : '', inMore = false;
+    bar.querySelectorAll('a').forEach(function(t){ if (key(t.getAttribute('href')) === k) t.setAttribute('aria-current', 'page'); else t.removeAttribute('aria-current'); });
+    sheet.querySelectorAll('a').forEach(function(t){ if (key(t.getAttribute('href')) === k) { t.setAttribute('aria-current', 'page'); inMore = true; } else t.removeAttribute('aria-current'); });
+    if (inMore) btn.setAttribute('data-on', ''); else btn.removeAttribute('data-on');
+  }
+  btn.addEventListener('click', function(){ open(sheet.hidden); });
+  // Window capture: the section-view script stops in-page link clicks at document level.
+  window.addEventListener('click', function(e){
+    if (sheet.hidden) return;
+    var t = e.target;
+    if (t.closest && t.closest('#tb-more a')) { open(false); return; }
+    if (!sheet.contains(t) && !btn.contains(t)) open(false);
+  }, true);
+  document.addEventListener('keydown', function(e){ if (e.key === 'Escape' && !sheet.hidden) { open(false); btn.focus(); } });
+  window.addEventListener('popstate', function(){ open(false); });
+  if (list && 'MutationObserver' in window) new MutationObserver(sync).observe(list, { subtree: true, attributes: true, attributeFilter: ['aria-current'] });
+  sync();
+})();
+</script>
+<script>
+/* Today tab: a gold dot each day until opened (a new briefing is published daily), and no pop-up hint (owner removed it); formerly a one-time hint on a reader's first visit. */
+(function(){
+  var btn = document.querySelector('.tb-more-btn'); if (!btn || !window.matchMedia || !window.matchMedia('(max-width: 720px)').matches) return;
+  var d = new Date(), today = d.getFullYear() + '-' + (d.getMonth() + 1) + '-' + d.getDate();
+  function get(k){ try { return localStorage.getItem(k); } catch (e) { return '1'; } }
+  function put(k, v){ try { localStorage.setItem(k, v); } catch (e) {} }
+  var dot = document.createElement('span'); dot.className = 'tb-dot'; dot.setAttribute('aria-hidden', 'true');
+  dot.hidden = get('ait-more-seen') === today; btn.appendChild(dot);
+  var dl = document.querySelector('.tb-date'); if (dl) { try { dl.textContent = new Date().toLocaleDateString('en-GB', { day: 'numeric', month: 'short' }); } catch (e) {} }
+  var hint = null;
+  function dropHint(){ if (hint) { hint.remove(); hint = null; } put('ait-more-hint', '1'); }
+  btn.addEventListener('click', function(){ dot.hidden = true; put('ait-more-seen', today); dropHint(); });
+})();
+</script>
+<script>
+/* Faster tab switches (owner, 29 Nov 2026): the tapped tab lights up at once, and the other page
+   (Home or Insights) is fetched quietly in the background so opening it is quicker. */
+(function(){
+  var bar = document.querySelector('.tabbar'); if (!bar) return;
+  bar.addEventListener('pointerdown', function(e){
+    var a = e.target.closest && e.target.closest('a'); if (!a || (a.getAttribute('href') || '').charAt(0) === '#') return;
+    bar.querySelectorAll('a').forEach(function(t){ t.classList.toggle('tb-press', t === a); });
+  }, { passive: true });
+  window.addEventListener('pageshow', function(){ bar.querySelectorAll('.tb-press').forEach(function(t){ t.classList.remove('tb-press'); }); });
+  var c = navigator.connection; if (c && (c.saveData || /2g/.test(c.effectiveType || ''))) return;
+  var onHome = location.pathname === '/' || location.pathname === '/index.html';
+  var warm = {}; function get(u){ if (warm[u]) return; warm[u] = 1; try { fetch(u, { credentials: 'same-origin' }).catch(function(){}); } catch (e) {} }
+  bar.addEventListener('touchstart', function(e){ var a = e.target.closest && e.target.closest('a'); if (a && /^\/(insights\/)?$/.test(a.getAttribute('href') || '')) get(a.getAttribute('href')); }, { passive: true });
+  function idle(){ get(onHome ? '/insights/' : '/'); }
+  window.addEventListener('load', function(){ setTimeout(function(){ ('requestIdleCallback' in window) ? requestIdleCallback(idle, { timeout: 4000 }) : idle(); }, 1500); });
+})();
+</script>
+<script>
+(function(){
+  var nav = document.querySelector('.secnav'), row = nav.querySelector('.sn-wrap');
+  function update(){ var max = row.scrollWidth - row.clientWidth; nav.classList.toggle('can-prev', row.scrollLeft > 4); nav.classList.toggle('can-next', max > 4 && row.scrollLeft < max - 4); }
+  nav.querySelector('.sn-arrow.next').addEventListener('click', function(){ row.scrollBy({ left: row.clientWidth * 0.6, behavior: 'smooth' }); });
+  nav.querySelector('.sn-arrow.prev').addEventListener('click', function(){ row.scrollBy({ left: -row.clientWidth * 0.6, behavior: 'smooth' }); });
+  row.addEventListener('scroll', update, { passive: true }); window.addEventListener('resize', update); update();
+})();
+</script>
+<script>
+/* Phone Menu button: opens the full list of sections; shows the current section beside it. */
+(function(){
+  var nav = document.querySelector('.secnav'), btn = nav && nav.querySelector('.sn-toggle'); if (!btn) return;
+  var list = document.getElementById('sn-list'), cur = btn.querySelector('.sn-cur');
+  function label(){ var a = list.querySelector('a[aria-current]'); cur.textContent = a ? a.textContent : ''; }
+  function set(open){ nav.classList.toggle('open', open); btn.setAttribute('aria-expanded', open ? 'true' : 'false'); var w = btn.querySelector('.sn-word'); if (w) w.textContent = open ? 'Close' : 'Menu'; }
+  btn.addEventListener('click', function(){ set(!nav.classList.contains('open')); });
+  // Listen on window in the capture phase: the section-view script stops the click at document level, so nav never sees it.
+  window.addEventListener('click', function(e){ if (e.target.closest && e.target.closest('#sn-list a')) set(false); }, true);
+  window.addEventListener('popstate', function(){ set(false); });
+  nav.addEventListener('keydown', function(e){ if (e.key === 'Escape' && nav.classList.contains('open')) { set(false); btn.focus(); } });
+  document.addEventListener('click', function(e){ if (nav.classList.contains('open') && !nav.contains(e.target)) set(false); });
+  if ('MutationObserver' in window) new MutationObserver(label).observe(list, { subtree: true, attributes: true, attributeFilter: ['aria-current'] });
+  label();
+})();
+</script>
+<!--SITE-HEADER-END-->
+
+<main id="main">
+<div class="back-bar"><div class="wrap"><a class="back-link" href="/insights/">&larr; All Insights</a></div></div>
+<div class="art-shell">
+<article class="art-main">
+
+  <div class="art-head">
+<div class="kicker">Insights &middot; Cash and liquidity</div>
+<h1>Why borrow from a bank when your own subsidiaries are sitting on cash?</h1>
+<p class="dek">With borrowing costs expected to rise in 2027, test the group&rsquo;s own cash before adding external debt: what is holding it in place, and what must be agreed now to put it to work.</p>
+<p class="byline"><span class="who">By Gopakumar Menon, CA, CPA, CTP</span> <span><span class="sep first">&middot;</span><time datetime="2026-12-09">9 December 2026</time></span> <span><span class="sep">&middot;</span>5 min read</span></p>
+</div>
+
+<figure class="hero" style="margin:0 0 28px"><img src="hero.png" width="1080" height="1350" alt="Your subsidiaries are sitting on cash. So why is the group still borrowing? In 2027, borrowing is expected to cost more." style="display:block;width:100%;max-width:480px;height:auto;margin:0 auto;border-radius:6px"></figure>
+
+<div class="glance">
+<div class="kicker">At a glance</div>
+<p class="rule">When one company in a group borrows while another holds cash on deposit, the group pays the gap between the two rates. In 2027 borrowing is expected to cost more, so agree in advance which cash can move, where it goes and on what terms.</p>
+<p class="keep-k">Five things to agree</p>
+<ul class="keep">
+<li>How soon Treasury sees each balance</li>
+<li>Which balances can move</li>
+<li>Where surplus goes</li>
+<li>Which banks and accounts to keep</li>
+<li>Payment and collection terms</li>
+</ul>
+</div>
+
+<h2 id="gap">The cost of the gap</h2>
+<p>Picture two companies in the same group. One draws on a bank facility to pay its suppliers. The other holds surplus cash on deposit with a local bank.</p>
+<p>The cost is the gap between two rates: what one entity pays on its loan, and the little another earns on its deposit. Neither number looks wrong on its own. The cost only shows when you put them side by side.</p>
+
+<figure class="fig">
+<svg viewBox="0 0 680 420" role="img" aria-labelledby="f1t f1d">
+<title id="f1t">The cost of the gap</title>
+<desc id="f1d">Company A pays interest on a bank loan. Company B earns a lower rate on a deposit. The difference between the two rates is the cost to the group.</desc>
+<rect x="0" y="0" width="680" height="420" rx="8" fill="#F6F3EC"/>
+<text x="140" y="52" text-anchor="middle" font-family="-apple-system,Segoe UI,Roboto,Arial,sans-serif" font-size="27" font-weight="700" fill="#14263F">Company A</text>
+<text x="140" y="84" text-anchor="middle" font-family="-apple-system,Segoe UI,Roboto,Arial,sans-serif" font-size="23" fill="#3B4A60">pays loan rate</text>
+<rect x="75" y="106" width="130" height="224" rx="3" fill="#14263F"/>
+<text x="405" y="52" text-anchor="middle" font-family="-apple-system,Segoe UI,Roboto,Arial,sans-serif" font-size="27" font-weight="700" fill="#14263F">Company B</text>
+<text x="405" y="84" text-anchor="middle" font-family="-apple-system,Segoe UI,Roboto,Arial,sans-serif" font-size="23" fill="#3B4A60">earns deposit rate</text>
+<rect x="340" y="256" width="130" height="74" rx="3" fill="#5E86C2"/>
+<line x1="340" y1="106" x2="470" y2="106" stroke="#B08D3C" stroke-width="3" stroke-dasharray="8 6"/>
+<line x1="505" y1="106" x2="505" y2="256" stroke="#B08D3C" stroke-width="4"/>
+<line x1="493" y1="106" x2="517" y2="106" stroke="#B08D3C" stroke-width="4"/>
+<line x1="493" y1="256" x2="517" y2="256" stroke="#B08D3C" stroke-width="4"/>
+<text x="532" y="168" font-family="-apple-system,Segoe UI,Roboto,Arial,sans-serif" font-size="28" font-weight="700" fill="#14263F">The gap:</text>
+<text x="532" y="200" font-family="-apple-system,Segoe UI,Roboto,Arial,sans-serif" font-size="23" fill="#14263F">the cost to</text>
+<text x="532" y="228" font-family="-apple-system,Segoe UI,Roboto,Arial,sans-serif" font-size="23" fill="#14263F">the group</text>
+<line x1="50" y1="330" x2="630" y2="330" stroke="#DDD8CE" stroke-width="2"/>
+<text x="340" y="378" text-anchor="middle" font-family="-apple-system,Segoe UI,Roboto,Arial,sans-serif" font-size="20" fill="#5A6779">Illustration only, not to scale.</text>
+</svg>
+</figure>
+
+<p>In 2027, borrowing is expected to cost more. Policy rates are rising again in major economies, government borrowing keeps long term yields high, and refinancing and AI projects are competing for the same lenders. And a local deposit rate does not always rise as fast as a loan rate, so the gap can widen.</p>
+<p>So ask why that deposit stays with a local bank instead of funding the rest of the group.</p>
+
+<h2 id="total">Cash in the total is not always cash you can use</h2>
+<p>Geopolitical events add pressure. Trade restrictions, capital controls or a closed payment route can lock cash in a country with little warning.</p>
+<p class="key">Cash locked in one country still shows in the group&rsquo;s total. But it cannot repay a loan or pay a supplier anywhere else in the group.</p>
+<p>A group cash report that shows one total hides this. Split it into two figures: cash that can move to fund the group, and cash that has to stay where it is. Funding decisions should rest on the first figure, not the total.</p>
+
+<figure class="fig">
+<svg viewBox="0 0 680 430" role="img" aria-labelledby="f2t f2d">
+<title id="f2t">Split the group cash total</title>
+<desc id="f2d">The group cash total split into two parts: cash that can move to fund the group, and cash that has to stay where it is because of local rules, tax, trade restrictions or operating needs.</desc>
+<rect x="0" y="0" width="680" height="430" rx="8" fill="#F6F3EC"/>
+<text x="40" y="54" font-family="-apple-system,Segoe UI,Roboto,Arial,sans-serif" font-size="26" font-weight="700" fill="#14263F">Group cash total, as reported</text>
+<rect x="40" y="74" width="600" height="56" rx="3" fill="#8FA6C8"/>
+<text x="40" y="184" font-family="-apple-system,Segoe UI,Roboto,Arial,sans-serif" font-size="26" font-weight="700" fill="#14263F">Split into two figures</text>
+<rect x="40" y="204" width="350" height="56" rx="3" fill="#2E6AF0"/>
+<rect x="398" y="204" width="242" height="56" rx="3" fill="#14263F"/>
+<rect x="40" y="290" width="22" height="22" rx="3" fill="#2E6AF0"/>
+<text x="76" y="309" font-family="-apple-system,Segoe UI,Roboto,Arial,sans-serif" font-size="23" fill="#14263F">Can move to fund the group</text>
+<rect x="40" y="330" width="22" height="22" rx="3" fill="#14263F"/>
+<text x="76" y="349" font-family="-apple-system,Segoe UI,Roboto,Arial,sans-serif" font-size="23" fill="#14263F">Has to stay where it is: local rules,</text>
+<text x="76" y="378" font-family="-apple-system,Segoe UI,Roboto,Arial,sans-serif" font-size="23" fill="#14263F">tax, trade restrictions, operating needs</text>
+<text x="40" y="414" font-family="-apple-system,Segoe UI,Roboto,Arial,sans-serif" font-size="19" fill="#5A6779">Illustration only. The split is not data.</text>
+</svg>
+</figure>
+
+<h2 id="blockers">What keeps cash where it is</h2>
+<p>Start by checking what is keeping the cash where it is. Each one needs a decision by people, not a system.</p>
+<ul class="dots">
+<li><strong>No intercompany agreement is in place to lend it.</strong> Without a signed loan or pooling agreement, a transfer between companies has no agreed rate, no repayment date, and no clear answer when the auditor asks what it was.</li>
+<li><strong>Local rules or withholding tax make sending it home costly.</strong> A dividend or loan repayment can attract tax or need approval. Compare that cost with the interest the group would save before deciding to move the cash.</li>
+<li><strong>The entity needs some of it for operations, including higher import duties, and nobody has said how much.</strong> If the size of the local buffer is never agreed, the local team has no reason to release any of it.</li>
+</ul>
+
+<h2 id="know">Four things Treasury needs to know</h2>
+<p>Before Treasury can use a subsidiary&rsquo;s cash, it needs to know:</p>
+<ul class="dots">
+<li><strong>Who holds it:</strong> which company, and in which bank account</li>
+<li><strong>What currency it is in:</strong> and what it would cost to convert</li>
+<li><strong>When it will be available:</strong> the date the money can actually be paid out, not just the balance on the statement</li>
+<li><strong>Whether it can be moved:</strong> or whether rules, tax or operating needs keep it where it is</li>
+</ul>
+
+<h2 id="agree">Five things to agree and write down now</h2>
+<p>Agree these points in advance. On the day you need the cash, it is too late to work them out.</p>
+<ol class="num">
+<li><strong>How soon Treasury sees each entity&rsquo;s bank balances: the same day, the next day, or later.</strong> A surplus Treasury learns about tomorrow cannot fund a payment today.</li>
+<li><strong>Which balances are free to move, and which are held back by local rules, trade restrictions, tax or operating needs.</strong> Write the reason next to each balance that stays, so it can be challenged later.</li>
+<li><strong>Where surplus goes, and under which intercompany agreement.</strong> Name the receiving company, the agreement, and the interest rate set on arm&rsquo;s length terms.</li>
+<li><strong>Which banks and accounts to keep.</strong> Every extra bank or account is one more balance to wait for, reconcile and control. Keep what each market needs, including a tested backup, close the rest, and connect the ones you keep directly to Treasury.</li>
+<li><strong>The payment and collection terms agreed with the business, so cash arrives when the forecast says it will.</strong> Surplus that arrives later than planned cannot fund anything on the planned date.</li>
+</ol>
+
+<h2 id="tools">The tools come last</h2>
+<p>The tools are familiar: cash pooling, netting, intercompany loans and an internal bank. None of them works until the five points above are agreed.</p>
+<p>Each movement also needs a trail: a signed agreement, arm&rsquo;s length terms, and a transfer pricing position your auditor can check.</p>
+
+<h2 id="current">Keep the agreements current</h2>
+<p>An agreement that was right last year can be wrong now. A new subsidiary, a new bank or a change in local tax can change which cash can move.</p>
+<p>Give each of the five points an owner and a review date. When the group changes, review the points it affects before the next funding decision.</p>
+
+<div class="box">
+<div class="kicker">Try this</div>
+<p>List the subsidiaries holding surplus cash, and note what stops each one from funding the group. The most common reason is where to start.</p>
+</div>
+<div class="follow">
+    <p>Written by Gopakumar Menon, CA, CPA, CTP. Follow on LinkedIn for each new piece.</p>
+    <a href="https://www.linkedin.com/in/gopakumarmenon" target="_blank" rel="noopener">Follow on LinkedIn</a><a href="/insights/">All Insights</a>
+  </div>
+
+  <div class="end">
+    <p>Rate outlooks are forecasts as reported in December 2026, not certainties. This article is general discussion, not professional, tax or investment advice. Views are the author&rsquo;s own and do not represent any employer.</p>
+  </div>
+
+</article>
+<aside class="art-rail" aria-label="In this article"><div class="rail-in">
+  <p class="rail-k">In this article</p>
+  <ol class="rail-toc"><li><a href="#gap">The cost of the gap</a></li><li><a href="#total">Cash in the total</a></li><li><a href="#blockers">What keeps cash where it is</a></li><li><a href="#know">Four things to know</a></li><li><a href="#agree">Five things to agree</a></li><li><a href="#tools">The tools come last</a></li><li><a href="#current">Keep the agreements current</a></li></ol>
+  <a class="rail-back" href="/insights/">&larr; All Insights</a>
+</div></aside>
+</div>
+</main>
+
+<footer>
+  <div class="wrap"><p><a href="/#about">About the author</a> &middot; &copy; The AI Treasurer &middot; <a href="/">theaitreasurer.com</a></p></div>
+</footer>
+<script>(function(){var n=document.querySelector(".secnav");function m(){if(n)document.documentElement.style.setProperty("--sn-h",n.offsetHeight+"px")}m();addEventListener("resize",m);addEventListener("load",m)})();</script>
+<script>(function(){var ls=[].slice.call(document.querySelectorAll(".rail-toc a"));if(!ls.length||!("IntersectionObserver" in window))return;var hs=ls.map(function(a){return document.getElementById(a.getAttribute("href").slice(1))});function on(id){ls.forEach(function(a){a.classList.toggle("on",a.getAttribute("href")==="#"+id)})}var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)on(e.target.id)})},{rootMargin:"0px 0px -70% 0px"});hs.forEach(function(h){if(h)io.observe(h)})})();</script>
+<script src="/rating.js" defer></script>
+</body>
+</html>
