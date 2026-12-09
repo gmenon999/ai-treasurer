@@ -1,235 +1,6 @@
 {
  "days": [
   {
-   "date": "2026-11-24",
-   "note_headline": "Money and agents now run around the clock, so Finance controls must too",
-   "note_opening": "Treasury and Finance now operate on rails that never close, run by software agents. DBS and JPMorgan's Kinexys deployed instant 24/7 USD transfers between the United States and Singapore on 16 November 2026. Hyundai Card",
-   "items": [
-    {
-     "headline": "BNY and Microsoft agents negotiate a US Treasury bill trade within set limits",
-     "urls": [
-      "https://www.bny.com/corporate/global/en/about-us/newsroom/press-release/bny-and-microsoft-complete-first-agentic-negotiation-of-a-us-treasury-trade.html",
-      "https://www.bizjournals.com/pittsburgh/news/2026/11/17/bny-microsoft-ai-treasury.html"
-     ],
-     "beat": "ai_agentic",
-     "summary": "On 18 November 2026, BNY Mellon and Microsoft used AI agents under defined governance controls to agree price terms on a US Treasury bill trade, with human traders approving before execution. Treasurers get a working template for autonomous negotiation with sign-off retained.",
-     "sources": [
-      {
-       "name": "BNY Mellon Press Release",
-       "url": "https://www.bny.com/corporate/global/en/about-us/newsroom/press-release/bny-and-microsoft-complete-first-agentic-negotiation-of-a-us-treasury-trade.html"
-      },
-      {
-       "name": "Pittsburgh Business Times",
-       "url": "https://www.bizjournals.com/pittsburgh/news/2026/11/17/bny-microsoft-ai-treasury.html"
-      }
-     ]
-    },
-    {
-     "headline": "Hyundai Card trials AI agents managing Euro liquidity on JPMorgan's Kinexys",
-     "urls": [
-      "https://asianbankingandfinance.net/cash-management/news/hyundai-card-and-jp-morgans-kinexys-complete-ai-agent-treasury-trial",
-      "https://www.jpmorgan.com/payments/newsroom/hyundai-card-kinexys-agentic-payments"
-     ],
-     "beat": "ai_agentic",
-     "summary": "Hyundai Card completed a proof of concept with JPMorgan's Kinexys on 18 November 2026, in which AI agents managed Euro liquidity, compared FX quotes from multiple banks and executed cross-currency transfers. Digitally signed mandates and automated escalation controls show how delegation can be bounded.",
-     "sources": [
-      {
-       "name": "Asian Banking & Finance",
-       "url": "https://asianbankingandfinance.net/cash-management/news/hyundai-card-and-jp-morgans-kinexys-complete-ai-agent-treasury-trial"
-      },
-      {
-       "name": "JPMorgan Payments Newsroom",
-       "url": "https://www.jpmorgan.com/payments/newsroom/hyundai-card-kinexys-agentic-payments"
-      }
-     ]
-    },
-    {
-     "headline": "JPMorgan API v6.5.4 adds third-party app search for ERP and TMS links",
-     "urls": [
-      "https://developer.payments.jpmorgan.com/api/treasury/jp-morgan-business-direct-connect/changelog"
-     ],
-     "beat": "treasury_tech",
-     "summary": "JPMorgan's Business Direct Connect API v6.5.4, released on 17 November 2026, adds third-party app search and website URI information fields. Wider programmatic access to Treasury and payments data should make ERP and TMS integrations easier to build.",
-     "sources": [
-      {
-       "name": "JPMorgan Developer Portal - Changelog",
-       "url": "https://developer.payments.jpmorgan.com/api/treasury/jp-morgan-business-direct-connect/changelog"
-      }
-     ]
-    },
-    {
-     "headline": "HSBCnio adds MCP server access to live Treasury data for AI assistants",
-     "urls": [
-      "https://interact.hsbc.com/developer/mcp/"
-     ],
-     "beat": "treasury_tech",
-     "summary": "HSBC's HSBCnio now offers Model Context Protocol server connectivity, letting AI assistants access live account balances, transactions, FX rates and payment status without code. Direct integration with Treasury management systems and AI workflows cuts the manual work of gathering bank data.",
-     "sources": [
-      {
-       "name": "HSBC Developer Resources - MCP Connection",
-       "url": "https://interact.hsbc.com/developer/mcp/"
-      }
-     ]
-    },
-    {
-     "headline": "Standard Chartered and Ant International pilot early liquidity for tokenised MMFs",
-     "urls": [
-      "https://www.sc.com/en/press-release/standard-chartered-pilots-redemption-liquidity-facility-for-ant-internationals-investment-in-tokenised-money-market-funds/"
-     ],
-     "beat": "cash",
-     "summary": "On 10 November 2026, Standard Chartered and Ant International completed a pilot redemption liquidity facility that lets corporates draw cash from tokenised money market fund holdings before the underlying fund settles. It closes a timing gap that can hold up Treasury liquidity.",
-     "sources": [
-      {
-       "name": "Standard Chartered",
-       "url": "https://www.sc.com/en/press-release/standard-chartered-pilots-redemption-liquidity-facility-for-ant-internationals-investment-in-tokenised-money-market-funds/"
-      }
-     ]
-    },
-    {
-     "headline": "HSBC unveils HSBCnio, giving corporate AI tools read-only bank data access",
-     "urls": [
-      "https://www.about.hsbc.com.hk/news-and-media/hsbc-launches-new-ai-enabled-solution-to-transform-transaction-banking",
-      "https://thedigitalbanker.com/hsbc-launch-hsbcnio-to-allo-clients-connect-ai-to-banking-data/"
-     ],
-     "beat": "payments",
-     "summary": "HSBC announced HSBCnio on 26 October 2026, combining transaction banking services with AI through APIs and Model Context Protocol. Corporate clients' own AI tools get secure, read-only access to authorised account and transaction data, a clear control boundary for automating Treasury workflows.",
-     "sources": [
-      {
-       "name": "HSBC",
-       "url": "https://www.about.hsbc.com.hk/news-and-media/hsbc-launches-new-ai-enabled-solution-to-transform-transaction-banking"
-      },
-      {
-       "name": "The Digital Banker",
-       "url": "https://thedigitalbanker.com/hsbc-launch-hsbcnio-to-allo-clients-connect-ai-to-banking-data/"
-      }
-     ]
-    },
-    {
-     "headline": "PCAOB creates Super Intelligence Unit to investigate AI misconduct in audits",
-     "urls": [
-      "https://pcaobus.org/news-events/news-releases/news-release-detail/pcaob-announces-new-specialized-units-in-enforcement-division",
-      "https://www.cpapracticeadvisor.com/2026/11/11/pcaob-creates-five-units-within-enforcement-division/193684/"
-     ],
-     "beat": "regulation",
-     "summary": "The Public Company Accounting Oversight Board announced on 11 November 2026 a specialised Super Intelligence Unit within its Enforcement Division to probe risks and misconduct from AI use in public company audits, while building AI enforcement tools. Controllers should expect sharper questions.",
-     "sources": [
-      {
-       "name": "PCAOB",
-       "url": "https://pcaobus.org/news-events/news-releases/news-release-detail/pcaob-announces-new-specialized-units-in-enforcement-division"
-      },
-      {
-       "name": "CPA Practice Advisor",
-       "url": "https://www.cpapracticeadvisor.com/2026/11/11/pcaob-creates-five-units-within-enforcement-division/193684/"
-      }
-     ]
-    },
-    {
-     "headline": "Apple and Micron add over 60% to FX derivative notionals in Q3",
-     "urls": [
-      "https://www.fx-markets.com/trading/7949904/tech-firms-continue-surge-in-fx-hedging"
-     ],
-     "beat": "risk",
-     "summary": "In Q3 2026, technology firms including Apple and Micron each lifted FX derivatives notionals by over 60%, responding to persistent geopolitical uncertainty and rate volatility expected to last into 2027. Peers are extending protection, a useful benchmark for hedge policy reviews.",
-     "sources": [
-      {
-       "name": "FX Markets",
-       "url": "https://www.fx-markets.com/trading/7949904/tech-firms-continue-surge-in-fx-hedging"
-      }
-     ]
-    },
-    {
-     "headline": "StraitsX and OCBC pilot B2B stablecoin payments into ordinary bank accounts",
-     "urls": [
-      "https://www.straitsx.com/blog-post/straitsx-and-ocbc-pilot-cross-border-stablecoin-payments-into-business-bank-accounts",
-      "https://www.zaobao.com.sg/en/finance/singapore/ocbc-and-straitsx-pilot-cross-border-stablecoin-payments-same-day-receipts"
-     ],
-     "beat": "digital",
-     "summary": "StraitsX and OCBC announced a pilot on 23 November 2026 letting businesses receive cross-border B2B stablecoin payments directly into existing OCBC accounts, without handling stablecoins themselves. Dedicated wallet addresses identify payments and support same-day settlement, easing reconciliation for receivables teams.",
-     "sources": [
-      {
-       "name": "StraitsX",
-       "url": "https://www.straitsx.com/blog-post/straitsx-and-ocbc-pilot-cross-border-stablecoin-payments-into-business-bank-accounts"
-      },
-      {
-       "name": "Lianhe Zaobao",
-       "url": "https://www.zaobao.com.sg/en/finance/singapore/ocbc-and-straitsx-pilot-cross-border-stablecoin-payments-same-day-receipts"
-      }
-     ]
-    },
-    {
-     "headline": "DBS and Kinexys enable 24/7 USD tokenised deposit transfers between US and Singapore",
-     "urls": [
-      "https://www.dbs.com/newsroom/DBS_and_Kinexys_by_JP_Morgan_launch_industry_first_247_interoperability_solution_for_cross_border_tokenised_deposit_transfers",
-      "https://www.straitstimes.com/business/dbs-jpmorgan-launch-us-singapore-tokenised-deposit-service-for-institutions"
-     ],
-     "beat": "digital",
-     "summary": "On 16 November 2026, DBS and JPMorgan's Kinexys deployed instant 24/7 USD transfers between blockchain-based accounts in the United States and Singapore. Institutional clients can move on-chain liquidity on demand outside banking hours, so cut-off times no longer cap cross-border funding.",
-     "sources": [
-      {
-       "name": "DBS",
-       "url": "https://www.dbs.com/newsroom/DBS_and_Kinexys_by_JP_Morgan_launch_industry_first_247_interoperability_solution_for_cross_border_tokenised_deposit_transfers"
-      },
-      {
-       "name": "Straits Times",
-       "url": "https://www.straitstimes.com/business/dbs-jpmorgan-launch-us-singapore-tokenised-deposit-service-for-institutions"
-      }
-     ]
-    },
-    {
-     "headline": "Dollar index hits 104.45 as markets price 94% chance of December hike",
-     "urls": [
-      "https://www.cnbc.com/2026/11/23/dollar-edges-off-19-month-high-after-market-rout-yen-softens.html",
-      "https://globalmacro.expert/fx/ecb/eur-usd/"
-     ],
-     "beat": "markets_macro",
-     "summary": "The dollar index reached 104.45 on 23 November, a 19-month high, while EUR/USD touched a 19-month low near 1.0899. Markets price a 94% chance of a 25bp Fed hike in December, and Nvidia's CEO reinstatement added momentum, so euro exposures need attention.",
-     "sources": [
-      {
-       "name": "CNBC",
-       "url": "https://www.cnbc.com/2026/11/23/dollar-edges-off-19-month-high-after-market-rout-yen-softens.html"
-      },
-      {
-       "name": "ECB Data Portal",
-       "url": "https://globalmacro.expert/fx/ecb/eur-usd/"
-      }
-     ]
-    },
-    {
-     "headline": "FinCEN proposes stricter beneficial owner checks at corporate account opening",
-     "urls": [
-      "https://home.treasury.gov/news/press-releases/sb0691/",
-      "https://www.federalregister.gov/documents/2026/11/19/2026-23614/customer-due-diligence-requirements-for-covered-financial-institutions"
-     ],
-     "beat": "financial_crime",
-     "summary": "FinCEN proposed a rule on 17 November 2026 requiring financial institutions to identify beneficial owners of legal entity customers at account opening and re-verify when reliability is in doubt. It bars ITINs for beneficial owners and permits collecting immigration status, so expect heavier onboarding.",
-     "sources": [
-      {
-       "name": "U.S. Department of the Treasury FinCEN",
-       "url": "https://home.treasury.gov/news/press-releases/sb0691/"
-      },
-      {
-       "name": "Federal Register",
-       "url": "https://www.federalregister.gov/documents/2026/11/19/2026-23614/customer-due-diligence-requirements-for-covered-financial-institutions"
-      }
-     ]
-    },
-    {
-     "headline": "IAASB issues first of four guides on quality management for AI audit tools",
-     "urls": [
-      "https://www.iaasb.org/news-events/2026-11/iaasb-publishes-first-guide-quality-management-ai-enabled-technological-tools"
-     ],
-     "beat": "reporting",
-     "summary": "The International Auditing and Assurance Standards Board published on 12 November 2026 the first of four guides on quality management for AI-enabled audit tools. Supporting ISQM 1 and ISA 220, it tackles hallucinations, automation bias and human oversight, shaping what auditors ask Finance.",
-     "sources": [
-      {
-       "name": "IAASB",
-       "url": "https://www.iaasb.org/news-events/2026-11/iaasb-publishes-first-guide-quality-management-ai-enabled-technological-tools"
-      }
-     ]
-    }
-   ]
-  },
-  {
    "date": "2026-11-25",
    "note_headline": "AI now negotiates Treasury trades, and enforcement makes human sign-off non-negotiable",
    "note_opening": "AI agents now negotiate trades, yet enforcement is making human sign-off the control that matters. BNY and Microsoft let agents negotiate a US Treasury bill trade on 17 November 2026, with traders approving terms before ",
@@ -2920,6 +2691,206 @@
       {
        "name": "Veridian Consultancy",
        "url": "https://www.veridianconsultancy.com/knowledge-bank/iasb-november-2026-cryptoassets-ifrs-16-ifrs-17-ias-38"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "note_headline": "Auditable evidence, not policy documents, now decides whether Finance can trust its agents",
+   "note_opening": "Evidence is becoming the price of automation across Treasury and Finance. At Noah, Catena's governance layer keeps every agent-driven settlement attributable, under permissions agents cannot override. SEC Chief Accountan",
+   "items": [
+    {
+     "headline": "Noah deploys Catena governance layer to let AI agents settle within policy limits",
+     "urls": [
+      "https://noah.com/blog/noah-agentic-finance-platform"
+     ],
+     "beat": "ai_agentic",
+     "summary": "Noah has deployed Catena's governance layer so AI agents can automate Treasury settlements and reconciliation inside human-controlled policy limits. Each action stays attributable and bound by deterministic permissions agents cannot override, giving Treasury an auditable route to agentic automation.",
+     "sources": [
+      {
+       "name": "Noah Blog",
+       "url": "https://noah.com/blog/noah-agentic-finance-platform"
+      }
+     ]
+    },
+    {
+     "headline": "Deutsche Bank launches 24/7 Balance API for live ERP and Treasury balances",
+     "urls": [
+      "https://developer.db.com/products/balance-api"
+     ],
+     "beat": "treasury_tech",
+     "summary": "Deutsche Bank deployed its 24/7 Balance API on 24 November, feeding live account balances and transaction data into ERP and Treasury systems through a secure JSON-based interface. Treasurers can automate liquidity management without waiting for batch files or delayed reports.",
+     "sources": [
+      {
+       "name": "Deutsche Bank Developer Portal",
+       "url": "https://developer.db.com/products/balance-api"
+      }
+     ]
+    },
+    {
+     "headline": "HKMA launches 7-day offshore yuan tender offering 10 billion yuan weekly",
+     "urls": [
+      "https://www.thestandard.com.hk/finance/article/350654/HKMA-introduces-offshore-yuan-7-day-liquidity-tender-facility",
+      "https://www.mas.gov.sg/news/media-releases/2026/singapore-and-china-strengthen-financial-cooperation-with-new-rmb-initiatives"
+     ],
+     "beat": "cash",
+     "summary": "On 7 December 2026 the HKMA opened a 7-day offshore yuan liquidity tender offering 10 billion yuan weekly to authorised institutions. It mirrors facilities developed by Singapore's MAS and China's central bank, widening RMB funding for regional working capital and trade financing.",
+     "sources": [
+      {
+       "name": "The Standard Hong Kong",
+       "url": "https://www.thestandard.com.hk/finance/article/350654/HKMA-introduces-offshore-yuan-7-day-liquidity-tender-facility"
+      },
+      {
+       "name": "Monetary Authority of Singapore",
+       "url": "https://www.mas.gov.sg/news/media-releases/2026/singapore-and-china-strengthen-financial-cooperation-with-new-rmb-initiatives"
+      }
+     ]
+    },
+    {
+     "headline": "Payments Canada's Real-Time Rail brings 24/7/365 ISO 20022 instant payments in Q4 2026",
+     "urls": [
+      "https://www.ffspotlight.com/news/canada-launches-the-real-time-rail-bringing-24-7-payment-infrastructure-to-the-n-30a5bc53"
+     ],
+     "beat": "payments",
+     "summary": "Payments Canada's Real-Time Rail, launching in Q4 2026, runs on the ISO 20022 messaging standard for data-rich instant payments available 24/7/365. Organisations gain sharper cash-flow visibility and automated reconciliation, but Treasury must be ready to monitor accounts around the clock.",
+     "sources": [
+      {
+       "name": "Payments Canada / FF Spotlight",
+       "url": "https://www.ffspotlight.com/news/canada-launches-the-real-time-rail-bringing-24-7-payment-infrastructure-to-the-n-30a5bc53"
+      }
+     ]
+    },
+    {
+     "headline": "SEC Chief Accountant Kurt Hohl keeps human judgement central to AI reporting controls",
+     "urls": [
+      "https://www.sec.gov/newsroom/speeches-statements/hohl-statement-responsible-use-of-super-intelligence-in-financial-reporting-the-guiding-principles-still-hold-120326"
+     ],
+     "beat": "regulation",
+     "summary": "SEC Chief Accountant Kurt Hohl said management must design controls at precision levels that prevent material misstatements, with human involvement central to super-intelligence risks. Companies must archive model inputs, outputs and evidence of human review in real time, raising Finance's evidence burden.",
+     "sources": [
+      {
+       "name": "SEC Newsroom",
+       "url": "https://www.sec.gov/newsroom/speeches-statements/hohl-statement-responsible-use-of-super-intelligence-in-financial-reporting-the-guiding-principles-still-hold-120326"
+      }
+     ]
+    },
+    {
+     "headline": "Dollar index tops 104.5 as markets price near-certain 25bp Fed hike",
+     "urls": [
+      "https://www.mufgresearch.com/fx/monthly-foreign-exchange-outlook-december-2026/"
+     ],
+     "beat": "risk",
+     "summary": "Ahead of the 9 December FOMC decision, derivatives priced a near-certain 25bp rise, lifting the dollar to 19-month highs above 104.5. Wider rate differentials raise corporate hedging costs, while year-end positioning and profit-taking could test the rally.",
+     "sources": [
+      {
+       "name": "MUFG Research",
+       "url": "https://www.mufgresearch.com/fx/monthly-foreign-exchange-outlook-december-2026/"
+      }
+     ]
+    },
+    {
+     "headline": "Widening rate differentials push up carry and hedging costs into 2027",
+     "urls": [
+      "https://www.marex.com/news/2026/12/fx-market-outlook-2027-desk-view-podcast"
+     ],
+     "beat": "risk",
+     "summary": "Wider interest-rate differentials are changing the cost of carrying and hedging currency exposure as multinational treasurers head into 2027. Corporates face pressure to reassess FX overlay programmes and working-capital hedges, testing whether current hedge policies still fit the cost of protection.",
+     "sources": [
+      {
+       "name": "Marex",
+       "url": "https://www.marex.com/news/2026/12/fx-market-outlook-2027-desk-view-podcast"
+      }
+     ]
+    },
+    {
+     "headline": "FCA roadmap moves CHAPS opening to 01:30 from September 2027",
+     "urls": [
+      "https://www.fca.org.uk/publication/corporate/tokenisation-roadmap-our-plan-wholesale-markets.pdf"
+     ],
+     "beat": "digital",
+     "summary": "The FCA's December 2026 tokenisation roadmap sets a September 2027 early-morning extension, moving the CHAPS start to 01:30 from 06:00. Longer settlement windows will support tokenised payments, digital asset transactions and always-on wholesale markets, reshaping UK cut-off planning for Treasury.",
+     "sources": [
+      {
+       "name": "Financial Conduct Authority",
+       "url": "https://www.fca.org.uk/publication/corporate/tokenisation-roadmap-our-plan-wholesale-markets.pdf"
+      }
+     ]
+    },
+    {
+     "headline": "Federal Reserve lifts funds rate 25 basis points to 4.00%-4.25%",
+     "urls": [
+      "https://ceoeconomy.com/article/fed-hikes-rates-a-quarter-point-to-4-00-4-25-new-chair-warsh-pledges-f",
+      "https://finance.yahoo.com/economy/live/fed-meeting-live-updates-federal-reserve-meets-for-final-interest-rate-decision-of-2026-with-dot-plot-in-focus-153511028.html"
+     ],
+     "beat": "markets_macro",
+     "summary": "On 9 December the Federal Reserve raised its benchmark funds rate by 25 basis points to 4.00%-4.25%, and new Chair Kevin Warsh pledged a timelier return to 2% inflation. The dollar index hit 21-month highs above 105 on hike expectations.",
+     "sources": [
+      {
+       "name": "CEO Economy",
+       "url": "https://ceoeconomy.com/article/fed-hikes-rates-a-quarter-point-to-4-00-4-25-new-chair-warsh-pledges-f"
+      },
+      {
+       "name": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/economy/live/fed-meeting-live-updates-federal-reserve-meets-for-final-interest-rate-decision-of-2026-with-dot-plot-in-focus-153511028.html"
+      }
+     ]
+    },
+    {
+     "headline": "US 10-year yield holds at 5.01% as dollar index nears 21-month peak",
+     "urls": [
+      "https://fedgazette.com/10-year-treasury-yield/",
+      "https://kalshi.com/markets/kxusdx/x/kxusdx-26"
+     ],
+     "beat": "markets_macro",
+     "summary": "The 10-year Treasury yield stood at 5.01% on 8 December 2026, while the dollar index touched 105.31 intraday on 4 December, a 21-month high. Expected Fed tightening and weaker eurozone growth drove both, keeping US borrowing and hedging costs elevated.",
+     "sources": [
+      {
+       "name": "Federal Reserve",
+       "url": "https://fedgazette.com/10-year-treasury-yield/"
+      },
+      {
+       "name": "Kalshi Markets",
+       "url": "https://kalshi.com/markets/kxusdx/x/kxusdx-26"
+      }
+     ]
+    },
+    {
+     "headline": "FinCEN moves to cut UBL's UAE branches from US correspondent banking",
+     "urls": [
+      "https://www.fincen.gov/news/news-releases/operation-economic-outcast-targets-uae-branches-pakistan-based-bank",
+      "https://www.federalregister.gov/documents/2026/12/04/2026-24633/proposal-of-special-measure-regarding-united-bank-limited-uae-as-a-financial-institution-operating"
+     ],
+     "beat": "financial_crime",
+     "summary": "On 2 December 2026 FinCEN proposed a final rule severing the United Arab Emirates branches of Pakistan-based United Bank Limited from the U.S. financial system. It cited over $775 million processed since January 2024 for sanctions evasion networks benefiting Iran.",
+     "sources": [
+      {
+       "name": "FinCEN.gov - Operation Economic Outcast Targets UAE Branches",
+       "url": "https://www.fincen.gov/news/news-releases/operation-economic-outcast-targets-uae-branches-pakistan-based-bank"
+      },
+      {
+       "name": "Federal Register - Proposal of Special Measure Regarding United Bank Limited UAE",
+       "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24633/proposal-of-special-measure-regarding-united-bank-limited-uae-as-a-financial-institution-operating"
+      }
+     ]
+    },
+    {
+     "headline": "IASB to propose IFRS 16 change requiring total lease cash-outflow disclosure",
+     "urls": [
+      "https://www.iasplus.com/en/news/2026/11/iasb-meeting-notes",
+      "https://www.ifrs.org/content/dam/ifrs/meetings/2026/december/iasb/ap20b-reduced-disclosures.pdf"
+     ],
+     "beat": "reporting",
+     "summary": "On 28-29 October 2026 the IASB decided to propose amending IFRS 16:53(g) so lessees disclose total lease cash outflows, classified separately across operating, investing and financing activities. Treasury and reporting teams will need lease payment data mapped consistently.",
+     "sources": [
+      {
+       "name": "IASB Accounting Standards News",
+       "url": "https://www.iasplus.com/en/news/2026/11/iasb-meeting-notes"
+      },
+      {
+       "name": "IASB Staff Paper - December 2026 Meetings",
+       "url": "https://www.ifrs.org/content/dam/ifrs/meetings/2026/december/iasb/ap20b-reduced-disclosures.pdf"
       }
      ]
     }

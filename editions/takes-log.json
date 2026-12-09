@@ -3403,6 +3403,52 @@
     "reasons": ""
    },
    "edition_cost_usd": 1.7203
+  },
+  {
+   "date": "2026-12-09",
+   "items": [
+    {
+     "headline": "Noah deploys Catena governance layer to let AI agents settle within policy limits",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "Deutsche Bank launches 24/7 Balance API for live ERP and Treasury balances",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "Payments Canada's Real-Time Rail brings 24/7/365 ISO 20022 instant payments in Q4 2026",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "Widening rate differentials push up carry and hedging costs into 2027",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "FCA roadmap moves CHAPS opening to 01:30 from September 2027",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "IASB to propose IFRS 16 change requiring total lease cash-outflow disclosure",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "(all)",
+     "status": "error",
+     "reasons": "OpenRouter 402: {\"error\":{\"message\":\"This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.\",\"code\":402,\"metadata\":{\"reason\":\"in_flight_budget_exhausted\",\"limit_source\":\"openrouter_in_flight_budget\",\"remedy_hint\""
+    }
+   ],
+   "cost_usd": 0.1813,
+   "market_view": {
+    "status": "off",
+    "reasons": ""
+   },
+   "edition_cost_usd": 1.3089
   }
  ]
 }
