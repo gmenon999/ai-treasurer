@@ -1,0 +1,39 @@
+{
+ "headline": "Rates high, the dollar firmer, crude near $91.",
+ "rows": {
+  "rates": "The RBI raised its repo rate by 50bp to 6.00% on 4 Dec. The BoE last raised by 25bp on 5 Nov. The Fed and ECB last raised by 25bp in September.",
+  "currencies": "Since 13 Nov the dollar rose against most currencies: AUD down 3.1%, EUR down 1.9%, GBP down 1.8%. The rupee fell 1.8%; the yuan was flat.",
+  "crude": "Brent was $91.44 on 6 Dec, below the $117.64 peak and above about $72 before the war.",
+  "qatar": "QCB repo at 4.35% sits above SOFR at 3.91%, so riyal rates stay higher than overnight dollar rates."
+ },
+ "profiles": {
+  "cash": {
+   "a": "Compare riyal and dollar deposit rates before placing idle balances in short deposits this week.",
+   "pts": [
+    "QCB repo at 4.35% is above SOFR at 3.91%.",
+    "Spread deposit maturities so some cash comes due each week.",
+    "Check counterparty limits before placing cash with one bank."
+   ]
+  },
+  "exp": {
+   "a": "Plan where dollar receipts go before they arrive, and compare riyal and dollar deposit rates.",
+   "pts": [
+    "Brent at $91.44 on 6 Dec is below the $117.64 peak.",
+    "Forecast crude linked receipts as a range, not one price.",
+    "Review credit limits for buyers on long payment terms."
+   ]
+  },
+  "imp": {
+   "a": "List unhedged import payments and check that hedges match the next payment dates.",
+   "pts": [
+    "EUR fell 1.9% and GBP 1.8% against the dollar since 13 Nov.",
+    "Confirm credit lines cover larger fuel and freight bills.",
+    "Check who can approve cash top ups for hedge margin calls."
+   ]
+  }
+ },
+ "date": "2026-12-09",
+ "written_from": "Wednesday 9 December 2026",
+ "note": "AI generated from the official figures on the Markets page, checked, not reviewed by hand. Not investment advice.",
+ "generated_utc": "2026-12-09T11:30:00Z"
+}
