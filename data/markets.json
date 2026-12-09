@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-08T18:21:40Z",
+ "generated_utc": "2026-12-09T05:42:35Z",
  "policy": [
   {
    "bank": "Fed",
@@ -10,8 +10,8 @@
    "value": "3.75–4.00%",
    "change_bp": 25,
    "since": "2026-09-17",
-   "checked": "2026-12-08",
-   "asof": "2026-12-08",
+   "checked": "2026-12-09",
+   "asof": "2026-12-09",
    "stale": false
   },
   {
@@ -23,8 +23,8 @@
    "value": "2.50 / 2.65%",
    "change_bp": 25,
    "since": "2026-09-10",
-   "checked": "2026-12-08",
-   "asof": "2026-12-08",
+   "checked": "2026-12-09",
+   "asof": "2026-12-09",
    "stale": false
   },
   {
@@ -36,8 +36,8 @@
    "value": "4.00%",
    "change_bp": 25,
    "since": "2026-11-05",
-   "checked": "2026-12-08",
-   "asof": "2026-12-08",
+   "checked": "2026-12-09",
+   "asof": "2026-12-09",
    "stale": false
   },
   {
@@ -114,8 +114,8 @@
   {
    "name": "US Treasury 3M",
    "value": "4.37%",
-   "change_bp": 3,
-   "asof": "2026-12-07",
+   "change_bp": 0,
+   "asof": "2026-12-08",
    "source_name": "US Treasury",
    "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
    "id": "ust3m",
@@ -123,9 +123,9 @@
   },
   {
    "name": "US Treasury 2Y",
-   "value": "4.79%",
-   "change_bp": 0,
-   "asof": "2026-12-07",
+   "value": "4.83%",
+   "change_bp": 4,
+   "asof": "2026-12-08",
    "source_name": "US Treasury",
    "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
    "id": "ust2y",
@@ -135,7 +135,7 @@
    "name": "US Treasury 10Y",
    "value": "5.01%",
    "change_bp": 0,
-   "asof": "2026-12-07",
+   "asof": "2026-12-08",
    "source_name": "US Treasury",
    "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
    "id": "ust10y",
@@ -206,8 +206,6 @@
  ],
  "notes": "Figures as published by the sources shown, on the dates shown. The Qatari riyal is pegged at QAR 3.64 per USD. Not live market data and not investment advice.",
  "errors": [
-  "ecb: 503 Server Error: Service Temporarily Unavailable for url: https://data-api.ecb.europa.eu/service/data/FM/B.U2.EUR.4F.KR.DFR.LEV?lastNObservations=1&format=csvdata",
-  "history ecb: 503 Server Error: Service Temporarily Unavailable for url: https://data-api.ecb.europa.eu/service/data/FM/B.U2.EUR.4F.KR.DFR.LEV?startPeriod=2016-10-16&format=csvdata",
-  "market history estr: 503 Server Error: Service Temporarily Unavailable for url: https://data-api.ecb.europa.eu/service/data/EST/B.EU000A2X2A25.WT?startPeriod=2026-10-19&format=csvdata"
+  "history ecb: 503 Server Error: Service Temporarily Unavailable for url: https://data-api.ecb.europa.eu/service/data/FM/B.U2.EUR.4F.KR.DFR.LEV?startPeriod=2016-10-16&format=csvdata"
  ]
 }
