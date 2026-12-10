@@ -3449,6 +3449,95 @@
     "reasons": ""
    },
    "edition_cost_usd": 1.3089
+  },
+  {
+   "date": "2026-12-10",
+   "items": [
+    {
+     "headline": "Deutsche Bank and Ant map agentic AI for wholesale liquidity forecasting",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "Ripple's GSmart puts Treasury agents behind deterministic policy checks and human approval",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "iBanFirst links Claude AI to Excel for live Treasury data and reconciliations",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "Embat raises €30M Series B for TellMe agentic AI Treasury analyst",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "Bottomline launches AI CFO Suite with traceable exception handling and human oversight",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "Tokenised deposits allow 24/7 liquidity deployment across time zones",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "Treasury AI governance hinges on mandate boundaries and attributable audit trails",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "IASB tentatively backs mandatory lease cash-outflow disclosure under IFRS 16",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "Over 80% of CFOs cannot quantify financial risk in real time, Kyriba finds",
+     "status": "dropped",
+     "lens": "Cash & liquidity",
+     "reasons": "The 'so' joins Kyriba's finding on real-time risk quantification to a timing-mismatch funding gap. The source treats these as separate points: the gap comes from Polykrati's comment on hedged exposures, not from the Kyriba survey. 'Cash value' also restates 'financial impact'. The story's key point "
+    },
+    {
+     "headline": "SWIFT defers unstructured address mandate to 2027 as over 60% miss ISO 20022",
+     "status": "dropped",
+     "lens": "Payments & operations",
+     "reasons": "The take says the postponed 2026 changes go live on 12 June 2027. The source gives that date only for the deferred non-payments package, which covers MT messages except Category 1, plus other message groups. The payments changes are still deferred, with only a December 2026 update horizon. The take "
+    },
+    {
+     "headline": "Fed lifts funds rate 25bp to 4.00%-4.25% and signals two more 2027 hikes",
+     "status": "published",
+     "lens": "Risk"
+    },
+    {
+     "headline": "FCA and Bank of England publish 18-initiative tokenisation roadmap for UK wholesale markets",
+     "status": "published",
+     "lens": "Regulation & compliance"
+    },
+    {
+     "headline": "Bank of Japan starts tokenised deposit trials, with 41 banks piloting from January",
+     "status": "dropped",
+     "lens": "Cash & liquidity",
+     "reasons": "The take says payment systems run on 'shorter hours'. The source says only 'different operating hours', so 'shorter' is an unsupported detail added to the liquidity point."
+    },
+    {
+     "headline": "Unanimous Fed vote marks second hike since September, eyeing 4.6% by end-2027",
+     "status": "published",
+     "lens": "Risk"
+    },
+    {
+     "headline": "FinCEN moves to cut United Bank Limited UAE branches from U.S. correspondent banking",
+     "status": "published",
+     "lens": "Regulation & compliance"
+    }
+   ],
+   "cost_usd": 0.4292,
+   "market_view": {
+    "status": "off",
+    "reasons": ""
+   },
+   "edition_cost_usd": 1.658
   }
  ]
 }
