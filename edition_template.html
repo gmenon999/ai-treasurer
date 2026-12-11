@@ -2775,7 +2775,7 @@
 
           <div class="mk2-qat" id="mk2-qatar">
             <div class="mk2-panel"><div class="mk2-lbl">QCB rates</div><div class="mk2-qr" id="mk2-qcb"></div><svg id="mk2-qcbs" viewBox="0 0 100 24" preserveAspectRatio="none" aria-hidden="true" style="width:100%;height:28px;display:block;margin-top:10px"></svg><div class="mk2-src" id="mk2-qcb-src" style="margin-top:6px"></div></div>
-            <div class="mk2-panel"><div class="mk2-lbl">QE index</div><div class="tradingview-widget-container" id="mk2-qe-tv" style="margin-top:8px;min-height:190px"><div class="tradingview-widget-container__widget"></div></div><script type="application/json" id="mk2-qe-config">{"symbol":"QSE:GNRI","width":"100%","height":190,"locale":"en","dateRange":"3M","colorTheme":"dark","isTransparent":true,"autosize":false,"largeChartUrl":""}</script><div class="mk2-src" style="margin-top:6px">Updates through the trading day. <a href="https://www.tradingview.com/" rel="noopener nofollow" target="_blank">Prices by TradingView</a>, may be delayed.</div></div>
+            <div class="mk2-panel"><div class="mk2-lbl">Qatar equities, in US$</div><div class="tradingview-widget-container" id="mk2-qe-tv" style="margin-top:8px;min-height:190px"><div class="tradingview-widget-container__widget"></div></div><script type="application/json" id="mk2-qe-config">{"symbol":"NASDAQ:QAT","width":"100%","height":190,"locale":"en","dateRange":"3M","colorTheme":"dark","isTransparent":true,"autosize":false,"largeChartUrl":""}</script><div class="mk2-src" style="margin-top:6px">iShares MSCI Qatar ETF (QAT), traded in New York in US dollars. It tracks large Qatari companies, not the QE index. <a href="https://www.tradingview.com/" rel="noopener nofollow" target="_blank">Prices by TradingView</a>, may be delayed.</div></div>
             <div class="mk2-panel mk2-qimp"><div class="mk2-lbl" style="display:flex;align-items:center;gap:8px">What it means for Qatar <span class="mk2-tag" style="text-transform:none;letter-spacing:0">AI generated</span></div>
               <div><b>Riyal funding.</b> The peg means QCB rates move with the Fed. Time facility resets around Fed dates.</div>
               <div><b>Cash placement.</b> QCB repo 4.35% is above SOFR 3.95%. Compare riyal and dollar deposit offers.</div>
@@ -4099,8 +4099,9 @@ document.querySelectorAll('.mk-fold .mk-tog').forEach(function(b){
       box.appendChild(sc);
     });
   }
-  // QE index (owner, 11 Dec 2026): the typed 26 Nov figures never refreshed, so the panel now shows TradingView's
-  // QE index widget (QSE:GNRI). Built, and rebuilt like the tape, whenever Markets comes into view.
+  // Qatar equities (owner, 11 Dec 2026): the typed 26 Nov QE figures never refreshed. TradingView does not license
+  // QSE data (QSE:GNRI) to embeds, so the panel shows the iShares MSCI Qatar ETF (NASDAQ:QAT), the owner's choice.
+  // Built, and rebuilt like the tape, whenever Markets comes into view.
   var qeBuiltAt = 0;
   function startQe(){
     var box = document.getElementById('mk2-qe-tv'), cfg = document.getElementById('mk2-qe-config');
@@ -4974,7 +4975,7 @@ window.agvShow = function(box){
   /* Profiles: AI generated text for the edition of 29 Nov 2026; Qatar equities rewritten 11 Dec 2026 */
   var P = {
     cash: { a: 'Move idle balances into short deposits, and spread them across the next Fed decision date.', c: 'See why: policy rates', h: '#mk2-pol', pts: ['QCB repo at 4.35% is 40bp above SOFR at 3.95%.', 'A deposit ladder keeps cash available while locking today’s rates.', 'Check counterparty limits before concentrating cash with one bank.'] },
-    qeq: { a: 'See where the QE index trades today, and its last three months, in the Qatar section.', c: 'See the Qatar section', h: '#mk2-qatar', pts: ['The QE index level, daily change and three month chart update through the trading day.', 'Prices come from TradingView and may be delayed.', 'QCB rates sit beside it, refreshed each morning.'] },
+    qeq: { a: 'See how Qatari shares trade today, and over the last three months, in the Qatar section.', c: 'See the Qatar section', h: '#mk2-qatar', pts: ['The panel tracks the iShares MSCI Qatar ETF, in US dollars, not the QE index.', 'It updates through the New York trading day. Prices come from TradingView and may be delayed.', 'QCB rates sit beside it, refreshed each morning.'] },
     exp: { a: 'Plan where dollar inflows go before they arrive, and compare riyal and dollar deposit rates.', c: 'See why: crude and rates', h: '#mk2-crude', pts: ['Forecast crude linked receipts as a range tied to Hormuz shipping status.', 'QCB repo at 4.35% is above SOFR at 3.95%. Place surplus cash with that gap in mind.', 'Review credit limits for buyers on long payment terms.'] },
     imp: { a: 'List unhedged import payments and check hedges match the next payment dates.', c: 'See why: crude and FX', h: '#mk2-fxb', pts: ['A firmer dollar raises the cost of euro, sterling and yen imports in riyal terms.', 'Bigger fuel and freight bills widen the working capital swing. Confirm credit lines cover it.', 'Check the cash held for margin calls on hedges, and who can approve top ups.'] }
   };
