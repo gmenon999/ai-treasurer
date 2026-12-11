@@ -1,220 +1,6 @@
 {
  "days": [
   {
-   "date": "2026-11-26",
-   "note_headline": "Dearer money makes cash visibility the Finance priority, from agent approvals to lease disclosures",
-   "note_opening": "Cash visibility has become the Finance priority as money gets dearer. Markets price 97% odds of a 25bp Fed hike at the 8-9 December meeting, lifting the dollar to 19-month highs. AstraZeneca stretched its cash forecast f",
-   "items": [
-    {
-     "headline": "Stripe Treasury lets AI agents move corporate money via MCP server",
-     "urls": [
-      "https://stripe.com/blog/give-your-agents-controlled-access-to-analyze-your-data-and-move-funds",
-      "https://docs.stripe.com/treasury/agents"
-     ],
-     "beat": "ai_agentic",
-     "summary": "Stripe moved Treasury into public preview on 19 November 2026, letting AI agents transfer funds, convert currencies and pay vendors through its Model Context Protocol server. Approval workflows are configurable, and every money movement needs human sign-off by default, a ready-made control point.",
-     "sources": [
-      {
-       "name": "Stripe Blog",
-       "url": "https://stripe.com/blog/give-your-agents-controlled-access-to-analyze-your-data-and-move-funds"
-      },
-      {
-       "name": "Stripe Documentation",
-       "url": "https://docs.stripe.com/treasury/agents"
-      }
-     ]
-    },
-    {
-     "headline": "AstraZeneca stretches cash forecast from one week to five weeks",
-     "urls": [
-      "https://www.eurofinance.com/news/how-astrazeneca-automated-global-cash-forecasting/"
-     ],
-     "beat": "treasury_tech",
-     "summary": "AstraZeneca extended its cash-forecasting horizon from one week to five weeks by pulling payment and receivables data in near real-time from multiple SAP systems into a platform blending statistical methods and machine learning. Treasurers gain better liquidity planning and less spreadsheet dependency.",
-     "sources": [
-      {
-       "name": "EuroFinance",
-       "url": "https://www.eurofinance.com/news/how-astrazeneca-automated-global-cash-forecasting/"
-      }
-     ]
-    },
-    {
-     "headline": "ING's Stable Pricing Cash Pool lets treasurers fix pool rates for set windows",
-     "urls": [
-      "https://www.euromoney.com/article/8jm8dyato7swocks8c08o0w0w/europes-best-new-treasury-innovation-2026-ing-bank-stable-pricing-cash-pool/"
-     ],
-     "beat": "cash",
-     "summary": "Through Bank Mendes Gans, ING introduced a Stable Pricing Cash Pool that lets multinational treasurers fix interest rates for defined windows, such as one week, while keeping legal daily revocability. ING hedges the rate exposure, giving treasurers firmer sight of borrowing costs.",
-     "sources": [
-      {
-       "name": "Euromoney",
-       "url": "https://www.euromoney.com/article/8jm8dyato7swocks8c08o0w0w/europes-best-new-treasury-innovation-2026-ing-bank-stable-pricing-cash-pool/"
-      }
-     ]
-    },
-    {
-     "headline": "Hackett finds €1.26 trillion trapped in European working capital",
-     "urls": [
-      "https://www.thehackettgroup.com/the-hackett-group-1-26-trillion-trapped-working-capital-europes-largest-companies/"
-     ],
-     "beat": "cash",
-     "summary": "The Hackett Group's analysis of Europe's 1,000 largest publicly traded nonfinancial companies found €1.26 trillion trapped in working capital. Their cash conversion cycle still improved 1.8 days (4%) in 2025, with days sales outstanding and days inventory outstanding both falling, yet sizeable cash remains locked.",
-     "sources": [
-      {
-       "name": "The Hackett Group",
-       "url": "https://www.thehackettgroup.com/the-hackett-group-1-26-trillion-trapped-working-capital-europes-largest-companies/"
-      }
-     ]
-    },
-    {
-     "headline": "Canada's Real-Time Rail goes live with 24/7 ISO 20022 instant settlement",
-     "urls": [
-      "https://www.payments.ca/canada-launches-real-time-rail-bringing-247-payment-infrastructure-national-economy"
-     ],
-     "beat": "payments",
-     "summary": "Payments Canada launched the Real-Time Rail on 9 November 2026, offering instant settlement, 24/7 availability and data-rich ISO 20022 messaging. A joint Canada–EU commitment targets interlinking instant payment systems, which would ease cross-border transactions for Treasury teams paying between the two.",
-     "sources": [
-      {
-       "name": "Payments Canada",
-       "url": "https://www.payments.ca/canada-launches-real-time-rail-bringing-247-payment-infrastructure-national-economy"
-      }
-     ]
-    },
-    {
-     "headline": "SWIFT postpones SR2026 cross-border changes, keeping unstructured addresses alive",
-     "urls": [
-      "https://www.fsb.org/uploads/P161126.pdf"
-     ],
-     "beat": "payments",
-     "summary": "SWIFT has deferred every SR2026 ISO 20022 cross-border payment change planned for November 2026, citing uneven industry readiness. Removal of unstructured postal addresses is on hold and they remain accepted, with a new timeline expected by December, giving Treasury teams breathing room on data remediation.",
-     "sources": [
-      {
-       "name": "FSB G20 Roadmap Report",
-       "url": "https://www.fsb.org/uploads/P161126.pdf"
-      }
-     ]
-    },
-    {
-     "headline": "Finance Teams flag 27% compliance-risk concern over agentic AI adoption",
-     "urls": [
-      "https://internalaudit360.com/six-steps-to-build-sox-entity-level-controls-for-ai/"
-     ],
-     "beat": "regulation",
-     "summary": "An industry survey shows a 27% compliance-risk concern among Finance Teams as treasurers speed up agentic AI deployment. Findings stress SOX controls, audit logs and human-in-the-loop governance before autonomous execution, while CFO offices prioritise inventorying AI use cases and embedding AI-disclosure requirements in SOX walkthroughs.",
-     "sources": [
-      {
-       "name": "Internal Audit 360",
-       "url": "https://internalaudit360.com/six-steps-to-build-sox-entity-level-controls-for-ai/"
-      }
-     ]
-    },
-    {
-     "headline": "Markets price 97% odds of December Fed hike, dollar hits 19-month high",
-     "urls": [
-      "https://www.cnbc.com/2026/11/25/fed-december-rate-hike-consumer-impact.html"
-     ],
-     "beat": "risk",
-     "summary": "On 25 November, investors priced a 97% probability of a 25-basis-point Fed rise in December 2026, driven by hawkish official commentary and stronger-than-expected inflation data. The dollar reached 19-month highs, and markets expect further tightening into 2027, a live issue for dollar exposures.",
-     "sources": [
-      {
-       "name": "CNBC",
-       "url": "https://www.cnbc.com/2026/11/25/fed-december-rate-hike-consumer-impact.html"
-      }
-     ]
-    },
-    {
-     "headline": "HKMA launches CMU Digital Asset Platform with 24-hour tokenised settlement",
-     "urls": [
-      "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261125-3/"
-     ],
-     "beat": "digital",
-     "summary": "The Hong Kong Monetary Authority launched the CMU Digital Asset Platform on 25 November, supporting paperless debt securities issuance and 24-hour tokenised settlement across multiple currencies. Direct links to RTGS systems and CBDCs bring round-the-clock settlement closer to treasurers issuing or holding debt.",
-     "sources": [
-      {
-       "name": "Hong Kong Monetary Authority",
-       "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261125-3/"
-      }
-     ]
-    },
-    {
-     "headline": "Fed holds at 3.75%-4.00% but signals 25bp December hike",
-     "urls": [
-      "https://www.marketwatch.com/story/the-fed-says-inflation-hasnt-gotten-any-better-ahead-of-its-key-december-vote-to-raise-rates-65024d33",
-      "https://www.cnbc.com/2026/11/25/fed-december-rate-hike-consumer-impact.html"
-     ],
-     "beat": "markets_macro",
-     "summary": "Federal Reserve survey data released on 25 November confirmed elevated inflation and strong growth, with rates held at 3.75%-4.00% and further tightening signalled. Markets price 97% odds of a 25bp hike at the 8-9 December meeting, and two officials openly back a December increase.",
-     "sources": [
-      {
-       "name": "MarketWatch",
-       "url": "https://www.marketwatch.com/story/the-fed-says-inflation-hasnt-gotten-any-better-ahead-of-its-key-december-vote-to-raise-rates-65024d33"
-      },
-      {
-       "name": "CNBC",
-       "url": "https://www.cnbc.com/2026/11/25/fed-december-rate-hike-consumer-impact.html"
-      }
-     ]
-    },
-    {
-     "headline": "FinCEN proposes risk-based beneficial ownership checks at account opening",
-     "urls": [
-      "https://home.treasury.gov/news/press-releases/sb0691",
-      "https://www.federalregister.gov/documents/2026/11/19/2026-23614"
-     ],
-     "beat": "financial_crime",
-     "summary": "FinCEN proposed amendments to customer due diligence rules on 17 November 2026, dropping the need to identify beneficial owners at every new account opening. Banks would verify on a risk basis at opening, when facts question reliability, or during ongoing reviews, potentially easing corporate onboarding.",
-     "sources": [
-      {
-       "name": "U.S. Department of Treasury",
-       "url": "https://home.treasury.gov/news/press-releases/sb0691"
-      },
-      {
-       "name": "Federal Register",
-       "url": "https://www.federalregister.gov/documents/2026/11/19/2026-23614"
-      }
-     ]
-    },
-    {
-     "headline": "IASB closes IFRS 16 review, eyes clearer lease cash-flow disclosures",
-     "urls": [
-      "https://www.ifrs.org/content/dam/ifrs/project/pir-ifrs-16/pir-ifrs16-feedbackstatement-2026.pdf",
-      "https://www.ifrs.org/projects/completed-projects/2026/post-implementation-review-of-ifrs-16-leases/"
-     ],
-     "beat": "reporting",
-     "summary": "The IASB published its IFRS 16 feedback statement on 23 November 2026 and will explore requiring lessees to disclose the components of total lease-related cash outflows and where they sit in the cash flow statement, targeting inconsistent application that clouds cash comparisons.",
-     "sources": [
-      {
-       "name": "IFRS",
-       "url": "https://www.ifrs.org/content/dam/ifrs/project/pir-ifrs-16/pir-ifrs16-feedbackstatement-2026.pdf"
-      },
-      {
-       "name": "IFRS",
-       "url": "https://www.ifrs.org/projects/completed-projects/2026/post-implementation-review-of-ifrs-16-leases/"
-      }
-     ]
-    },
-    {
-     "headline": "IASB opens IFRS 9 hedge accounting review, feedback due 26 January 2027",
-     "urls": [
-      "https://www.acts.co.za/news/blog/2026/11/iasb-post-implementation-review-ifrs-9-ifrs-7-hedge-accounting",
-      "https://www.ey.com/en_gl/technical/ifrs-technical-resources/ifrs-developments-252-iasb-seeks-feedback-on-ifrs-9-hedge-accounting"
-     ],
-     "beat": "reporting",
-     "summary": "On 16 November 2026 the IASB launched its post-implementation review of IFRS 9 and IFRS 7 hedge accounting requirements. Stakeholders have until 26 January 2027 to comment on costs, usefulness and application challenges, including diversity in practice, a chance for treasurers to shape hedge rules.",
-     "sources": [
-      {
-       "name": "Acts Online",
-       "url": "https://www.acts.co.za/news/blog/2026/11/iasb-post-implementation-review-ifrs-9-ifrs-7-hedge-accounting"
-      },
-      {
-       "name": "EY",
-       "url": "https://www.ey.com/en_gl/technical/ifrs-technical-resources/ifrs-developments-252-iasb-seeks-feedback-on-ifrs-9-hedge-accounting"
-      }
-     ]
-    }
-   ]
-  },
-  {
    "date": "2026-11-27",
    "note_headline": "FX hedging has turned tactical just as rates climb and IFRS 9 reopens",
    "note_opening": "Corporate FX protection has thinned to record lows as rates turn upward. MillTech data show hedge ratios fell to 43% in late October 2026, yet 94% of firms reported FX losses. The BoE lifted Bank Rate to 4% on 5 November",
@@ -2933,6 +2719,187 @@
       {
        "name": "IAS Plus",
        "url": "https://www.iasplus.com/en/meeting-types/iasb/2026/october/statement-of-cash-flows-and-related-matters"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "note_headline": "Agents are taking on Treasury work, but regulators want humans firmly in the lead",
+   "note_opening": "Autonomy is reaching Treasury and Finance faster than accountability rules can absorb it. Ant International has launched autonomous AI agents across global Treasury operations. Regulators want people in charge: SEC Chief",
+   "items": [
+    {
+     "headline": "Ant International launches autonomous AI agents for cross-border Treasury operations",
+     "urls": [
+      "https://beijingpost.com/ant-international-deploys-ai-agents-across-cross-border-financial-operations"
+     ],
+     "beat": "ai_agentic",
+     "summary": "Ant International has put autonomous AI agents to work automating global Treasury and financial operations, following broad uptake of agentic systems among Chinese fintech firms in payments and cash management. Treasurers should expect peers and providers to press similar autonomy into daily cash workflows.",
+     "sources": [
+      {
+       "name": "Beijing Post",
+       "url": "https://beijingpost.com/ant-international-deploys-ai-agents-across-cross-border-financial-operations"
+      }
+     ]
+    },
+    {
+     "headline": "Kyriba APIs link 1,000+ banks and ERPs through event-driven cash and FX data",
+     "urls": [
+      "https://www.kyriba.com/use-cases/api-integration/"
+     ],
+     "beat": "treasury_tech",
+     "summary": "Kyriba's API platform syncs ERP systems with 1,000+ bank partners in both directions, pushing payment status and accounting entry updates to downstream systems as events occur. That gives Treasury and accounting teams a shared real-time view of cash and FX positions.",
+     "sources": [
+      {
+       "name": "Kyriba",
+       "url": "https://www.kyriba.com/use-cases/api-integration/"
+      }
+     ]
+    },
+    {
+     "headline": "35% of treasurers rank real-time reporting as top capability, TD Bank finds",
+     "urls": [
+      "https://www.businesswire.com/news/home/20261210398372/en/Treasury-Professionals-Put-a-Premium-on-Automation-and-Real-Time-Information-TD-Survey-Finds"
+     ],
+     "beat": "treasury_tech",
+     "summary": "A December 2026 TD Bank survey found 35% of Treasury professionals rate real-time reporting and visibility as the most impactful capability for managing global cash flow, with 32% naming integration across systems second. Visibility and connectivity top the Treasury wish list.",
+     "sources": [
+      {
+       "name": "Business Wire",
+       "url": "https://www.businesswire.com/news/home/20261210398372/en/Treasury-Professionals-Put-a-Premium-on-Automation-and-Real-Time-Information-TD-Survey-Finds"
+      }
+     ]
+    },
+    {
+     "headline": "In-house banks act as liquidity hubs, with 90% pooling cash and 20% running payments",
+     "urls": [
+      "https://www.eurofinance.com/news/what-12-months-of-eurofinance-polling-reveals-about-corporate-treasury/"
+     ],
+     "beat": "cash",
+     "summary": "Twelve months of EuroFinance polling show 90% of respondents with in-house banks use cash pooling and 83% use netting, yet only 20% run day-to-day payments through them. For treasurers, the in-house bank remains a liquidity hub rather than a payment hub.",
+     "sources": [
+      {
+       "name": "EuroFinance",
+       "url": "https://www.eurofinance.com/news/what-12-months-of-eurofinance-polling-reveals-about-corporate-treasury/"
+      }
+     ]
+    },
+    {
+     "headline": "Belize Bank moves to ISO 20022-native messaging with Aqua Global and StoneX",
+     "urls": [
+      "https://fintech.global/2026/12/08/belize-bank-taps-aqua-global-and-stonex-for-payments-upgrade/"
+     ],
+     "beat": "payments",
+     "summary": "Belize Bank has partnered with Aqua Global and StoneX to adopt ISO 20022-native messaging, automating complex workflows and speeding ACH, RTGS and cross-border payments without legacy translation tools. For treasurers, fewer translation layers mean fewer points where cross-border payments can stall.",
+     "sources": [
+      {
+       "name": "Fintech Global",
+       "url": "https://fintech.global/2026/12/08/belize-bank-taps-aqua-global-and-stonex-for-payments-upgrade/"
+      }
+     ]
+    },
+    {
+     "headline": "PCAOB's amended AS 2201 brings AI model testing into ICFR audits",
+     "urls": [
+      "https://pcaobus.org/oversight/standards/auditing-standards/details/as-2201--an-audit-of-internal-control-over-financial-reporting-that-is-integrated-with-an-audit-of-financial-statements-(effective-on-12-15-2026)"
+     ],
+     "beat": "regulation",
+     "summary": "The PCAOB's amended AS 2201, effective 15 December 2026, requires auditors to evaluate AI model reliability, assess bias, test reproducibility and judge whether controls over generative AI in financial reporting are sufficient. Any AI the Finance function uses in reporting now faces direct audit testing.",
+     "sources": [
+      {
+       "name": "PCAOB",
+       "url": "https://pcaobus.org/oversight/standards/auditing-standards/details/as-2201--an-audit-of-internal-control-over-financial-reporting-that-is-integrated-with-an-audit-of-financial-statements-(effective-on-12-15-2026)"
+      }
+     ]
+    },
+    {
+     "headline": "Fed lifts rates 25bp to 4.00%-4.25% and signals two more hikes",
+     "urls": [
+      "https://us.finn.markets/business/news/fed-raises-rates-4-to-4-25-december-9-2026-business-cash-united-states",
+      "https://www.allspringglobal.com/insights/articles/fed-raises-rates-a-reset-of-rate-volatility-ahead-of-2027/"
+     ],
+     "beat": "risk",
+     "summary": "On 9 December 2026 the Fed unanimously raised rates 25bp to 4.00%-4.25%, its second hike since September, signalling two more in 2027 amid elevated inflation. Treasurers face refinancing pressure, repriced working capital and dearer hedging, with 10-year yields near 5% on 9 December 2026.",
+     "sources": [
+      {
+       "name": "US Finn Markets",
+       "url": "https://us.finn.markets/business/news/fed-raises-rates-4-to-4-25-december-9-2026-business-cash-united-states"
+      },
+      {
+       "name": "Allspring Global Investments",
+       "url": "https://www.allspringglobal.com/insights/articles/fed-raises-rates-a-reset-of-rate-volatility-ahead-of-2027/"
+      }
+     ]
+    },
+    {
+     "headline": "Standard Chartered urges a multi-rail approach to stablecoins and tokenised assets",
+     "urls": [
+      "https://www.sc.com/en/news/corporate-investment-banking/multi-rail-mindset-traditional-finance-blockchain/"
+     ],
+     "beat": "digital",
+     "summary": "Standard Chartered says stablecoins make most sense for cross-border payments, 24/7 transfers and tokenised-asset settlement, while traditional rails keep the edge for fast, cost-effective payments in established networks. The Treasury question becomes which rail suits each flow, not which rail wins.",
+     "sources": [
+      {
+       "name": "Standard Chartered",
+       "url": "https://www.sc.com/en/news/corporate-investment-banking/multi-rail-mindset-traditional-finance-blockchain/"
+      }
+     ]
+    },
+    {
+     "headline": "Dollar index hits 21-month high of 105.75 on hawkish Fed outlook",
+     "urls": [
+      "https://www.fxstreet.com/news/us-dollar-index-tests-21-month-high-as-cpi-bolsters-fed-outlook-202612101703",
+      "https://portfolio-terminal.com/markets/us-dollar-index/december-2026"
+     ],
+     "beat": "markets_macro",
+     "summary": "The dollar index rose to 105.75 on 10 December 2026, a 21-month high and its highest since March 2025, on expectations of Fed hikes in 2027. With the US 10-year Treasury yield near 4.93% on 10 December 2026, multinational hedging costs stay elevated.",
+     "sources": [
+      {
+       "name": "FXStreet",
+       "url": "https://www.fxstreet.com/news/us-dollar-index-tests-21-month-high-as-cpi-bolsters-fed-outlook-202612101703"
+      },
+      {
+       "name": "Portfolio Terminal",
+       "url": "https://portfolio-terminal.com/markets/us-dollar-index/december-2026"
+      }
+     ]
+    },
+    {
+     "headline": "FATF puts US in enhanced follow-up over beneficial ownership gaps",
+     "urls": [
+      "https://www.amlintelligence.com/2026/12/breaking-fatf-places-us-into-enhanced-follow-up-cites-gutting-corporate-transparency-act/",
+      "https://www.step.org/industry-news/fatf-report-finds-vulnerabilities-us-beneficial-ownership-transparency-regime"
+     ],
+     "beat": "financial_crime",
+     "summary": "In December 2026 FATF placed the US in enhanced follow-up over beneficial ownership gaps, citing BOI exemptions for US persons under the Corporate Transparency Act that limit authorities' ability to identify individuals behind companies. Ownership checks on US counterparties now carry more weight.",
+     "sources": [
+      {
+       "name": "AML Intelligence",
+       "url": "https://www.amlintelligence.com/2026/12/breaking-fatf-places-us-into-enhanced-follow-up-cites-gutting-corporate-transparency-act/"
+      },
+      {
+       "name": "STEP",
+       "url": "https://www.step.org/industry-news/fatf-report-finds-vulnerabilities-us-beneficial-ownership-transparency-regime"
+      }
+     ]
+    },
+    {
+     "headline": "SEC Chief Accountant insists humans stay in the lead on AI reporting",
+     "urls": [
+      "https://www.sec.gov/newsroom/speeches-statements/hohl-statement-responsible-use-of-super-intelligence-in-financial-reporting-the-guiding-principles-still-hold-120326",
+      "https://news.bloombergtax.com/financial-accounting/sec-warns-of-ai-risks-in-financial-reports-sets-guardrails"
+     ],
+     "beat": "reporting",
+     "summary": "On 3 December 2026, SEC Chief Accountant Kurt Hohl said human involvement must stay central to managing AI and super-intelligence risks in financial reporting, rejecting full automation. 'Human-in-the-lead' frameworks keep people responsible for system design, deployment, outputs and monitoring.",
+     "sources": [
+      {
+       "name": "SEC",
+       "url": "https://www.sec.gov/newsroom/speeches-statements/hohl-statement-responsible-use-of-super-intelligence-in-financial-reporting-the-guiding-principles-still-hold-120326"
+      },
+      {
+       "name": "Bloomberg Tax",
+       "url": "https://news.bloombergtax.com/financial-accounting/sec-warns-of-ai-risks-in-financial-reports-sets-guardrails"
       }
      ]
     }

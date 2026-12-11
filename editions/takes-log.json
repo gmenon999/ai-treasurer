@@ -3538,6 +3538,75 @@
     "reasons": ""
    },
    "edition_cost_usd": 1.658
+  },
+  {
+   "date": "2026-12-11",
+   "items": [
+    {
+     "headline": "35% of treasurers rank real-time reporting as top capability, TD Bank finds",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "PCAOB's amended AS 2201 brings AI model testing into ICFR audits",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "Dollar index hits 21-month high of 105.75 on hawkish Fed outlook",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "Ant International launches autonomous AI agents for cross-border Treasury operations",
+     "status": "published",
+     "lens": "Controls & audit"
+    },
+    {
+     "headline": "Kyriba APIs link 1,000+ banks and ERPs through event-driven cash and FX data",
+     "status": "published",
+     "lens": "Controls & audit"
+    },
+    {
+     "headline": "In-house banks act as liquidity hubs, with 90% pooling cash and 20% running payments",
+     "status": "published",
+     "lens": "Cash & liquidity"
+    },
+    {
+     "headline": "Belize Bank moves to ISO 20022-native messaging with Aqua Global and StoneX",
+     "status": "dropped",
+     "lens": "Payments & operations",
+     "reasons": "The claim that names and references are 'less likely to be cut short before sanctions screening' is not in the source. The source says only that the platform is ISO 20022-native, needs no translation tools, and connects to sanctions screening. The StoneX point is supported, but the main claim is an "
+    },
+    {
+     "headline": "Fed lifts rates 25bp to 4.00%-4.25% and signals two more hikes",
+     "status": "dropped",
+     "lens": "Cash & liquidity",
+     "reasons": "The take says new bills 'earn more'. The source says a bill bought now is priced by the market, where the hike was already counted, so this overstates what the source supports. Saying money market funds 'earn' the 4.00% reverse repo rate also glosses over the source's point that fund yield follows h"
+    },
+    {
+     "headline": "Standard Chartered urges a multi-rail approach to stablecoins and tokenised assets",
+     "status": "published",
+     "lens": "Risk"
+    },
+    {
+     "headline": "FATF puts US in enhanced follow-up over beneficial ownership gaps",
+     "status": "dropped",
+     "lens": "Regulation & compliance",
+     "reasons": "'No government register can confirm who controls a US counterparty' overstates the source, which says only that domestic companies are exempt from filing BOI data under the CTA. It says nothing about other registers. 'Face grey-listing' also hardens the source's 'risks being grey listed' if the road"
+    },
+    {
+     "headline": "SEC Chief Accountant insists humans stay in the lead on AI reporting",
+     "status": "published",
+     "lens": "Controls & audit"
+    }
+   ],
+   "cost_usd": 0.4041,
+   "market_view": {
+    "status": "off",
+    "reasons": ""
+   },
+   "edition_cost_usd": 1.5185
   }
  ]
 }
