@@ -2775,7 +2775,7 @@
 
           <div class="mk2-qat" id="mk2-qatar">
             <div class="mk2-panel"><div class="mk2-lbl">QCB rates</div><div class="mk2-qr" id="mk2-qcb"></div><svg id="mk2-qcbs" viewBox="0 0 100 24" preserveAspectRatio="none" aria-hidden="true" style="width:100%;height:28px;display:block;margin-top:10px"></svg><div class="mk2-src" id="mk2-qcb-src" style="margin-top:6px"></div></div>
-            <div class="mk2-panel"><div class="mk2-lbl">QE index</div><div style="font-size:30px;font-weight:700;margin-top:8px;font-variant-numeric:tabular-nums">10,020</div><div class="dn" style="margin-top:4px">&#9660; 0.42% in the week to 26 Nov</div><div style="font-size:13px;color:#AFC0D8;margin-top:6px"><span class="up">&#9650; 9.5%</span> month to date &middot; <span class="dn">&#9660; 6.9%</span> year to date</div><div style="font-size:13px;color:#AFC0D8;margin-top:8px">Telecoms &#9650; 1.0% &middot; Transportation &#9660; 1.3% &middot; Insurance &#9660; 1.9%</div><div style="font-size:13px;color:#AFC0D8;margin-top:4px">Market cap <b style="color:#fff">QR 613.3bn</b> (24 Nov)</div><div class="mk2-src" style="margin-top:10px">Exchange data &middot; 26 Nov 2026</div></div>
+            <div class="mk2-panel" id="mk2-qe"><div class="mk2-lbl">QE index</div><div style="font-size:30px;font-weight:700;margin-top:8px;font-variant-numeric:tabular-nums">10,509</div><div class="up" style="margin-top:4px">&#9650; 2.13% in the week to 10 Dec</div><div style="font-size:13px;color:#AFC0D8;margin-top:6px"><span class="up">&#9650; 2.5%</span> month to date &middot; <span class="dn">&#9660; 2.4%</span> year to date</div><div style="font-size:13px;color:#AFC0D8;margin-top:8px">Industrials &#9650; 3.2% &middot; Banks and financial services &#9650; 2.0%</div><div style="font-size:13px;color:#AFC0D8;margin-top:4px">Market cap <b style="color:#fff">QR 645.8bn</b> (10 Dec)</div><div class="mk2-src" style="margin-top:10px">Exchange data &middot; 10 Dec 2026</div></div>
             <div class="mk2-panel mk2-qimp"><div class="mk2-lbl" style="display:flex;align-items:center;gap:8px">What it means for Qatar <span class="mk2-tag" style="text-transform:none;letter-spacing:0">AI generated</span></div>
               <div><b>Riyal funding.</b> The peg means QCB rates move with the Fed. Time facility resets around Fed dates.</div>
               <div><b>Cash placement.</b> QCB repo 4.35% is above SOFR 3.95%. Compare riyal and dollar deposit offers.</div>
@@ -4957,23 +4957,50 @@ window.agvShow = function(box){
   /* Profiles: AI generated text for the edition of 29 Nov 2026 */
   var P = {
     cash: { a: 'Move idle balances into short deposits, and spread them across the next Fed decision date.', c: 'See why: policy rates', h: '#mk2-pol', pts: ['QCB repo at 4.35% is 40bp above SOFR at 3.95%.', 'A deposit ladder keeps cash available while locking today’s rates.', 'Check counterparty limits before concentrating cash with one bank.'] },
-    qeq: { a: 'The QE index is up 9.5% month to date and down 6.9% year to date, at 10,020 on 26 Nov.', c: 'See the Qatar section', h: '#mk2-qatar', eq: true },
+    qeq: { a: 'The QE index is up 2.5% month to date and down 2.4% year to date, at 10,509 on 10 Dec.', c: 'See the Qatar section', h: '#mk2-qatar', eq: true },
     exp: { a: 'Plan where dollar inflows go before they arrive, and compare riyal and dollar deposit rates.', c: 'See why: crude and rates', h: '#mk2-crude', pts: ['Forecast crude linked receipts as a range tied to Hormuz shipping status.', 'QCB repo at 4.35% is above SOFR at 3.95%. Place surplus cash with that gap in mind.', 'Review credit limits for buyers on long payment terms.'] },
     imp: { a: 'List unhedged import payments and check hedges match the next payment dates.', c: 'See why: crude and FX', h: '#mk2-fxb', pts: ['A firmer dollar raises the cost of euro, sterling and yen imports in riyal terms.', 'Bigger fuel and freight bills widen the working capital swing. Confirm credit lines cover it.', 'Check the cash held for margin calls on hedges, and who can approve top ups.'] }
   };
-  var QE = [['2026-08-26',9785.1],['2026-09-24',9477.68],['2026-10-07',9209.53],['2026-10-22',8611],['2026-10-29',9151],['2026-11-05',10065.85],['2026-11-12',10028],['2026-11-19',10062],['2026-11-26',10020]];
-  var SEC = [['Telecoms',1.0],['Banks and financial services',null],['Industrials',null],['Real estate',null],['Consumer goods and services',null],['Transportation',-1.29],['Insurance',-1.9]];
-  function eqHtml(){
-    var p = path(QE.map(function(x){ return x[1]; }), 600, 110, 10);
-    var lab = [0,2,3,5,8].map(function(i){ return '<span style="left:' + (i/8*100).toFixed(1) + '%;transform:translateX(-50%);white-space:nowrap">' + dd(QE[i][0]) + '</span>'; }).join('');
-    var sec = SEC.map(function(s){ var v = s[1], w = v === null ? 0 : Math.min(Math.abs(v)/2.5*50, 50), cls = v === null ? 'dn' : v > 0 ? 'up' : 'dn', col = v > 0 ? '#9DBBFA' : '#F0A35E';
-      return '<div class="row"><span>' + s[0] + '</span><div style="position:relative;height:28px"><div style="position:absolute;left:50%;top:4px;bottom:4px;border-left:1px solid #3A4F73"></div>' + (v === null ? '' : '<div style="position:absolute;top:9px;height:10px;border-radius:3px;background:' + col + ';left:' + (v > 0 ? 50 : 50-w).toFixed(1) + '%;width:' + Math.max(w,1).toFixed(1) + '%"></div>') + '</div><span class="' + cls + '" style="text-align:right">' + (v === null ? '&#9660; fell' : (v > 0 ? '&#9650; ' : '&#9660; ') + Math.abs(v).toFixed(1) + '%') + '</span></div>'; }).join('');
-    return '<div class="mk2-sec"><div class="mk2-src" style="font-size:12px">QE index, selected closes, 26 Aug to 26 Nov 2026. Source: exchange data.</div>'
-      + '<svg viewBox="0 0 600 110" preserveAspectRatio="none" role="img" aria-label="QE index from 9,785 on 26 August to 8,611 on 22 October, then 10,020 on 26 November" style="width:100%;height:110px;display:block;margin-top:6px;overflow:visible"><path d="' + p.area + '" fill="#7FA6F7" fill-opacity=".14"/><path d="' + p.line + '" fill="none" stroke="#7FA6F7" stroke-width="2" vector-effect="non-scaling-stroke"/></svg>'
-      + '<div class="mk2-months" style="margin-left:0;height:16px">' + lab + '</div>'
-      + '<ul style="margin:10px 0 6px"><li><b>Month to date:</b> up 9.5%, from 9,151 at the October close (29 Oct) to 10,020 (26 Nov). Most of the gain came in the week to 5 Nov.</li><li><b>Year to date:</b> down 6.9%, from 10,762 at the 2025 close (31 Dec) to 10,020.</li></ul>'
-      + '<div class="mk2-src" style="font-size:12px">Sector indices, week to 26 Nov 2026. Source: exchange data.</div>' + sec + '</div>';
+  /* QE index (owner, 11 Dec 2026): the figures live in data/qatar_equities.json, refreshed each week by the
+     policy rate scheduled task. Month to date and year to date are worked out here from that file. QD below is
+     the fallback used if the file does not load. */
+  var QD = {"asof":"2026-12-10","close":10508.83,"week_change_pct":2.13,"year_open":["2025-12-31",10762],"series":[["2026-09-24",9477.68],["2026-10-07",9209.53],["2026-10-22",8611],["2026-10-29",9151],["2026-11-05",10065.85],["2026-11-12",10028],["2026-11-19",10062],["2026-11-26",10024.39],["2026-11-30",10250.76],["2026-12-03",10289],["2026-12-07",10434.88],["2026-12-10",10508.83]],"sectors":[["Industrials",3.16,"up"],["Banks and financial services",2.04,"up"],["Telecoms",null,"up"],["Real estate",null,"up"],["Consumer goods and services",null,"up"],["Transportation",null,"up"],["Insurance",null,"up"]],"market_cap_bn":645.8,"market_cap_date":"2026-12-10"};
+  var MONTHS = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+  function qeCalc(){
+    var ym = QD.asof.slice(0,7), m0 = null;
+    QD.series.forEach(function(x){ if (x[0].slice(0,7) < ym) m0 = x; });
+    return { m0: m0, mtd: m0 ? (QD.close/m0[1]-1)*100 : null, ytd: (QD.close/QD.year_open[1]-1)*100 };
   }
+  function arw(v){ return v >= 0 ? '&#9650; ' : '&#9660; '; }
+  function upd(v){ return v >= 0 ? 'up ' : 'down '; }
+  function qeAction(){ var c = qeCalc(); return 'The QE index is ' + (c.mtd === null ? '' : upd(c.mtd) + Math.abs(c.mtd).toFixed(1) + '% month to date and ') + upd(c.ytd) + Math.abs(c.ytd).toFixed(1) + '% year to date, at ' + f(QD.close,0) + ' on ' + dd(QD.asof) + '.'; }
+  function qePanel(){
+    var el = document.getElementById('mk2-qe'); if (!el) return;
+    var c = qeCalc(), w = QD.week_change_pct, age = (Date.now() - Date.parse(QD.asof + 'T12:00:00Z'))/864e5;
+    var top = QD.sectors.filter(function(s){ return s[1] !== null; }).slice(0,3).map(function(s){ return esc(s[0]) + ' ' + arw(s[1]) + Math.abs(s[1]).toFixed(1) + '%'; }).join(' &middot; ');
+    el.innerHTML = '<div class="mk2-lbl">QE index</div><div style="font-size:30px;font-weight:700;margin-top:8px;font-variant-numeric:tabular-nums">' + f(QD.close,0) + '</div>'
+      + (w === null || w === undefined ? '' : '<div class="' + (w >= 0 ? 'up' : 'dn') + '" style="margin-top:4px">' + arw(w) + Math.abs(w).toFixed(2) + '% in the week to ' + dd(QD.asof) + '</div>')
+      + '<div style="font-size:13px;color:#AFC0D8;margin-top:6px">' + (c.mtd === null ? '' : '<span class="' + (c.mtd >= 0 ? 'up' : 'dn') + '">' + arw(c.mtd) + Math.abs(c.mtd).toFixed(1) + '%</span> month to date &middot; ') + '<span class="' + (c.ytd >= 0 ? 'up' : 'dn') + '">' + arw(c.ytd) + Math.abs(c.ytd).toFixed(1) + '%</span> year to date</div>'
+      + (top ? '<div style="font-size:13px;color:#AFC0D8;margin-top:8px">' + top + '</div>' : '')
+      + (QD.market_cap_bn ? '<div style="font-size:13px;color:#AFC0D8;margin-top:4px">Market cap <b style="color:#fff">QR ' + f(QD.market_cap_bn,1) + 'bn</b> (' + dd(QD.market_cap_date || QD.asof) + ')</div>' : '')
+      + '<div class="mk2-src" style="margin-top:10px">Exchange data &middot; ' + dd(QD.asof, 1) + (age > 14 ? ' &middot; <span class="dn">Stale</span>' : '') + '</div>';
+  }
+  function eqHtml(){
+    var S = QD.series, n = S.length - 1, c = qeCalc();
+    var p = path(S.map(function(x){ return x[1]; }), 600, 110, 10);
+    var idx = [0, Math.round(n/4), Math.round(n/2), Math.round(3*n/4), n].filter(function(v, i, a){ return a.indexOf(v) === i; });
+    var lab = idx.map(function(i){ return '<span style="left:' + (i/n*100).toFixed(1) + '%;transform:translateX(-50%);white-space:nowrap">' + dd(S[i][0]) + '</span>'; }).join('');
+    var lo = S.reduce(function(a, x){ return x[1] < a[1] ? x : a; }, S[0]);
+    var sec = QD.sectors.map(function(s){ var v = s[1], up = v === null ? s[2] !== 'down' : v > 0, w = v === null ? 0 : Math.min(Math.abs(v)/2.5*50, 50), cls = up ? 'up' : 'dn', col = up ? '#9DBBFA' : '#F0A35E';
+      return '<div class="row"><span>' + esc(s[0]) + '</span><div style="position:relative;height:28px"><div style="position:absolute;left:50%;top:4px;bottom:4px;border-left:1px solid #3A4F73"></div>' + (v === null ? '' : '<div style="position:absolute;top:9px;height:10px;border-radius:3px;background:' + col + ';left:' + (up ? 50 : 50-w).toFixed(1) + '%;width:' + Math.max(w,1).toFixed(1) + '%"></div>') + '</div><span class="' + cls + '" style="text-align:right">' + (v === null ? (up ? '&#9650; rose' : '&#9660; fell') : arw(v) + Math.abs(v).toFixed(1) + '%') + '</span></div>'; }).join('');
+    var mtd = c.mtd === null ? '' : '<li><b>Month to date:</b> ' + upd(c.mtd) + Math.abs(c.mtd).toFixed(1) + '%, from ' + f(c.m0[1],0) + ' at the ' + MONTHS[+c.m0[0].slice(5,7)-1] + ' close (' + dd(c.m0[0]) + ') to ' + f(QD.close,0) + ' (' + dd(QD.asof) + ').</li>';
+    return '<div class="mk2-sec"><div class="mk2-src" style="font-size:12px">QE index, selected closes, ' + dd(S[0][0]) + ' to ' + dd(S[n][0], 1) + '. Source: exchange data.</div>'
+      + '<svg viewBox="0 0 600 110" preserveAspectRatio="none" role="img" aria-label="QE index from ' + f(S[0][1],0) + ' on ' + dd(S[0][0]) + ', low of ' + f(lo[1],0) + ' on ' + dd(lo[0]) + ', then ' + f(S[n][1],0) + ' on ' + dd(S[n][0]) + '" style="width:100%;height:110px;display:block;margin-top:6px;overflow:visible"><path d="' + p.area + '" fill="#7FA6F7" fill-opacity=".14"/><path d="' + p.line + '" fill="none" stroke="#7FA6F7" stroke-width="2" vector-effect="non-scaling-stroke"/></svg>'
+      + '<div class="mk2-months" style="margin-left:0;height:16px">' + lab + '</div>'
+      + '<ul style="margin:10px 0 6px">' + mtd + '<li><b>Year to date:</b> ' + upd(c.ytd) + Math.abs(c.ytd).toFixed(1) + '%, from ' + f(QD.year_open[1],0) + ' at the ' + QD.year_open[0].slice(0,4) + ' close (' + dd(QD.year_open[0]) + ') to ' + f(QD.close,0) + '.</li></ul>'
+      + '<div class="mk2-src" style="font-size:12px">Sector indices, week to ' + dd(QD.asof, 1) + '. Source: exchange data.</div>' + sec + '</div>';
+  }
+  P.qeq.a = qeAction(); qePanel();
   function pick(k){
     var p = P[k];
     root.querySelectorAll('.mk2-prof button').forEach(function(b){ b.setAttribute('aria-pressed', b.getAttribute('data-p') === k ? 'true' : 'false'); });
@@ -4983,6 +5010,14 @@ window.agvShow = function(box){
   }
   root.querySelectorAll('.mk2-prof button').forEach(function(b){ b.addEventListener('click', function(){ pick(b.getAttribute('data-p')); }); });
   pick('cash');
+
+  /* QE index: load the weekly figures and redraw the panel and the QE action (see data/qatar_equities.json). */
+  J('/data/qatar_equities.json').then(function(D){
+    if (!D || !D.close || !D.asof || !D.series || !D.series.length || !D.year_open || !D.sectors) return;
+    QD = D; P.qeq.a = qeAction(); qePanel();
+    var on = root.querySelector('.mk2-prof button[aria-pressed="true"]');
+    if (on && on.getAttribute('data-p') === 'qeq') pick('qeq');
+  });
 
   /* Daily text (owner, 9 Dec 2026): market_view.py writes data/market_view.json each morning from the official
      figures, checked by a second model. When the file loads, it replaces the headline, summary rows and the

@@ -1,0 +1,39 @@
+{
+ "_note": "QE index view on the Markets tab (Qatar section and the 'QE equities' action). Maintained weekly by the policy rate scheduled task after each Thursday close. 'series' holds selected closes, oldest first, and MUST include the last close of every month it spans: month to date is worked out from the last point before the month of 'asof'. Year to date uses 'year_open' (the prior year's last close). 'sectors' are the week to 'asof': [name, percent or null, 'up' or 'down']; use null with a direction when the source gives only the direction. Every figure must come from a page actually opened, listed in 'sources'.",
+ "asof": "2026-12-10",
+ "close": 10508.83,
+ "week_change_pct": 2.13,
+ "year_open": ["2025-12-31", 10762],
+ "series": [
+  ["2026-09-24", 9477.68],
+  ["2026-10-07", 9209.53],
+  ["2026-10-22", 8611],
+  ["2026-10-29", 9151],
+  ["2026-11-05", 10065.85],
+  ["2026-11-12", 10028],
+  ["2026-11-19", 10062],
+  ["2026-11-26", 10024.39],
+  ["2026-11-30", 10250.76],
+  ["2026-12-03", 10289],
+  ["2026-12-07", 10434.88],
+  ["2026-12-10", 10508.83]
+ ],
+ "sectors": [
+  ["Industrials", 3.16, "up"],
+  ["Banks and financial services", 2.04, "up"],
+  ["Telecoms", null, "up"],
+  ["Real estate", null, "up"],
+  ["Consumer goods and services", null, "up"],
+  ["Transportation", null, "up"],
+  ["Insurance", null, "up"]
+ ],
+ "market_cap_bn": 645.8,
+ "market_cap_date": "2026-12-10",
+ "sources": [
+  {"name": "The Peninsula, week to 10 Dec 2026", "url": "https://thepeninsulaqatar.com/article/11/12/2026/qse-index-holds-firm-above-10500-points-amid-upward-trend"},
+  {"name": "The Peninsula, close and market cap 10 Dec 2026", "url": "https://thepeninsulaqatar.com/article/10/12/2026/qse-index-closes-lower-34"},
+  {"name": "The Peninsula, close 7 Dec 2026", "url": "https://thepeninsulaqatar.com/article/08/12/2026/qse-index-surges-over-10434-points-all-seven-sectors-post-gains"},
+  {"name": "QNA via MENAFN, week to 3 Dec 2026", "url": "https://menafn.com/1112065701/QSE-Index-Benefits-From-Momentum-Of-Novembers-Surge-Amid-Anticipation-Of-US-Fed-Reserves-Decision"},
+  {"name": "The Peninsula, November close (30 Nov 2026)", "url": "https://thepeninsulaqatar.com/article/01/12/2026/strong-gains-lift-qse-by-226-points-market-capitalisation-tops-qr627bn"}
+ ]
+}
