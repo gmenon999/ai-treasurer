@@ -3607,6 +3607,68 @@
     "reasons": ""
    },
    "edition_cost_usd": 1.5185
+  },
+  {
+   "date": "2026-12-12",
+   "items": [
+    {
+     "headline": "Airwallex builds agentic tool to move idle business cash autonomously",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "Rate volatility and working capital tie at 48% as top CFO worry",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "Baker Tilly says AI in reporting needs controls beyond traditional SOX",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "Bank of Japan expected to lift policy rate to 1.5% on 17-18 December",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "Ant International embeds AI agents across its Treasury suite",
+     "status": "dropped",
+     "lens": "Controls & audit",
+     "reasons": "The take says AI output 'falls under the Govern foundation', which appears nowhere in the source and is never explained, so it is unexplained jargon. 'The auditor will ask…' is also a prediction the source does not support. The lens (Controls & audit) does fit, and the action of asking the provider "
+    },
+    {
+     "headline": "Canada launches G7's first Real-Time Rail, running 24/7/365 on ISO 20022",
+     "status": "published",
+     "lens": "Cash & liquidity"
+    },
+    {
+     "headline": "Dollar hedging costs hit eight-month highs as USD index nears 105",
+     "status": "published",
+     "lens": "Risk"
+    },
+    {
+     "headline": "Siemens view: tokenised deposits and stablecoins complement rather than compete",
+     "status": "published",
+     "lens": "Controls & audit"
+    },
+    {
+     "headline": "FATF places US in enhanced follow-up over beneficial ownership gaps",
+     "status": "published",
+     "lens": "Regulation & compliance"
+    },
+    {
+     "headline": "SEC Chief Accountant keeps management accountable for AI in financial reporting",
+     "status": "published",
+     "lens": "Controls & audit"
+    }
+   ],
+   "cost_usd": 0.2922,
+   "market_view": {
+    "status": "off",
+    "reasons": ""
+   },
+   "edition_cost_usd": 1.3976
   }
  ]
 }

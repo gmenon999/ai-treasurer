@@ -273,7 +273,7 @@
  "hormuz": {
   "title": "Crude has followed Hormuz headlines: about $72 before the war, under $75 at the June reopening, about $90 on 10 December",
   "note": "Selected Brent prices as reported on the dates shown, from different sources and contracts (futures or intraday). Not a daily series and not a forecast. Shipping status is as reported; sources differ on whether the strait is fully closed today.",
-  "asof": "2026-12-11",
+  "asof": "2026-12-12",
   "view": "Budget crude-linked costs as a range that depends on whether ships can pass through the Strait of Hormuz, not as one price, and review the plan when the strait's status changes as well as when the price moves.",
   "points": [
    {
@@ -653,6 +653,24 @@
      "name": "HoundCreek Research",
      "url": "https://houndcreekresearch.com/desk/read/market-moving-2026-12-05-oil-hormuz-aramco"
     }
+   },
+   {
+    "d": "2026-12-11",
+    "t": "Iran bans ships visiting Israeli ports from Strait for 24 months",
+    "kind": "closed",
+    "src": {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know"
+    }
+   },
+   {
+    "d": "2026-12-11",
+    "t": "Two tankers strike mines, catch fire in Strait of Hormuz",
+    "kind": "war",
+    "src": {
+     "name": "Anadolu Agency",
+     "url": "https://www.aa.com.tr/en/middle-east/iran-says-2-oil-tankers-catch-fire-after-hitting-naval-mines-in-strait-of-hormuz/4155614"
+    }
    }
   ],
   "bands": [
@@ -678,7 +696,7 @@
    },
    {
     "from": "2026-07-14",
-    "to": "2026-12-11",
+    "to": "2026-12-12",
     "state": "closed"
    }
   ]

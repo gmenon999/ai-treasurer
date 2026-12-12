@@ -1,196 +1,6 @@
 {
  "days": [
   {
-   "date": "2026-11-27",
-   "note_headline": "FX hedging has turned tactical just as rates climb and IFRS 9 reopens",
-   "note_opening": "Corporate FX protection has thinned to record lows as rates turn upward. MillTech data show hedge ratios fell to 43% in late October 2026, yet 94% of firms reported FX losses. The BoE lifted Bank Rate to 4% on 5 November",
-   "items": [
-    {
-     "headline": "Visa, BILL and Billtrust pilot AI agents paying approved invoices via supplier portals",
-     "urls": [
-      "https://newsletter.tradetreasurypayments.com/p/ttp-liquidity-brief-issue-77-the-robots-are-coming-sort-of"
-     ],
-     "beat": "ai_agentic",
-     "summary": "In a first live pilot, trusted AI agents from Visa, BILL and Billtrust start and finish approved buyer invoice payments inside supplier portals. Work once done manually now runs within predefined approval chains, making chain design the control that matters.",
-     "sources": [
-      {
-       "name": "Trade Treasury Payments",
-       "url": "https://newsletter.tradetreasurypayments.com/p/ttp-liquidity-brief-issue-77-the-robots-are-coming-sort-of"
-      }
-     ]
-    },
-    {
-     "headline": "Ripple Treasury launches governed multi-agent AI that cites policy before acting",
-     "urls": [
-      "https://treasury-management.com/news/ripple-treasury-brings-industrys-first-governed-ai-for-enterprise-treasury"
-     ],
-     "beat": "ai_agentic",
-     "summary": "Ripple Treasury has deployed a multi-agent system in which each agent watches its own process, proposes actions, quotes the relevant policy clause and waits for control checks before escalating to a human. Agent-to-agent work stays inside Treasury guardrails, a model controllers can test.",
-     "sources": [
-      {
-       "name": "Treasury Management International",
-       "url": "https://treasury-management.com/news/ripple-treasury-brings-industrys-first-governed-ai-for-enterprise-treasury"
-      }
-     ]
-    },
-    {
-     "headline": "Embat connects to JPMorgan Payments' BAS API, cutting Treasury onboarding to days",
-     "urls": [
-      "https://disrupts.disruptsmedia.com/fintech/embat-and-jp-morgan-cut-treasury-onboarding-months-days"
-     ],
-     "beat": "treasury_tech",
-     "summary": "Embat's API now links to JPMorgan accounts, feeding real-time balances, transactions and payment data straight into clients' ERP systems. Automated BAS connectivity shortens Treasury onboarding from months to days and supports faster reconciliation for the Finance team.",
-     "sources": [
-      {
-       "name": "Disrupts Media",
-       "url": "https://disrupts.disruptsmedia.com/fintech/embat-and-jp-morgan-cut-treasury-onboarding-months-days"
-      }
-     ]
-    },
-    {
-     "headline": "68% of CFOs expect working capital pressure to rise despite adequate financing",
-     "urls": [
-      "https://bcrpub.com/news/working-capital-reality-check-68-expect-cash-pressure-despite-adequate-financing/"
-     ],
-     "beat": "cash",
-     "summary": "The 2026 Working Capital Reality Check survey found 78% say financing meets working capital needs, yet 68% expect pressure to rise. Only 34% rate visibility as good or excellent, though 73% rank forecasting top priority, a gap Treasury must close.",
-     "sources": [
-      {
-       "name": "BRC (Business Resource Centre)",
-       "url": "https://bcrpub.com/news/working-capital-reality-check-68-expect-cash-pressure-despite-adequate-financing/"
-      }
-     ]
-    },
-    {
-     "headline": "SWIFT postpones SR2026 removal of unstructured addresses in ISO 20022 messages",
-     "urls": [
-      "https://www.swift.com/standards/iso-20022/iso-20022-faqs/iso-20022-removal-unstructured-address"
-     ],
-     "beat": "payments",
-     "summary": "Uneven industry readiness has led SWIFT to postpone the SR2026 removal of unstructured postal addresses in cross-border ISO 20022 messages on its network. Unstructured data stays technically accepted and hybrid and structured formats already work, giving Treasury time to clean master data.",
-     "sources": [
-      {
-       "name": "SWIFT Standards",
-       "url": "https://www.swift.com/standards/iso-20022/iso-20022-faqs/iso-20022-removal-unstructured-address"
-      }
-     ]
-    },
-    {
-     "headline": "Zapier survey: 27% of Finance Teams cite compliance risk in agentic AI",
-     "urls": [
-      "https://www.cfodive.com/news/finance-teams-ramp-agentic-ai-adoption-zapier-survey/874855/"
-     ],
-     "beat": "regulation",
-     "summary": "Zapier surveyed Finance Teams scaling agentic AI and found 27% named data privacy, security and regulatory compliance risks as barriers. Only 30% of leaders at organisations using AI agents confirmed those agents complete transactions autonomously, so autonomy remains the exception.",
-     "sources": [
-      {
-       "name": "CFO Dive",
-       "url": "https://www.cfodive.com/news/finance-teams-ramp-agentic-ai-adoption-zapier-survey/874855/"
-      }
-     ]
-    },
-    {
-     "headline": "Corporate FX hedge ratios fall to a record-low 43% as tactics shift",
-     "urls": [
-      "https://financefeeds.com/corporate-fx-cover-falls-to-43-as-reported-losses-climb-to-750000/",
-      "https://milltech.com/resources/currency-insight-and-education/the-corporate-hedging-monitor-q3-2026"
-     ],
-     "beat": "risk",
-     "summary": "MillTech data show hedge ratios fell to 43% in late October 2026, the lowest since tracking began in early 2024, with US firms at 41%. Despite low volatility, 94% reported FX losses as firms moved to shorter tenors and tactical hedging.",
-     "sources": [
-      {
-       "name": "FinanceFeeds",
-       "url": "https://financefeeds.com/corporate-fx-cover-falls-to-43-as-reported-losses-climb-to-750000/"
-      },
-      {
-       "name": "MillTech",
-       "url": "https://milltech.com/resources/currency-insight-and-education/the-corporate-hedging-monitor-q3-2026"
-      }
-     ]
-    },
-    {
-     "headline": "StraitsX and OCBC pilot B2B stablecoin payments into live business accounts",
-     "urls": [
-      "https://www.straitsx.com/blog-post/straitsx-and-ocbc-pilot-cross-border-stablecoin-payments-into-business-bank-accounts"
-     ],
-     "beat": "digital",
-     "summary": "On 23 November 2026, StraitsX and Oversea-Chinese Banking Corporation launched a pilot letting corporate clients receive cross-border stablecoin payments directly into existing OCBC business accounts. Dedicated wallet addresses enable same-day settlement outside traditional processing windows, a test case for Treasury liquidity planning.",
-     "sources": [
-      {
-       "name": "StraitsX",
-       "url": "https://www.straitsx.com/blog-post/straitsx-and-ocbc-pilot-cross-border-stablecoin-payments-into-business-bank-accounts"
-      }
-     ]
-    },
-    {
-     "headline": "Markets price 97.4% odds of a 25bp Fed hike in December",
-     "urls": [
-      "https://gmteight.com/flash/detail/1630334",
-      "https://www.fxstreet.com/news/federal-reserve-gradual-hikes-priced-commerzbank-202611261443"
-     ],
-     "beat": "markets_macro",
-     "summary": "On 27 November 2026, markets price a 97.4% probability of a 25bp Fed hike in December, rather than the 50bp move once expected, with 50bp cumulative by the January 2027 meeting as oil and inflation pressure ease.",
-     "sources": [
-      {
-       "name": "GMT EIGHT",
-       "url": "https://gmteight.com/flash/detail/1630334"
-      },
-      {
-       "name": "FXStreet",
-       "url": "https://www.fxstreet.com/news/federal-reserve-gradual-hikes-priced-commerzbank-202611261443"
-      }
-     ]
-    },
-    {
-     "headline": "Bank of England lifts Bank Rate 25bp to 4%, first hike since 2023",
-     "urls": [
-      "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/november-2026",
-      "https://www.fxstreet.com/analysis/december-boe-hike-remains-finely-balanced-202611200917"
-     ],
-     "beat": "markets_macro",
-     "summary": "On 5 November 2026 the BoE voted 8-1 to raise Bank Rate 25bp to 4%, its first hike since 2023, citing inflationary pressure and stronger activity data. Markets price about 80% odds of a December rise, though cooling wages weaken the case.",
-     "sources": [
-      {
-       "name": "Bank of England",
-       "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/november-2026"
-      },
-      {
-       "name": "FXStreet",
-       "url": "https://www.fxstreet.com/analysis/december-boe-hike-remains-finely-balanced-202611200917"
-      }
-     ]
-    },
-    {
-     "headline": "OFAC targets Iranian shadow banking networks in Operation Economic Outcast",
-     "urls": [
-      "https://ofac.treasury.gov/recent-actions/20261123"
-     ],
-     "beat": "financial_crime",
-     "summary": "On 23 November 2026, OFAC designated individuals and entities in Iran's shadow banking networks, including money services businesses, that support the regime's financial infrastructure. Treasury and compliance teams must update counterparty screening procedures to capture the new designations.",
-     "sources": [
-      {
-       "name": "OFAC Recent Actions",
-       "url": "https://ofac.treasury.gov/recent-actions/20261123"
-      }
-     ]
-    },
-    {
-     "headline": "IASB seeks feedback on whether IFRS 9 hedge accounting works as intended",
-     "urls": [
-      "https://www.deloitte.com/content/dam/assets-zone1/cn/all/docs/collections/casplus/pubs/2024/deloitte-ifrs-2610-en-20261106.pdf"
-     ],
-     "beat": "reporting",
-     "summary": "The IASB's request for information, closing on 26 January 2027, asks whether IFRS 9 hedge-accounting requirements work as intended. Views differ on principles-based effectiveness criteria, and proposals would widen variable-volume exceptions beyond electricity, a direct issue for commodity hedgers.",
-     "sources": [
-      {
-       "name": "Deloitte IFRS on Point November 2026",
-       "url": "https://www.deloitte.com/content/dam/assets-zone1/cn/all/docs/collections/casplus/pubs/2024/deloitte-ifrs-2610-en-20261106.pdf"
-      }
-     ]
-    }
-   ]
-  },
-  {
    "date": "2026-11-28",
    "note_headline": "Banks are opening live accounts to AI, and COSO wants in-period evidence",
    "note_opening": "Banks are giving corporate AI direct access to live cash. Hyundai Card and JPMorgan's Kinexys used AI agents to monitor balances, compare FX quotes across banks and move funds between overseas subsidiaries within a defin",
@@ -2900,6 +2710,183 @@
       {
        "name": "Bloomberg Tax",
        "url": "https://news.bloombergtax.com/financial-accounting/sec-warns-of-ai-risks-in-financial-reports-sets-guardrails"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "note_headline": "AI agents now touch cash and reporting, so SOX must cover model drift",
+   "note_opening": "Control frameworks built for static systems are falling behind agents that act on cash and reporting. Ant International automates liquidity decisions through WorldFirst Treasury Autopilot, and Airwallex is building agent",
+   "items": [
+    {
+     "headline": "Airwallex builds agentic tool to move idle business cash autonomously",
+     "urls": [
+      "https://finainews.com/payments/airwallex-building-agentic-tool-that-moves-idle-business-cash-on-its-own/"
+     ],
+     "beat": "ai_agentic",
+     "summary": "Payments fintech Airwallex is developing an AI-driven Treasury service in which agents move idle corporate cash on their own. It extends agentic cash optimisation across multinationals and raises the question of which mandates, limits and approvals such agents would need.",
+     "sources": [
+      {
+       "name": "FinAi News",
+       "url": "https://finainews.com/payments/airwallex-building-agentic-tool-that-moves-idle-business-cash-on-its-own/"
+      }
+     ]
+    },
+    {
+     "headline": "Ant International embeds AI agents across its Treasury suite",
+     "urls": [
+      "https://www.ant-intl.com/en/news/detail/ant-international-launches-full-stack-ai-native-solutions-for-payment-account-fx-treasury-and-growth-operations-for-global-businesses/",
+      "https://www.scmp.com/tech/tech-trends/article/3367998/ant-international-embeds-ai-agents-across-all-platforms-biggest-ever-product-upgrade"
+     ],
+     "beat": "treasury_tech",
+     "summary": "In December 2026, Ant International added AI agents to its Treasury suite through WorldFirst Treasury Autopilot, pairing FalconTST real-time intelligence with WhaleRTP settlement. The agents forecast cash flows and automate liquidity decisions within policy-defined parameters, which makes policy design a live control.",
+     "sources": [
+      {
+       "name": "Ant International",
+       "url": "https://www.ant-intl.com/en/news/detail/ant-international-launches-full-stack-ai-native-solutions-for-payment-account-fx-treasury-and-growth-operations-for-global-businesses/"
+      },
+      {
+       "name": "South China Morning Post",
+       "url": "https://www.scmp.com/tech/tech-trends/article/3367998/ant-international-embeds-ai-agents-across-all-platforms-biggest-ever-product-upgrade"
+      }
+     ]
+    },
+    {
+     "headline": "Rate volatility and working capital tie at 48% as top CFO worry",
+     "urls": [
+      "https://www.cfo.com/news/interest-rates-remain-top-of-mind-for-finance-chiefs-at-2026s-end-sikich-survey/874300/"
+     ],
+     "beat": "cash",
+     "summary": "A survey shows CFOs split their top Treasury concern equally, with interest-rate volatility and working-capital optimisation tied at 48%. Trapped cash and uncollected receivables are already delaying hiring and deferring investment, which turns liquidity gaps into operating decisions.",
+     "sources": [
+      {
+       "name": "CFO.com",
+       "url": "https://www.cfo.com/news/interest-rates-remain-top-of-mind-for-finance-chiefs-at-2026s-end-sikich-survey/874300/"
+      }
+     ]
+    },
+    {
+     "headline": "Canada launches G7's first Real-Time Rail, running 24/7/365 on ISO 20022",
+     "urls": [
+      "https://www.payments.ca/canada-launches-real-time-rail-bringing-247-payment-infrastructure-national-economy",
+      "https://www.payments.ca/canadas-real-time-rail-quarterly-update-jude-pinto-2026-q4"
+     ],
+     "beat": "payments",
+     "summary": "On 9 November, Payments Canada launched the Real-Time Rail, a G7 first, running 24/7/365 on ISO 20022 with mandatory fraud services from day one. Interac e-Transfer migrates from early 2027, reaching over 90% of Canadians within year one, so Canadian receipts can settle instantly.",
+     "sources": [
+      {
+       "name": "Payments Canada",
+       "url": "https://www.payments.ca/canada-launches-real-time-rail-bringing-247-payment-infrastructure-national-economy"
+      },
+      {
+       "name": "Payments Canada Q4 Update",
+       "url": "https://www.payments.ca/canadas-real-time-rail-quarterly-update-jude-pinto-2026-q4"
+      }
+     ]
+    },
+    {
+     "headline": "Baker Tilly says AI in reporting needs controls beyond traditional SOX",
+     "urls": [
+      "https://www.bakertilly.com/insights/sox-compliance-and-ai-in-financial-reporting"
+     ],
+     "beat": "regulation",
+     "summary": "New Baker Tilly guidance flags control gaps when AI enters financial reporting, including data quality, agent access, and model and prompt changes. It calls for performance baselines, model-drift monitoring and escalation thresholds with named owners, giving controllers and treasurers a template for SOX compliance.",
+     "sources": [
+      {
+       "name": "Baker Tilly",
+       "url": "https://www.bakertilly.com/insights/sox-compliance-and-ai-in-financial-reporting"
+      }
+     ]
+    },
+    {
+     "headline": "Dollar hedging costs hit eight-month highs as USD index nears 105",
+     "urls": [
+      "https://www.fxbrokertrust.com/insights/dollar-hedging-costs-hit-8month-high-as-jobs-data-fed-decision-loom",
+      "https://www.yakauleu.com/post/currency-hedge-cost-forward-points/"
+     ],
+     "beat": "risk",
+     "summary": "Dollar hedging costs reached eight-month highs by early December, with the USD index near 105 and up 4% year-to-date. Wider rate differentials are lifting forward points, so treasurers face escalating costs on one-year FX hedges across major currency pairs.",
+     "sources": [
+      {
+       "name": "FXBrokerTrust",
+       "url": "https://www.fxbrokertrust.com/insights/dollar-hedging-costs-hit-8month-high-as-jobs-data-fed-decision-loom"
+      },
+      {
+       "name": "Y. Yakauleu",
+       "url": "https://www.yakauleu.com/post/currency-hedge-cost-forward-points/"
+      }
+     ]
+    },
+    {
+     "headline": "Siemens view: tokenised deposits and stablecoins complement rather than compete",
+     "urls": [
+      "https://treasurytoday.com/technology/pragmatic-advice-for-stablecoin-adoption/"
+     ],
+     "beat": "digital",
+     "summary": "Siemens and a banking perspective frame tokenised deposits as enabling cross-bank 24/7 liquidity outside cut-off times, with stablecoins possibly bridging networks. Corporates put business need ahead of technology and require clear custody, approval and reconciliation controls before adoption.",
+     "sources": [
+      {
+       "name": "Treasury Today",
+       "url": "https://treasurytoday.com/technology/pragmatic-advice-for-stablecoin-adoption/"
+      }
+     ]
+    },
+    {
+     "headline": "Bank of Japan expected to lift policy rate to 1.5% on 17-18 December",
+     "urls": [
+      "https://www.investing.com/news/economy-news/boj-to-raise-rates-in-december-and-twice-more-to-reach-2-next-year-reuters-poll-5077661",
+      "https://asia.nikkei.com/economy/bank-of-japan/boj-to-raise-policy-rate-to-1-5-poised-to-continue-hikes-in-2027"
+     ],
+     "beat": "markets_macro",
+     "summary": "The Bank of Japan is expected to lift rates to 1.5% from 1.25% at its 17-18 December meeting, its first year of three hikes in 37 years. Economists surveyed 1-9 December expect the 25bp move and further rises in 2027 as yen weakness worries policymakers.",
+     "sources": [
+      {
+       "name": "Reuters/Investing.com",
+       "url": "https://www.investing.com/news/economy-news/boj-to-raise-rates-in-december-and-twice-more-to-reach-2-next-year-reuters-poll-5077661"
+      },
+      {
+       "name": "Nikkei Asia",
+       "url": "https://asia.nikkei.com/economy/bank-of-japan/boj-to-raise-policy-rate-to-1-5-poised-to-continue-hikes-in-2027"
+      }
+     ]
+    },
+    {
+     "headline": "FATF places US in enhanced follow-up over beneficial ownership gaps",
+     "urls": [
+      "https://infobytes.orrick.com/2026-12-11/fatf-places-u-s-in-enhanced-follow-up-over-beneficial-ownership-and-gatekeeper-gaps/",
+      "https://www.fatf-gafi.org/en/publications/Mutualevaluations/united-states-mer-2026.html"
+     ],
+     "beat": "financial_crime",
+     "summary": "On 11 December 2026, FATF's mutual evaluation report put the US in enhanced follow-up, citing beneficial ownership vulnerabilities. The Corporate Transparency Act's rules exclude domestic companies and US persons, covering only part of the highest-risk legal persons and leaving more weight on counterparty KYC.",
+     "sources": [
+      {
+       "name": "Orrick InfoBytes",
+       "url": "https://infobytes.orrick.com/2026-12-11/fatf-places-u-s-in-enhanced-follow-up-over-beneficial-ownership-and-gatekeeper-gaps/"
+      },
+      {
+       "name": "FATF-GAFI",
+       "url": "https://www.fatf-gafi.org/en/publications/Mutualevaluations/united-states-mer-2026.html"
+      }
+     ]
+    },
+    {
+     "headline": "SEC Chief Accountant keeps management accountable for AI in financial reporting",
+     "urls": [
+      "https://www.sec.gov/newsroom/speeches-statements/hohl-statement-responsible-use-of-super-intelligence-in-financial-reporting-the-guiding-principles-still-hold-120326",
+      "https://www.debevoise.com/insights/publications/2026/12/sec-chief-accountant-issues-guidance-on-use-of-ai"
+     ],
+     "beat": "reporting",
+     "summary": "On 3 December 2026, SEC Chief Accountant Kurt Hohl issued guidance keeping management personally accountable for ICFR design, fair financial statements and certification, even when AI or 'super intelligence' systems do the work. Those duties cannot be outsourced, so sign-offs need evidence humans can stand behind.",
+     "sources": [
+      {
+       "name": "SEC",
+       "url": "https://www.sec.gov/newsroom/speeches-statements/hohl-statement-responsible-use-of-super-intelligence-in-financial-reporting-the-guiding-principles-still-hold-120326"
+      },
+      {
+       "name": "Debevoise & Plimpton",
+       "url": "https://www.debevoise.com/insights/publications/2026/12/sec-chief-accountant-issues-guidance-on-use-of-ai"
       }
      ]
     }
