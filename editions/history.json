@@ -1,158 +1,6 @@
 {
  "days": [
   {
-   "date": "2026-11-28",
-   "note_headline": "Banks are opening live accounts to AI, and COSO wants in-period evidence",
-   "note_opening": "Banks are giving corporate AI direct access to live cash. Hyundai Card and JPMorgan's Kinexys used AI agents to monitor balances, compare FX quotes across banks and move funds between overseas subsidiaries within a defin",
-   "items": [
-    {
-     "headline": "Hyundai Card and JPMorgan Kinexys trial AI agents for multi-currency liquidity",
-     "urls": [
-      "https://asianbankingandfinance.net/cash-management/news/hyundai-card-and-jp-morgans-kinexys-complete-ai-agent-treasury-trial"
-     ],
-     "beat": "ai_agentic",
-     "summary": "Hyundai Card and JPMorgan's Kinexys completed a proof-of-concept in which AI agents monitored account balances, compared FX quotes from multiple banks and moved funds between overseas subsidiaries inside a defined control framework. For treasurers, the control framework matters as much as the automation.",
-     "sources": [
-      {
-       "name": "Asian Banking & Finance",
-       "url": "https://asianbankingandfinance.net/cash-management/news/hyundai-card-and-jp-morgans-kinexys-complete-ai-agent-treasury-trial"
-      }
-     ]
-    },
-    {
-     "headline": "HSBC opens live account data to client AI tools through HSBCnio",
-     "urls": [
-      "https://fintech.global/2026/11/03/sbc-opens-transaction-banking-data-to-corporate-ai-tools/"
-     ],
-     "beat": "treasury_tech",
-     "summary": "HSBC released HSBCnio on 3 November 2026, letting corporate clients plug their own AI tools into live transaction and account data via Model Context Protocol. Access is read-only, giving Treasury teams AI-driven visibility without handing models payment authority.",
-     "sources": [
-      {
-       "name": "Fintech Global",
-       "url": "https://fintech.global/2026/11/03/sbc-opens-transaction-banking-data-to-corporate-ai-tools/"
-      }
-     ]
-    },
-    {
-     "headline": "ING lets multinational treasurers fix cash pool rates over agreed windows",
-     "urls": [
-      "https://www.euromoney.com/article/8jm8dyato7swocks8c08o0w0w/europes-best-new-treasury-innovation-2026-ing-bank-stable-pricing-cash-pool/"
-     ],
-     "beat": "cash",
-     "summary": "ING introduced a Stable Pricing Cash Pool feature through Bank Mendes Gans, allowing multinational treasurers to lock pre-agreed interest rates for defined periods while keeping the benefits of cash pooling. It adds rate certainty to working capital planning.",
-     "sources": [
-      {
-       "name": "Euromoney",
-       "url": "https://www.euromoney.com/article/8jm8dyato7swocks8c08o0w0w/europes-best-new-treasury-innovation-2026-ing-bank-stable-pricing-cash-pool/"
-      }
-     ]
-    },
-    {
-     "headline": "Standard Chartered widens tokenised deposits between Singapore and Hong Kong",
-     "urls": [
-      "https://www.sc.com/en/press-release/301703/"
-     ],
-     "beat": "payments",
-     "summary": "On 19 November, Standard Chartered expanded its Tokenised Deposits solution to support near real-time transfers between Singapore and Hong Kong, covering SGD and HKD as well as USD and EUR. Treasurers gain faster liquidity and investment moves across two key hubs.",
-     "sources": [
-      {
-       "name": "Standard Chartered",
-       "url": "https://www.sc.com/en/press-release/301703/"
-      }
-     ]
-    },
-    {
-     "headline": "COSO 2026 requires in-period evidence for AI-assisted judgments, exposing CFO gaps",
-     "urls": [
-      "https://www.ey.com/en_us/cro-risk/coso-2026-and-the-shift-in-ai-governance"
-     ],
-     "beat": "regulation",
-     "summary": "The COSO 2026 framework requires AI-assisted judgments to leave evidence within the reporting period in which they are used. CFOs say they struggle to control AI decision-making and stop models circumventing policy guardrails, putting audit readiness for AI in Finance at risk.",
-     "sources": [
-      {
-       "name": "EY",
-       "url": "https://www.ey.com/en_us/cro-risk/coso-2026-and-the-shift-in-ai-governance"
-      }
-     ]
-    },
-    {
-     "headline": "Average Q2 FX hedge losses climb to £750k as volatility bites",
-     "urls": [
-      "https://thefullfx.com/corporate-fx-hedging-continues-to-drop/"
-     ],
-     "beat": "risk",
-     "summary": "Average corporate FX hedge losses rose from about £580k in Q1 to £750k in Q2 2026 as hedge ratios stayed under pressure. Some 94% of corporates reported losses from currency volatility, and instances of million-pound losses doubled from 5% to 10%.",
-     "sources": [
-      {
-       "name": "The Full FX",
-       "url": "https://thefullfx.com/corporate-fx-hedging-continues-to-drop/"
-      }
-     ]
-    },
-    {
-     "headline": "Corporate stablecoin use in production doubles to 18%, EY survey finds",
-     "urls": [
-      "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/insights/financial-services/documents/ey-gl-blockchain-based-payments-survey-10-2026.pdf"
-     ],
-     "beat": "digital",
-     "summary": "An EY survey found 18% of corporates using stablecoins in production in 2026, double the 9% of 2025. Financial institutions have moved from monitoring to defined product roadmaps, and 34% of respondents now prefer supporting both stablecoins and tokenised deposits.",
-     "sources": [
-      {
-       "name": "EY",
-       "url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/insights/financial-services/documents/ey-gl-blockchain-based-payments-survey-10-2026.pdf"
-      }
-     ]
-    },
-    {
-     "headline": "Dollar index holds at 104.01 as markets price 93% odds of Fed hike",
-     "urls": [
-      "https://www.cnbc.com/2026/11/27/dollar-ai-forex-euro-currency.html",
-      "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value=2026&type=daily_treasury_yield_curve"
-     ],
-     "beat": "markets_macro",
-     "summary": "The dollar index traded at 104.01 on 27 November 2026, near 22-month peaks, as markets priced 93% odds of a 25bp Fed hike on 9 December. The US 10-year Treasury yield reached 4.94% on 27 November 2026, underpinning dollar strength despite AI-driven swings.",
-     "sources": [
-      {
-       "name": "CNBC",
-       "url": "https://www.cnbc.com/2026/11/27/dollar-ai-forex-euro-currency.html"
-      },
-      {
-       "name": "US Department of Treasury",
-       "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value=2026&type=daily_treasury_yield_curve"
-      }
-     ]
-    },
-    {
-     "headline": "EU sanctions 113 more Russian targets, including shadow fleet supporters",
-     "urls": [
-      "https://www.consilium.europa.eu/en/press/press-releases/2026/11/16/ukraine-eu-lists-113-individuals-and-entities-to-further-restrict-russia-s-ability-to-finance-its-war-of-aggression/"
-     ],
-     "beat": "financial_crime",
-     "summary": "On 16 November 2026, the EU Council sanctioned 113 more targets, 12 individuals and 101 entities, in sectors funding Russia's war effort and supporting its shadow fleet. Asset freezes and funding bans apply, so counterparty and payment screening lists need refreshing.",
-     "sources": [
-      {
-       "name": "EU Council Press Release",
-       "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/11/16/ukraine-eu-lists-113-individuals-and-entities-to-further-restrict-russia-s-ability-to-finance-its-war-of-aggression/"
-      }
-     ]
-    },
-    {
-     "headline": "ISSB starts balloting greenhouse gas taxonomy update due in H1 2027",
-     "urls": [
-      "https://www.ifrs.org/news-and-events/updates/issb/2026/issb-update-november-2026/"
-     ],
-     "beat": "reporting",
-     "summary": "On 19 November 2026, the ISSB discussed feedback on proposed amendments to the IFRS Sustainability Disclosure Taxonomy for greenhouse gas emissions and began balloting the final update, expected in H1 2027. Reporting teams face digital tagging changes for emissions disclosures.",
-     "sources": [
-      {
-       "name": "IFRS",
-       "url": "https://www.ifrs.org/news-and-events/updates/issb/2026/issb-update-november-2026/"
-      }
-     ]
-    }
-   ]
-  },
-  {
    "date": "2026-11-29",
    "note_headline": "Regulators are writing mandates for Treasury agents faster than Finance is setting limits",
    "note_opening": "Central banks are now defining how AI agents may move corporate cash, and Finance controls lag behind. Singapore's MAS will sandbox agents that shift tokenised deposits within digitally signed mandates, while the HKMA's ",
@@ -2887,6 +2735,234 @@
       {
        "name": "Debevoise & Plimpton",
        "url": "https://www.debevoise.com/insights/publications/2026/12/sec-chief-accountant-issues-guidance-on-use-of-ai"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-13",
+   "note_headline": "The strongest dollar in 21 months makes FX hedging a whole-portfolio decision",
+   "note_opening": "FX hedging has become a portfolio decision for Treasury and Finance, not a trade-by-trade one. The Federal Reserve lifted its target range to 4.00%-4.25% on 9 December and projects two more 25bp hikes in 2027. Two days l",
+   "items": [
+    {
+     "headline": "JPMorgan and Ripple insist Treasury AI agents propose, humans approve",
+     "urls": [
+      "https://www.jpmorgan.com/payments/newsroom/agentic-banking-ai-agents-trust"
+     ],
+     "beat": "ai_agentic",
+     "summary": "JPMorgan and Ripple both argue that Treasury AI agents should propose actions such as cash sweeps and payments, test them against Treasury policy before execution, and leave approval with humans. For high-consequence transactions, human sign-off is treated as non-negotiable.",
+     "sources": [
+      {
+       "name": "JPMorgan Payments",
+       "url": "https://www.jpmorgan.com/payments/newsroom/agentic-banking-ai-agents-trust"
+      }
+     ]
+    },
+    {
+     "headline": "Stedi Treasury adds six API endpoints for payments, payouts and billing entities",
+     "urls": [
+      "https://www.stedi.com/blog/introducing-stedi-treasury-api-endpoints-and-events"
+     ],
+     "beat": "treasury_tech",
+     "summary": "On 9 December 2026 Stedi Treasury released six new API endpoints for querying payments, payouts and billing entities, with webhooks pushing event-driven updates. For treasurers, that supports real-time cash visibility and automation of payments and clearing.",
+     "sources": [
+      {
+       "name": "Stedi Blog",
+       "url": "https://www.stedi.com/blog/introducing-stedi-treasury-api-endpoints-and-events"
+      }
+     ]
+    },
+    {
+     "headline": "FIS brings agentic AI to multi-horizon cash flow forecasting",
+     "urls": [
+      "https://www.fisglobal.com/about-us/media-room/press-release/2026/fis-equips-cfos-with-agentic-ai-to-forecast-cash-flow-and-surface-risk-earlier"
+     ],
+     "beat": "treasury_tech",
+     "summary": "In December 2026 FIS gave CFOs an agentic AI capability for multi-horizon cash flow forecasting, running machine learning simulations across many possible outcomes instead of single point estimates. The aim is to surface risks earlier and optimise cash positions.",
+     "sources": [
+      {
+       "name": "FIS Press Release",
+       "url": "https://www.fisglobal.com/about-us/media-room/press-release/2026/fis-equips-cfos-with-agentic-ai-to-forecast-cash-flow-and-surface-risk-earlier"
+      }
+     ]
+    },
+    {
+     "headline": "Deutsche Bank Balance API delivers 24/7 real-time balances to treasurers and ERPs",
+     "urls": [
+      "https://developer.db.com/releasenotes",
+      "https://corporates.db.com/solutions/Client-access-solutions/corporate-api-connectivity?language_id=1"
+     ],
+     "beat": "cash",
+     "summary": "On 8 December 2026 Deutsche Bank rolled out its updated Balance API, giving secure 24/7 real-time access to account balances. Treasurers and ERP platforms can pull interim booked and value balances without manual checks or waiting for periodic files.",
+     "sources": [
+      {
+       "name": "Deutsche Bank API Program",
+       "url": "https://developer.db.com/releasenotes"
+      },
+      {
+       "name": "Deutsche Bank Corporates",
+       "url": "https://corporates.db.com/solutions/Client-access-solutions/corporate-api-connectivity?language_id=1"
+      }
+     ]
+    },
+    {
+     "headline": "FedNow to carry domestic leg of cross-border payments from 4 January 2027",
+     "urls": [
+      "https://www.frbservices.org/news/press-releases/fednow-enables-cross-border-capabilities/"
+     ],
+     "beat": "payments",
+     "summary": "From 4 January 2027, Federal Reserve Financial Services will let participating institutions use FedNow for the domestic leg of international transactions. Enhanced ISO 20022 message formats will carry richer transaction data, improving transparency and traceability.",
+     "sources": [
+      {
+       "name": "Federal Reserve Financial Services",
+       "url": "https://www.frbservices.org/news/press-releases/fednow-enables-cross-border-capabilities/"
+      }
+     ]
+    },
+    {
+     "headline": "SEC Chief Accountant Kurt Hohl keeps human judgment central to AI reporting",
+     "urls": [
+      "https://www.sec.gov/newsroom/speeches-statements/hohl-statement-responsible-use-of-super-intelligence-in-financial-reporting-the-guiding-principles-still-hold-120326"
+     ],
+     "beat": "regulation",
+     "summary": "SEC Chief Accountant Kurt Hohl issued guidance on 3 December 2026 confirming that management stays responsible for effective controls against material misstatement. The guidance makes human involvement central to addressing super-intelligence risks across entity-level, IT-general and process-level controls.",
+     "sources": [
+      {
+       "name": "SEC.gov",
+       "url": "https://www.sec.gov/newsroom/speeches-statements/hohl-statement-responsible-use-of-super-intelligence-in-financial-reporting-the-guiding-principles-still-hold-120326"
+      }
+     ]
+    },
+    {
+     "headline": "Diverging central banks push FX hedging and carry costs higher",
+     "urls": [
+      "https://www.home.saxo/content/articles/commodities/commodities-weekly-hawkish-fed-thinning-liquidity-and-the-search-for-peak-dollar-11122026"
+     ],
+     "beat": "risk",
+     "summary": "Carry and hedging costs climbed through December 2026 as central banks diverged on rate paths and the dollar index approached 21-month peaks. The pressure is on treasurers to reassess FX exposures and weigh currency overlays across the total portfolio rather than position by position.",
+     "sources": [
+      {
+       "name": "Saxo",
+       "url": "https://www.home.saxo/content/articles/commodities/commodities-weekly-hawkish-fed-thinning-liquidity-and-the-search-for-peak-dollar-11122026"
+      }
+     ]
+    },
+    {
+     "headline": "Deutsche Bank Research sets out four-pillar, risk-first FX hedging framework",
+     "urls": [
+      "https://www.dbresearch.com/PROD/IE-PROD/PROD0000000000659237.xhtml"
+     ],
+     "beat": "risk",
+     "summary": "Deutsche Bank Research proposed a four-pillar, risk-first approach to FX hedging: asset-currency correlations, currency volatility's relative contribution to portfolio risk, cross-currency interactions and the cost of hedging. It gives treasurers a portfolio view as hedging costs rise.",
+     "sources": [
+      {
+       "name": "Deutsche Bank Research Institute",
+       "url": "https://www.dbresearch.com/PROD/IE-PROD/PROD0000000000659237.xhtml"
+      }
+     ]
+    },
+    {
+     "headline": "Bank of England plans synchronisation service for multi-ledger tokenised settlement",
+     "urls": [
+      "https://www.bankofengland.co.uk/speech/2026/december/victoria-cleland-cls-fx-market-leaders-shaping-fx-event-london"
+     ],
+     "beat": "digital",
+     "summary": "Victoria Cleland set out a Bank of England synchronisation service that coordinates RTGS payments with asset transfers on other ledgers, so asset and money need not share a ledger. It extends delivery-versus-payment in central bank money to tokenised assets.",
+     "sources": [
+      {
+       "name": "Bank of England",
+       "url": "https://www.bankofengland.co.uk/speech/2026/december/victoria-cleland-cls-fx-market-leaders-shaping-fx-event-london"
+      }
+     ]
+    },
+    {
+     "headline": "Fed lifts funds rate to 4.00%-4.25% and signals two 2027 hikes",
+     "urls": [
+      "https://www.federalreserve.gov/newsevents/pressreases/monetary20261209a.htm",
+      "https://am.jpmorgan.com/us/en/asset-management/institutional/insights/portfolio-insights/fixed-income/fixed-income-perspectives/fomc-statement-december-2026/"
+     ],
+     "beat": "markets_macro",
+     "summary": "On 9 December the Federal Reserve raised its target funds rate to 4.00%-4.25% and projected two more 25bp hikes in 2027. The median participant sees the federal funds rate at 4.6% by year-end 2027, signalling continued policy tightening.",
+     "sources": [
+      {
+       "name": "Federal Reserve",
+       "url": "https://www.federalreserve.gov/newsevents/pressreases/monetary20261209a.htm"
+      },
+      {
+       "name": "JPMorgan Asset Management",
+       "url": "https://am.jpmorgan.com/us/en/asset-management/institutional/insights/portfolio-insights/fixed-income/fixed-income-perspectives/fomc-statement-december-2026/"
+      }
+     ]
+    },
+    {
+     "headline": "Dollar index hits 105.76, a 21-month high, as USD/JPY reaches 161.6",
+     "urls": [
+      "https://www.mufgresearch.com/fx/fx-weekly-11-december-2026/",
+      "https://www.fxstreet.com/analysis/the-greenback-gained-against-every-single-g10-peer-and-in-a-decisive-manner-202612110757"
+     ],
+     "beat": "markets_macro",
+     "summary": "On 11 December the dollar index reached 105.76, a 21-month high, as markets priced further Fed hikes in 2027. The dollar gained against every G10 currency and USD/JPY hit 161.6, drawing fresh verbal intervention warnings from Japanese policymakers.",
+     "sources": [
+      {
+       "name": "MUFG Research",
+       "url": "https://www.mufgresearch.com/fx/fx-weekly-11-december-2026/"
+      },
+      {
+       "name": "FX Street",
+       "url": "https://www.fxstreet.com/analysis/the-greenback-gained-against-every-single-g10-peer-and-in-a-decisive-manner-202612110757"
+      }
+     ]
+    },
+    {
+     "headline": "FinCEN proposes codified beneficial ownership triggers and third-party verification",
+     "urls": [
+      "https://home.treasury.gov/news/press-releases/sb0691"
+     ],
+     "beat": "financial_crime",
+     "summary": "On 19 November 2026 FinCEN proposed amending the Customer Due Diligence Rule to codify when beneficial ownership is verified: at account opening, on changes and when data becomes unreliable. Institutions could also source beneficial owner data from third parties, not just account representatives.",
+     "sources": [
+      {
+       "name": "U.S. Department of the Treasury",
+       "url": "https://home.treasury.gov/news/press-releases/sb0691"
+      }
+     ]
+    },
+    {
+     "headline": "IASB amends IFRS 9 hedge accounting for nature-dependent electricity contracts",
+     "urls": [
+      "https://www.ifrs.org/news-and-events/news/2024/12/iasb-updates-accounting-standards-nature-dependent-electricity-contracts/",
+      "https://www.bdo.global/en-gb/news/ifrs-news/iasb-issues-contracts-referencing-nature-dependent-electricity-amendments-to-ifrs-9-and-ifrs-7"
+     ],
+     "beat": "reporting",
+     "summary": "In December 2024 the IASB issued targeted amendments to IFRS 9 and IFRS 7 clarifying own-use requirements. Entities may designate variable nominal amounts of forecast electricity transactions matching nature-dependent delivery as hedging instruments, backed by new disclosure requirements.",
+     "sources": [
+      {
+       "name": "IFRS",
+       "url": "https://www.ifrs.org/news-and-events/news/2024/12/iasb-updates-accounting-standards-nature-dependent-electricity-contracts/"
+      },
+      {
+       "name": "BDO",
+       "url": "https://www.bdo.global/en-gb/news/ifrs-news/iasb-issues-contracts-referencing-nature-dependent-electricity-amendments-to-ifrs-9-and-ifrs-7"
+      }
+     ]
+    },
+    {
+     "headline": "SEC presses for specific, not boilerplate, AI risk disclosures",
+     "urls": [
+      "https://www.orrick.com/en/Insights/2024/12/SEC-Comment-Letter-Trend-AI-Related-Disclosures",
+      "https://www.bdo.com/insights/assurance/2024-aicpa-sec-pcaob-conference-highlights"
+     ],
+     "beat": "reporting",
+     "summary": "In December 2024 the SEC cautioned companies against boilerplate AI disclosures, asking for material operational, legal and competitive risks set in specific business context. Some 61% of SEC comment letters sought clarification on how AI is actually used and its risks.",
+     "sources": [
+      {
+       "name": "Orrick",
+       "url": "https://www.orrick.com/en/Insights/2024/12/SEC-Comment-Letter-Trend-AI-Related-Disclosures"
+      },
+      {
+       "name": "BDO",
+       "url": "https://www.bdo.com/insights/assurance/2024-aicpa-sec-pcaob-conference-highlights"
       }
      ]
     }

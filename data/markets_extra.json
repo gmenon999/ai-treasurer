@@ -271,9 +271,9 @@
   ]
  },
  "hormuz": {
-  "title": "Crude has followed Hormuz headlines: about $72 before the war, under $75 at the June reopening, about $90 on 10 December",
+  "title": "Crude has followed Hormuz headlines: about $72 before the war, under $75 at the June reopening, about $106 on 13 December",
   "note": "Selected Brent prices as reported on the dates shown, from different sources and contracts (futures or intraday). Not a daily series and not a forecast. Shipping status is as reported; sources differ on whether the strait is fully closed today.",
-  "asof": "2026-12-12",
+  "asof": "2026-12-13",
   "view": "Budget crude-linked costs as a range that depends on whether ships can pass through the Strait of Hormuz, not as one price, and review the plan when the strait's status changes as well as when the price moves.",
   "points": [
    {
@@ -507,6 +507,15 @@
      "name": "Reuters via Euronext",
      "url": "https://live.euronext.com/en/financial-news/oil-settles-higher-tanker-attacks-outweigh-oversupply-concerns"
     }
+   },
+   {
+    "d": "2026-12-13",
+    "v": 105.69,
+    "label": "Brent settles after Iran Hormuz proposal rejected",
+    "src": {
+     "name": "GMT EIGHT",
+     "url": "https://gmteight.com/flash/detail/1554745"
+    }
    }
   ],
   "events": [
@@ -696,7 +705,7 @@
    },
    {
     "from": "2026-07-14",
-    "to": "2026-12-12",
+    "to": "2026-12-13",
     "state": "closed"
    }
   ]

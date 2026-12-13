@@ -3669,6 +3669,90 @@
     "reasons": ""
    },
    "edition_cost_usd": 1.3976
+  },
+  {
+   "date": "2026-12-13",
+   "items": [
+    {
+     "headline": "JPMorgan and Ripple insist Treasury AI agents propose, humans approve",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "Stedi Treasury adds six API endpoints for payments, payouts and billing entities",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "FIS brings agentic AI to multi-horizon cash flow forecasting",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "Diverging central banks push FX hedging and carry costs higher",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "Deutsche Bank Research sets out four-pillar, risk-first FX hedging framework",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "Fed lifts funds rate to 4.00%-4.25% and signals two 2027 hikes",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "FinCEN proposes codified beneficial ownership triggers and third-party verification",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "Deutsche Bank Balance API delivers 24/7 real-time balances to treasurers and ERPs",
+     "status": "published",
+     "lens": "Cash & liquidity"
+    },
+    {
+     "headline": "FedNow to carry domestic leg of cross-border payments from 4 January 2027",
+     "status": "dropped",
+     "lens": "Payments & operations",
+     "reasons": "The take says the material gives 'no start date or operating terms', but the news summary gives a start date of 4 January 2027, so the take contradicts it. The 'routing' question is speculation not drawn from the source. The action has no deadline. The take also does not add a point beyond the summa"
+    },
+    {
+     "headline": "SEC Chief Accountant Kurt Hohl keeps human judgment central to AI reporting",
+     "status": "dropped",
+     "lens": "Controls & audit",
+     "reasons": "'The auditor will ask what the reviewer actually checked' is a prediction the source does not make. 'Approve step' is unexplained jargon. The action to list every AI touchpoint in the close gives no deadline or owner."
+    },
+    {
+     "headline": "Bank of England plans synchronisation service for multi-ledger tokenised settlement",
+     "status": "published",
+     "lens": "Cash & liquidity"
+    },
+    {
+     "headline": "Dollar index hits 105.76, a 21-month high, as USD/JPY reaches 161.6",
+     "status": "published",
+     "lens": "Risk"
+    },
+    {
+     "headline": "IASB amends IFRS 9 hedge accounting for nature-dependent electricity contracts",
+     "status": "dropped",
+     "lens": "Accounting & reporting",
+     "reasons": "The action gives no timing, although the take itself frames the issue as a timing decision. The 1 January 2026 effective date may already have passed, which makes the early-adoption framing stale. 'Ask your auditor how adopting early would change its reporting' is also vague."
+    },
+    {
+     "headline": "SEC presses for specific, not boilerplate, AI risk disclosures",
+     "status": "published",
+     "lens": "Regulation & compliance"
+    }
+   ],
+   "cost_usd": 0.4651,
+   "market_view": {
+    "status": "off",
+    "reasons": ""
+   },
+   "edition_cost_usd": 1.4843
   }
  ]
 }
