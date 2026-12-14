@@ -1377,7 +1377,7 @@
     if (j.generated_utc) {
       var t = new Date(j.generated_utc);
       var s = t.toLocaleString('en-GB',{timeZone:'Asia/Qatar',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'});
-      document.getElementById('mk-upd').textContent = 'Last refreshed ' + s + ' Doha time';
+      document.getElementById('mk-upd').textContent = 'Last refreshed ' + s + ' (UTC+3)';
     }
   }).catch(function(){
     document.querySelectorAll('#mk .mk-load').forEach(function(li){ li.textContent = 'Figures are temporarily unavailable.'; });
