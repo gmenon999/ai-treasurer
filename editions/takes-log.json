@@ -3753,6 +3753,81 @@
     "reasons": ""
    },
    "edition_cost_usd": 1.4843
+  },
+  {
+   "date": "2026-12-14",
+   "items": [
+    {
+     "headline": "BNY and Microsoft agents negotiate first US Treasury trade within set limits",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "Bank of Japan set to lift policy rate to 1.5% on 17-18 December",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "EU adopts 15th sanctions package with 84 listings and hybrid threats regime",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "Microsoft's Treasury agents cut collections call preparation time by 40%",
+     "status": "published",
+     "lens": "Controls & audit"
+    },
+    {
+     "headline": "Deutsche Bank launches 24/7 Balance API for live Treasury and ERP data",
+     "status": "published",
+     "lens": "Cash & liquidity"
+    },
+    {
+     "headline": "HSBC tokenised deposits give corporates 24/7 liquidity beyond banking hours",
+     "status": "published",
+     "lens": "Cash & liquidity"
+    },
+    {
+     "headline": "FedNow adds cross-border payment support from 4 January 2027",
+     "status": "dropped",
+     "lens": "Payments & operations",
+     "reasons": "The take says 'incoming funds should be easier to trace' and asks what detail 'your systems will receive'. The source only says FedNow will carry the domestic leg of international transactions with richer ISO 20022 data and better traceability. It never limits this to incoming payments, so the direc"
+    },
+    {
+     "headline": "EU AI Act Article 12 logging duty stands despite deadline moving to 2027",
+     "status": "published",
+     "lens": "Regulation & compliance"
+    },
+    {
+     "headline": "Fed raises rates 25bp to 4.00%-4.25% and signals more hikes in 2027",
+     "status": "published",
+     "lens": "Risk"
+    },
+    {
+     "headline": "Bank of Japan sets tokenised deposit trials with 41 banks for 2027",
+     "status": "dropped",
+     "lens": "Payments & operations",
+     "reasons": "The source text only says the BOJ and Japanese banks are exploring and moving to catch up on tokenised deposits. It contains no January 2027 trials, no 41 banks and no live-use confirmation. The take's 'towards live use' and its action to ask banks about 'the January 2027 trials' therefore rest on f"
+    },
+    {
+     "headline": "UK OFSI removes criminal test so all suspected breaches must be reported",
+     "status": "dropped",
+     "lens": "Regulation & compliance",
+     "reasons": "The focus mostly restates the news summary (stronger powers and the 5 December 2024 date) and adds only the 14 May 2025 sector extension. The view says 'compare... noting each gap' with no deadline or owner, so it does not say when. It also points the reporting and enforcement guidance at 'sanctions"
+    },
+    {
+     "headline": "SEC Chief Accountant says management owns reporting produced with super-intelligence",
+     "status": "dropped",
+     "lens": "Controls & audit",
+     "reasons": "The focus is muddled. It places 'where the data came from' under Govern, but in the source's framework that question belongs to the Capture step, and Govern is a separate foundation. 'Govern' is also unexplained jargon, and the link between the SEC statement and this framework is not supported. The "
+    }
+   ],
+   "cost_usd": 0.4302,
+   "market_view": {
+    "status": "off",
+    "reasons": ""
+   },
+   "edition_cost_usd": 1.948
   }
  ]
 }
