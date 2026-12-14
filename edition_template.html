@@ -4415,7 +4415,7 @@ document.querySelectorAll('.mk-fold .mk-tog').forEach(function(b){
 </script>
 <script>
 /* Section views: each menu item shows only its own section (like app tabs).
-   Agents & Controls (owner, 13 Dec 2026) is one tab holding two views, 'agentic' then 'controls': both show together.
+   Agents & Controls (owner, 13 Dec 2026) is one tab holding two views, 'agentic' and 'controls'; since 14 Dec each shows on its own.
    #agentic lands on the Agents part and #controls on the Controls part. The view names, and data-cur on <html>,
    stay 'agentic' and 'controls' so tab tracking keeps working. */
 (function(){
@@ -4437,6 +4437,8 @@ document.querySelectorAll('.mk-fold .mk-tog').forEach(function(b){
     document.documentElement.setAttribute('data-cur', view);
     views.forEach(function(s){
       var on = grp(s.getAttribute('data-view')) === grp(view);
+      // Agents | Controls (owner, 14 Dec 2026): one tab, but each part shows on its own; the title and switch show in both
+      if (on && grp(view) === 'agentic' && !s.matches('.agc-head, .agc-seg')) on = s.getAttribute('data-view') === view;
       s.classList.toggle('view-on', on);
       if (on && s.classList.contains('reveal')) s.classList.add('in');
     });
@@ -4508,8 +4510,8 @@ document.querySelectorAll('.mk-fold .mk-tog').forEach(function(b){
 })();
 </script>
 <script>
-/* Agents | Controls toggle (owner, 13 Dec 2026): jumps between the two parts of the tab (the section-view script
-   handles the click) and lights the part in view. */
+/* Agents | Controls toggle (owner, 13-14 Dec 2026): switches between the two parts of the tab (the section-view script
+   handles the click and shows only the chosen part) and lights the chosen half. */
 (function(){
   var seg = document.querySelector('.agc-seg'), fw = document.getElementById('framework'); if (!seg || !fw) return;
   var aA = seg.querySelector('a[href="#agentic"]'), aC = seg.querySelector('a[href="#controls"]'), lock = 0;
@@ -4518,8 +4520,7 @@ document.querySelectorAll('.mk-fold .mk-tog').forEach(function(b){
     if (!seg.offsetHeight) return;
     var r = seg.getBoundingClientRect(), sn = document.querySelector('.secnav');
     seg.classList.toggle('stuck', r.top <= (sn ? sn.getBoundingClientRect().bottom : 0) + 1 && window.scrollY > 0);
-    if (Date.now() < lock) return;
-    mark(fw.getBoundingClientRect().top <= r.bottom + Math.min(160, window.innerHeight * 0.3));
+    // each part now shows on its own (owner, 14 Dec 2026), so the lit half follows the view, not the scroll position
   }
   var tk = false;
   window.addEventListener('scroll', function(){ if (!tk) { tk = true; requestAnimationFrame(function(){ tk = false; spy(); }); } }, { passive: true });
