@@ -3071,7 +3071,7 @@
                 <article class="mk2-card" data-card="qatar" data-row="qatar">
                   <div class="mk2-ch"><span class="mk2-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21s-6.5-5.6-6.5-10.6a6.5 6.5 0 0 1 13 0C18.5 15.4 12 21 12 21z"/><circle cx="12" cy="10.4" r="2.3"/></svg></span><b>Qatar</b><span class="mk2-chip" hidden></span></div>
                   <div class="mk2-fr" hidden><div class="mk2-fig"><span class="mk2-big"></span><span class="mk2-cap"></span></div></div>
-                  <div class="mk2-ai">QCB repo at 4.35% sits 40bp above SOFR at 3.95%. The QE index held near 10,000, down 0.42% in the week to 26 Nov.</div>
+                  <div class="mk2-ai">The QCB repo rate of 4.60% is 45 bp above SOFR at 4.15% (10 Dec). The QCB deposit rate of 4.35% is 20 bp above SOFR.</div>
                   <div class="mk2-src" hidden></div>
                 </article>
             </div>
@@ -5516,7 +5516,7 @@ window.agvShow = function(box){
     var lag = (mt - vt) / 864e5;
     if (lag > 3) return;
     if (V.written_from) document.getElementById('mk2-written').textContent = V.written_from;
-    root.querySelectorAll('.mk2-brief [data-row]').forEach(function(d){ var t = V.rows[d.getAttribute('data-row')]; if (t) var a = d.querySelector('.mk2-ai'); a.textContent = t; if (window.mk2FmtAI) window.mk2FmtAI(a); });
+    root.querySelectorAll('.mk2-brief [data-row]').forEach(function(d){ var t = V.rows[d.getAttribute('data-row')]; if (!t) return; var a = d.querySelector('.mk2-ai'); a.textContent = t; if (window.mk2FmtAI) window.mk2FmtAI(a); });
     /* Top story (owner, 13 Dec 2026): the hero shows highlights[0] (ranked in market_view.py: a central bank decision
        from the last 7 days first, then by score); 'Also today' lists highlights[1..2], numbered 2 and 3. The old AI
        mood headline (V.headline) stays in the file but is no longer shown. Empty or quiet: the quiet-day line in the
