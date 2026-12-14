@@ -3,7 +3,7 @@
  "asof": "2026-12-10",
  "close": 10508.83,
  "week_change_pct": 2.13,
- "day_change_pct": null,
+ "day_change_pct": -0.22,
  "year_open": ["2025-12-31", 10762],
  "series": [
   ["2026-09-24", 9477.68],
@@ -31,6 +31,7 @@
  "market_cap_bn": 645.8,
  "market_cap_date": "2026-12-10",
  "sources": [
+  {"name": "QNA via MENAFN, close and day change 10 Dec 2026", "url": "https://menafn.com/1112095065/QSE-Index-Closes-Lower"},
   {"name": "The Peninsula, week to 10 Dec 2026", "url": "https://thepeninsulaqatar.com/article/11/12/2026/qse-index-holds-firm-above-10500-points-amid-upward-trend"},
   {"name": "The Peninsula, close and market cap 10 Dec 2026", "url": "https://thepeninsulaqatar.com/article/10/12/2026/qse-index-closes-lower-34"},
   {"name": "The Peninsula, close 7 Dec 2026", "url": "https://thepeninsulaqatar.com/article/08/12/2026/qse-index-surges-over-10434-points-all-seven-sectors-post-gains"},
