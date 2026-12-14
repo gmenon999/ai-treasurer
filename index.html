@@ -5794,10 +5794,22 @@ window.agvShow = function(box){
     var n = document.querySelector('.secnav'); if (!n) return 0;
     var cs = getComputedStyle(n); return (cs.position === 'sticky' || cs.position === 'fixed') ? n.offsetHeight : 0;
   }
-  function toTop(){
+  /* Phone fix (owner, 14 Dec 2026): on a phone the option bar sits low on the screen, so jumping back to the top of
+     Markets left the chosen part below the fold and the screen looked unchanged. Top story still opens at the top of
+     Markets; every other option scrolls (up or down) until the option bar is pinned and its part starts under it. */
+  function barY(){
+    if (!sbar || !sbar.offsetParent) return null;
+    var prev = sbar.style.position; sbar.style.position = 'static';
+    var t = sbar.getBoundingClientRect().top + window.pageYOffset;
+    sbar.style.position = prev;
+    var st = parseFloat(getComputedStyle(sbar).top) || 0;
+    return Math.max(0, Math.round(t - st));
+  }
+  function toTop(k){
     if (!sec || !sec.offsetParent) return;
     var y = Math.max(0, Math.round(sec.getBoundingClientRect().top + window.pageYOffset - navH()));
-    if (window.pageYOffset <= y) return;
+    if (k && k !== 'today') { var b = barY(); if (b !== null) { y = b; if (Math.abs(window.pageYOffset - y) <= 1) return; } }
+    else if (window.pageYOffset <= y) return;
     try { window.scrollTo({ top: y, left: 0, behavior: 'instant' }); } catch (e) { window.scrollTo(0, y); }
     if (Math.abs(window.pageYOffset - y) > 1) window.scrollTo(0, y);
   }
@@ -5815,7 +5827,7 @@ window.agvShow = function(box){
     if (sbar) Array.prototype.forEach.call(sbar.querySelectorAll('a[data-sub]'), function(a){ var s = a.getAttribute('data-sub') === k; a.setAttribute('aria-selected', s ? 'true' : 'false'); a.tabIndex = s ? 0 : -1; if (s) on = a; });
     chipIntoView(on);
     if (k === 'charts') { var d = document.getElementById('mk2-more'); if (d && !d.open) d.open = true; }
-    if (top) toTop();
+    if (top) toTop(k);
     if (changed) requestAnimationFrame(function(){ var ev = new Event('resize'); ev.aitForce = true; window.dispatchEvent(ev); });
   }
   function fromHash(top){ var k = subOf(location.hash.slice(1)); if (k) select(k, top); else if (!cur) select('today', false); }
