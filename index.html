@@ -512,6 +512,7 @@
   .numbers-head { margin-bottom: 28px; }
   .numbers-head h3 { font-size: clamp(28px, 3vw, 38px); }
   .live { display: flex; align-items: stretch; border-top: 1px solid rgba(255,255,255,0.18); border-bottom: 1px solid rgba(255,255,255,0.18); margin-bottom: 40px; }
+  .live.live-mk { margin: 4px 0 24px; }
   .live-tag { flex: none; display: flex; flex-direction: column; justify-content: center; gap: 2px; padding: 0 20px 0 0; margin-right: 4px; border-right: 1px solid rgba(255,255,255,0.18); font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase; font-weight: 700; color: var(--gold-light); white-space: nowrap; }
   .live-tag span { letter-spacing: 0.04em; text-transform: none; font-weight: 400; color: var(--on-dark-soft); }
   .live-tag i { display: inline-block; width: 6px; height: 6px; border-radius: 50%; background: var(--gold-light); margin-right: 6px; vertical-align: 1px; }
@@ -3014,6 +3015,16 @@
           <p class="mast-date"><span class="mk2-dot" aria-hidden="true"></span><span id="mk2-asof">Data refreshed every morning</span></p>
           <div class="mast-rule" aria-hidden="true"></div>
         </div>
+        <div class="live live-mk" aria-label="Live market prices from TradingView">
+          <div class="live-tag"><div><i aria-hidden="true"></i>Live</div><span>Indices, commodities, crypto</span></div>
+          <div class="live-feed">
+            <div class="tradingview-widget-container">
+              <div class="tradingview-widget-container__widget"></div>
+              <div class="tradingview-widget-copyright"><a href="https://www.tradingview.com/" rel="noopener nofollow" target="_blank">Prices by TradingView</a>, may be delayed</div>
+              <script type="application/json" id="tv-config">{"symbols":[{"proName":"FOREXCOM:SPXUSD","title":"S&P 500"},{"proName":"FOREXCOM:NSXUSD","title":"Nasdaq 100"},{"proName":"FOREXCOM:UKXGBP","title":"FTSE 100"},{"proName":"FOREXCOM:JP225","title":"Nikkei 225"},{"proName":"BSE:SENSEX","title":"Sensex"},{"proName":"TVC:UKOIL","title":"Brent"},{"proName":"TVC:GOLD","title":"Gold"},{"proName":"TVC:SILVER","title":"Silver"},{"proName":"BITSTAMP:BTCUSD","title":"Bitcoin"},{"proName":"BITSTAMP:ETHUSD","title":"Ethereum"}],"showSymbolLogo":false,"isTransparent":true,"displayMode":"adaptive","colorTheme":"dark","locale":"en"}</script>
+            </div>
+          </div>
+        </div>
         <div class="mk2 mk2-pending" id="mk2" data-sub="today">
           <div class="mk2-top">
             <div class="mk2-kick"><b>Rates, Money Markets and FX</b></div>
@@ -3119,18 +3130,8 @@
               <div id="mk2-qpay" hidden><b>Foreign payments.</b> <span class="mk2-nt"></span></div></div>
           </div>
         <details class="mk2-more" id="mk2-more" data-mkp="charts">
-          <summary>All charts, rate history, crude map and live prices</summary>
+          <summary>All charts, rate history and crude map</summary>
           <p class="disclaim">Policy rates, benchmark rates and FX reference rates from official sources, refreshed through the day. Each figure links to its source and shows its date. Not live market data and not investment advice.</p>
-        <div class="live" aria-label="Live market prices from TradingView">
-          <div class="live-tag"><div><i aria-hidden="true"></i>Live</div><span>Indices, commodities, crypto</span></div>
-          <div class="live-feed">
-            <div class="tradingview-widget-container">
-              <div class="tradingview-widget-container__widget"></div>
-              <div class="tradingview-widget-copyright"><a href="https://www.tradingview.com/" rel="noopener nofollow" target="_blank">Prices by TradingView</a>, may be delayed</div>
-              <script type="application/json" id="tv-config">{"symbols":[{"proName":"FOREXCOM:SPXUSD","title":"S&P 500"},{"proName":"FOREXCOM:NSXUSD","title":"Nasdaq 100"},{"proName":"FOREXCOM:UKXGBP","title":"FTSE 100"},{"proName":"FOREXCOM:JP225","title":"Nikkei 225"},{"proName":"BSE:SENSEX","title":"Sensex"},{"proName":"TVC:UKOIL","title":"Brent"},{"proName":"TVC:GOLD","title":"Gold"},{"proName":"TVC:SILVER","title":"Silver"},{"proName":"BITSTAMP:BTCUSD","title":"Bitcoin"},{"proName":"BITSTAMP:ETHUSD","title":"Ethereum"}],"showSymbolLogo":false,"isTransparent":true,"displayMode":"adaptive","colorTheme":"dark","locale":"en"}</script>
-            </div>
-          </div>
-        </div>
 
         <section class="pr" id="pr" aria-labelledby="pr-h">
           <h4 id="pr-h">Policy rates<small id="pr-since">Official decisions since January 2022</small></h4>
