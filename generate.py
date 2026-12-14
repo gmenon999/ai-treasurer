@@ -1227,18 +1227,18 @@ def _items_html(items, beat=""):
 
 
 def masthead_dateline(date_iso, date_human):
-    sep = '<span class="dl-sep" aria-hidden="true">&middot;</span>'
+    # date only, no place name (owner, 14 Dec 2026)
     try:
         d = datetime.date.fromisoformat(date_iso)
         day = "%s %d %s" % (d.strftime("%A"), d.day, d.strftime("%B %Y"))
     except (TypeError, ValueError):
-        return "<b>%s</b>%sDoha" % (esc(date_human), sep)
-    return "<b>%s</b>%sDoha" % (esc(day), sep)
+        return "<b>%s</b>" % esc(date_human)
+    return "<b>%s</b>" % esc(day)
 
 
 def render(content, date_human, edition_n, archive_entries):
     s = open(TEMPLATE, encoding="utf-8").read()
-    # masthead dateline: '<Weekday D Month YYYY> · Doha' (owner, 13 Dec 2026; no edition numbers per site rule)
+    # masthead dateline: '<Weekday D Month YYYY>' only (owner, 14 Dec 2026; no place name, no edition numbers per site rule)
     cur = next((e for e in archive_entries if e.get("current")), None)
     s = s.replace("<!--DATELINE-->", masthead_dateline(cur["date"] if cur else None, date_human))
     # editor note
