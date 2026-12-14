@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#14263F">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/icon-32.png">
+<link rel="apple-touch-icon" href="/icon-180.png">
+<title>Banks&rsquo; free services were never free | The AI Treasurer</title>
+<meta name="description" content="You paid for them with idle cash and minimum balances. As AI agents get better at moving that cash, the price may move from your balances to your invoice.">
+<link rel="canonical" href="https://theaitreasurer.com/articles/free-banking-never-free/">
+<meta property="og:title" content="Banks&rsquo; free services were never free">
+<meta property="og:description" content="You paid for them with idle cash and minimum balances. As AI agents get better at moving that cash, the price may move from your balances to your invoice.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://theaitreasurer.com/articles/free-banking-never-free/">
+<meta property="og:image" content="https://theaitreasurer.com/articles/free-banking-never-free/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="627">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+  :root { --navy: #14263F; --navy-deep: #0D1A2C; --navy-soft: #3B4A60; --muted: #5A6779; --gold: #B08D3C; --gold-text: #8A6A22; --gold-light: #E9CB85; --blue: #2E6AF0; --pale: #8FA6C8; --line: #DDD8CE; --paper: #F6F3EC; --white: #FFFFFF;
+    --serif: Charter, "Bitstream Charter", "Sitka Text", Cambria, Georgia, serif;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+  * { box-sizing: border-box; }
+  /* iPhone Safari tints the status bar from the page background: keep it the header's navy so the top never shows a white blur (owner, 30 Nov 2026). */
+  html { background: #0D1A2C; }
+  body { margin: 0; background: var(--white); color: var(--navy); font-family: var(--serif); font-size: 19.5px; line-height: 1.62; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+  a { color: var(--navy); }
+  a:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+  .wrap { max-width: 680px; margin: 0 auto; padding: 0 22px; }
+  /*SITE-HEADER-CSS-START*/
+  .sh-band { background: #0D1A2C; color: #FFFFFF; border-bottom: 1px solid rgba(255,255,255,0.08); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+  .sh-wrap { max-width: 1240px; margin: 0 auto; padding: 16px 20px; display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+  .sh-mark { font-family: Charter, "Bitstream Charter", "Sitka Text", Cambria, Georgia, serif; font-size: 22px; color: #FFFFFF; text-decoration: none; display: inline-flex; align-items: center; gap: 10px; line-height: 1.2; }
+  .sh-mark svg { width: 32px; height: 32px; flex: none; }
+  .sh-cta { color: #0D1A2C; background: #E9CB85; padding: 8px 14px; font-weight: 700; font-size: 14px; text-decoration: none; white-space: nowrap; }
+  .sh-cta:hover { background: #FFFFFF; }
+  .secnav { position: sticky; top: 0; z-index: 20; background: #0D1A2C; border-bottom: 1px solid rgba(255,255,255,0.12); box-shadow: 0 6px 18px rgba(5,20,36,0.18); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+  .sn-wrap { max-width: 1240px; margin: 0 auto; padding: 0 20px; display: flex; gap: 30px; overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+  .sn-wrap::-webkit-scrollbar { display: none; }
+  .secnav a { flex: none; display: block; height: 50px; line-height: 50px; font-size: 12.5px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #C9D2DE; text-decoration: none; border-bottom: 3px solid transparent; white-space: nowrap; }
+  .secnav a:hover { color: #FFFFFF; }
+  .secnav a[aria-current="page"] { color: #FFFFFF; border-bottom-color: #B08D3C; }
+  .sn-arrow { display: none; position: absolute; top: 0; bottom: 0; width: 52px; border: 0; padding: 0; cursor: pointer; color: #E9CB85; align-items: center; }
+  .sn-arrow svg { width: 22px; height: 22px; }
+  .sn-arrow.next { right: 0; justify-content: flex-end; padding-right: 12px; background: linear-gradient(90deg, rgba(13,26,44,0) 0%, #0D1A2C 45%); }
+  .sn-arrow.prev { left: 0; justify-content: flex-start; padding-left: 10px; background: linear-gradient(270deg, rgba(13,26,44,0) 0%, #0D1A2C 45%); }
+  .secnav.can-next .sn-arrow.next, .secnav.can-prev .sn-arrow.prev { display: flex; }
+  @media (max-width: 720px) {
+    .sh-wrap { padding: 12px 20px; gap: 10px; }
+    .sh-mark { font-size: 18px; min-width: 0; }
+    .sh-mark svg { width: 30px; height: 30px; }
+    .sh-cta { font-size: 13px; padding: 8px 11px; }
+    .sn-wrap { gap: 20px; padding-right: 36px; }
+    .secnav a { font-size: 11.5px; letter-spacing: 0.06em; }
+  }
+
+    /* Bottom tab bar on phones (owner, 29 Nov 2026), LinkedIn pattern: full width, five sections plus Today (Treasury Today, Markets); About is its own tab again (owner, 30 Nov 2026); a line marks the current tab. */
+  .tabbar, .tb-more { display: none; }
+  /* Floating 'Back to top' button (owner, 13 Dec 2026): bottom-right on every page, just above the phone tab bar. */
+  .btt { position: fixed; right: max(16px, calc(env(safe-area-inset-right, 0px) + 12px)); bottom: max(20px, calc(env(safe-area-inset-bottom, 0px) + 14px)); z-index: 29; width: 48px; height: 48px; padding: 0; display: flex; align-items: center; justify-content: center; gap: 6px; border-radius: 999px; border: 0; background: #D9B867; color: #0D1A2C; font: 800 15px/1 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; letter-spacing: 0.01em; box-shadow: 0 0 0 2px #0D1A2C, 0 0 0 4px rgba(217,184,103,0.7), 0 0 16px 5px rgba(217,184,103,0.32), 0 10px 24px rgba(0,0,0,0.55); cursor: pointer; -webkit-tap-highlight-color: transparent; touch-action: manipulation; opacity: 0; visibility: hidden; transform: translateY(var(--btt-y, 0px)); transition: opacity .18s ease, visibility 0s .18s, transform 150ms ease; }
+  .btt.on { opacity: 1; visibility: visible; transition: opacity .18s ease, visibility 0s, transform 150ms ease; }
+  .btt:hover { background: #E8CB80; }
+  .btt:focus-visible { outline: 3px solid #FFFFFF; outline-offset: 6px; }
+  .btt svg { width: 22px; height: 22px; flex: none; fill: none; stroke: currentColor; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+  .btt-t { display: none; }
+  @media (max-width: 720px) { .btt { width: auto; min-width: 52px; height: 52px; padding: 0 18px 0 14px; } .btt-t { display: inline; } }
+  @media print { .btt { display: none !important; } }
+  @media (max-width: 720px) {
+    .tabbar { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); position: fixed; left: 0; right: 0; bottom: 0; z-index: 30; background: #0D1A2C; border-top: 1px solid rgba(255,255,255,0.14); box-shadow: 0 -6px 18px rgba(5,20,36,0.22); padding: 0 max(6px, env(safe-area-inset-left, 0px)) env(safe-area-inset-bottom, 0px); transition: transform 150ms ease; will-change: transform; }
+    .tabbar.tb-hide { transform: translateY(calc(100% + 20px)); }
+    .tabbar a, .tabbar button { appearance: none; border: 0; background: none; cursor: pointer; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; min-height: 55px; color: #AEBBCC; text-decoration: none; font: 600 11px/1.1 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; -webkit-tap-highlight-color: transparent; box-shadow: inset 0 3px 0 transparent; }
+    .tabbar svg, .tb-more svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+    .tabbar a, .tabbar button { touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
+    .tabbar a[aria-current], .tabbar button[data-on] { color: #FFFFFF; box-shadow: inset 0 3px 0 #D9B867; }
+    .tabbar a[aria-current] svg, .tabbar button[data-on] svg { stroke: #D9B867; }
+    .tb-more:not([hidden]) { display: block; position: fixed; left: 0; right: 0; bottom: calc(56px + env(safe-area-inset-bottom, 0px)); z-index: 31; background: #0D1A2C; border-top: 1px solid rgba(217,184,103,0.45); box-shadow: 0 -10px 24px rgba(5,20,36,0.4); padding: 6px 20px 8px; }
+    .tb-more a { display: flex; align-items: center; gap: 14px; min-height: 58px; color: #FFFFFF; text-decoration: none; font: 600 17px/1.2 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; border-bottom: 1px solid rgba(255,255,255,0.08); }
+    .tb-more a:last-child { border-bottom: 0; }
+    .tb-more a svg { stroke: #D9B867; }
+    .tb-more a[aria-current] { box-shadow: inset 3px 0 0 #B08D3C; padding-left: 12px; }
+    /* More stands out (owner, 29 Nov 2026): plain like the other tabs, so gold keeps meaning 'you are here'; a gold dot each day until opened, and a one-time hint. */
+    .tabbar .tb-more-btn, .tabbar .tb-today { position: relative; }
+    .tabbar a.tb-press { color: #FFFFFF; box-shadow: inset 0 3px 0 #D9B867; }
+    .tabbar a.tb-press svg { stroke: #D9B867; }
+    .tb-more-h { margin: 6px 0 2px; font: 700 12px/1.2 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; letter-spacing: 0.1em; text-transform: uppercase; color: #D9B867; }
+    .tb-date:not(:empty)::before { content: " \00B7 "; }
+    .tb-dot { position: absolute; top: 7px; left: calc(50% + 10px); width: 10px; height: 10px; border-radius: 50%; background: #E9CB85; box-shadow: 0 0 0 2px #0D1A2C; }
+    .tb-dot[hidden] { display: none; }
+    .tb-hint { position: fixed; right: 10px; bottom: calc(66px + env(safe-area-inset-bottom, 0px)); z-index: 32; max-width: 240px; border: 0; border-radius: 12px; padding: 12px 14px; background: #E9CB85; color: #0D1A2C; font: 600 14px/1.35 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; text-align: left; box-shadow: 0 8px 24px rgba(5,20,36,0.45); cursor: pointer; }
+    .tb-hint::after { content: ""; position: absolute; right: 28px; bottom: -7px; border: 7px solid transparent; border-bottom: 0; border-top-color: #E9CB85; }
+    body { padding-bottom: calc(56px + env(safe-area-inset-bottom, 0px)); }
+    /* The bottom bar (four tabs plus More) covers every section, so the top Menu row is hidden on phones to give the first screen its room back (owner, 29 Nov 2026). */
+    .secnav { display: none; }
+    /* With the menu row hidden, frozen bars (briefing topics, Agents jump bar) pin to the very top: no strip of moving text above them (owner, 29 Nov 2026). */
+    :root { --secnav-h: 0px; }
+    html body .tabs { top: 0; }
+  }
+  /* Menu that reads as a menu (owner feedback, 28 Nov 2026): larger sentence-case items on desktop; a labelled Menu button on phones. */
+  .secnav a { font-size: 15px; font-weight: 600; letter-spacing: 0; text-transform: none; color: #DCE3EC; padding: 0 12px; border-radius: 0; }
+  .secnav a:hover { color: #FFFFFF; background: rgba(255,255,255,0.07); }
+  .secnav .sn-wrap { gap: 4px; }
+  .sn-toggle { display: none; }
+  /* Desktop menu sized for a large screen (owner, 29 Nov 2026). */
+  @media (min-width: 900px) {
+    :root { --secnav-h: 58px; }
+    .secnav a { font-size: 17px; padding: 0 16px; height: 58px; line-height: 58px; }
+    .secnav .wrap, .secnav .sn-wrap { gap: 14px; }
+    .secnav a { color: #EEF2F7; }
+  }
+  @media (max-width: 720px) {
+    .secnav .sn-wrap { display: none; }
+    .secnav .secnav-arrow, .secnav .sn-arrow { display: none !important; }
+    .sn-toggle { display: flex; align-items: center; gap: 12px; width: 100%; min-height: 52px; padding: 0 20px; border: 0; background: transparent; color: #FFFFFF; font: 700 16px/1 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; cursor: pointer; text-align: left; }
+    .sn-pill { display: inline-flex; align-items: center; gap: 10px; padding: 9px 16px 9px 12px; border: 1.5px solid #D9B867; border-radius: 999px; }
+    .sn-burger { display: inline-flex; flex-direction: column; gap: 4px; width: 18px; }
+    .sn-burger i { display: block; height: 2px; background: #D9B867; border-radius: 2px; transition: transform .2s, opacity .2s; }
+    .sn-cur { margin-left: auto; font-weight: 500; font-size: 14px; color: #C9D2DE; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .secnav.open .sn-wrap { display: flex; flex-direction: column; gap: 0; overflow: visible; padding: 4px 20px 14px; border-top: 1px solid rgba(255,255,255,0.12); }
+    .secnav.open .sn-wrap a { height: auto; line-height: 1.3; padding: 15px 4px; font-size: 17px; border-bottom: 1px solid rgba(255,255,255,0.08); }
+    .secnav.open .sn-wrap a:last-child { border-bottom: 0; }
+    .secnav.open .sn-wrap a[aria-current="page"] { color: #FFFFFF; border-left: 3px solid #B08D3C; padding-left: 12px; }
+  }
+/*SITE-HEADER-CSS-END*/
+
+  .art-head { padding: 52px 0 8px; }
+  .back-bar { position: sticky; top: var(--sn-h, 52px); z-index: 15; background: var(--white); border-bottom: 1px solid var(--line); }
+  .back-bar .wrap { padding-top: 6px; padding-bottom: 6px; }
+  .back-link { display: inline-flex; align-items: center; min-height: 44px; font-family: var(--sans); font-size: 15px; font-weight: 600; color: var(--navy); text-decoration: none; }
+  .back-link:hover { color: var(--gold-text); }
+  .kicker { font-family: var(--sans); font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; font-weight: 700; color: var(--gold-text); }
+  h1 { font-family: var(--serif); font-weight: 700; font-size: clamp(31px, 5vw, 44px); line-height: 1.1; letter-spacing: -0.012em; margin: 12px 0 14px; }
+  .dek { font-size: 21px; line-height: 1.45; color: var(--navy-soft); margin: 0 0 20px; }
+  .byline { font-family: var(--sans); font-size: 14px; color: var(--muted); margin: 0; padding-bottom: 26px; }
+  .byline span { white-space: nowrap; }
+  .byline .sep { margin: 0 6px; color: #A8B0BC; }
+
+  .glance { background: var(--paper); border-radius: 8px; padding: 24px 26px 22px; margin: 0 0 40px; }
+  .glance .kicker { margin: 0 0 10px; }
+  .glance .rule { font-size: 22px; line-height: 1.38; font-weight: 700; margin: 0 0 20px; }
+  .tiers { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+  .tiers li { background: var(--white); border-left: 6px solid; border-radius: 0 6px 6px 0; padding: 12px 16px 13px; font-family: var(--sans); }
+  .tiers .l { display: block; font-size: 16.5px; font-weight: 700; line-height: 1.3; }
+  .glance .note { margin: 12px 0 0; font-family: var(--sans); font-size: 13.5px; color: var(--muted); }
+  .tiers .t { display: block; font-size: 15px; line-height: 1.45; color: var(--muted); margin-top: 3px; }
+  .t1 { border-color: #5E86C2 !important; } .t2 { border-color: #2E5C9C !important; } .t3 { border-color: var(--navy) !important; }
+
+  .glance .keep-k { margin: 0 0 8px; font-family: var(--sans); font-size: 15px; font-weight: 700; }
+  ul.keep { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+  ul.keep li { background: var(--white); border-left: 6px solid #2E5C9C; border-radius: 0 6px 6px 0; padding: 10px 16px 11px; font-family: var(--sans); font-size: 16.5px; font-weight: 600; line-height: 1.35; }
+  .tag { display: inline-block; font-family: var(--sans); font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); margin: 0 0 8px; }
+  ol.num { margin: 0 0 18px; padding-left: 24px; }
+  ol.num > li { margin: 0 0 10px; padding-left: 4px; }
+  ol.num > li::marker { color: #2E5C9C; font-weight: 700; }
+  ul.dots { list-style: none; margin: 0 0 18px; padding: 0; }
+  ul.dots > li { position: relative; margin: 0 0 10px; padding-left: 22px; }
+  ul.dots > li::before { content: ""; position: absolute; left: 2px; top: 0.62em; width: 8px; height: 8px; border-radius: 50%; background: #2E5C9C; }
+  ul.dots ul { list-style: none; margin: 8px 0 8px; padding: 0; }
+  ul.dots ul li { position: relative; margin: 0 0 4px; padding-left: 20px; }
+  ul.dots ul li::before { content: ""; position: absolute; left: 2px; top: 0.7em; width: 7px; height: 2px; background: var(--gold); }
+  h2 { font-family: var(--serif); font-weight: 700; font-size: clamp(25px, 3.4vw, 30px); line-height: 1.2; margin: 52px 0 14px; letter-spacing: -0.005em; }
+  h3 { font-family: var(--sans); font-weight: 700; font-size: 18px; line-height: 1.3; margin: 30px 0 8px; padding-left: 14px; border-left: 5px solid; }
+  ul.tasks { list-style: none; margin: 0 0 14px; padding: 0 0 0 19px; }
+  ul.tasks li { position: relative; margin: 0 0 6px; padding-left: 18px; }
+  ul.tasks li::before { content: ""; position: absolute; left: 0; top: 0.62em; width: 8px; height: 8px; border-radius: 50%; background: currentColor; }
+  ul.tasks { border: 0 !important; }
+  ul.tasks.t1 li::before { background: #5E86C2; } ul.tasks.t2 li::before { background: #2E5C9C; } ul.tasks.t3 li::before { background: var(--navy); }
+  p { margin: 0 0 18px; }
+  ol { margin: 0 0 18px; padding-left: 26px; }
+  ol li { margin: 0 0 10px; padding-left: 4px; }
+  .key { font-style: italic; font-size: 23px; line-height: 1.42; color: var(--navy); margin: 36px 0; padding: 4px 0 4px 20px; border-left: 3px solid var(--gold-light); }
+  .box { background: var(--paper); border-radius: 8px; padding: 20px 24px 4px; margin: 40px 0 0; }
+  .box .kicker { margin-bottom: 8px; }
+  .follow { margin-top: 40px; padding: 22px 26px 12px; background: var(--navy-deep); color: var(--white); border-radius: 8px; font-family: var(--sans); font-size: 16px; line-height: 1.5; }
+  .follow p { margin: 0 0 12px; }
+  .follow a { display: inline-block; min-height: 44px; line-height: 44px; margin-right: 22px; font-weight: 600; color: var(--white); text-decoration: none; border-bottom: 2px solid var(--gold-light); }
+  .follow a:focus-visible { outline-color: var(--gold-light); }
+  .end { border-top: 1px solid var(--line); margin-top: 48px; padding: 18px 0 8px; font-family: var(--sans); font-size: 14px; line-height: 1.55; color: var(--muted); }
+  footer { border-top: 1px solid var(--line); padding: 20px 0 40px; font-family: var(--sans); font-size: 13px; color: var(--muted); }
+
+  @media (max-width: 600px) {
+    body { font-size: 18.5px; }
+    .art-head { padding-top: 34px; }
+    .dek { font-size: 19px; }
+    .glance { padding: 20px 18px 18px; margin-left: -6px; margin-right: -6px; }
+    .glance .rule { font-size: 20px; }
+    .key { font-size: 21px; }
+    .byline .who { display: block; margin-bottom: 2px; } .byline .sep.first { display: none; }
+  }
+  /* balanced line breaks: no single orphan word on a heading's last line */
+  h1, h2, h3 { text-wrap: balance; }
+  p { text-wrap: pretty; }
+
+  /* desktop layout on the site grid: text aligned under the logo, contents rail on the right */
+  .art-shell { max-width: 1240px; margin: 0 auto; padding: 0 20px; }
+  .art-main { max-width: 680px; margin: 0 auto; }
+  .art-rail { display: none; }
+  @media (min-width: 1100px) {
+    .back-bar .wrap, footer .wrap { max-width: 1240px; padding-left: 20px; padding-right: 20px; }
+    .art-shell { display: grid; grid-template-columns: minmax(0, 720px) 260px; justify-content: space-between; gap: 0 64px; }
+    .art-main { max-width: none; margin: 0; }
+    .art-rail { display: block; }
+    .rail-in { position: sticky; top: calc(var(--sn-h, 52px) + 64px); margin-top: 52px; padding-top: 16px; border-top: 3px solid var(--gold); font-family: var(--sans); }
+    .rail-k { margin: 0 0 12px; font-size: 12px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold-text); }
+    .rail-toc { list-style: none; margin: 0 0 22px; padding: 0; }
+    .rail-toc li { margin: 0; }
+    .rail-toc a { display: block; padding: 8px 0 8px 14px; border-left: 2px solid var(--line); font-size: 15px; line-height: 1.4; color: var(--muted); text-decoration: none; }
+    .rail-toc a:hover { color: var(--navy); }
+    .rail-toc a.on { color: var(--navy); font-weight: 600; border-left-color: var(--gold); }
+    .rail-back { font-size: 14px; font-weight: 600; text-decoration: none; color: var(--navy); }
+    .rail-back:hover { text-decoration: underline; text-decoration-color: var(--gold); text-underline-offset: 4px; }
+    h2[id] { scroll-margin-top: calc(var(--sn-h, 52px) + 60px); }
+  }
+  .fig { margin: 8px 0 30px; }
+  .fig svg { display: block; width: 100%; height: auto; }
+</style>
+<link rel="alternate" type="application/rss+xml" title="The AI Treasurer: Insights" href="/insights/feed.xml">
+</head>
+<body>
+
+<!--SITE-HEADER-START-->
+<header class="sh-band">
+  <div class="sh-wrap">
+    <a class="sh-mark" href="/"><svg viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="22" fill="#ffffff"/><polygon points="50,20 82,46 82,58 50,32 18,58 18,46" fill="#2E6AF0"/><polygon points="50,48 82,74 82,86 50,60 18,86 18,74" fill="#14263F"/></svg><span>The AI Treasurer</span></a>
+    <a class="sh-cta" href="https://www.linkedin.com/in/gopakumarmenon" target="_blank" rel="noopener">Follow on LinkedIn</a>
+  </div>
+</header>
+<nav class="secnav" aria-label="Sections">
+  <button type="button" class="sn-toggle" aria-expanded="false" aria-controls="sn-list"><span class="sn-pill"><span class="sn-burger" aria-hidden="true"><i></i><i></i><i></i></span><span class="sn-word">Menu</span></span><span class="sn-cur"></span></button>
+  <div class="sn-wrap" id="sn-list">
+    <a href="/">Home</a>
+    <a href="/insights/" aria-current="page">Insights</a>
+    <a href="/#briefing">Briefing</a>
+    <a href="/#markets">Markets</a>
+    <a href="/#agentic">Agents &amp; Controls</a>
+    <a href="/#about">About</a>
+  </div>
+  <button type="button" class="sn-arrow prev" aria-label="Show earlier menu items"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.2"/></svg></button>
+  <button type="button" class="sn-arrow next" aria-label="Show more menu items"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.2"/></svg></button>
+</nav>
+<nav class="tabbar" aria-label="Main sections">
+  <a href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg><span>Home</span></a>
+  <a href="/insights/" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h4"/></svg><span>Insights</span></a>
+  <a class="tb-today" href="/#briefing"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h12v13a2 2 0 0 0 2 2H6a2 2 0 0 1-2-2z"/><path d="M16 9h4v9a2 2 0 0 1-4 0"/><path d="M7.5 9h5M7.5 12.5h5M7.5 16h3.5"/></svg><span>Brief</span></a>
+  <a href="/#markets"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19h16"/><path d="M5 15l4-4 3 3 6-7"/><path d="M15 7h3v3"/></svg><span>Markets</span></a>
+  <a href="/#agentic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="5" r="2.2"/><circle cx="5" cy="18" r="2.2"/><circle cx="19" cy="18" r="2.2"/><path d="M12 7.2v4.3M12 11.5l-5.6 4.7M12 11.5l5.6 4.7"/></svg><span>Agents</span></a>
+  <a href="/#about"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.6"/><path d="M5 20c1.2-3.7 3.9-5.6 7-5.6s5.8 1.9 7 5.6"/></svg><span>About</span></a>
+</nav>
+<script>
+/* Bottom bar: mirror the current section from the menu. (owner, 13 Dec 2026: Home, Insights, Today, Markets, Agents, About). */
+(function(){
+  var bar = document.querySelector('.tabbar'), list = document.getElementById('sn-list');
+  if (!bar) return;
+  function key(h){ h = (h || '').replace(/^\//, ''); return h === '' ? '#top' : h; }
+  function sync(){
+    if (!list) return;
+    var a = list.querySelector('a[aria-current]'), k = a ? key(a.getAttribute('href')) : '';
+    bar.querySelectorAll('a').forEach(function(t){ if (key(t.getAttribute('href')) === k) t.setAttribute('aria-current', 'page'); else t.removeAttribute('aria-current'); });
+  }
+  if (list && 'MutationObserver' in window) new MutationObserver(sync).observe(list, { subtree: true, attributes: true, attributeFilter: ['aria-current'] });
+  sync();
+})();
+</script>
+<script>
+/* Today tab: a gold dot each day until opened (a new briefing is published daily), and no pop-up hint (owner removed it); formerly a one-time hint on a reader's first visit. */
+(function(){
+  var btn = document.querySelector('.tb-today'); if (!btn || !window.matchMedia || !window.matchMedia('(max-width: 720px)').matches) return;
+  var d = new Date(), today = d.getFullYear() + '-' + (d.getMonth() + 1) + '-' + d.getDate();
+  function get(k){ try { return localStorage.getItem(k); } catch (e) { return '1'; } }
+  function put(k, v){ try { localStorage.setItem(k, v); } catch (e) {} }
+  var dot = document.createElement('span'); dot.className = 'tb-dot'; dot.setAttribute('aria-hidden', 'true');
+  dot.hidden = get('ait-more-seen') === today; btn.appendChild(dot);
+  var dl = document.querySelector('.tb-date'); if (dl) { try { dl.textContent = new Date().toLocaleDateString('en-GB', { day: 'numeric', month: 'short' }); } catch (e) {} }
+  var hint = null;
+  function dropHint(){ if (hint) { hint.remove(); hint = null; } put('ait-more-hint', '1'); }
+  btn.addEventListener('click', function(){ dot.hidden = true; put('ait-more-seen', today); dropHint(); });
+})();
+</script>
+<script>
+/* Faster tab switches (owner, 29 Nov 2026): the tapped tab lights up at once, and the other page
+   (Home or Insights) is fetched quietly in the background so opening it is quicker. */
+(function(){
+  var bar = document.querySelector('.tabbar'); if (!bar) return;
+  bar.addEventListener('pointerdown', function(e){
+    var a = e.target.closest && e.target.closest('a'); if (!a || (a.getAttribute('href') || '').charAt(0) === '#') return;
+    bar.querySelectorAll('a').forEach(function(t){ t.classList.toggle('tb-press', t === a); });
+  }, { passive: true });
+  window.addEventListener('pageshow', function(){ bar.querySelectorAll('.tb-press').forEach(function(t){ t.classList.remove('tb-press'); }); });
+  var c = navigator.connection; if (c && (c.saveData || /2g/.test(c.effectiveType || ''))) return;
+  var onHome = location.pathname === '/' || location.pathname === '/index.html';
+  var warm = {}; function get(u){ if (warm[u]) return; warm[u] = 1; try { fetch(u, { credentials: 'same-origin' }).catch(function(){}); } catch (e) {} }
+  bar.addEventListener('touchstart', function(e){ var a = e.target.closest && e.target.closest('a'); if (a && /^\/(insights\/)?$/.test(a.getAttribute('href') || '')) get(a.getAttribute('href')); }, { passive: true });
+  function idle(){ get(onHome ? '/insights/' : '/'); }
+  window.addEventListener('load', function(){ setTimeout(function(){ ('requestIdleCallback' in window) ? requestIdleCallback(idle, { timeout: 4000 }) : idle(); }, 1500); });
+})();
+</script>
+<script>
+/* Bottom bar hides while reading down and returns on scroll up, near the top/bottom, on load and after any tab tap (owner, 13 Dec 2026). */
+(function(){
+  var bar = document.querySelector('.tabbar'); if (!bar || !window.requestAnimationFrame) return;
+  var last = window.scrollY || 0, ticking = false, hold = 0;
+  function show(){ bar.classList.remove('tb-hide'); }
+  function pin(){ hold = Date.now() + 700; show(); last = window.scrollY || 0; }
+  function check(){
+    ticking = false;
+    var y = window.scrollY || 0, max = document.documentElement.scrollHeight - window.innerHeight, d = y - last;
+    if (Date.now() < hold || y < 80 || y > max - 80) { show(); last = y; return; }
+    if (Math.abs(d) < 8) return;
+    if (d > 0 && !document.querySelector('.tb-more:not([hidden])') && !bar.contains(document.activeElement)) bar.classList.add('tb-hide'); else if (d < 0) show();
+    last = y;
+  }
+  window.addEventListener('scroll', function(){ if (!ticking) { ticking = true; requestAnimationFrame(check); } }, { passive: true });
+  bar.addEventListener('click', pin, true);
+  bar.addEventListener('focusin', show);
+  window.addEventListener('hashchange', pin); window.addEventListener('popstate', pin); window.addEventListener('pageshow', pin);
+  pin();
+})();
+</script>
+<script>
+/* Floating 'Back to top' button (owner, 13 Dec 2026): shows once the reader is about a screen below the top of the
+   current tab and jumps there at once (Markets: the top of the Markets section, where the chips are). On phones it
+   sits just above the bottom tab bar and drops down with it when the bar hides. */
+(function(){
+  if (document.querySelector('.btt')) return;
+  var b = document.createElement('button');
+  b.type = 'button'; b.className = 'btt'; b.setAttribute('aria-label', 'Back to top'); b.title = 'Back to top';
+  b.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5.5 11.5 12 5l6.5 6.5"/></svg><span class="btt-t" aria-hidden="true">Top</span>';
+  document.body.appendChild(b);
+  var bar = document.querySelector('.tabbar'), ticking = false;
+  function navH(){
+    var n = document.querySelector('.secnav'); if (!n) return 0;
+    var cs = getComputedStyle(n); return (cs.position === 'sticky' || cs.position === 'fixed') ? n.offsetHeight : 0;
+  }
+  function anchor(){
+    var cur = document.documentElement.getAttribute('data-cur');
+    return cur && cur !== 'top' ? document.querySelector('[data-view].view-on') : null;
+  }
+  function topY(){
+    var a = anchor(); if (!a) return 0;
+    return Math.max(0, Math.round(a.getBoundingClientRect().top + window.pageYOffset - navH()));
+  }
+  function place(){
+    var up = 0;
+    if (bar && getComputedStyle(bar).display !== 'none' && !bar.classList.contains('tb-hide')) up = bar.offsetHeight;
+    if (up) up = Math.max(0, up + 12 - (parseFloat(getComputedStyle(b).bottom) || 0));
+    b.style.setProperty('--btt-y', (-up) + 'px');
+  }
+  function check(){
+    ticking = false; place();
+    b.classList.toggle('on', (window.pageYOffset || 0) > topY() + window.innerHeight * 0.9);
+  }
+  function soon(){ if (!ticking) { ticking = true; requestAnimationFrame(check); } }
+  b.addEventListener('click', function(){
+    var y = topY();
+    try { window.scrollTo({ top: y, left: 0, behavior: 'instant' }); } catch (e) { window.scrollTo(0, y); }
+    if (Math.abs((window.pageYOffset || 0) - y) > 1) window.scrollTo(0, y);
+    document.querySelectorAll('.mk2-back').forEach(function(k){ k.hidden = true; });
+    b.blur(); check();
+  });
+  window.addEventListener('scroll', soon, { passive: true });
+  window.addEventListener('resize', soon);
+  window.addEventListener('popstate', soon); window.addEventListener('hashchange', soon); window.addEventListener('pageshow', soon);
+  document.addEventListener('ait:view', soon);
+  if (bar && 'MutationObserver' in window) new MutationObserver(place).observe(bar, { attributes: true, attributeFilter: ['class'] });
+  check();
+})();
+</script>
+<script>
+(function(){
+  var nav = document.querySelector('.secnav'), row = nav.querySelector('.sn-wrap');
+  function update(){ var max = row.scrollWidth - row.clientWidth; nav.classList.toggle('can-prev', row.scrollLeft > 4); nav.classList.toggle('can-next', max > 4 && row.scrollLeft < max - 4); }
+  nav.querySelector('.sn-arrow.next').addEventListener('click', function(){ row.scrollBy({ left: row.clientWidth * 0.6, behavior: 'smooth' }); });
+  nav.querySelector('.sn-arrow.prev').addEventListener('click', function(){ row.scrollBy({ left: -row.clientWidth * 0.6, behavior: 'smooth' }); });
+  row.addEventListener('scroll', update, { passive: true }); window.addEventListener('resize', update); update();
+})();
+</script>
+<script>
+/* Phone Menu button: opens the full list of sections; shows the current section beside it. */
+(function(){
+  var nav = document.querySelector('.secnav'), btn = nav && nav.querySelector('.sn-toggle'); if (!btn) return;
+  var list = document.getElementById('sn-list'), cur = btn.querySelector('.sn-cur');
+  function label(){ var a = list.querySelector('a[aria-current]'); cur.textContent = a ? a.textContent : ''; }
+  function set(open){ nav.classList.toggle('open', open); btn.setAttribute('aria-expanded', open ? 'true' : 'false'); var w = btn.querySelector('.sn-word'); if (w) w.textContent = open ? 'Close' : 'Menu'; }
+  btn.addEventListener('click', function(){ set(!nav.classList.contains('open')); });
+  // Listen on window in the capture phase: the section-view script stops the click at document level, so nav never sees it.
+  window.addEventListener('click', function(e){ if (e.target.closest && e.target.closest('#sn-list a')) set(false); }, true);
+  window.addEventListener('popstate', function(){ set(false); });
+  nav.addEventListener('keydown', function(e){ if (e.key === 'Escape' && nav.classList.contains('open')) { set(false); btn.focus(); } });
+  document.addEventListener('click', function(e){ if (nav.classList.contains('open') && !nav.contains(e.target)) set(false); });
+  if ('MutationObserver' in window) new MutationObserver(label).observe(list, { subtree: true, attributes: true, attributeFilter: ['aria-current'] });
+  label();
+})();
+</script>
+<!--SITE-HEADER-END-->
+
+<main id="main">
+<div class="back-bar"><div class="wrap"><a class="back-link" href="/insights/">&larr; All Insights</a></div></div>
+<div class="art-shell">
+<article class="art-main">
+
+  <div class="art-head">
+<div class="kicker">Insights &middot; Treasury operations</div>
+<h1>Banks&rsquo; free services were never free</h1>
+<p class="dek">You paid for them with idle cash and minimum balances. As AI agents get better at moving that cash, the price may move from your balances to your invoice.</p>
+<p class="byline"><span class="who">By Gopakumar Menon, CA, CPA, CTP</span> <span><span class="sep first">&middot;</span><time datetime="2026-12-14">14 December 2026</time></span> <span><span class="sep">&middot;</span>4 min read</span></p>
+</div>
+
+<figure class="hero" style="margin:0 0 28px"><img src="hero.jpg" width="1080" height="1350" alt="Banks' free services were never free. Two price tags: Free, what you see; and what you paid with, idle cash and minimum balances. When AI agents move that cash, Banks may start charging fees." style="display:block;width:100%;max-width:480px;height:auto;margin:0 auto;border-radius:6px"></figure>
+
+<div class="glance">
+<div class="kicker">At a glance</div>
+<p class="rule">Banks earn on the cash you leave with them, and part of that income pays for the services they do not charge you for. If AI agents move that cash to wherever it earns most, Banks may look for another way to be paid, such as fees or a subscription.</p>
+<p class="keep-k">Five things to do now</p>
+<ul class="keep">
+<li>Know what your banking really costs</li>
+<li>Keep operating cash apart from surplus</li>
+<li>Compare yield with the fees it triggers</li>
+<li>Get pricing in writing</li>
+<li>Set rules for any agent that moves cash</li>
+</ul>
+</div>
+
+<h2 id="hidden">How the price was hidden</h2>
+<p>Banks lend out or invest the cash you leave in your current accounts. The gap between what they earn on it and the little they pay you is their income. Part of that income covers the payments, accounts and reporting you use without a fee.</p>
+
+<figure class="fig">
+<svg viewBox="90 20 500 500" role="img" aria-labelledby="fbt fbd" style="max-width:520px;margin:0 auto">
+<title id="fbt">A banking services statement with nothing to pay</title>
+<desc id="fbd">Payments, accounts, cash reporting and Bank support all show 0.00, with a total due of 0.00. The line underneath says the services were paid for by idle cash and minimum balances.</desc>
+<rect x="90" y="20" width="500" height="500" rx="8" fill="#F6F3EC"/>
+<rect x="110" y="34" width="460" height="452" rx="4" fill="#FFFFFF" stroke="#DDD8CE" stroke-width="2"/>
+<text x="340" y="86" text-anchor="middle" font-family="-apple-system,Segoe UI,Roboto,Arial,sans-serif" font-size="26" font-weight="700" fill="#14263F">Banking services</text>
+<text x="340" y="116" text-anchor="middle" font-family="-apple-system,Segoe UI,Roboto,Arial,sans-serif" font-size="19" fill="#5A6779">Monthly statement</text>
+<g font-family="-apple-system,Segoe UI,Roboto,Arial,sans-serif" font-size="23" fill="#14263F">
+<text x="150" y="170">Payments</text><text x="530" y="170" text-anchor="end">0.00</text>
+<text x="150" y="212">Accounts</text><text x="530" y="212" text-anchor="end">0.00</text>
+<text x="150" y="254">Cash reporting</text><text x="530" y="254" text-anchor="end">0.00</text>
+<text x="150" y="296">Bank support</text><text x="530" y="296" text-anchor="end">0.00</text></g>
+<line x1="150" y1="320" x2="530" y2="320" stroke="#C9CDD4" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="150" y="360" font-family="-apple-system,Segoe UI,Roboto,Arial,sans-serif" font-size="26" font-weight="700" fill="#14263F">Total due</text>
+<text x="530" y="360" text-anchor="end" font-family="-apple-system,Segoe UI,Roboto,Arial,sans-serif" font-size="26" font-weight="700" fill="#14263F">0.00</text>
+<rect x="150" y="384" width="380" height="76" rx="3" fill="#CBAE66"/>
+<text x="168" y="416" font-family="-apple-system,Segoe UI,Roboto,Arial,sans-serif" font-size="21" font-weight="700" fill="#14263F">Paid by: your idle cash</text>
+<text x="168" y="444" font-family="-apple-system,Segoe UI,Roboto,Arial,sans-serif" font-size="21" font-weight="700" fill="#14263F">and minimum balances</text>
+<text x="340" y="508" text-anchor="middle" font-family="-apple-system,Segoe UI,Roboto,Arial,sans-serif" font-size="17" fill="#5A6779">Illustration only. Not a real Bank statement.</text>
+</svg>
+</figure>
+
+<p>In some markets this is written down. In the US, a Bank&rsquo;s account analysis statement applies an earnings credit to your balances and uses it to offset eligible service fees. Elsewhere it is less visible: a fee waived because the relationship is large, or a minimum balance the Bank asks you to keep.</p>
+<p>Operating balances are also worth more to a Bank. Under the Basel liquidity rules, deposits tied to clearing, custody and cash management are assumed to run off more slowly in a stress than most other corporate deposits, so the Bank needs to hold fewer liquid assets against them.</p>
+
+<h2 id="agents">What AI agents change</h2>
+<p>At an investor conference on 9 December 2026, JPMorgan&rsquo;s CFO said some clients are &ldquo;so highly optimized around their use of cash that they just become unprofitable&rdquo;, and that the Bank might need something like a subscription model. He was speaking about the Bank&rsquo;s customers broadly. The same arithmetic applies to corporate banking.</p>
+<p>An AI agent can check every balance every day and move each spare amount to where it earns most. That is good Treasury. It also removes the idle cash that was quietly paying for your banking.</p>
+<p>AI agents may become so efficient and effective at moving that cash that Banks stop earning on it. Banks may respond by charging fees for those services.</p>
+<p class="key">If your balances stop paying for your banking, your invoice will.</p>
+<p>The change may show up as smaller fee waivers, higher minimum balances, new fees for services that were free, or a fixed subscription for a bundle of services.</p>
+
+<h2 id="do">Five things to do now</h2>
+<ol class="num">
+<li><strong>Know what your banking really costs.</strong> List every service at each Bank, its fee, and what pays for it today: a charge, a waiver, or an earnings credit on your balances.</li>
+<li><strong>Keep operating cash apart from surplus.</strong> Agree the minimum each Subsidiary keeps to run its payments and collections, and move only the surplus. The operating cash is the part your Bank values most.</li>
+<li><strong>Compare yield with the fees it triggers.</strong> Moving cash for a better rate only helps if the extra interest is larger than the fees and lost waivers it causes. Judge the net result, not the rate.</li>
+<li><strong>Get pricing in writing.</strong> Ask each Bank for its fee schedule, any balance requirements, and how much notice it will give before pricing changes.</li>
+<li><strong>Set rules for any agent that moves cash.</strong> Decide which accounts it may use, the most it may move, who approves above that, and how a transfer is reversed. The decision to let an agent move money stays with the company.</li>
+</ol>
+
+<h2 id="talk">Talk to your Banks before the agents do</h2>
+<p>Your relationship Banks may already be working out the same arithmetic. A Treasurer who already knows the true cost of each relationship is in a better position when the pricing conversation starts, and can decide which Bank keeps the operating balances on terms the Group has chosen.</p>
+
+<div class="box">
+<div class="kicker">Try this</div>
+<p>Take last month&rsquo;s fee statement from each Bank. Write three figures next to it: fees charged, fees waived or offset, and the average balance left idle. The waived column is what your idle cash has been paying for.</p>
+</div>
+<div class="follow">
+    <p>Written by Gopakumar Menon, CA, CPA, CTP. Follow on LinkedIn for each new piece.</p>
+    <a href="https://www.linkedin.com/in/gopakumarmenon" target="_blank" rel="noopener">Follow on LinkedIn</a><a href="/insights/">All Insights</a>
+  </div>
+
+  <div class="end">
+    <p>The JPMorgan comments are as reported from the 9 December 2026 conference. This article is general discussion, not professional, tax or investment advice. Views are the author&rsquo;s own and do not represent any employer.</p>
+  </div>
+
+</article>
+<aside class="art-rail" aria-label="In this article"><div class="rail-in">
+  <p class="rail-k">In this article</p>
+  <ol class="rail-toc"><li><a href="#hidden">How the price was hidden</a></li><li><a href="#agents">What AI agents change</a></li><li><a href="#do">Five things to do now</a></li><li><a href="#talk">Talk to your Banks</a></li></ol>
+  <a class="rail-back" href="/insights/">&larr; All Insights</a>
+</div></aside>
+</div>
+</main>
+
+<footer>
+  <div class="wrap"><p><a href="/#about">About the author</a> &middot; &copy; The AI Treasurer &middot; <a href="/">theaitreasurer.com</a></p></div>
+</footer>
+<script>(function(){var n=document.querySelector(".secnav");function m(){if(n)document.documentElement.style.setProperty("--sn-h",n.offsetHeight+"px")}m();addEventListener("resize",m);addEventListener("load",m)})();</script>
+<script>(function(){var ls=[].slice.call(document.querySelectorAll(".rail-toc a"));if(!ls.length||!("IntersectionObserver" in window))return;var hs=ls.map(function(a){return document.getElementById(a.getAttribute("href").slice(1))});function on(id){ls.forEach(function(a){a.classList.toggle("on",a.getAttribute("href")==="#"+id)})}var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)on(e.target.id)})},{rootMargin:"0px 0px -70% 0px"});hs.forEach(function(h){if(h)io.observe(h)})})();</script>
+<script src="/rating.js" defer></script>
+<script>
+/* Bottom bar hides while reading down and returns on scroll up, near the top/bottom, on load and after any tab tap (owner, 13 Dec 2026). */
+(function(){
+  var bar = document.querySelector('.tabbar'); if (!bar || !window.requestAnimationFrame) return;
+  var last = window.scrollY || 0, ticking = false, hold = 0;
+  function show(){ bar.classList.remove('tb-hide'); }
+  function pin(){ hold = Date.now() + 700; show(); last = window.scrollY || 0; }
+  function check(){
+    ticking = false;
+    var y = window.scrollY || 0, max = document.documentElement.scrollHeight - window.innerHeight, d = y - last;
+    if (Date.now() < hold || y < 80 || y > max - 80) { show(); last = y; return; }
+    if (Math.abs(d) < 8) return;
+    if (d > 0 && !document.querySelector('.tb-more:not([hidden])') && !bar.contains(document.activeElement)) bar.classList.add('tb-hide'); else if (d < 0) show();
+    last = y;
+  }
+  window.addEventListener('scroll', function(){ if (!ticking) { ticking = true; requestAnimationFrame(check); } }, { passive: true });
+  bar.addEventListener('click', pin, true);
+  bar.addEventListener('focusin', show);
+  window.addEventListener('hashchange', pin); window.addEventListener('popstate', pin); window.addEventListener('pageshow', pin);
+  pin();
+})();
+</script>
+</body>
+</html>

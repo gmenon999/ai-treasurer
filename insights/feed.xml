@@ -6,7 +6,15 @@
     <atom:link href="https://theaitreasurer.com/insights/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Practical views for CFOs and Treasurers, by Gopakumar Menon.</description>
     <language>en-gb</language>
-    <lastBuildDate>Wed, 09 Dec 2026 10:26:17 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 07:13:00 +0000</lastBuildDate>
+    <item>
+      <title>Banks&#x27; free services were never free</title>
+      <link>https://theaitreasurer.com/articles/free-banking-never-free/</link>
+      <guid isPermaLink="true">https://theaitreasurer.com/articles/free-banking-never-free/</guid>
+      <pubDate>Mon, 14 Dec 2026 06:00:00 +0000</pubDate>
+      <category>Treasury operations</category>
+      <description>You paid for them with idle cash and minimum balances. If AI agents move that cash, Banks may start charging fees. Five things to do now.</description>
+    </item>
     <item>
       <title>Your Subsidiaries are sitting on cash. So why is the Group still borrowing?</title>
       <link>https://theaitreasurer.com/articles/own-cash-before-borrowing/</link>
