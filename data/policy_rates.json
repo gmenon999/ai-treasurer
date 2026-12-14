@@ -1,17 +1,24 @@
 {
- "_note": "Policy rates. Fed, ECB and BoE are refreshed automatically by markets.py (current value and chart history); the values here are verified fallbacks. RBI, PBOC and QCB are maintained by hand: after each decision, update value, change_bp, decided, source_url and checked, AND append [date, rate] to 'history' with its source URL in 'history_sources' (dates are effective dates where published, otherwise announcement dates). A row is flagged stale on the site once 'checked' is more than 60 days old.",
+ "_note": "Policy rates. Fed, ECB and BoE are refreshed automatically by markets.py (current value and chart history); the values here are verified fallbacks. RBI, PBOC and QCB are maintained by hand: after each decision, update value, change_bp, decided, source_url and checked, AND append [date, rate] to 'history' with its source URL in 'history_sources' (dates are effective dates where published, otherwise announcement dates). A row is flagged stale on the site once 'checked' is more than 60 days old. Date rule (owner, 13 Dec 2026): 'decided' is the ANNOUNCEMENT date. 'effective' is the date the rate took effect, when later. 'announced' maps an effective date found in the official series (or in 'history') to its announcement date, with the press release in 'announced_sources'; a move without one shows on the site as 'effective'. 'history_basis' says whether the hand-kept history dates are announcement or effective dates.",
  "rates": [
   {
    "id": "fed",
    "bank": "Fed",
    "label": "Fed funds target range",
-   "value": "3.75–4.00%",
+   "value": "4.00–4.25%",
    "change_bp": 25,
-   "decided": "2026-09-17",
+   "decided": "2026-12-09",
    "source_name": "Federal Reserve Bank of New York",
    "source_url": "https://www.newyorkfed.org/markets/reference-rates/effr",
-   "checked": "2026-10-07",
-   "auto": true
+   "checked": "2026-12-13",
+   "auto": true,
+   "effective": "2026-12-10",
+   "announced": {
+    "2026-12-10": "2026-12-09"
+   },
+   "announced_sources": {
+    "2026-12-10": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+   }
   },
   {
    "id": "ecb",
@@ -23,7 +30,14 @@
    "source_name": "European Central Bank",
    "source_url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp260910~314e508016.en.html",
    "checked": "2026-10-07",
-   "auto": true
+   "auto": true,
+   "effective": "2026-09-16",
+   "announced": {
+    "2026-09-16": "2026-09-10"
+   },
+   "announced_sources": {
+    "2026-09-16": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp260910~314e508016.en.html"
+   }
   },
   {
    "id": "boe",
@@ -108,7 +122,8 @@
     "2026-10-07": "https://upstox.com/news/market-news/economy/rbi-mpc-meeting-october-7-2026-live-updates-governor-sanjay-malhotra-speech-repo-rate-hike-key-highlights/liveblog-201398/",
     "2026-12-04": "https://www.business-standard.com/amp/finance/news/rbi-mpc-december-2026-repo-rate-hike-inflation-growth-gdp-sanjay-malhotra-126120400168_1.html"
    },
-   "history_source_name": "RBI MPC decisions, compiled by StableInvestor; Upstox for Oct 2026; Business Standard for Dec 2026"
+   "history_source_name": "RBI MPC decisions, compiled by StableInvestor; Upstox for Oct 2026; Business Standard for Dec 2026",
+   "history_basis": "announced"
   },
   {
    "id": "pboc",
@@ -166,7 +181,8 @@
     "2025-05-20": "https://news.rthk.hk/rthk/en/component/k2/1805365-20250520.htm",
     "*": "https://qna.org.qa/en/News-Area/News/2026-9/20/china-keeps-key-lending-rates-unchanged"
    },
-   "history_source_name": "Monthly LPR fixings, as reported by CGTN, gov.cn, China Daily and RTHK"
+   "history_source_name": "Monthly LPR fixings, as reported by CGTN, gov.cn, China Daily and RTHK",
+   "history_basis": "announced"
   },
   {
    "id": "qcb",
@@ -273,7 +289,15 @@
     "2026-09-17": "https://qna.org.qa/en/News-Area/News/2026-9/16/qatar-central-bank-hikes-rates",
     "2026-12-10": "https://menafn.com/1112091162/Qatar-Central-Bank-Increases-Interest-Rates"
    },
-   "history_source_name": "QCB announcements, as reported by QNA, Qatar Tribune, The Peninsula and Gulf Times"
+   "history_source_name": "QCB announcements, as reported by QNA, Qatar Tribune, The Peninsula and Gulf Times",
+   "effective": "2026-12-10",
+   "announced": {
+    "2026-12-10": "2026-12-09"
+   },
+   "announced_sources": {
+    "2026-12-10": "https://menafn.com/1112091162/Qatar-Central-Bank-Increases-Interest-Rates"
+   },
+   "history_basis": "effective"
   }
  ]
 }

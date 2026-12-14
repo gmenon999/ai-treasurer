@@ -50,7 +50,7 @@
     --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   }
   * { box-sizing: border-box; }
-  html { scroll-behavior: smooth; }
+  html { scroll-behavior: auto !important; } /* in-site navigation is instant (owner, 13 Dec 2026); only the hero 'See what your Board will ask' button glides, in JS */
   /* iPhone Safari tints the status bar from the page background: keep it the header's navy so the top never shows a white blur (owner, 30 Nov 2026). */
   html { background: #0D1A2C; }
   body { margin: 0; background: var(--white); color: var(--navy); font-family: var(--sans); font-size: 18px; line-height: 1.6; -webkit-font-smoothing: antialiased; }
@@ -655,7 +655,7 @@
   .secnav-arrow.next { right: 0; justify-content: flex-end; padding-right: 12px; background: linear-gradient(90deg, rgba(13,26,44,0) 0%, var(--navy-deep) 45%); }
   .secnav-arrow.prev { left: 0; justify-content: flex-start; padding-left: 10px; background: linear-gradient(270deg, rgba(13,26,44,0) 0%, var(--navy-deep) 45%); }
   .secnav.can-next .secnav-arrow.next, .secnav.can-prev .secnav-arrow.prev { display: flex; }
-  #top, #briefing, #markets, #framework, #agentic, #about, #briefing-tabs, #decisions { scroll-margin-top: calc(var(--secnav-h) + 4px); }
+  #top, #pulse, #briefing, #markets, #framework, #agentic, #about, #briefing-tabs, #decisions { scroll-margin-top: calc(var(--secnav-h) + 4px); }
   #decisions { scroll-margin-top: var(--secnav-h); }
   .tabs { top: var(--secnav-h); }
   @media (max-width: 700px) {
@@ -692,29 +692,41 @@
 
   /* Bottom tab bar on phones (owner, 29 Nov 2026), LinkedIn pattern: full width, five sections plus Today (Treasury Today, Markets); About is its own tab again (owner, 30 Nov 2026); a line marks the current tab. */
   .tabbar, .tb-more { display: none; }
+  /* Floating 'Back to top' button (owner, 13 Dec 2026): bottom-right on every page, just above the phone tab bar. */
+  .btt { position: fixed; right: max(16px, calc(env(safe-area-inset-right, 0px) + 12px)); bottom: max(20px, calc(env(safe-area-inset-bottom, 0px) + 14px)); z-index: 29; width: 48px; height: 48px; padding: 0; display: flex; align-items: center; justify-content: center; gap: 6px; border-radius: 999px; border: 0; background: #D9B867; color: #0D1A2C; font: 800 15px/1 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; letter-spacing: 0.01em; box-shadow: 0 0 0 2px #0D1A2C, 0 0 0 4px rgba(217,184,103,0.7), 0 0 16px 5px rgba(217,184,103,0.32), 0 10px 24px rgba(0,0,0,0.55); cursor: pointer; -webkit-tap-highlight-color: transparent; touch-action: manipulation; opacity: 0; visibility: hidden; transform: translateY(var(--btt-y, 0px)); transition: opacity .18s ease, visibility 0s .18s, transform 150ms ease; }
+  .btt.on { opacity: 1; visibility: visible; transition: opacity .18s ease, visibility 0s, transform 150ms ease; }
+  .btt:hover { background: #E8CB80; }
+  .btt:focus-visible { outline: 3px solid #FFFFFF; outline-offset: 6px; }
+  .btt svg { width: 22px; height: 22px; flex: none; fill: none; stroke: currentColor; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+  .btt-t { display: none; }
+  @media (max-width: 720px) { .btt { width: auto; min-width: 52px; height: 52px; padding: 0 18px 0 14px; } .btt-t { display: inline; } }
+  @media print { .btt { display: none !important; } }
   @media (max-width: 720px) {
-    .tabbar { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); position: fixed; left: 0; right: 0; bottom: 0; z-index: 30; background: #0D1A2C; border-top: 1px solid rgba(255,255,255,0.14); box-shadow: 0 -6px 18px rgba(5,20,36,0.22); padding: 0 max(6px, env(safe-area-inset-left, 0px)) max(14px, env(safe-area-inset-bottom, 0px)); }
-    .tabbar a, .tabbar button { appearance: none; border: 0; background: none; cursor: pointer; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; min-height: 66px; color: #AEBBCC; text-decoration: none; font: 600 12px/1.1 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; -webkit-tap-highlight-color: transparent; box-shadow: inset 0 3px 0 transparent; }
-    .tabbar svg, .tb-more svg { width: 26px; height: 26px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+    .tabbar { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); position: fixed; left: 0; right: 0; bottom: 0; z-index: 30; background: #0D1A2C; border-top: 1px solid rgba(255,255,255,0.14); box-shadow: 0 -6px 18px rgba(5,20,36,0.22); padding: 0 max(6px, env(safe-area-inset-left, 0px)) env(safe-area-inset-bottom, 0px); transition: transform 150ms ease; will-change: transform; }
+    .tabbar.tb-hide { transform: translateY(calc(100% + 20px)); }
+    .tabbar a, .tabbar button { appearance: none; border: 0; background: none; cursor: pointer; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; min-height: 55px; color: #AEBBCC; text-decoration: none; font: 600 11px/1.1 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; -webkit-tap-highlight-color: transparent; box-shadow: inset 0 3px 0 transparent; }
+    .tabbar svg, .tb-more svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
     .tabbar a, .tabbar button { touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
     .tabbar a[aria-current], .tabbar button[data-on] { color: #FFFFFF; box-shadow: inset 0 3px 0 #D9B867; }
     .tabbar a[aria-current] svg, .tabbar button[data-on] svg { stroke: #D9B867; }
-    .tb-more:not([hidden]) { display: block; position: fixed; left: 0; right: 0; bottom: calc(66px + max(14px, env(safe-area-inset-bottom, 0px))); z-index: 31; background: #0D1A2C; border-top: 1px solid rgba(217,184,103,0.45); box-shadow: 0 -10px 24px rgba(5,20,36,0.4); padding: 6px 20px 8px; }
+    .tb-more:not([hidden]) { display: block; position: fixed; left: 0; right: 0; bottom: calc(56px + env(safe-area-inset-bottom, 0px)); z-index: 31; background: #0D1A2C; border-top: 1px solid rgba(217,184,103,0.45); box-shadow: 0 -10px 24px rgba(5,20,36,0.4); padding: 6px 20px 8px; }
     .tb-more a { display: flex; align-items: center; gap: 14px; min-height: 58px; color: #FFFFFF; text-decoration: none; font: 600 17px/1.2 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; border-bottom: 1px solid rgba(255,255,255,0.08); }
     .tb-more a:last-child { border-bottom: 0; }
     .tb-more a svg { stroke: #D9B867; }
     .tb-more a[aria-current] { box-shadow: inset 3px 0 0 #B08D3C; padding-left: 12px; }
     /* More stands out (owner, 29 Nov 2026): plain like the other tabs, so gold keeps meaning 'you are here'; a gold dot each day until opened, and a one-time hint. */
-    .tabbar .tb-more-btn { position: relative; }
+    .tabbar .tb-more-btn, .tabbar .tb-today { position: relative; }
+    .tabbar a.tb-today[data-on] { color: #FFFFFF; box-shadow: inset 0 3px 0 #D9B867; }
+    .tabbar a.tb-today[data-on] svg { stroke: #D9B867; }
     .tabbar a.tb-press { color: #FFFFFF; box-shadow: inset 0 3px 0 #D9B867; }
     .tabbar a.tb-press svg { stroke: #D9B867; }
     .tb-more-h { margin: 6px 0 2px; font: 700 12px/1.2 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; letter-spacing: 0.1em; text-transform: uppercase; color: #D9B867; }
     .tb-date:not(:empty)::before { content: " \00B7 "; }
-    .tb-dot { position: absolute; top: 10px; left: calc(50% + 10px); width: 10px; height: 10px; border-radius: 50%; background: #E9CB85; box-shadow: 0 0 0 2px #0D1A2C; }
+    .tb-dot { position: absolute; top: 7px; left: calc(50% + 10px); width: 10px; height: 10px; border-radius: 50%; background: #E9CB85; box-shadow: 0 0 0 2px #0D1A2C; }
     .tb-dot[hidden] { display: none; }
-    .tb-hint { position: fixed; right: 10px; bottom: calc(76px + max(14px, env(safe-area-inset-bottom, 0px))); z-index: 32; max-width: 240px; border: 0; border-radius: 12px; padding: 12px 14px; background: #E9CB85; color: #0D1A2C; font: 600 14px/1.35 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; text-align: left; box-shadow: 0 8px 24px rgba(5,20,36,0.45); cursor: pointer; }
+    .tb-hint { position: fixed; right: 10px; bottom: calc(66px + env(safe-area-inset-bottom, 0px)); z-index: 32; max-width: 240px; border: 0; border-radius: 12px; padding: 12px 14px; background: #E9CB85; color: #0D1A2C; font: 600 14px/1.35 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; text-align: left; box-shadow: 0 8px 24px rgba(5,20,36,0.45); cursor: pointer; }
     .tb-hint::after { content: ""; position: absolute; right: 28px; bottom: -7px; border: 7px solid transparent; border-bottom: 0; border-top-color: #E9CB85; }
-    body { padding-bottom: calc(80px + env(safe-area-inset-bottom, 0px)); }
+    body { padding-bottom: calc(56px + env(safe-area-inset-bottom, 0px)); }
     /* The bottom bar (four tabs plus More) covers every section, so the top Menu row is hidden on phones to give the first screen its room back (owner, 29 Nov 2026). */
     .secnav { display: none; }
     /* With the menu row hidden, frozen bars (briefing topics, Agents jump bar) pin to the very top: no strip of moving text above them (owner, 29 Nov 2026). */
@@ -722,7 +734,7 @@
     html body .tabs { top: 0; }
     /* Home opening ends above the bottom bar, so the gold Board button is never covered (owner, 29 Nov 2026). */
     /* Landing screen ends at Spotlight (owner, 30 Nov 2026): the opening fills the phone screen so the Board questions never peek; spare room sits above Spotlight, which rests on the bottom bar. */
-    html body section#top.intro { min-height: calc(100vh - var(--chrome-h, 113px) - var(--tb-h, 80px)); min-height: calc(100svh - var(--chrome-h, 113px) - var(--tb-h, 80px)); }
+    html body section#top.intro { min-height: calc(100vh - var(--chrome-h, 113px) - var(--tb-h, 56px)); min-height: calc(100svh - var(--chrome-h, 113px) - var(--tb-h, 56px)); }
     /* Calmer opening on phones (owner, 29 Nov 2026): one line of context, quieter byline and button, room between blocks. Spotlight starts just below. */
     html body section#top.intro .wrap { padding-top: 24px; padding-bottom: 16px; }
     html body section#top.intro .kicker { font-size: 12px; letter-spacing: 0.1em; }
@@ -1756,7 +1768,7 @@
   .sp-dots { display: none; }
   .sp-wrap { position: relative; }
   .sp-row { display: grid; grid-auto-flow: column; grid-auto-columns: calc((100% - 2px) / 3); list-style: none; margin: 0; padding: 0;
-    overflow-x: auto; overscroll-behavior-x: contain; -webkit-overflow-scrolling: touch; scroll-snap-type: x proximity; scroll-behavior: smooth; scrollbar-width: none; }
+    overflow-x: auto; overscroll-behavior-x: contain; -webkit-overflow-scrolling: touch; scroll-snap-type: x proximity; scroll-behavior: auto; scrollbar-width: none; }
   .sp-row::-webkit-scrollbar { display: none; }
   .sp-row li { scroll-snap-align: start; }
   .sp-nav { position: absolute; top: 50%; transform: translateY(-50%); width: 40px; height: 40px; display: flex; align-items: center; justify-content: center; border: 1px solid rgba(255,255,255,0.45); background: var(--navy-deep); color: var(--white); cursor: pointer; padding: 0; }
@@ -1836,33 +1848,114 @@
   .markets-sec { --on-dark: #DCE2EA; --on-dark-soft: #9FACBE; --gold-light: #D9B867; }
   /* Markets dashboard (Option A, approved for preview 29 Nov 2026). Figures load from data/*.json; AI text is tagged. */
   .mk2 { --p: #14263F; --ln: #24385A; --ln2: #3A4F73; --in: #0F2036; --t1: #fff; --t2: #DCE4F0; --t3: #AFC0D8; --up: #9DBBFA; --dn: #F0A35E; --gd: #D9B867; color: var(--t1); font-family: var(--sans); }
-  .mk2-kick { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; font-size: 13px; color: var(--t3); }
-  .mk2-kick b { font-size: 12px; letter-spacing: .09em; text-transform: uppercase; font-weight: 600; }
-  .mk2-dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: #7FA6F7; margin-right: 7px; vertical-align: middle; animation: mk2p 2s ease-out infinite; }
+  /* Markets look (owner, 13 Dec 2026): premium headline band, figure-led summary cards with sparklines, chips with arrows. */
+  .mk2-top { position: relative; isolation: isolate; overflow: hidden; border-radius: 20px; padding: 30px 34px 28px; border: 1px solid rgba(157,187,250,.16); background: linear-gradient(180deg, #102342 0%, #0E1F3D 100%); /* even navy, no side-to-side change (owner, 13 Dec 2026) */ box-shadow: 0 20px 44px rgba(3,10,22,.38), inset 0 1px 0 rgba(255,255,255,.06); }
+  .mk2-top::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 2px; background: linear-gradient(90deg, rgba(217,184,103,0) 0%, rgba(217,184,103,.85) 30%, rgba(217,184,103,0) 85%); }
+  .mk2-kick { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px 16px; font-size: 13px; color: var(--t3); }
+  .mk2-kick b { font-size: 12px; letter-spacing: .12em; text-transform: uppercase; font-weight: 700; color: var(--gd); }
+  .mk2-live { display: inline-flex; align-items: center; gap: 8px; padding: 5px 12px 5px 10px; border-radius: 999px; background: rgba(8,18,34,.55); border: 1px solid rgba(157,187,250,.28); font-size: 12px; font-weight: 600; color: var(--t2); font-variant-numeric: tabular-nums; line-height: 1.2; }
+  .mk2-dot { display: inline-block; flex: none; width: 8px; height: 8px; border-radius: 50%; background: #7FA6F7; vertical-align: middle; animation: mk2p 2s ease-out infinite; }
   @keyframes mk2p { 0% { box-shadow: 0 0 0 0 rgba(127,166,247,.7); } 100% { box-shadow: 0 0 0 9px rgba(127,166,247,0); } }
-  .mk2 h2.mk2-hl { margin: 12px 0 0; font-family: var(--serif); font-size: clamp(30px, 5vw, 52px); line-height: 1.08; font-weight: 700; color: #fff; max-width: 900px; }
-  .mk2-tagline { margin-top: 10px; display: flex; align-items: center; gap: 10px; font-size: 13px; color: var(--t3); flex-wrap: wrap; }
-  .mk2-tag { display: inline-block; background: #E9EDF3; color: #0D1A2C; font-size: 11px; font-weight: 600; padding: 2px 8px; border-radius: 999px; }
+  .mk2 h2.mk2-hl { margin: 16px 0 0; font-family: var(--serif); font-size: clamp(30px, 4.6vw, 54px); line-height: 1.06; letter-spacing: -0.01em; font-weight: 700; color: #fff; max-width: 920px; text-wrap: balance; }
+  /* Top story hero (owner, 13 Dec 2026): highlights[0] in the hero style, with its tag, date and 'Why it matters'. */
+  .mk2-ts { margin-top: 16px; max-width: 920px; min-width: 0; border-left: 4px solid var(--gd); padding-left: 20px; }
+  .mk2-ts-lbl { margin: 0 0 8px; font: 700 12px/1.3 var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--gd); }
+  .mk2-ts-meta { min-height: 0; }
+  .mk2-ts-meta:empty { display: none; }
+  .mk2 h2.mk2-hl.mk2-ts-h { margin-top: 10px; font-size: clamp(28px, 3.9vw, 48px); line-height: 1.12; overflow-wrap: anywhere; }
+  .mk2 h2.mk2-hl.mk2-ts-q { font-size: clamp(24px, 3vw, 36px); }
+  .mk2 h2.mk2-ts-h .mk2-mv { font-size: .6em !important; padding: .05em .4em; vertical-align: .18em; line-height: 1.4; }
+  .mk2-ts-w { margin-top: 12px; font-size: 17px; max-width: 760px; }
+  .mk2-ts-gl { margin: 8px 0 0; font-size: 13px; line-height: 1.45; color: #9FACBE; max-width: 760px; }
+  .mk2-ts-gl[hidden] { display: none !important; }
+  .mk2-ts-w[hidden], .mk2-ts-lbl[hidden], .mk2-ts-meta[hidden], .mk2-hls[hidden] { display: none !important; }
+  .mk2-tagline { margin: 14px 0 0; font-size: 13px; line-height: 1.55; color: var(--t3); }
+  .mk2-tagline .mk2-tag { margin-right: 4px; vertical-align: 1px; }
+  .mk2-tag { display: inline-block; background: #E9EDF3; color: #0D1A2C; font-size: 11px; font-weight: 600; padding: 2px 8px; border-radius: 999px; line-height: 1.45; white-space: nowrap; }
   .mk2-lbl { font-size: 12px; letter-spacing: .09em; text-transform: uppercase; color: var(--t3); font-weight: 600; }
-  .mk2-panel { background: var(--p); border: 1px solid var(--ln); border-radius: 14px; }
+  .mk2-panel { background: var(--p); border: 1px solid var(--ln); border-radius: 16px; }
   .mk2-prof { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 8px; margin-top: 10px; }
-  .mk2-prof button { min-height: 52px; border-radius: 10px; font: 600 15px var(--sans); text-align: left; padding: 0 16px; background: var(--p); color: #fff; border: 1px solid var(--ln2); cursor: pointer; }
+  .mk2-prof button { min-height: 52px; border-radius: 12px; font: 600 15px var(--sans); text-align: left; padding: 0 16px; background: var(--p); color: #fff; border: 1px solid var(--ln2); cursor: pointer; }
   .mk2-prof button[aria-pressed="true"] { background: var(--gd); color: #0D1A2C; border-color: var(--gd); }
-  .mk2-hero { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1.15fr); gap: 16px; margin-top: 16px; }
-  .mk2-hero .mk2-panel { padding: 22px 24px; }
+  .mk2-hero { margin-top: 12px; }
+  .mk2-hero .mk2-panel { padding: 24px 26px; display: grid; grid-template-columns: minmax(0,.95fr) minmax(0,1.05fr); grid-template-rows: auto auto 1fr; column-gap: 40px; border-color: rgba(217,184,103,.35); }
+  .mk2-hero .mk2-panel > .mk2-lbl { grid-column: 1; } .mk2-hero .mk2-act { grid-column: 1; } .mk2-hero .mk2-cta { grid-column: 1; align-self: start; }
+  .mk2-hero #mk2-body { grid-column: 2; grid-row: 1 / span 3; min-width: 0; }
   .mk2-act { font-family: var(--serif); font-size: 24px; line-height: 1.25; margin-top: 10px; }
-  .mk2-hero ul { margin: 14px 0 0; padding-left: 20px; font-size: 15px; line-height: 1.55; color: var(--t2); display: grid; gap: 6px; }
+  .mk2-hero ul { margin: 0; padding-left: 20px; font-size: 15px; line-height: 1.55; color: var(--t2); display: grid; gap: 8px; }
   .mk2-cta { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 16px; font-size: 12px; color: var(--t3); }
   .mk2-btn { display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border-radius: 8px; background: var(--gd); color: #0D1A2C !important; font-weight: 700; font-size: 14px; text-decoration: none; }
-  .mk2-brief { margin-top: 12px; display: grid; gap: 12px; font-size: 15px; line-height: 1.5; }
-  .mk2-brief div { display: grid; grid-template-columns: 92px minmax(0,1fr); gap: 10px; }
-  .mk2-brief b { font-size: 12px; font-weight: 700; color: #fff; letter-spacing: .04em; text-transform: uppercase; padding-top: 2px; }
-  .mk2-brief span { color: var(--t2); }
+  /* Markets headline freshness (owner, 13 Dec 2026): hidden until data/market_view.json loads and is no more than
+     3 days older than the figures; a label shows when it is more than 1 day older. */
+  .mk2-upd { display: none; font-family: var(--serif); font-size: 28px; line-height: 1.2; margin-top: 10px; color: #fff; }
+  .mk2-pending .mk2-upd { display: block; }
+  .mk2-pending #mk-title, .mk2-pending .mk2-ts, .mk2-pending .mk2-tagline, .mk2-pending .mk2-stale, .mk2-pending .mk2-prof-lbl, .mk2-pending .mk2-prof, .mk2-pending .mk2-stand, .mk2-pending .mk2-hero { display: none !important; }
+  .mk2-stale { margin-top: 8px; font-size: 13px; color: #D9B867; }
+  .mk2-stand { margin-top: 22px; }
+  .mk2-stand-h { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; margin-bottom: 12px; }
+  .mk2 .mk2-stand-h h3 { margin: 0; font: 700 12px/1.3 var(--sans); letter-spacing: .1em; text-transform: uppercase; color: var(--t2); }
+  .mk2-brief { display: grid; grid-template-columns: repeat(6, minmax(0,1fr)); gap: 12px; }
+  .mk2-card { grid-column: span 2; position: relative; min-width: 0; display: flex; flex-direction: column; gap: 12px; padding: 18px 20px 16px; border-radius: 16px; border: 1px solid var(--ln); background: linear-gradient(180deg, rgba(127,166,247,.08) 0%, rgba(127,166,247,0) 48%), var(--p); }
+  /* Four highlights (owner, 13 Dec 2026: the riyal card was dropped, the peg never moves): a 2x2 grid. */
+  .mk2-card, .mk2-card[data-card="crude"], .mk2-card[data-card="qatar"] { grid-column: span 3; }
+  /* Today's highlights as a ranked list (owner, 13 Dec 2026): up to three moves, ranked in market_view.py by size of
+     move against a normal move, each with a 'Why it matters' line. The four category cards moved below as the
+     'Market snapshot', directly before the full data. */
+  .mk2-hls { max-width: 760px; }
+  .mk2-hl-l { list-style: none; margin: 0; padding: 0; }
+  .mk2-hl-i { display: grid; grid-template-columns: 32px minmax(0,1fr); column-gap: 14px; padding: 16px 0; border-top: 1px solid rgba(175,192,216,.16); min-width: 0; }
+  .mk2-hl-i:first-child { border-top: 0; padding-top: 4px; }
+  .mk2-hl-i:last-child { padding-bottom: 0; }
+  .mk2-hl-no { width: 30px; height: 30px; border-radius: 50%; border: 1px solid rgba(217,184,103,.6); color: var(--gd); display: grid; place-items: center; font: 700 14px/1 var(--sans); font-variant-numeric: tabular-nums; }
+  .mk2-hl-b { min-width: 0; }
+  .mk2-hl-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; font-size: 12px; line-height: 1.3; color: var(--t3); min-height: 30px; }
+  .mk2-hl-chip { display: inline-block; padding: 3px 9px; border-radius: 999px; background: rgba(127,166,247,.14); border: 1px solid rgba(157,187,250,.22); color: #D3DFFA; font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; line-height: 1.3; }
+  .mk2 .mk2-hl-h { margin: 6px 0 0; font: 700 19px/1.4 var(--sans); color: #fff; overflow-wrap: anywhere; text-wrap: pretty; }
+  .mk2-hl-w { margin: 8px 0 0; font-size: 15px; line-height: 1.5; color: var(--t3); overflow-wrap: anywhere; }
+  .mk2-hl-w .mk2-n { color: var(--t2); font-weight: 600; }
+  .mk2-hl-wl { display: inline-block; margin-right: 8px; color: var(--gd); font-size: 11px; font-weight: 700; letter-spacing: .09em; text-transform: uppercase; vertical-align: 1px; }
+  .mk2-hl-q { margin: 0; padding: 14px 16px; border: 1px dashed rgba(175,192,216,.3); border-radius: 12px; font-size: 15px; line-height: 1.5; color: var(--t2); }
+  .mk2-snap { margin-top: 28px; }
+  .mk2-pending .mk2-snap, .mk2-pending [data-jump="mk2-snap"] { display: none !important; }
+  @media (max-width: 600px) {
+    .mk2-hls { max-width: none; }
+    .mk2-hl-i { grid-template-columns: 28px minmax(0,1fr); column-gap: 12px; padding: 14px 0; }
+    .mk2-hl-no { width: 28px; height: 28px; font-size: 13px; }
+    .mk2-hl-meta { min-height: 28px; }
+    .mk2 .mk2-hl-h { font-size: 17px; }
+    .mk2-hl-w { font-size: 15px; }
+  }
+  .mk2-card.mk2-key { border-color: rgba(217,184,103,.55); box-shadow: inset 0 2px 0 var(--gd); background: linear-gradient(180deg, rgba(217,184,103,.08) 0%, rgba(217,184,103,0) 42%), var(--p); }
+  .mk2-ch { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; min-width: 0; }
+  .mk2-ic { flex: none; width: 32px; height: 32px; border-radius: 10px; display: grid; place-items: center; background: rgba(127,166,247,.13); color: #9DBBFA; }
+  .mk2-key .mk2-ic { background: rgba(217,184,103,.15); color: var(--gd); }
+  .mk2-ic svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+  .mk2-ch b { font-size: 13px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #fff; }
+  .mk2-chip, .mk2-tile > .up, .mk2-tile > .dn, .mk2-tile > .fl, .mk2-tile .c > span { display: inline-flex; align-items: center; gap: 2px; padding: 3px 9px; border-radius: 999px; font-size: 12px; font-weight: 700; line-height: 1.3; font-variant-numeric: tabular-nums; white-space: nowrap; background: rgba(175,192,216,.12); }
+  .mk2-chip { margin-left: auto; }
+  .mk2-chip.up, .mk2-tile > .up, .mk2-tile .c > .up { background: rgba(157,187,250,.15); }
+  .mk2-chip.dn, .mk2-tile > .dn, .mk2-tile .c > .dn { background: rgba(240,163,94,.15); }
+  .mk2-chip[hidden], .mk2-fr[hidden], .mk2-card .mk2-src[hidden] { display: none; }
+  .mk2-fr { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 10px 18px; }
+  .mk2-fig { flex: 0 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 6px; }
+  .mk2-big { font: 700 34px/1 var(--sans); letter-spacing: -0.02em; font-variant-numeric: tabular-nums lining-nums; color: #fff; overflow-wrap: anywhere; }
+  .mk2-cap { font-size: 12px; line-height: 1.3; color: var(--t3); }
+  .mk2-spw { flex: 1 1 120px; min-width: 0; }
+  .mk2-sw { position: relative; height: 42px; margin-right: 4px; }
+  .mk2-sw svg { display: block; width: 100%; height: 42px; overflow: visible; }
+  .mk2-sd { position: absolute; width: 7px; height: 7px; margin: -3.5px 0 0 -3.5px; border-radius: 50%; background: #fff; box-shadow: 0 0 0 3px rgba(127,166,247,.35); }
+  .mk2-key .mk2-sd { box-shadow: 0 0 0 3px rgba(217,184,103,.35); }
+  .mk2-sc { display: flex; justify-content: space-between; gap: 6px; margin-top: 4px; font-size: 11px; color: #8EA2BF; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .mk2-ai { margin: 0; padding-top: 12px; border-top: 1px solid var(--ln); font-size: 14px; line-height: 1.55; color: #C3CFE0; }
+  .mk2-card .mk2-src { margin-top: auto; line-height: 1.4; }
   .mk2-tiles { display: grid; grid-template-columns: repeat(6, minmax(0,1fr)); gap: 10px; margin-top: 28px; }
-  .mk2-tile { padding: 14px 14px 10px; display: flex; flex-direction: column; gap: 4px; }
-  .mk2-tile .n { font-size: 12px; color: var(--t3); font-weight: 600; }
-  .mk2-tile .v { font-size: 24px; font-weight: 700; font-variant-numeric: tabular-nums; }
+  .mk2-tile { padding: 16px 16px 12px; display: flex; flex-direction: column; gap: 6px; min-width: 0; background: linear-gradient(180deg, rgba(127,166,247,.07) 0%, rgba(127,166,247,0) 50%), var(--p); }
+  .mk2-tile .n { font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--t3); font-weight: 700; line-height: 1.3; }
+  .mk2-tile .v { font-size: 26px; font-weight: 700; line-height: 1.05; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
   .mk2-tile .c, .mk2 .up, .mk2 .dn, .mk2 .fl { font-size: 12px; font-weight: 700; }
+  .mk2-tile > .up, .mk2-tile > .dn, .mk2-tile > .fl, .mk2-tile .c { align-self: flex-start; }
+  .mk2-tile .c:empty { display: none; }
+  .mk2-tile > .up, .mk2-tile > .dn, .mk2-tile > .fl, .mk2-tile .c { max-width: 100%; } .mk2-tile .c > span, .mk2-tile > .up, .mk2-tile > .dn, .mk2-tile > .fl { white-space: normal; border-radius: 8px; }
   .mk2 .up { color: var(--up); } .mk2 .dn { color: var(--dn); } .mk2 .fl { color: var(--t3); }
   .mk2-tile svg { width: 100%; height: 34px; display: block; }
   .mk2-src { font-size: 11px; color: #8EA2BF; }
@@ -1885,6 +1978,7 @@
   .mk2-fx .r { text-align: right; font-variant-numeric: tabular-nums; }
   .mk2-note { margin-top: 14px; background: var(--in); border-radius: 10px; padding: 12px 14px; font-size: 14px; line-height: 1.5; color: var(--t2); }
   .mk2-note .mk2-tag { margin-right: 8px; }
+  #mk2-fx-note[hidden], #mk2-qpay[hidden] { display: none !important; }
   .mk2-chart { margin-top: 16px; overflow: hidden; }
   .mk2-ch-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 12px; padding: 20px 22px 0; }
   .mk2-seg { display: inline-flex; background: var(--in); border-radius: 8px; padding: 3px; gap: 2px; }
@@ -1913,30 +2007,125 @@
   #markets .numbers { background-color: #0D1A2C; background-image: linear-gradient(rgba(255,255,255,.035) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.035) 1px, transparent 1px); background-size: 48px 48px; }
   #markets .numbers > svg.bg { display: none; }
   .mk2-more { margin-top: 28px; border-top: 1px solid var(--ln); padding-top: 8px; }
+
+  /* Today's highlights and the jump index (owner, 13 Dec 2026): the five cards are the day's highlights; a coverage
+     line worked out from the data files and a row of jump chips point to the full data further down. */
+  .mk2-stand-sub { flex-basis: 100%; margin: 2px 0 0; font-size: 13px; line-height: 1.4; color: var(--t3); }
+  .mk2-jlbl { margin: 16px 0 0; font-size: 12px; line-height: 1.4; font-weight: 600; color: var(--t3); }
+  .mk2-jlbl + .mk2-jump { margin-top: 8px; }
+  .mk2-jump { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+  .mk2-jump button { flex: none; min-height: 40px; padding: 0 15px; border-radius: 999px; border: 1px solid rgba(217,184,103,.45); background: rgba(255,255,255,.05); color: #fff; font: 600 14px var(--sans); cursor: pointer; white-space: nowrap; }
+  .mk2-jump button:hover { background: rgba(217,184,103,.16); border-color: var(--gd); }
+  .mk2-jump button:focus-visible { outline: 2px solid var(--gd); outline-offset: 2px; }
+  #mk2-pol, #mk2-fxb, #mk2-chart, #mk2-crude, #mk2-qatar, #mk2-more { scroll-margin-top: calc(var(--secnav-h, 0px) + 12px); }
+  /* 'Back to highlights' (owner, 13 Dec 2026): shown only at the top of the part a chip jumped to. */
+  .mk2-back { display: inline-flex; align-items: center; min-height: 36px; margin: 0 0 10px; padding: 0 12px; border: 1px solid rgba(217,184,103,.45); border-radius: 999px; background: rgba(255,255,255,.04); color: var(--gd, #D9B867); font: 600 13.5px var(--sans); text-decoration: none; cursor: pointer; touch-action: manipulation; }
+  .mk2-back:hover { background: rgba(217,184,103,.14); }
+  .mk2-back:focus-visible { outline: 2px solid var(--gd, #D9B867); outline-offset: 2px; }
+  .mk2-back[hidden] { display: none; }
+
+  /* Markets sub-tabs (owner, 13 Dec 2026): each sub-tab shows only its own blocks; the bar sticks under the top bar. */
+  #markets .numbers { overflow: hidden; }
+  @supports (overflow: clip) { #markets .numbers { overflow: clip; } }
+  #mk2[data-sub="today"] [data-mkp]:not([data-mkp="today"]), #mk2[data-sub="snap"] [data-mkp]:not([data-mkp="snap"]), #mk2[data-sub="policy"] [data-mkp]:not([data-mkp="policy"]), #mk2[data-sub="money"] [data-mkp]:not([data-mkp="money"]), #mk2[data-sub="fx"] [data-mkp]:not([data-mkp="fx"]), #mk2[data-sub="crude"] [data-mkp]:not([data-mkp="crude"]), #mk2[data-sub="qatar"] [data-mkp]:not([data-mkp="qatar"]), #mk2[data-sub="charts"] [data-mkp]:not([data-mkp="charts"]) { display: none !important; }
+  #mk2 > .mk2-two-pf { display: block; }
+  #mk2 > .mk2-two-pf > .mk2-box + .mk2-box { margin-top: 16px; }
+  #mk2[data-sub="snap"] .mk2-snap, #mk2[data-sub="money"] .mk2-tiles, #mk2[data-sub="policy"] .mk2-two-pf, #mk2[data-sub="fx"] .mk2-two-pf, #mk2[data-sub="crude"] .mk2-crude, #mk2[data-sub="qatar"] .mk2-qat, #mk2[data-sub="charts"] .mk2-more { margin-top: 18px; }
+  #mk2[data-sub="money"] .mk2-chart { margin-top: 16px; }
+  #mk2[data-sub="charts"] .mk2-more { border-top: 0; padding-top: 0; }
+  .mk2-sbar { position: sticky; top: var(--secnav-h, 0px); z-index: 14; margin: 14px 0 0; padding: 10px 0; background: #0D1A2C; box-shadow: 0 0 0 100vmax #0D1A2C; clip-path: inset(0 -100vmax); border-bottom: 1px solid rgba(217,184,103,.22); }
+  .mk2-sbar-in { display: flex; flex-wrap: wrap; gap: 8px; }
+  .mk2-sbar a { flex: none; display: inline-flex; align-items: center; min-height: 40px; padding: 0 15px; border-radius: 999px; border: 1px solid rgba(217,184,103,.45); background: rgba(255,255,255,.05); color: #fff; font: 600 14px var(--sans); text-decoration: none; white-space: nowrap; -webkit-tap-highlight-color: transparent; }
+  .mk2-sbar a:hover { background: rgba(217,184,103,.16); border-color: #D9B867; }
+  .mk2-sbar a[aria-selected="true"] { background: #D9B867; border-color: #D9B867; color: #0D1A2C; }
+  .mk2-sbar a:focus-visible { outline: 2px solid #D9B867; outline-offset: 2px; }
+  @media (max-width: 760px) {
+    .mk2-sbar-in { flex-wrap: nowrap; overflow-x: auto; touch-action: pan-x pan-y; scrollbar-width: none; overscroll-behavior-x: contain; margin-right: -18px; padding-right: 18px; }
+    .mk2-sbar-in::-webkit-scrollbar { display: none; }
+    .mk2-sbar a { min-height: 44px; }
+  }
+  .mk2-qat > .mk2-back { grid-column: 1 / -1; justify-self: start; margin-bottom: 0; }
+  .mk2-more > .mk2-back { margin-top: 8px; }
+  .mk2-card { gap: 10px; padding: 16px 18px 14px; }
+  .mk2-ai { padding-top: 10px; }
+  /* Card commentary as a scannable list (owner, 13 Dec 2026): one row per sentence, name label, figures, move chips
+     and muted dates. Words and numbers are never changed; the formatter only wraps spans around the existing text. */
+  .mk2-ai { font-size: 15px; line-height: 1.5; color: #E6ECF5; }
+  .mk2-ai-l { list-style: none; margin: 0; padding: 0; }
+  .mk2-ai-l li { padding: 8px 0; overflow-wrap: anywhere; }
+  .mk2-ai-l li:first-child { padding-top: 0; }
+  .mk2-ai-l li:last-child { padding-bottom: 0; }
+  .mk2-ai-l li + li { border-top: 1px solid rgba(175,192,216,.14); }
+  .mk2-al { color: #fff; font-weight: 700; }
+  .mk2-n { color: #fff; font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .mk2-mv { display: inline-block; padding: 0 7px; border-radius: 999px; font-size: .87em; font-weight: 700; line-height: 1.55; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .mk2-mv.up { background: rgba(157,187,250,.15); } .mk2-mv.dn { background: rgba(240,163,94,.15); }
+  .mk2-mv.up::before { content: "\25B2\00a0"; content: "\25B2\00a0" / ""; font-size: .8em; }
+  .mk2-mv.dn::before { content: "\25BC\00a0"; content: "\25BC\00a0" / ""; font-size: .8em; }
+  .mk2-dt { color: #AFC0D8; white-space: nowrap; }
+  /* Headlines in one colour (owner, 13 Dec 2026): in the Top story and 'Also today' headlines every word is white;
+     the move chips keep their style. The muted date colour and figure weight stay in the commentary and meta rows. */
+  .mk2 #mk-title *:not(.mk2-mv), .mk2 .mk2-hl-h *:not(.mk2-mv) { color: #fff; }
+  .mk2 #mk-title .mk2-n, .mk2 #mk-title .mk2-dt, .mk2 .mk2-hl-h .mk2-n, .mk2 .mk2-hl-h .mk2-dt { font-weight: inherit; }
+  @media (max-width: 600px) { .mk2-ai { font-size: 16px; } }
+  @media (max-width: 600px) {
+    .mk2-jump { flex-wrap: nowrap; overflow-x: auto; touch-action: pan-x pan-y; scrollbar-width: none; margin-right: -18px; padding-right: 18px; }
+    .mk2-jump::-webkit-scrollbar { display: none; }
+    .mk2-jump button { min-height: 44px; }
+  }
+  /* Today's highlights on phone (owner, 13 Dec 2026): all five cards stacked full width, compact; no swipe row. */
+  @media (max-width: 600px) {
+    .mk2 .mk2-brief { display: flex; flex-direction: column; gap: 12px; }
+    .mk2 .mk2-brief > .mk2-card { width: 100%; padding: 16px; gap: 10px; }
+    .mk2-card .mk2-ch { flex-wrap: nowrap; gap: 10px; }
+    .mk2-card .mk2-ic { width: 28px; height: 28px; border-radius: 8px; }
+    .mk2-card .mk2-fr { flex-wrap: nowrap; align-items: center; justify-content: space-between; gap: 12px; }
+    .mk2-card .mk2-fig { flex: 1 1 auto; gap: 4px; }
+    .mk2-card .mk2-big { font-size: 30px; }
+    .mk2-card .mk2-spw { flex: 0 0 110px; width: 110px; }
+    .mk2-card .mk2-sw, .mk2-card .mk2-sw svg { height: 40px; }
+    .mk2-card .mk2-sw { margin-right: 0; }
+    .mk2-card .mk2-sc { font-size: 10px; margin-top: 2px; }
+    .mk2-card .mk2-ai { padding-top: 10px; }
+  }
   .mk2-more > summary { min-height: 48px; display: flex; align-items: center; cursor: pointer; font-weight: 600; color: #fff; font-size: 15px; }
-  @media (max-width: 1000px) { .mk2-tiles { grid-template-columns: repeat(3, minmax(0,1fr)); } .mk2-qat { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 1000px) {
+    .mk2-tiles { grid-template-columns: repeat(3, minmax(0,1fr)); } .mk2-qat { grid-template-columns: 1fr 1fr; }
+    .mk2-brief { grid-template-columns: repeat(2, minmax(0,1fr)); }
+    .mk2-card, .mk2-card[data-card="crude"], .mk2-card[data-card="qatar"], .mk2-card.mk2-key { grid-column: span 1; }
+  }
   @media (max-width: 760px) {
     .mk2-prof, .mk2-tiles { grid-template-columns: repeat(2, minmax(0,1fr)); }
-    .mk2-hero, .mk2-two, .mk2-qat { grid-template-columns: minmax(0,1fr); }
+    .mk2-two, .mk2-qat { grid-template-columns: minmax(0,1fr); }
+    .mk2-hero .mk2-panel { display: block; }
+    .mk2-hero #mk2-body { margin-top: 14px; }
     .mk2-hero .mk2-panel, .mk2-box, .mk2-crude { padding: 16px; }
     .mk2-act { font-size: 20px; }
     .mk2-tabs { grid-template-columns: repeat(3, minmax(0,1fr)); }
     .mk2-lad .row { grid-template-columns: 86px minmax(0,1fr); } .mk2-lad .ax { margin-left: 96px; }
     .mk2-plot { padding: 12px 14px 4px; grid-template-columns: 44px minmax(0,1fr); } .mk2-xax { padding: 0 14px 12px 58px; } .mk2-ch-head { padding: 16px 16px 0; }
-    .mk2-brief div { grid-template-columns: 1fr; gap: 2px; }
     #markets .numbers > svg.bg { display: none; }
-    .mk2 { display: flex; flex-direction: column; }
-    .mk2-hero { display: contents; }
-    .mk2 > .mk2-kick { order: 1; } .mk2 > .mk2-hl { order: 2; } .mk2 > .mk2-tagline { order: 3; }
-    .mk2-hero > .mk2-panel:nth-child(2) { order: 4; margin-top: 16px; } .mk2 > .mk2-tiles { order: 5; margin-top: 16px; }
-    .mk2 > .mk2-lbl { order: 6; margin-top: 22px !important; } .mk2 > .mk2-prof { order: 7; } .mk2-hero > .mk2-panel:nth-child(1) { order: 8; margin-top: 12px; }
-    .mk2 > .mk2-two { order: 9; } .mk2 > .mk2-chart { order: 10; } .mk2 > .mk2-crude { order: 11; } .mk2 > .mk2-qat { order: 12; }
-    .mk2 h2.mk2-hl { font-size: 27px; margin-top: 8px; }
-    .mk2-tagline { font-size: 12px; margin-top: 8px; }
+    .mk2-top { padding: 20px 18px 20px; border-radius: 16px; }
+    .mk2 h2.mk2-hl { font-size: 29px; margin-top: 14px; }
+    .mk2 h2.mk2-hl.mk2-ts-h { font-size: 26px; margin-top: 8px; }
+    .mk2 h2.mk2-hl.mk2-ts-q { font-size: 23px; }
+    .mk2-ts { margin-top: 12px; padding-left: 14px; }
+    .mk2-ts-w { font-size: 15px; }
+    .mk2-tagline { font-size: 12px; margin-top: 12px; }
+    .mk2-stand { margin-top: 18px; }
+    .mk2-brief { grid-template-columns: minmax(0,1fr); gap: 10px; }
+    .mk2-card { padding: 16px 16px 14px; gap: 11px; }
+    .mk2-big { font-size: 30px; }
+    .mk2-prof-lbl { margin-top: 24px !important; }
     .mk2-prof { gap: 6px; } .mk2-prof button { min-height: 44px; font-size: 14px; padding: 0 12px; }
-    .mk2-tile { padding: 12px 12px 8px; } .mk2-tile .v { font-size: 21px; } .mk2-tile svg { height: 28px; }
+    .mk2-tiles { margin-top: 16px; }
+    .mk2-tile { padding: 12px 12px 10px; } .mk2-tile .v { font-size: 22px; } .mk2-tile svg { height: 28px; }
     #mk2-svg { height: 180px; } #mk2-cr { height: 210px; }
   }
+  /* Sideways scroll on iPhone (owner, 13 Dec 2026): nothing inside Markets may widen the page. */
+  .markets-sec { overflow-x: hidden; }
+  @supports (overflow: clip) { .markets-sec { overflow-x: clip; } }
+  .live-feed iframe { width: 1px !important; min-width: 100% !important; }
   @media (prefers-reduced-motion: reduce) { .mk2-dot { animation: none; } }
   .fwx { --fwx-tile: rgba(255,255,255,0.07); --fwx-tile-hover: rgba(255,255,255,0.14); }
   .agentic.ag2 { --ag-tile: rgba(255,255,255,0.05); }
@@ -2393,6 +2582,97 @@
     .intro .lede { font-size: 20px; line-height: 1.7; margin-bottom: 40px; }
     .intro .hero-by { margin: 0 0 44px; }
   }
+
+  /* ===== Information architecture, owner 13 Dec 2026 ===== */
+  #pulse { position: absolute; top: 0; left: 0; width: 1px; height: 1px; overflow: hidden; pointer-events: none; }
+  .ait-abbr { text-decoration: underline dotted; text-underline-offset: 3px; text-decoration-thickness: 1px; cursor: help; }
+  @media (max-width: 720px) { html body section#top.intro { min-height: 0; } }
+  /* Home, owner 13 Dec 2026: Agents & Controls as one block (agents first, then the control trail), and Get in touch on its own. */
+  .hac { background: var(--navy-deep); color: var(--white); border-top: 1px solid rgba(255,255,255,0.12); }
+  .hac-head { padding-top: 64px; }
+  .hac-head h2 { font-family: var(--serif); font-size: clamp(30px, 3.6vw, 44px); line-height: 1.1; letter-spacing: -0.01em; margin: 0; }
+  .hac .hag-min { padding-top: 34px; border-top: 0; background: transparent; }
+  .hac .ct { background: transparent; border-top: 0; padding-top: 8px; }
+  .hac .ct > .wrap { border-top: 1px solid rgba(255,255,255,0.14); padding-top: 40px; }
+  .hac h3.hac-t { font-family: var(--serif); font-size: clamp(22px, 2.4vw, 30px); line-height: 1.15; letter-spacing: -0.01em; margin: 10px 0 22px; max-width: 30ch; }
+  .hag-min h3.hac-t { margin-bottom: 0; }
+  .gt { background: var(--navy-deep); color: var(--white); padding: 52px 0 58px; border-top: 1px solid rgba(255,255,255,0.12); }
+  .gt .kicker { color: var(--gold-light); }
+  .gt .td-contact { margin: 12px 0 0; padding-top: 0; border-top: 0; }
+  #hac, #dialogue { scroll-margin-top: calc(var(--secnav-h) + 4px); }
+  @media (max-width: 720px) {
+    .hac-head { padding-top: 46px; }
+    .hac .hag-min { padding-top: 24px; }
+    .hac .ct > .wrap { padding-top: 30px; }
+    .gt { padding: 40px 0 46px; }
+  }
+  /* Agents & Controls: one tab with a sticky Agents | Controls toggle. */
+  :root { --agc-h: 78px; }
+  .agc-head { background: var(--navy-deep); color: var(--white); padding: 36px 0 18px; border-bottom: 1px solid rgba(255,255,255,0.10); }
+  .agc-head h2 { margin: 0; font-family: var(--serif); font-size: clamp(30px, 3.6vw, 44px); line-height: 1.1; font-weight: 700; color: #fff; }
+  .agc-head p { margin: 8px 0 0; max-width: 64ch; font-size: 16px; line-height: 1.5; color: var(--on-dark-soft); }
+  /* Even header bands (owner, 13 Dec 2026): every tab's header band matches the Markets Top story panel: even deep
+     navy #0E1F3D with only a faint top-to-bottom tint, no side glows, and a thin gold rule along the top edge. */
+  .briefing { background: linear-gradient(180deg, #102342 0, #0E1F3D 560px, #0E1F3D 100%); }
+  .creds { position: relative; }
+  .briefing::before, .creds::before, .agc-head::after { content: ""; position: absolute; left: 0; right: 0; height: 2px; background: linear-gradient(90deg, rgba(217,184,103,0) 0%, rgba(217,184,103,.85) 30%, rgba(217,184,103,0) 85%); pointer-events: none; }
+  .briefing::before, .creds::before { top: 0; }
+  .creds { background: linear-gradient(180deg, #102342 0, #0E1F3D 560px, #0E1F3D 100%); }
+  .agc-head { position: relative; background: linear-gradient(180deg, #102342 0%, #0E1F3D 100%); border-bottom: 0; }
+  .agc-head::after { bottom: 0; }
+  .agc-seg { position: sticky; top: var(--secnav-h); z-index: 17; background: var(--navy-deep); border-bottom: 1px solid rgba(217,184,103,0.22); transition: box-shadow .2s ease; }
+  .agc-seg.stuck { box-shadow: 0 8px 20px rgba(5,20,36,0.45); }
+  .agc-seg .wrap { display: flex; align-items: center; height: var(--agc-h); }
+  .agc-pill { display: grid; grid-template-columns: 1fr 1fr; width: 100%; max-width: 560px; padding: 3px; gap: 3px; border-radius: 14px; background: #1B3150; border: 1px solid rgba(217,184,103,0.55); box-sizing: border-box; }
+  .agc-pill a { display: flex; align-items: center; gap: 10px; min-width: 0; min-height: 56px; padding: 6px 14px; border-radius: 11px; background: #22406A; color: #FFFFFF; text-decoration: none; touch-action: manipulation; transition: background .15s ease, color .15s ease; }
+  .agc-pill svg { flex: none; width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+  .agc-pill .agc-t { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+  .agc-pill b { font: 700 18px/1.1 var(--sans); letter-spacing: 0.005em; }
+  .agc-pill small { font: 500 12.5px/1.2 var(--sans); color: #D3DDEA; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .agc-pill a:hover { background: #2A4C7C; }
+  .agc-pill a[aria-current="true"] { background: var(--gold-light); color: var(--navy-deep); }
+  .agc-pill a[aria-current="true"] small { color: #24364F; }
+  .agc-pill a:focus-visible { outline: 3px solid #FFFFFF; outline-offset: 2px; }
+  .ag2 { --ag-top: calc(var(--secnav-h) + var(--agc-h) + var(--ag-jump-h)); }
+  .ag-jump { top: calc(var(--secnav-h) + var(--agc-h)); }
+  #agentic, #framework, #controls { scroll-margin-top: calc(var(--secnav-h) + var(--agc-h)); }
+  .agc-anchor { display: block; height: 0; overflow: hidden; }
+  #controls { scroll-margin-top: calc(var(--secnav-h) + var(--agc-h) + 20px); }
+  #watch-how { scroll-margin-top: calc(var(--secnav-h) + var(--agc-h) + var(--ag-jump-h, 52px) + 24px); }
+  .ctl-blk, #ctl-adopt { scroll-margin-top: calc(var(--secnav-h) + var(--agc-h) + 4px); }
+  @media (max-width: 720px) { :root { --agc-h: 74px; } .agc-head { padding: 24px 0 14px; } .agc-head p { font-size: 15px; } .agc-pill a { gap: 8px; padding: 6px 10px; } .agc-pill b { font-size: 17px; } .agc-pill small { font-size: 12px; white-space: normal; } .agc-pill svg { width: 22px; height: 22px; } }
+  /* Premium masthead (owner, 13 Dec 2026): Briefing, Markets and Agents & Controls share one pattern: a small gold
+     kicker, the serif tab title, a muted dateline, a thin gold double rule. */
+  .mast { min-width: 0; text-align: left; }
+  .briefing .sec-head > div { flex: 1 1 100%; min-width: 0; }
+  .mast p.mast-kick { margin: 0; max-width: none; font: 700 12px/1.4 var(--sans); letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold-light); }
+  .mast .mast-t { margin: 14px 0 0; font-family: var(--serif); font-weight: 700; font-size: clamp(44px, 5.2vw, 64px); line-height: 1.02; letter-spacing: -0.02em; color: #fff; overflow-wrap: anywhere; }
+  .mast p.mast-date { display: block; margin: 14px 0 0; max-width: none; font: 400 14px/1.5 var(--sans); color: var(--on-dark-soft); font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+  .mast p.mast-date b { color: #fff; font-weight: 600; white-space: nowrap; }
+  .mast .mast-date .dl-sep { margin: 0 0.5em; }
+  .mast .mast-date .mk2-dot { margin: -2px 8px 0 0; }
+  .mast .mast-rule { box-sizing: content-box; height: 3px; margin: 20px 0 0; border-top: 1px solid rgba(217,184,103,0.85); border-bottom: 1px solid rgba(217,184,103,0.85); }
+  .mast p.mast-sum { margin: 16px 0 0; max-width: none; font: 600 15px/1.5 var(--sans); color: var(--on-dark); }
+  .mast p.mast-sum[hidden] { display: none; }
+  .mast-mk { margin: 0 0 28px; }
+  .agc-head { padding: 48px 0 30px; }
+  @media (max-width: 720px) { .mast .mast-t { margin-top: 12px; } .mast .mast-rule { margin-top: 16px; } .mast-mk { margin-bottom: 20px; } .agc-head { padding: 34px 0 22px; } }
+  /* One type scale (owner, 13 Dec 2026): every tab masthead (Briefing, Markets, Agents & Controls, About, Insights)
+     and the Home hero share one title size; section headings and story headlines each have one size too. */
+  :root { --t-mast: 56px; --lh-mast: 1.04; --t-sf: 22px; --t-sec: 32px; --t-story: 36px; --mast-gap: 14px; --mast-rule-gap: 20px; }
+  @media (max-width: 720px) { :root { --t-mast: 40px; --t-sf: 19px; --t-sec: 24px; --t-story: 26px; --mast-gap: 12px; --mast-rule-gap: 16px; } }
+  .mast { min-width: 0; text-align: left; }
+  .mast p.mast-kick { margin: 0; max-width: none; font: 700 12px/1.4 var(--sans); letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold-light); }
+  .mast .mast-t, html body section#top.intro h1#front-h { font-family: var(--serif) !important; font-weight: 700 !important; font-size: var(--t-mast) !important; line-height: var(--lh-mast) !important; letter-spacing: -0.02em !important; }
+  .mast .mast-t { margin: var(--mast-gap) 0 0 !important; max-width: none !important; color: #fff; overflow-wrap: anywhere; }
+  .mast p.mast-date { display: block; margin: var(--mast-gap) 0 0; max-width: none; font: 400 14px/1.5 var(--sans); color: var(--on-dark-soft); overflow-wrap: anywhere; }
+  .mast p.mast-sf { margin: var(--mast-gap) 0 0 !important; max-width: 36ch !important; font: 400 var(--t-sf)/1.35 var(--serif) !important; letter-spacing: 0 !important; color: var(--on-dark) !important; text-wrap: balance; }
+  .mast .mast-sf + .mast-date { margin-top: 8px; }
+  .mast .mast-rule { box-sizing: content-box; height: 3px; margin: var(--mast-rule-gap) 0 0 !important; border-top: 1px solid rgba(217,184,103,0.85); border-bottom: 1px solid rgba(217,184,103,0.85); }
+  .mast-ab, .ins-band .mast { margin: 0 0 28px; }
+  @media (max-width: 720px) { .mast-ab, .ins-band .mast { margin-bottom: 20px; } }
+  #spot-h, #peak-h, #dd-h, #hac-h, #faq-h, .leads-head h2, h2.pillar-intro, #mk2-stand-h, #mk2-snap-h, #fw-h { font-family: var(--serif) !important; font-weight: 700 !important; font-size: var(--t-sec) !important; line-height: 1.15 !important; letter-spacing: -0.01em !important; text-transform: none !important; }
+  #mk-title, .briefing .peak-lead .note-h { font-family: var(--serif) !important; font-weight: 700 !important; font-size: var(--t-story) !important; line-height: 1.15 !important; letter-spacing: -0.01em !important; }
 </style>
 </head>
 <body>
@@ -2412,10 +2692,9 @@
   <div class="wrap" id="sn-list">
     <a href="#top" aria-current="true">Home</a>
     <a href="/insights/">Insights</a>
-    <a href="#agentic">Agentic Automation</a>
-    <a href="#controls">AI Controls</a>
-    <a href="#briefing">Treasury Today</a>
+    <a href="#briefing">Briefing</a>
     <a href="#markets">Markets</a>
+    <a href="#agentic">Agents &amp; Controls</a>
     <a href="#about">About</a>
   </div>
   <button type="button" class="secnav-arrow prev" aria-label="Show earlier menu items"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.2"/></svg></button>
@@ -2425,21 +2704,17 @@
 <nav class="tabbar" aria-label="Main sections">
   <a href="#top" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg><span>Home</span></a>
   <a href="/insights/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h4"/></svg><span>Insights</span></a>
+  <a class="tb-today" href="#briefing"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h12v13a2 2 0 0 0 2 2H6a2 2 0 0 1-2-2z"/><path d="M16 9h4v9a2 2 0 0 1-4 0"/><path d="M7.5 9h5M7.5 12.5h5M7.5 16h3.5"/></svg><span>Brief</span></a>
+  <a href="#markets"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19h16"/><path d="M5 15l4-4 3 3 6-7"/><path d="M15 7h3v3"/></svg><span>Markets</span></a>
   <a href="#agentic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="5" r="2.2"/><circle cx="5" cy="18" r="2.2"/><circle cx="19" cy="18" r="2.2"/><path d="M12 7.2v4.3M12 11.5l-5.6 4.7M12 11.5l5.6 4.7"/></svg><span>Agents</span></a>
-  <a href="#controls"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.2-7 10-4-1.8-7-5.5-7-10V6z"/><path d="M8.8 12.2l2.2 2.2 4.2-4.4"/></svg><span>Controls</span></a>
-  <button type="button" class="tb-more-btn" aria-expanded="false" aria-controls="tb-more"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h4l2.5-6 4 12 2.5-6H21"/></svg><span>Pulse</span></button>
   <a href="#about"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.6"/><path d="M5 20c1.2-3.7 3.9-5.6 7-5.6s5.8 1.9 7 5.6"/></svg><span>About</span></a>
 </nav>
-<div class="tb-more" id="tb-more" hidden>
-  <p class="tb-more-h">Pulse<span class="tb-date"></span></p>
-  <a href="#briefing"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h12v13a2 2 0 0 0 2 2H6a2 2 0 0 1-2-2z"/><path d="M16 9h4v9a2 2 0 0 1-4 0"/><path d="M7.5 9h5M7.5 12.5h5M7.5 16h3.5"/></svg><span>Treasury Today</span></a>
-  <a href="#markets"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19h16"/><path d="M5 15l4-4 3 3 6-7"/><path d="M15 7h3v3"/></svg><span>Markets</span></a>
-</div>
 
 <main id="main">
 
   <!-- ===== INTRO (full-bleed) ===== -->
   <section class="intro" id="top" data-view="top" aria-labelledby="front-h">
+    <span id="pulse" aria-hidden="true"></span><!-- Pulse was removed (owner, 13 Dec 2026); old /#pulse links land on Home here. -->
     <canvas class="field" aria-hidden="true"></canvas>
     <div class="intro-shade"></div>
     <div class="intro-glow" aria-hidden="true"><span></span></div>
@@ -2454,6 +2729,18 @@
       <!--SPOTLIGHT-START-->
         <div class="spot" aria-labelledby="spot-h"><div class="spot-top"><h2 id="spot-h" class="spot-h">Spotlight</h2><a class="spot-all" href="/insights/">See all insights</a></div><div class="sp-wrap"><ul class="sp-row"><li><a class="sp has-ico" href="/articles/own-cash-before-borrowing/"><span class="sp-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><g stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c3 4 6 7.2 6 10.5A6 6 0 0 1 6 13.5C6 10.2 9 7 12 3z"/><path d="M9.5 14.5a2.6 2.6 0 0 0 2.5 2.2"/></g></svg></span><span class="sp-c"><span class="sp-k">Article 06</span><span class="sp-t">Your Subsidiaries are sitting on cash. So why is the Group still borrowing?</span></span><svg class="sp-arr" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a></li><li><a class="sp has-ico" href="/articles/hk-tokenised-bonds/"><span class="sp-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><g stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9.5 12 4l9 5.5M4.5 20h15M6.5 11v6.5M10 11v6.5M14 11v6.5M17.5 11v6.5"/></g></svg></span><span class="sp-c"><span class="sp-k">Article 05</span><span class="sp-t">A Bond Trade Can Now Settle While Your Treasury Team Is Asleep</span></span><svg class="sp-arr" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a></li><li><a class="sp has-ico" href="/articles/ai-agent-negotiated-treasury-trade/"><span class="sp-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><g stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="6" r="2"/><circle cx="19" cy="6" r="2"/><circle cx="12" cy="18" r="2"/><circle cx="12" cy="10" r="1.6"/><path d="M6.7 7.1 10.6 9.3M17.3 7.1 13.4 9.3M12 11.6V16"/></g></svg></span><span class="sp-c"><span class="sp-k">Article 04</span><span class="sp-t">An AI Agent Just Negotiated a Treasury Trade With Another AI Agent</span></span><svg class="sp-arr" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a></li><li><a class="sp sp-end" href="/insights/"><span class="sp-c"><span class="sp-k">All Insights</span><span class="sp-t">See all 6 articles</span></span><svg class="sp-arr" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a></li></ul><button type="button" class="sp-nav prev" aria-label="Previous articles" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2"/></svg></button><button type="button" class="sp-nav next" aria-label="More articles" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2"/></svg></button></div></div>
         <!--SPOTLIGHT-END-->
+    </div>
+  </section>
+
+  <!-- ===== TODAY IN TREASURY (Home, slim) ===== -->
+  <section class="peak td" id="today" data-view="top" aria-labelledby="peak-h">
+    <div class="wrap">
+      <div class="kicker">Today's Briefing</div>
+      <h2 id="peak-h">What moved in Treasury and Finance today.</h2>
+      <span class="today-date"></span>
+      <p class="td-ai">AI-generated summaries of public sources, not the author&rsquo;s analysis.</p>
+      <ol class="today-list"></ol>
+      <div class="peak-links"><a class="peak-all" href="#briefing">Read the full briefing<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2"/></svg></a><a class="peak-mk" href="#markets">Today&rsquo;s markets view</a></div>
     </div>
   </section>
 
@@ -2476,12 +2763,16 @@
     </div>
   </section>
 
+  <!-- ===== AGENTS & CONTROLS (Home, owner 13 Dec 2026): the two teasers in one block, agents first ===== -->
+  <div class="hac" id="hac" data-view="top" role="region" aria-labelledby="hac-h">
+    <div class="wrap hac-head"><h2 id="hac-h">Agents &amp; Controls</h2></div>
+
   <!-- ===== WHERE AGENTS FIT (Home, compact) ===== -->
-  <section class="hag hag-min hag2" id="agents" data-view="top" aria-labelledby="hag-h">
+  <section class="hag hag-min hag2" id="agents">
     <div class="wrap hag2-grid">
       <div>
         <div class="kicker">Where Agents fit</div>
-        <h2 id="hag-h">Agents do the work; people keep the authority.</h2>
+        <h3 class="hac-t" id="hag-h">Agents do the work; people keep the authority.</h3>
         <p class="am-line">A proposed map: 22 Agents across 124 functions. None would act alone; each would report to a named person.</p>
         <a class="am-go" href="#watch-how">See every Agent, with a 1 minute video<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2"/></svg></a>
       </div>
@@ -2493,10 +2784,10 @@
   </section>
 
   <!-- ===== HOW CONTROL WORKS (Home, compact): tap a step ===== -->
-  <section class="ct" id="trail" data-view="top" aria-labelledby="ct-h">
+  <section class="ct" id="trail">
     <div class="wrap">
       <div class="kicker">How control works</div>
-      <h2 id="ct-h">Every automated step leaves a trail an auditor can follow.</h2>
+      <h3 class="hac-t" id="ct-h">Every automated step leaves a trail an auditor can follow.</h3>
       <p class="ctt-hint">Choose a step.</p>
       <div class="ctt-steps" role="group" aria-label="The five steps of the control trail">
         <button type="button" class="ctt-b" id="ctt-b0" aria-pressed="true" aria-controls="ctt-p0"><span class="n">01</span>Capture</button>
@@ -2529,18 +2820,7 @@
     </div>
   </section>
 
-  <!-- ===== TODAY IN TREASURY (Home, slim) ===== -->
-  <section class="peak td" id="today" data-view="top" aria-labelledby="peak-h">
-    <div class="wrap">
-      <div class="kicker">Today in Treasury</div>
-      <h2 id="peak-h">What moved in Treasury and Finance today.</h2>
-      <span class="today-date"></span>
-      <p class="td-ai">AI-generated summaries of public sources, not the author&rsquo;s analysis.</p>
-      <ol class="today-list"></ol>
-      <div class="peak-links"><a class="peak-all" href="#briefing">Read the full briefing<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2"/></svg></a><a class="peak-mk" href="#markets">Today&rsquo;s markets view</a></div>
-      <div class="td-contact" id="dialogue"><p class="tc-q">Working on AI in Treasury or Finance? Tell me what is working, and what is not.</p><a class="tc-mail" href="mailto:gmenon@theaitreasurer.com?subject=AI%20in%20Treasury%20and%20Finance%3A%20my%20experience">gmenon@theaitreasurer.com</a><p class="tc-note">Personal views, not those of any employer.</p></div>
-    </div>
-  </section>
+  </div>
 
   <!-- ===== FAQ ===== -->
   <section class="faq" id="faq" data-view="top" aria-labelledby="faq-h">
@@ -2556,6 +2836,14 @@
     </div>
   </section>
 
+  <!-- ===== GET IN TOUCH (Home, owner 13 Dec 2026) ===== -->
+  <section class="gt" data-view="top" aria-label="Get in touch">
+    <div class="wrap">
+      <div class="kicker">Get in touch</div>
+      <div class="td-contact" id="dialogue"><p class="tc-q">Working on AI in Treasury or Finance? Tell me what is working, and what is not.</p><a class="tc-mail" href="mailto:gmenon@theaitreasurer.com?subject=AI%20in%20Treasury%20and%20Finance%3A%20my%20experience">gmenon@theaitreasurer.com</a><p class="tc-note">Personal views, not those of any employer.</p></div>
+    </div>
+  </section>
+
   <aside class="next-band" data-view="top" aria-label="Next section">
     <div class="wrap"><a href="/insights/"><span class="nb-copy"><span class="kicker">Next</span><span class="nb-t">Insights</span><span class="nb-d">Every article in one place, newest first.</span></span><span class="nb-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></a></div>
   </aside>
@@ -2566,12 +2854,15 @@
     <div class="wrap">
       <div class="sec-head">
         <div>
-          <h2 id="brief-h">Treasury Today</h2>
+          <div class="mast mast-br">
+            <p class="mast-kick">The AI Treasurer &middot; Daily</p>
+            <h2 id="brief-h" class="mast-t">Briefing</h2>
+            <p class="mast-date" id="brief-date"><!--DATELINE--></p>
+            <div class="mast-rule" aria-hidden="true"></div>
+            <p class="mast-sum" id="brief-sum" hidden></p>
+          </div>
           <p class="brief-tag">Today&rsquo;s top AI, Treasury and Finance stories, from every market</p>
           <p class="brief-ai">Summaries and implications are AI-generated, checked by a second model and not reviewed by hand. They are not the author&rsquo;s personal analysis.</p>
-          <div class="dateline">
-            <!--DATELINE-->
-          </div>
           <div class="peak-lead"><div class="kicker">Today&rsquo;s Lead &middot; AI-generated</div><div class="note">
             <!--EDITOR_NOTE-->
           </div></div>
@@ -2713,46 +3004,88 @@
         </g>
       </svg>
       <div class="wrap">
-        <div class="mk2" id="mk2">
-          <div class="mk2-kick"><b>Rates, Money Markets and FX</b><span><span class="mk2-dot" aria-hidden="true"></span><span id="mk2-asof">Data refreshed every morning</span></span></div>
-          <h2 class="mk2-hl" id="mk-title">Rates rising, the dollar firmer, crude near $95.</h2>
-          <div class="mk2-tagline"><span class="mk2-tag">AI generated</span>Headline and summary written from the data of <span id="mk2-written">Sunday 29 November 2026</span>. Not investment advice.</div>
+        <div class="mast mast-mk">
+          <p class="mast-kick">The AI Treasurer &middot; Markets</p>
+          <h2 class="mast-t" id="mk-h">Markets</h2>
+          <p class="mast-date"><span class="mk2-dot" aria-hidden="true"></span><span id="mk2-asof">Data refreshed every morning</span></p>
+          <div class="mast-rule" aria-hidden="true"></div>
+        </div>
+        <div class="mk2 mk2-pending" id="mk2" data-sub="today">
+          <div class="mk2-top">
+            <div class="mk2-kick"><b>Rates, Money Markets and FX</b></div>
+            <div class="mk2-ts" id="mk2-ts" data-mkp="today">
+              <p class="mk2-ts-lbl" id="mk2-ts-lbl">Top story</p>
+              <div class="mk2-hl-meta mk2-ts-meta" id="mk2-ts-meta"></div>
+              <h2 class="mk2-hl mk2-ts-h" id="mk-title">Top story updating.</h2>
+              <p class="mk2-hl-w mk2-ts-w" id="mk2-ts-w" hidden><span class="mk2-hl-wl">Why it matters</span><span class="mk2-hl-wt"></span></p>
+            </div>
+            <p class="mk2-tagline"><span class="mk2-tag">AI generated</span> Top story and summary written from the data of <span id="mk2-written">Sunday 29 November 2026</span>. Not investment advice.</p>
+            <div class="mk2-stale" id="mk2-stale" hidden></div>
+            <div class="mk2-upd" role="status">Market summary updating</div>
+          </div>
 
-          <div class="mk2-lbl" style="margin-top:26px">Show me what matters if my business is</div>
-          <div class="mk2-prof" role="group" aria-label="Choose your view">
+          <nav class="mk2-sbar" id="mk2-sbar" aria-label="Markets sections"><div class="mk2-sbar-in" role="tablist" aria-label="Markets sections"><a role="tab" href="#markets" data-sub="today" aria-selected="true">Top story</a><a role="tab" href="#markets-snapshot" data-sub="snap" aria-selected="false">Snapshot</a><a role="tab" href="#markets-policy" data-sub="policy" aria-selected="false">Policy rates</a><a role="tab" href="#markets-money" data-sub="money" aria-selected="false">Money markets</a><a role="tab" href="#markets-fx" data-sub="fx" aria-selected="false">Currencies</a><a role="tab" href="#markets-crude" data-sub="crude" aria-selected="false">Crude</a><a role="tab" href="#markets-qatar" data-sub="qatar" aria-selected="false">Qatar</a><a role="tab" href="#markets-charts" data-sub="charts" aria-selected="false">Charts</a></div></nav>
+
+          <section class="mk2-stand mk2-hls" id="mk2-also" data-mkp="today" aria-labelledby="mk2-stand-h" hidden>
+            <div class="mk2-stand-h"><h3 class="mk2-lbl" id="mk2-stand-h">Also today</h3><span class="mk2-tag">AI generated</span></div>
+            <div id="mk2-hl-list"></div>
+          </section>
+
+          <div class="mk2-lbl mk2-prof-lbl" data-mkp="today" style="margin-top:26px">Show me what matters if my business is</div>
+          <div class="mk2-prof" data-mkp="today" role="group" aria-label="Choose your view">
             <button type="button" data-p="cash" aria-pressed="true">Surplus cash</button>
             <button type="button" data-p="qeq" aria-pressed="false">Qatar equities</button>
             <button type="button" data-p="exp" aria-pressed="false">Energy exporter</button>
             <button type="button" data-p="imp" aria-pressed="false">Energy importer</button>
           </div>
-          <div class="mk2-hero">
+          <div class="mk2-hero" data-mkp="today">
             <div class="mk2-panel" aria-live="polite">
               <div class="mk2-lbl" style="color:#D9B867">Your one action this week</div>
               <div class="mk2-act" id="mk2-act"></div>
               <div id="mk2-body"></div>
               <div class="mk2-cta"><a class="mk2-btn" id="mk2-cta" href="#mk2-pol"></a><span class="mk2-tag">AI generated</span><span>Not investment advice.</span></div>
             </div>
-            <div class="mk2-panel">
-              <div class="mk2-lbl" style="display:flex;align-items:center;gap:10px">Where markets stand <span class="mk2-tag" style="text-transform:none;letter-spacing:0">AI generated</span></div>
-              <div class="mk2-brief">
-                <div data-row="rates"><b>Rates</b><span>The Fed, ECB, BoE and RBI each raised by 25bp at their last decision. QCB followed the Fed on 17 Sep.</span></div>
-                <div data-row="currencies"><b>Currencies</b><span>In four weeks the dollar rose against most currencies: AUD down 5.1%, GBP down 2.1%, EUR down 1.9%, JPY down 1.4%. The rupee rose 2.1%; the yuan was flat.</span></div>
-                <div><b>Riyal</b><span>Fixed at 3.64 to the dollar, so riyal costs follow dollar rates.</span></div>
-                <div data-row="crude"><b>Crude</b><span>Brent was $95.44 on 27 Nov, below the $117.64 peak of 30 Oct and above about $72 before the war.</span></div>
-                <div data-row="qatar"><b>Qatar</b><span>QCB repo at 4.35% sits 40bp above SOFR at 3.95%. The QE index held near 10,000, down 0.42% in the week to 26 Nov.</span></div>
-              </div>
+          </div>
+
+          <section class="mk2-stand mk2-snap" id="mk2-snap" data-mkp="snap" aria-labelledby="mk2-snap-h">
+            <div class="mk2-stand-h"><h3 class="mk2-lbl" id="mk2-snap-h">Market snapshot</h3><span class="mk2-tag">AI generated</span><p class="mk2-stand-sub">Rates, currencies, crude and Qatar at a glance. Not investment advice.</p></div>
+            <div class="mk2-brief">
+                <article class="mk2-card mk2-key" data-card="rates" data-row="rates">
+                  <div class="mk2-ch"><span class="mk2-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 9.5 12 4l9 5.5"/><path d="M5.5 10v8M10 10v8M14 10v8M18.5 10v8"/><path d="M3.5 20.5h17"/></svg></span><b>Rates</b><span class="mk2-chip" hidden></span></div>
+                  <div class="mk2-fr" hidden><div class="mk2-fig"><span class="mk2-big"></span><span class="mk2-cap"></span></div></div>
+                  <div class="mk2-ai">The Fed, ECB, BoE and RBI each raised by 25bp at their last decision. QCB followed the Fed on 17 Sep.</div>
+                  <div class="mk2-src" hidden></div>
+                </article>
+                <article class="mk2-card" data-card="currencies" data-row="currencies">
+                  <div class="mk2-ch"><span class="mk2-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 8.5h14.5l-3.5-3.5"/><path d="M20 15.5H5.5L9 19"/></svg></span><b>Currencies</b><span class="mk2-chip" hidden></span></div>
+                  <div class="mk2-fr" hidden><div class="mk2-fig"><span class="mk2-big"></span><span class="mk2-cap"></span></div></div>
+                  <div class="mk2-ai">In four weeks the dollar rose against most currencies: AUD down 5.1%, GBP down 2.1%, EUR down 1.9%, JPY down 1.4%. The rupee rose 2.1%; the yuan was flat.</div>
+                  <div class="mk2-src" hidden></div>
+                </article>
+                <article class="mk2-card" data-card="crude" data-row="crude">
+                  <div class="mk2-ch"><span class="mk2-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3.5c3.2 4.6 6 7.7 6 11a6 6 0 0 1-12 0c0-3.3 2.8-6.4 6-11z"/><path d="M9.2 15.2a2.9 2.9 0 0 0 2.6 2.6"/></svg></span><b>Crude</b><span class="mk2-chip" hidden></span></div>
+                  <div class="mk2-fr" hidden><div class="mk2-fig"><span class="mk2-big"></span><span class="mk2-cap"></span></div></div>
+                  <div class="mk2-ai">Brent was $95.44 on 27 Nov, below the $117.64 peak of 30 Oct and above about $72 before the war.</div>
+                  <div class="mk2-src" hidden></div>
+                </article>
+                <article class="mk2-card" data-card="qatar" data-row="qatar">
+                  <div class="mk2-ch"><span class="mk2-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21s-6.5-5.6-6.5-10.6a6.5 6.5 0 0 1 13 0C18.5 15.4 12 21 12 21z"/><circle cx="12" cy="10.4" r="2.3"/></svg></span><b>Qatar</b><span class="mk2-chip" hidden></span></div>
+                  <div class="mk2-fr" hidden><div class="mk2-fig"><span class="mk2-big"></span><span class="mk2-cap"></span></div></div>
+                  <div class="mk2-ai">QCB repo at 4.35% sits 40bp above SOFR at 3.95%. The QE index held near 10,000, down 0.42% in the week to 26 Nov.</div>
+                  <div class="mk2-src" hidden></div>
+                </article>
             </div>
+          </section>
+
+          <div class="mk2-tiles" id="mk2-tiles" data-mkp="money" aria-label="Key numbers"></div>
+
+          <div class="mk2-two mk2-two-pf">
+            <div class="mk2-panel mk2-box" id="mk2-pol" data-mkp="policy"><h3>Policy rate ladder</h3><div class="mk2-sub">Where each central bank sits today. Dashed line: SOFR. Source: central bank releases.</div><div class="mk2-lad" id="mk2-lad"></div></div>
+            <div class="mk2-panel mk2-box" id="mk2-fxb" data-mkp="fx"><h3>Currencies against the dollar</h3><div class="mk2-sub" id="mk2-fx-sub">Change in the last 4 weeks. Source: ECB reference rates.</div><div class="mk2-fx" id="mk2-fx"></div>
+              <div class="mk2-note" id="mk2-fx-note" hidden><span class="mk2-tag">AI generated</span><span class="mk2-nt"></span></div></div>
           </div>
 
-          <div class="mk2-tiles" id="mk2-tiles" aria-label="Key numbers"></div>
-
-          <div class="mk2-two">
-            <div class="mk2-panel mk2-box" id="mk2-pol"><h3>Policy rate ladder</h3><div class="mk2-sub">Where each central bank sits today. Dashed line: SOFR. Source: central bank releases.</div><div class="mk2-lad" id="mk2-lad"></div></div>
-            <div class="mk2-panel mk2-box" id="mk2-fxb"><h3>Currencies against the dollar</h3><div class="mk2-sub" id="mk2-fx-sub">Change in the last 4 weeks. Source: ECB reference rates.</div><div class="mk2-fx" id="mk2-fx"></div>
-              <div class="mk2-note"><span class="mk2-tag">AI generated</span>The dollar gained on most currencies, which raises the riyal cost of euro, sterling and yen payments. Rupee payables got cheaper. The riyal is fixed at 3.64.</div></div>
-          </div>
-
-          <div class="mk2-panel mk2-chart">
+          <div class="mk2-panel mk2-chart" id="mk2-chart" data-mkp="money">
             <div class="mk2-ch-head"><div><h3>Money markets, yields and FX</h3><div class="mk2-sub" id="mk2-ch-sub">Weekly closes.</div></div>
               <div class="mk2-seg" role="group" aria-label="Range"><button type="button" data-r="13" aria-pressed="false">3M</button><button type="button" data-r="26" aria-pressed="true">6M</button><button type="button" data-r="52" aria-pressed="false">1Y</button></div></div>
             <div class="mk2-tabs" role="tablist" aria-label="Series" id="mk2-tabs"></div>
@@ -2760,7 +3093,7 @@
             <div class="mk2-xax" id="mk2-xax"></div>
           </div>
 
-          <div class="mk2-panel mk2-crude" id="mk2-crude">
+          <div class="mk2-panel mk2-crude" id="mk2-crude" data-mkp="crude">
             <div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;align-items:flex-end">
               <div><h3>Crude and Hormuz</h3><div class="mk2-sub" id="mk2-cr-sub">Brent at each reported turning point, against shipping status. Tap a point. Source: news reports.</div></div>
               <div class="mk2-leg"><span><i style="background:#2F7A5B"></i>Ships passing</span><span><i style="background:#5A3A1E"></i>Closed or restricted</span></div>
@@ -2773,18 +3106,15 @@
             </div>
           </div>
 
-          <div class="mk2-qat" id="mk2-qatar">
+          <div class="mk2-qat" id="mk2-qatar" data-mkp="qatar">
             <div class="mk2-panel"><div class="mk2-lbl">QCB rates</div><div class="mk2-qr" id="mk2-qcb"></div><svg id="mk2-qcbs" viewBox="0 0 100 24" preserveAspectRatio="none" aria-hidden="true" style="width:100%;height:28px;display:block;margin-top:10px"></svg><div class="mk2-src" id="mk2-qcb-src" style="margin-top:6px"></div></div>
             <div class="mk2-panel" id="mk2-qe"><div class="mk2-lbl">QE index</div><div style="font-size:30px;font-weight:700;margin-top:8px;font-variant-numeric:tabular-nums">10,509</div><div class="up" style="margin-top:4px">&#9650; 2.13% in the week to 10 Dec</div><div style="font-size:13px;color:#AFC0D8;margin-top:6px"><span class="up">&#9650; 2.5%</span> month to date &middot; <span class="dn">&#9660; 2.4%</span> year to date</div><div style="font-size:13px;color:#AFC0D8;margin-top:8px">Industrials &#9650; 3.2% &middot; Banks and financial services &#9650; 2.0%</div><div style="font-size:13px;color:#AFC0D8;margin-top:4px">Market cap <b style="color:#fff">QR 645.8bn</b> (10 Dec)</div><div class="mk2-src" style="margin-top:10px">Exchange data &middot; 10 Dec 2026</div></div>
             <div class="mk2-panel mk2-qimp"><div class="mk2-lbl" style="display:flex;align-items:center;gap:8px">What it means for Qatar <span class="mk2-tag" style="text-transform:none;letter-spacing:0">AI generated</span></div>
               <div><b>Riyal funding.</b> The peg means QCB rates move with the Fed. Time facility resets around Fed dates.</div>
-              <div><b>Cash placement.</b> QCB repo 4.35% is above SOFR 3.95%. Compare riyal and dollar deposit offers.</div>
-              <div><b>Foreign payments.</b> A firmer dollar raises the riyal cost of euro and sterling bills, and lowers it for rupee bills.</div></div>
+              <div><b>Cash placement.</b> <span id="mk2-qgap"></span>Compare riyal and dollar deposit offers.</div>
+              <div id="mk2-qpay" hidden><b>Foreign payments.</b> <span class="mk2-nt"></span></div></div>
           </div>
-        </div>
-
-
-        <details class="mk2-more" id="mk2-more">
+        <details class="mk2-more" id="mk2-more" data-mkp="charts">
           <summary>All charts, rate history, crude map and live prices</summary>
           <p class="disclaim">Policy rates, benchmark rates and FX reference rates from official sources, refreshed through the day. Each figure links to its source and shows its date. Not live market data and not investment advice.</p>
         <div class="live" aria-label="Live market prices from TradingView">
@@ -2840,6 +3170,7 @@
 
         <div id="mx" aria-live="polite"></div>
         </details>
+        </div>
 
         <div class="mk-foot">
           <p id="mk-note">The Qatari riyal is pegged at QAR 3.64 per USD. USD crosses are derived from ECB euro reference rates. Each exhibit shows its source and the date of its latest figure.</p>
@@ -2852,54 +3183,17 @@
 
 
   <aside class="next-band" data-view="markets" aria-label="Next section">
-    <div class="wrap"><a href="#about"><span class="nb-copy"><span class="kicker">Next</span><span class="nb-t">About</span><span class="nb-d">Who is behind this site, and where to follow along.</span></span><span class="nb-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></a></div>
+    <div class="wrap"><a href="#agentic"><span class="nb-copy"><span class="kicker">Next</span><span class="nb-t">Agents &amp; Controls</span><span class="nb-d">Where AI agents fit in Treasury and Finance, and the control that keeps each one safe.</span></span><span class="nb-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></a></div>
   </aside>
 
-  <!-- ===== FRAMEWORK ===== -->
-  <section class="framework reveal" id="framework" data-view="controls" aria-labelledby="fw-h">
-    <svg class="bg" viewBox="0 0 760 520" aria-hidden="true">
-      <g fill="none">
-        <polyline points="0,460 380,150 760,460" stroke="#2E6AF0" stroke-width="44" opacity="0.35"/>
-        <polyline points="0,380 380,70 760,380" stroke="#2E6AF0" stroke-width="2" opacity="0.5"/>
-        <polyline points="0,340 380,30 760,340" stroke="#B08D3C" stroke-width="2" opacity="0.6"/>
-      </g>
-    </svg>
-    <div class="wrap">
-      <div class="kicker">AI Controls</div>
-      <h2 id="fw-h">Every automated step should leave a trail an auditor can follow</h2>
-      <p class="sub">Five steps for every transaction, four foundations around the system. The test for any AI or automation in Treasury and Finance: can each stage be explained, evidenced and reversed? If not, the speed is borrowed against the next audit.</p>
-      <div class="agv agv-fw"><button type="button" class="agv-go" aria-controls="agv-box-fw" aria-expanded="false"><span class="agv-play" aria-hidden="true"></span><span class="agv-txt">Watch: the five controls<span class="agv-t">2.5 minutes, with sound</span></span></button>
-        <div class="agv-box" id="agv-box-fw" hidden><video controls playsinline preload="none" poster="/media/ctrl-capture.jpg" width="1080" height="1080" data-playlist="capture,match,flag,approve,post"><source src="/media/ctrl-capture.mp4" type="video/mp4"></video><p class="agv-note">Plays the five control steps in order: Capture, Match, Flag, Approve, Post. Illustrative framework, aligned with COSO.</p></div></div>
-      <div class="agv agv-case" hidden><button type="button" class="agv-go" aria-controls="agv-box-case" aria-expanded="false"><span class="agv-play" aria-hidden="true"></span><span class="agv-txt">Watch: the case study<span class="agv-t">2 minutes, with sound</span></span></button>
-        <div class="agv-box" id="agv-box-case" hidden><video controls playsinline preload="none" poster="/media/case-study.jpg?v=2" width="1080" height="1080"><source src="/media/case-study.mp4?v=5" type="video/mp4"></video><p class="agv-note">Illustrative example: one supplier payment through the five controls.</p></div></div>
-      <div class="fwx" id="fwx" hidden></div>
-      <div class="fw-static">
-      <div class="fw-label"><span>For every transaction</span><b>The control trail</b><small>COSO: control activities &middot; information &amp; communication</small></div>
-      <ol class="trail">
-        <li><span class="n">01</span><span class="step">Capture</span><span class="why">Data arrives from a known, authorised source, with completeness totals checked. Emails and PDFs are screened for hidden instructions before any Agent acts on them.</span><span class="q"><b>The auditor asks</b>Where did this data come from, and is all of it here?</span></li>
-        <li><span class="n">02</span><span class="step">Match</span><span class="why">Rules or AI models pair items. The checking rules, AI model and AI instruction versions are recorded, and amounts are recalculated independently.</span><span class="q"><b>The auditor asks</b>Why were these two items paired, and by which version?</span></li>
-        <li><span class="n">03</span><span class="step">Flag</span><span class="why">Low-confidence results become exceptions. Exceptions are logged and aged, never silently cleared.</span><span class="q"><b>The auditor asks</b>What didn't match, and how long has it been open?</span></li>
-        <li><span class="n">04</span><span class="step">Approve</span><span class="why">A named person approves, at a level set by risk. The Agent that proposes an action can never approve it.</span><span class="q"><b>The auditor asks</b>Who accepted it, and were they independent?</span></li>
-        <li><span class="n">05</span><span class="step">Post</span><span class="why">The approved result is recorded in its system of record (the ledger, the forecast or master data), with the sources, AI model version and approver attached. Ledger entries follow IFRS.</span><span class="q"><b>The auditor asks</b>Does what was recorded trace back to source?</span></li>
-      </ol>
-      <div class="fw-label"><span>Around the system</span><b>Four foundations</b><small>COSO: control environment &middot; risk assessment &middot; control activities &middot; monitoring</small></div>
-      <ul class="found">
-        <li><span class="f-name">Govern</span><span class="f-coso">Control environment &middot; risk assessment</span><span class="why">A register of every AI use, including tools and workflows staff build themselves: owner, risk tier, intended use, limits and impact on financial reporting. For any outside AI provider: the contract, how it may use your data, its assurance reports and an exit plan. Where those reports say little about the AI itself, close the gap with contract terms and your own testing.</span><span class="q"><b>The auditor asks</b>Which AI is in use, and who owns it?</span></li>
-        <li><span class="f-name">Access</span><span class="f-coso">Control activities</span><span class="why">Each Agent has its own identity and only the rights it needs. No shared logins, and bank or vendor master-data changes are verified independently. Personal data, such as payroll and customer records, is kept to the minimum the task needs.</span><span class="q"><b>The auditor asks</b>What can this Agent do, and who granted it?</span></li>
-        <li><span class="f-name">Change</span><span class="f-coso">Control activities</span><span class="why">AI instructions (prompts), AI models and settings are change-controlled like code: written by one person, approved by another, tested and logged. An update the AI provider makes to its model counts as a change too: ask for notice, and retest before it reaches live work.</span><span class="q"><b>The auditor asks</b>What changed, and who signed it off?</span></li>
-        <li><span class="f-name">Monitor</span><span class="f-coso">Monitoring activities</span><span class="why">Volumes, overrides, validation failures, exception ageing and drift are tracked, with the Agent&rsquo;s access removed and work returned to the manual route when limits are breached. When an Agent gets something wrong, the error is corrected, the cause is fixed and the incident is recorded.</span><span class="q"><b>The auditor asks</b>How would you know if it went wrong?</span></li>
-      </ul>
-      </div>
-      <p class="note">Illustrative framework, aligned with COSO&rsquo;s Internal Control&mdash;Integrated Framework and its 2026 guidance on internal control over generative AI. It describes a control approach, not a specific system or result.</p>
-      <p class="note">Adopting Agents? The nine readiness checks are on <a href="#ag-golive">Agentic Automation</a>.</p>
-    </div>
-  </section>
-
-
-
-  <aside class="next-band" data-view="controls" aria-label="Next section">
-    <div class="wrap"><a href="#briefing"><span class="nb-copy"><span class="kicker">Next</span><span class="nb-t">Treasury Today</span><span class="nb-d">The stories that matter for Treasury and Finance today.</span></span><span class="nb-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></a></div>
-  </aside>
+  <!-- ===== AGENTS & CONTROLS (owner, 13 Dec 2026): one tab. Agentic Automation first, AI Controls beneath it.
+       The two parts keep their view names ('agentic', 'controls'), so #agentic and #controls still work. ===== -->
+  <header class="agc-head" data-view="agentic" aria-labelledby="agc-h">
+    <div class="wrap mast"><p class="mast-kick">The AI Treasurer &middot; Framework</p><h2 id="agc-h" class="mast-t">Agents &amp; Controls</h2><p class="mast-sf" id="ag-h">AI Agents across Treasury and Finance. Each one reports to a person.</p><p class="mast-date">Where AI Agents fit in Treasury and Finance, and the controls that keep each one safe.</p><div class="mast-rule" aria-hidden="true"></div></div>
+  </header>
+  <nav class="agc-seg" data-view="agentic" aria-label="Agents and Controls">
+    <div class="wrap"><div class="agc-pill"><a href="#agentic" aria-current="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="5" r="2.2"/><circle cx="5" cy="18" r="2.2"/><circle cx="19" cy="18" r="2.2"/><path d="M12 7.2v4.3M12 11.5l-5.6 4.7M12 11.5l5.6 4.7"/></svg><span class="agc-t"><b>Agents</b><small>What AI does</small></span></a><a href="#controls" aria-current="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7.5 3v5.5c0 4.6-3.2 8.3-7.5 9.5-4.3-1.2-7.5-4.9-7.5-9.5V6L12 3z"/><path d="M8.6 12.2l2.4 2.4 4.6-4.8"/></svg><span class="agc-t"><b>Controls</b><small>How you stay in charge</small></span></a></div></div>
+  </nav>
 
   <!-- ===== AGENTIC AUTOMATION ===== -->
   <section class="agentic ag2 ag3 reveal" id="agentic" data-view="agentic" aria-labelledby="ag-h">
@@ -2910,7 +3204,6 @@
 </svg>
       <div class="wrap ag-hero-in">
         <div class="ag-eye">Agentic Automation</div>
-        <h2 id="ag-h">AI Agents across Treasury and Finance. Each one reports to a person.</h2>
         <p class="ag-lede">Each Agent has a job description: what it does, what it may never do, and what the auditor will check.</p>
         <ul class="agk"><li><b>22</b><span>Agents, grouped into six jobs plus Oversight</span></li><li><b>124</b><span>functions across Treasury and Finance</span></li><li><b>0</b><span>left to an Agent alone. A person is always in the loop.</span></li></ul>
         <p class="ag-gl" style="font-size:.82rem;line-height:1.5;color:#C9D2DE;margin:10px 0 0">Counts and levels are the author&rsquo;s proposals.</p>
@@ -3138,7 +3431,7 @@
   root.querySelectorAll('.ag-x').forEach(function (b) {
     b.addEventListener('click', function () {
       var li = b.closest('li'), c = li && li.querySelector('.ag-card');
-      if (c) { toggle(c, false); c.focus({ preventScroll: true }); c.scrollIntoView({ block: 'nearest', behavior: reduce ? 'auto' : 'smooth' }); }
+      if (c) { toggle(c, false); c.focus({ preventScroll: true }); c.scrollIntoView({ block: 'nearest', behavior: 'auto' }); }
     });
   });
   if (/^#ag-p-[a-z0-9-]+$/.test(location.hash)) { var dc = root.querySelector('.ag-card[data-p="' + location.hash.slice(1) + '"]'); if (dc) toggle(dc, true); }
@@ -3158,7 +3451,7 @@
       var sel = $('ag-fa'), v = a.getAttribute('data-area');
       for (var i = 0; i < sel.options.length; i++) if (sel.options[i].text === v) sel.selectedIndex = i;
       close();
-      (document.getElementById('ag-pack')||document.body).scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+      (document.getElementById('ag-pack')||document.body).scrollIntoView({ behavior: 'auto', block: 'start' });
       setTimeout(function () { $('ag-fn').focus({ preventScroll: true }); }, reduce ? 0 : 500);
     });
   });
@@ -3200,17 +3493,59 @@
 })();
   </script>
 
-  <aside class="next-band" data-view="agentic" aria-label="Next section">
-    <div class="wrap"><a href="#controls"><span class="nb-copy"><span class="kicker">Next</span><span class="nb-t">AI Controls</span><span class="nb-d">Controls that keep pace with automation.</span></span><span class="nb-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></a></div>
+  <!-- ===== FRAMEWORK ===== -->
+  <section class="framework reveal" id="framework" data-view="controls" aria-labelledby="fw-h">
+    <span class="agc-anchor" id="controls" aria-hidden="true"></span>
+    <svg class="bg" viewBox="0 0 760 520" aria-hidden="true">
+      <g fill="none">
+        <polyline points="0,460 380,150 760,460" stroke="#2E6AF0" stroke-width="44" opacity="0.35"/>
+        <polyline points="0,380 380,70 760,380" stroke="#2E6AF0" stroke-width="2" opacity="0.5"/>
+        <polyline points="0,340 380,30 760,340" stroke="#B08D3C" stroke-width="2" opacity="0.6"/>
+      </g>
+    </svg>
+    <div class="wrap">
+      <div class="kicker">AI Controls</div>
+      <h2 id="fw-h">Every automated step should leave a trail an auditor can follow</h2>
+      <p class="sub">Five steps for every transaction, four foundations around the system. The test for any AI or automation in Treasury and Finance: can each stage be explained, evidenced and reversed? If not, the speed is borrowed against the next audit.</p>
+      <div class="agv agv-fw"><button type="button" class="agv-go" aria-controls="agv-box-fw" aria-expanded="false"><span class="agv-play" aria-hidden="true"></span><span class="agv-txt">Watch: the five controls<span class="agv-t">2.5 minutes, with sound</span></span></button>
+        <div class="agv-box" id="agv-box-fw" hidden><video controls playsinline preload="none" poster="/media/ctrl-capture.jpg" width="1080" height="1080" data-playlist="capture,match,flag,approve,post"><source src="/media/ctrl-capture.mp4" type="video/mp4"></video><p class="agv-note">Plays the five control steps in order: Capture, Match, Flag, Approve, Post. Illustrative framework, aligned with COSO.</p></div></div>
+      <div class="agv agv-case" hidden><button type="button" class="agv-go" aria-controls="agv-box-case" aria-expanded="false"><span class="agv-play" aria-hidden="true"></span><span class="agv-txt">Watch: the case study<span class="agv-t">2 minutes, with sound</span></span></button>
+        <div class="agv-box" id="agv-box-case" hidden><video controls playsinline preload="none" poster="/media/case-study.jpg?v=2" width="1080" height="1080"><source src="/media/case-study.mp4?v=5" type="video/mp4"></video><p class="agv-note">Illustrative example: one supplier payment through the five controls.</p></div></div>
+      <div class="fwx" id="fwx" hidden></div>
+      <div class="fw-static">
+      <div class="fw-label"><span>For every transaction</span><b>The control trail</b><small>COSO: control activities &middot; information &amp; communication</small></div>
+      <ol class="trail">
+        <li><span class="n">01</span><span class="step">Capture</span><span class="why">Data arrives from a known, authorised source, with completeness totals checked. Emails and PDFs are screened for hidden instructions before any Agent acts on them.</span><span class="q"><b>The auditor asks</b>Where did this data come from, and is all of it here?</span></li>
+        <li><span class="n">02</span><span class="step">Match</span><span class="why">Rules or AI models pair items. The checking rules, AI model and AI instruction versions are recorded, and amounts are recalculated independently.</span><span class="q"><b>The auditor asks</b>Why were these two items paired, and by which version?</span></li>
+        <li><span class="n">03</span><span class="step">Flag</span><span class="why">Low-confidence results become exceptions. Exceptions are logged and aged, never silently cleared.</span><span class="q"><b>The auditor asks</b>What didn't match, and how long has it been open?</span></li>
+        <li><span class="n">04</span><span class="step">Approve</span><span class="why">A named person approves, at a level set by risk. The Agent that proposes an action can never approve it.</span><span class="q"><b>The auditor asks</b>Who accepted it, and were they independent?</span></li>
+        <li><span class="n">05</span><span class="step">Post</span><span class="why">The approved result is recorded in its system of record (the ledger, the forecast or master data), with the sources, AI model version and approver attached. Ledger entries follow IFRS.</span><span class="q"><b>The auditor asks</b>Does what was recorded trace back to source?</span></li>
+      </ol>
+      <div class="fw-label"><span>Around the system</span><b>Four foundations</b><small>COSO: control environment &middot; risk assessment &middot; control activities &middot; monitoring</small></div>
+      <ul class="found">
+        <li><span class="f-name">Govern</span><span class="f-coso">Control environment &middot; risk assessment</span><span class="why">A register of every AI use, including tools and workflows staff build themselves: owner, risk tier, intended use, limits and impact on financial reporting. For any outside AI provider: the contract, how it may use your data, its assurance reports and an exit plan. Where those reports say little about the AI itself, close the gap with contract terms and your own testing.</span><span class="q"><b>The auditor asks</b>Which AI is in use, and who owns it?</span></li>
+        <li><span class="f-name">Access</span><span class="f-coso">Control activities</span><span class="why">Each Agent has its own identity and only the rights it needs. No shared logins, and bank or vendor master-data changes are verified independently. Personal data, such as payroll and customer records, is kept to the minimum the task needs.</span><span class="q"><b>The auditor asks</b>What can this Agent do, and who granted it?</span></li>
+        <li><span class="f-name">Change</span><span class="f-coso">Control activities</span><span class="why">AI instructions (prompts), AI models and settings are change-controlled like code: written by one person, approved by another, tested and logged. An update the AI provider makes to its model counts as a change too: ask for notice, and retest before it reaches live work.</span><span class="q"><b>The auditor asks</b>What changed, and who signed it off?</span></li>
+        <li><span class="f-name">Monitor</span><span class="f-coso">Monitoring activities</span><span class="why">Volumes, overrides, validation failures, exception ageing and drift are tracked, with the Agent&rsquo;s access removed and work returned to the manual route when limits are breached. When an Agent gets something wrong, the error is corrected, the cause is fixed and the incident is recorded.</span><span class="q"><b>The auditor asks</b>How would you know if it went wrong?</span></li>
+      </ul>
+      </div>
+      <p class="note">Illustrative framework, aligned with COSO&rsquo;s Internal Control&mdash;Integrated Framework and its 2026 guidance on internal control over generative AI. It describes a control approach, not a specific system or result.</p>
+      <p class="note">Adopting Agents? The nine readiness checks are on <a href="#ag-golive">Agentic Automation</a>.</p>
+    </div>
+  </section>
+
+
+
+  <aside class="next-band" data-view="controls" aria-label="Next section">
+    <div class="wrap"><a href="#about"><span class="nb-copy"><span class="kicker">Next</span><span class="nb-t">About</span><span class="nb-d">Who is behind this site, and where to follow along.</span></span><span class="nb-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></a></div>
   </aside>
 
   <!-- ===== CREDENTIALS (blue band) ===== -->
-  <section class="creds reveal" id="about" data-view="about" aria-labelledby="work-top">
+  <section class="creds reveal" id="about" data-view="about" aria-labelledby="about-h">
     <div class="wrap">
       <div class="creds-head">
-        <div class="kicker">About</div>
+        <div class="mast mast-ab"><p class="mast-kick">The AI Treasurer &middot; About</p><h2 id="about-h" class="mast-t">About</h2><p class="mast-sf" id="work-top">Modernising Treasury and Finance through Automation and AI.</p><div class="mast-rule" aria-hidden="true"></div></div>
         <div class="advisor"><img src="/img/ait-gopakumar-headshot.jpg" alt="Gopakumar Menon, CA, CPA, CTP" width="96" height="96" loading="lazy"><div><b>Gopakumar Menon<br>CA, CPA, CTP</b><span>Senior Treasury and Finance Leader<br>AI, Automation and Controls</span></div></div>
-        <h2 id="work-top">Modernising Treasury and Finance through Automation and AI.</h2>
         <p class="creds-sub">Two decades in Financial Controls, Financial Reporting and Treasury.</p>
         <a class="li-btn" href="https://www.linkedin.com/in/gopakumarmenon" target="_blank" rel="noopener">Connect on LinkedIn</a>
       </div>
@@ -3252,12 +3587,20 @@
     var it = itemId ? document.getElementById(itemId) : null;
     // Measure from the panel, not the pinned bar (a pinned bar reports where it is stuck, not where it sits).
     var dest = it || document.getElementById('p-'+key);
-    if (dest) { var h = ((document.querySelector('.secnav')||{}).offsetHeight || 0) + (t ? t.offsetHeight : 0); window.scrollTo({ top: Math.max(0, dest.getBoundingClientRect().top + window.pageYOffset - h - (it ? 16 : 0)), behavior: 'smooth' }); }
+    if (dest) { var h = ((document.querySelector('.secnav')||{}).offsetHeight || 0) + (t ? t.offsetHeight : 0); window.scrollTo({ top: Math.max(0, dest.getBoundingClientRect().top + window.pageYOffset - h - (it ? 16 : 0)), behavior: 'auto' }); }
     if (it) { it.classList.remove('flash'); void it.offsetWidth; it.classList.add('flash'); }
   }
   tabs.forEach(function(b){
-    b.addEventListener('click', function(){ showTab(b.id.replace('t-','')); });
+    b.addEventListener('click', function(){ showTab(b.id.replace('t-','')); if (window.aitSpell) window.aitSpell(); });
   });
+  // A link to one story (for example a Today in Treasury headline opened in a new tab) opens its topic and scrolls to it (owner, 13 Dec 2026).
+  (function(){
+    function open(){
+      var h = location.hash.slice(1), it = /^s-[A-Za-z0-9_-]+$/.test(h) ? document.getElementById(h) : null, pn = it && it.closest('.panel');
+      if (pn) setTimeout(function(){ showTab(pn.id.replace(/^p-/, ''), h); if (window.aitSpell) window.aitSpell(); }, 60);
+    }
+    open(); window.addEventListener('hashchange', open);
+  })();
   document.querySelectorAll('a[data-tab]').forEach(function(a){
     a.addEventListener('click', function(e){ e.preventDefault(); showTab(a.getAttribute('data-tab')); });
   });
@@ -3297,7 +3640,7 @@
       var root = document.documentElement, prev = root.style.scrollBehavior;
       root.style.scrollBehavior = 'auto';
       var start = window.pageYOffset, dist = Math.abs(targetY(el) - start);
-      if (reduce || dist < 2) { window.scrollTo(0, targetY(el)); root.style.scrollBehavior = prev; }
+      if (reduce || dist < 2 || !a.classList.contains('cta-down')) { window.scrollTo(0, targetY(el)); /* instant everywhere but the hero button */ root.style.scrollBehavior = prev; }
       else {
         var dur = Math.min(1100, Math.max(450, dist * 0.22)), t0 = null;
         var stop = function(){ cancelled = true; };
@@ -3337,7 +3680,7 @@
   function row(it, sect){
     var meta, c;
     if (sect==='policy') {
-      meta = e(it.label) + (it.since ? ' &middot; ' + (it.change_bp ? 'moved ' : 'held ') + d(it.since) : '');
+      meta = e(it.label) + (it.since ? ' &middot; ' + (it.change_bp ? 'moved ' : 'held ') + d(it.since) + (it.since_basis==='effective' ? ' (effective)' : '') : '');
       c = it.change_bp===null||it.change_bp===undefined ? '<span class="mk-chg flat">&nbsp;</span>' : (it.change_bp===0 ? '<span class="mk-chg flat">Held</span>' : chg(it.change_bp,'bp'));
     } else {
       meta = 'As of ' + d(it.asof);
@@ -3366,7 +3709,7 @@
         if (bp===0) c = '<span class="tc flat">Unchanged</span>';
         else if (typeof bp==='number') {
           c = '<span class="tc '+(bp>0?'up':'down')+'">'+(bp>0?'&#9650; +':'&#9660; &minus;')+Math.abs(bp)+' bp'
-            + (it.since ? ' &middot; '+sd(it.since) : (p[0]==='money' ? ' &middot; vs prior close' : ''))+'</span>';
+            + (it.since ? ' &middot; '+sd(it.since)+(it.since_basis==='effective' ? ' (effective)' : '') : (p[0]==='money' ? ' &middot; vs prior close' : ''))+'</span>';
         }
         return '<li><span class="l">'+e(p[2])+'</span><span class="r"><span class="v">'+e(val)+'</span>'+c+'</span></li>';
       }).join('');
@@ -3395,10 +3738,14 @@
   function pct(v){ return (Math.round(v*100)/100).toFixed(2)+'%'; }
   function rate(S,p){ return S.range && p[2]!=null ? (Math.round(p[2]*100)/100).toFixed(2)+'&ndash;'+pct(p[1]) : pct(p[1]); }
   function mv(a,b){ var bp = Math.round((a-b)*100); return bp===0 ? 'No change' : (bp>0?'&#9650; +':'&#9660; &minus;')+Math.abs(bp)+' bp'; }
+  // Date rule (owner, 13 Dec 2026): a move is dated by its announcement. The official series give the date a rate
+  // took effect; where policy_history.json maps that to an announcement date it is shown, otherwise "effective".
+  function when(S, day){ var a = S.announced && S.announced[day]; if (a) return 'announced '+d(a)+' (effective '+d(day)+')'; return (S.date_basis==='announced' ? 'announced ' : 'effective ')+d(day); }
+  function dlab(S, day){ var a = S.announced && S.announced[day]; return a ? d(a) : d(day); }
   var NS='http://www.w3.org/2000/svg', H={}, P={}, cur='fed', chart=document.getElementById('pr-chart'), tip, focusIdx=-1;
 
   function li(it){
-    var meta = e(it.label) + (it.since ? ' &middot; ' + (it.change_bp ? 'moved ' : 'held ') + d(it.since) : '');
+    var meta = e(it.label) + (it.since ? ' &middot; ' + (it.change_bp ? 'moved ' : 'held ') + d(it.since) + (it.since_basis==='effective' ? ' (effective)' : '') : '');
     var c = it.change_bp===null||it.change_bp===undefined ? '' : (it.change_bp===0 ? '<span class="mk-chg flat">Held</span>' : '<span class="mk-chg">'+(it.change_bp>0?'&#9650; +':'&#9660; &minus;')+Math.abs(it.change_bp)+' bp</span>');
     return '<li class="'+(it.stale?'mk-stale':'')+'"><div class="mk-l1"><div class="mk-name"><a href="'+e(it.source_url)+'" target="_blank" rel="noopener" title="Source: '+e(it.source_name)+'">'+e(it.bank)+'</a>'+(it.stale?'<span class="mk-flag">Stale</span>':'')+'</div><span class="mk-val">'+e(it.value)+'</span></div><div class="mk-l2"><span class="mk-meta">'+meta+'</span>'+c+'</div></li>';
   }
@@ -3471,7 +3818,7 @@
     chart.onkeydown = function(ev){
       if (ev.key!=='ArrowLeft' && ev.key!=='ArrowRight') return; ev.preventDefault();
       focusIdx = focusIdx<0 ? pts.length-1 : Math.max(0, Math.min(pts.length-1, focusIdx + (ev.key==='ArrowRight'?1:-1)));
-      var p = pts[focusIdx]; show(t(p[0]), S.bank+' '+(focusIdx ? mv(p[1], pts[focusIdx-1][1]).replace(/&#9650; |&#9660; /,'')+', effective ' : 'level on ')+d(p[0]));
+      var p = pts[focusIdx]; show(t(p[0]), S.bank+' '+(focusIdx ? mv(p[1], pts[focusIdx-1][1]).replace(/&#9650; |&#9660; /,'')+', '+when(S, p[0]) : 'level on '+d(p[0])));
     };
     chart.setAttribute('aria-label', title(cur)+'. Chart of '+keys.map(function(q){ return H[q].bank; }).join(', ')+' policy rates since '+d(H._start)+'. Use the left and right arrow keys to step through each '+S.bank+' rate move.');
   }
@@ -3483,11 +3830,11 @@
     document.getElementById('pr-title').textContent = title(k);
     document.getElementById('pr-sub').textContent = 'Policy rate, %, '+mon(H._start)+' to '+mon(S.asof)+'. Highlighted: '+S.label+'. Grey: the other five central banks.';
     document.getElementById('pr-val').innerHTML = c ? e(c.value) : rate(S,last);
-    document.getElementById('pr-lab').innerHTML = e(c ? c.label : S.label) + (prev ? ' &middot; <b>last move '+mv(last[1],prev[1])+'</b>, effective '+d(last[0]) : '');
-    document.getElementById('pr-src').innerHTML = '<span>Source: <a href="'+e(S.source_url)+'" target="_blank" rel="noopener">'+e(S.source_name)+'</a>. '+(S.manual ? 'Compiled from published decisions; dates are effective dates where announced, otherwise announcement dates. Checked to '+d(S.asof)+'.' : 'Official daily series, by effective date, to '+d(S.asof)+'.')+'</span><span>Hover or tap the chart to compare any date.</span>';
+    document.getElementById('pr-lab').innerHTML = e(c ? c.label : S.label) + (prev ? ' &middot; <b>last move '+mv(last[1],prev[1])+'</b>, '+when(S, last[0]) : '');
+    document.getElementById('pr-src').innerHTML = '<span>Source: <a href="'+e(S.source_url)+'" target="_blank" rel="noopener">'+e(S.source_name)+'</a>. '+(S.manual ? 'Compiled from published decisions; '+(S.date_basis==='announced' ? 'dates are announcement dates' : 'dates are effective dates where published, otherwise announcement dates, except moves shown with their announcement date')+'. Checked to '+d(S.asof)+'.' : 'Official daily series, to '+d(S.asof)+'. '+(S.date_basis==='announced' ? 'Dates are decision dates.' : 'Dates are effective dates, except moves shown with their announcement date.'))+'</span><span>Hover or tap the chart to compare any date.</span>';
     var mx = 0.01; for (var j=1;j<pts.length;j++){ mx = Math.max(mx, Math.abs(pts[j][1]-pts[j-1][1])); }
     var rows = ''; for (var i=pts.length-1;i>=0;i--){ var su = S.sources ? (S.sources[pts[i][0]] || '') : ''; var dl = i ? pts[i][1]-pts[i-1][1] : 0; var w = Math.round(Math.abs(dl)/mx*46);
-      rows += '<div class="pr-bar" role="listitem"><div class="bd">'+(su ? '<a href="'+e(su)+'" target="_blank" rel="noopener">'+d(pts[i][0])+'</a>' : d(pts[i][0]))+'</div><div class="bt" title="'+(i ? '' : 'Starting level')+'">'+(i ? '<span class="bf '+(dl>0?'up':'dn')+'" style="width:'+w+'%"></span><span class="bm" style="'+(dl>0?'left:calc(50% + '+w+'% + 6px)':'right:calc(50% + '+w+'% + 6px)')+'">'+mv(pts[i][1],pts[i-1][1])+'</span>' : '<span class="bf st"></span><span class="bm" style="left:calc(50% + 10px)">Starting level</span>')+'</div><div class="br">'+rate(S,pts[i])+'</div></div>'; }
+      rows += '<div class="pr-bar" role="listitem"><div class="bd">'+(su ? '<a href="'+e(su)+'" target="_blank" rel="noopener">'+dlab(S, pts[i][0])+'</a>' : dlab(S, pts[i][0]))+'</div><div class="bt" title="'+(i ? '' : 'Starting level')+'">'+(i ? '<span class="bf '+(dl>0?'up':'dn')+'" style="width:'+w+'%"></span><span class="bm" style="'+(dl>0?'left:calc(50% + '+w+'% + 6px)':'right:calc(50% + '+w+'% + 6px)')+'">'+mv(pts[i][1],pts[i-1][1])+'</span>' : '<span class="bf st"></span><span class="bm" style="left:calc(50% + 10px)">Starting level</span>')+'</div><div class="br">'+rate(S,pts[i])+'</div></div>'; }
     document.querySelector('#pr-moves .pr-bars').innerHTML = rows;
     document.querySelector('#pr-moves summary').textContent = 'Every '+S.bank+' rate move';
     draw();
@@ -3511,7 +3858,7 @@
     document.getElementById('pr-top').hidden = false; document.getElementById('pr-ex').hidden = false; document.getElementById('pr-since').textContent = 'Six central banks since January 2022'; document.getElementById('pr-moves').hidden = false;
     var rest = pol.filter(function(it){ return !H[it.id]; }); also.innerHTML = rest.map(li).join(''); if (!rest.length) also.parentNode.style.display='none';
     select(H.fed ? 'fed' : have[0]);
-    var rt; window.addEventListener('resize', function(){ clearTimeout(rt); rt = setTimeout(draw, 120); });
+    var rt, rw = window.innerWidth; window.addEventListener('resize', function(e){ if (window.innerWidth === rw && !e.aitForce) return; rw = window.innerWidth; clearTimeout(rt); rt = setTimeout(draw, 120); });
     var mkSec = document.getElementById('markets');
     if (window.MutationObserver && mkSec) new MutationObserver(function(){ if (chart.clientWidth) draw(); }).observe(mkSec, {attributes:true, attributeFilter:['class']});
   });
@@ -3620,7 +3967,7 @@
       var keys=Object.keys(h.series).filter(function(k){ var S=h.series[k]; return S.group===c[1] && S.points && S.points.length>1; });
       if (keys.length) draws.push(make({id:c[0], series:h.series, keys:keys, kind:c[2], compare:c[3], start:h.start, latest:latest}));
     });
-    var rt; window.addEventListener('resize', function(){ clearTimeout(rt); rt=setTimeout(function(){ draws.forEach(function(f){ f(); }); },120); });
+    var rt, rw=window.innerWidth; window.addEventListener('resize', function(e){ if (window.innerWidth===rw && !e.aitForce) return; rw=window.innerWidth; clearTimeout(rt); rt=setTimeout(function(){ draws.forEach(function(f){ f(); }); },120); });
     var sec=document.getElementById('markets'); if (window.MutationObserver&&sec) new MutationObserver(function(){ draws.forEach(function(f){ f(); }); }).observe(sec,{attributes:true,attributeFilter:['class']});
   });
 })();
@@ -3681,7 +4028,7 @@
   function move(e){ if (still) return; var r = hero.getBoundingClientRect(); P.tx = (e.clientX - r.left)/r.width; P.ty = (e.clientY - r.top)/r.height; kick(); }
   hero.addEventListener('pointermove', move, {passive:true});
   hero.addEventListener('pointerleave', function(){ if (still) return; P.tx = 0.5; P.ty = 0.5; kick(); });
-  var rt; window.addEventListener('resize', function(){ clearTimeout(rt); rt = setTimeout(function(){ size(); paint(); }, 150); });
+  var rt, rw = window.innerWidth; window.addEventListener('resize', function(){ if (window.innerWidth === rw) return; rw = window.innerWidth; clearTimeout(rt); rt = setTimeout(function(){ size(); paint(); }, 150); });
   document.addEventListener('visibilitychange', function(){ if (!document.hidden && reveal < 1) kick(); });
   var shown = false;
   function replay(){ if (still) return; reveal = 0; t0 = 0; P.x = P.tx = 0.5; P.y = P.ty = 0.5; kick(); }
@@ -3856,13 +4203,13 @@ if (document.readyState === 'loading') document.addEventListener('DOMContentLoad
   var row = w.querySelector('.sp-row'), pv = w.querySelector('.sp-nav.prev'), nx = w.querySelector('.sp-nav.next');
   function step(){ var li = row.querySelector('li'); return li ? li.getBoundingClientRect().width : row.clientWidth / 3; }
   function upd(){ var max = row.scrollWidth - row.clientWidth; pv.hidden = row.scrollLeft < 4; nx.hidden = max < 4 || row.scrollLeft > max - 4; }
-  pv.addEventListener('click', function(){ row.scrollBy({ left: -step(), behavior: 'smooth' }); });
-  nx.addEventListener('click', function(){ row.scrollBy({ left: step(), behavior: 'smooth' }); });
+  pv.addEventListener('click', function(){ row.scrollBy({ left: -step(), behavior: 'auto' }); });
+  nx.addEventListener('click', function(){ row.scrollBy({ left: step(), behavior: 'auto' }); });
   /* dots: one per article, the current one in gold; tapping a dot goes to that article */
   var lis = row.querySelectorAll('li'), dots = document.createElement('div'); dots.className = 'sp-dots';
   dots.setAttribute('role', 'group'); dots.setAttribute('aria-label', 'Spotlight articles');
   [].forEach.call(lis, function(li, i){ var b = document.createElement('button'); b.type = 'button'; b.setAttribute('aria-label', 'Show article ' + (i + 1) + ' of ' + lis.length);
-    b.addEventListener('click', function(){ row.scrollTo({ left: li.offsetLeft - row.firstElementChild.offsetLeft, behavior: 'smooth' }); }); dots.appendChild(b); });
+    b.addEventListener('click', function(){ row.scrollTo({ left: li.offsetLeft - row.firstElementChild.offsetLeft, behavior: 'auto' }); }); dots.appendChild(b); });
   w.parentNode.insertBefore(dots, w.nextSibling);
   function cur(){ var best = 0, d = 1e9; [].forEach.call(lis, function(li, i){ var x = Math.abs(li.getBoundingClientRect().left - row.getBoundingClientRect().left); if (x < d) { d = x; best = i; } });
     if (row.scrollLeft > row.scrollWidth - row.clientWidth - 4) best = lis.length - 1;
@@ -3925,48 +4272,63 @@ document.querySelectorAll('.mk-fold .mk-tog').forEach(function(b){
   function firstSentence(t){ t = (t || '').replace(/\s+/g, ' ').trim(); var m = t.match(/^.{40,}?[.!?](?=\s+[A-Z0-9'\u2018\u201C(]|$)/); return m ? m[0] : t; }
   items.forEach(function(it, i){
     var a = it.querySelector('.cite a'), h = it.querySelector('h4'), t = it.querySelector('.topic');
-    var click = a ? a.getAttribute('onclick') : "showTab('ai');return false;";
-    var m = /showTab\('[a-z_]+',\s*'([^']+)'/.exec(click || ''), story = m ? document.getElementById(m[1]) : null;
+    var la = it.querySelector('h4 a') || a, click = la ? la.getAttribute('onclick') : '';
+    var m = /showTab\('([a-z_]+)',\s*'([^']+)'/.exec(click || ''), tab = m ? m[1] : 'ai', sid = m ? m[2] : '', story = sid ? document.getElementById(sid) : null;
     var sum = '', src = '';
     if (story) {
       var p = story.querySelector('p'), s = story.querySelector('.cite a[href^="http"]');
       if (p) sum = firstSentence(p.textContent);
       if (s) src = s.textContent.trim();
     }
-    html += '<li><span class="n">0'+(i+1)+'</span><div><div class="topic">'+(t?t.innerHTML:'')+'</div><a href="#" onclick="'+esc(click)+'">'+esc(h?h.textContent:'')+'</a>'
+    html += '<li><span class="n">0'+(i+1)+'</span><div><div class="topic">'+(t?t.innerHTML:'')+'</div><a href="'+(story ? '#'+esc(sid) : '#briefing')+'" data-tab="'+esc(tab)+'" data-item="'+esc(story ? sid : '')+'">'+esc(h?h.textContent:'')+'</a>'
          + (sum ? '<p class="sum">'+esc(sum)+'</p>' : '') + (src ? '<p class="src">Source: '+esc(src)+'</p>' : '') + '</div></li>';
   });
   list.innerHTML = html;
-  var d = document.querySelector('.briefing .sec-head .dateline'), out = document.querySelector('.today-date');
+  // Each headline opens its own story in Treasury Today (for example #s-cash-0). Window capture: the section-view
+  // script stops in-page clicks at document level. A new tab opens the same story through the #s-... hash handler.
+  window.addEventListener('click', function(e){
+    var a = e.target.closest && e.target.closest('.today-list a[data-tab]');
+    if (!a || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || typeof window.showTab !== 'function') return;
+    e.preventDefault(); e.stopPropagation();
+    var item = a.getAttribute('data-item') || null;
+    window.showTab(a.getAttribute('data-tab'), item);
+    if (item && history.replaceState) history.replaceState({ v: 'briefing' }, '', '#' + item);
+    if (window.aitSpell) window.aitSpell();
+  }, true);
+  var d = document.getElementById('brief-date'), out = document.querySelector('.today-date');
   if (d && out) out.textContent = (d.querySelector('b') || d).textContent.trim();
 })();
 </script>
 <script>
-/* Bottom bar: mirror the current section from the menu; More opens Treasury Today, Markets and About. */
+/* Briefing masthead (owner, 13 Dec 2026): story count and read time are computed from the stories this page shows:
+   every Briefing story item, words of its headline, summary and AI implications, at 220 words a minute, rounded up. */
 (function(){
-  var bar = document.querySelector('.tabbar'), sheet = document.getElementById('tb-more'), btn = bar && bar.querySelector('.tb-more-btn'), list = document.getElementById('sn-list');
-  if (!bar || !sheet || !btn) return;
+  var el = document.getElementById('brief-sum'); if (!el) return;
+  var items = document.querySelectorAll('.briefing .panels .item[id^="s-"]'), w = 0;
+  for (var i = 0; i < items.length; i++) {
+    var parts = items[i].querySelectorAll('h4, p, .take');
+    for (var j = 0; j < parts.length; j++) { if (parts[j].closest('.take') && parts[j].tagName === 'P') continue; var t = (parts[j].textContent || '').trim(); if (t) w += t.split(/\s+/).length; }
+  }
+  if (!items.length || !w) return;
+  var m = Math.ceil(w / 220);
+  el.textContent = items.length + (items.length === 1 ? ' story' : ' stories') + ' that matter for Treasury today. \u00b7 ' + m + ' min read';
+  el.setAttribute('data-words', w); el.hidden = false;
+})();
+</script>
+<script>
+/* Bottom bar: mirror the current section from the menu (owner, 13 Dec 2026: Home, Insights, Today, Markets,
+   Agents, About; Controls sits inside the Agents tab). */
+(function(){
+  var bar = document.querySelector('.tabbar'), list = document.getElementById('sn-list');
+  if (!bar) return;
   function key(h){ h = (h || '').replace(/^\//, ''); return h === '' ? '#top' : h; }
-  function open(on){ sheet.hidden = !on; btn.setAttribute('aria-expanded', on ? 'true' : 'false'); }
   function sync(){
     if (!list) return;
-    var a = list.querySelector('a[aria-current]'), k = a ? key(a.getAttribute('href')) : '', inMore = false;
+    var a = list.querySelector('a[aria-current]'), k = a ? key(a.getAttribute('href')) : '';
     bar.querySelectorAll('a').forEach(function(t){ if (key(t.getAttribute('href')) === k) t.setAttribute('aria-current', 'page'); else t.removeAttribute('aria-current'); });
-    sheet.querySelectorAll('a').forEach(function(t){ if (key(t.getAttribute('href')) === k) { t.setAttribute('aria-current', 'page'); inMore = true; } else t.removeAttribute('aria-current'); });
-    if (inMore) btn.setAttribute('data-on', ''); else btn.removeAttribute('data-on');
   }
   function measure(){ document.documentElement.style.setProperty('--tb-h', (bar.offsetHeight || 0) + 'px'); }
   measure(); window.addEventListener('resize', measure);
-  btn.addEventListener('click', function(){ open(sheet.hidden); });
-  // Window capture: the section-view script stops in-page link clicks at document level.
-  window.addEventListener('click', function(e){
-    if (sheet.hidden) return;
-    var t = e.target;
-    if (t.closest && t.closest('#tb-more a')) { open(false); return; }
-    if (!sheet.contains(t) && !btn.contains(t)) open(false);
-  }, true);
-  document.addEventListener('keydown', function(e){ if (e.key === 'Escape' && !sheet.hidden) { open(false); btn.focus(); } });
-  window.addEventListener('popstate', function(){ open(false); });
   if (list && 'MutationObserver' in window) new MutationObserver(sync).observe(list, { subtree: true, attributes: true, attributeFilter: ['aria-current'] });
   sync();
 })();
@@ -3974,7 +4336,7 @@ document.querySelectorAll('.mk-fold .mk-tog').forEach(function(b){
 <script>
 /* Today tab: a gold dot each day until opened (a new briefing is published daily), and no pop-up hint (owner removed it); formerly a one-time hint on a reader's first visit. */
 (function(){
-  var btn = document.querySelector('.tb-more-btn'); if (!btn || !window.matchMedia || !window.matchMedia('(max-width: 720px)').matches) return;
+  var btn = document.querySelector('.tb-today'); if (!btn || !window.matchMedia || !window.matchMedia('(max-width: 720px)').matches) return;
   var d = new Date(), today = d.getFullYear() + '-' + (d.getMonth() + 1) + '-' + d.getDate();
   function get(k){ try { return localStorage.getItem(k); } catch (e) { return '1'; } }
   function put(k, v){ try { localStorage.setItem(k, v); } catch (e) {} }
@@ -3996,7 +4358,6 @@ document.querySelectorAll('.mk-fold .mk-tog').forEach(function(b){
     if ((a.getAttribute('href') || '').charAt(0) === '#') {
       // In-page tabs light up on touch, before the section is drawn (owner, 29 Nov 2026).
       bar.querySelectorAll('a').forEach(function(t){ if (t === a) t.setAttribute('aria-current', 'page'); else t.removeAttribute('aria-current'); });
-      var mb = bar.querySelector('.tb-more-btn'); if (mb) mb.removeAttribute('data-on');
       return;
     }
     bar.querySelectorAll('a').forEach(function(t){ t.classList.toggle('tb-press', t === a); });
@@ -4037,8 +4398,8 @@ document.querySelectorAll('.mk-fold .mk-tog').forEach(function(b){
     nav.classList.toggle('can-prev', row.scrollLeft > 4);
     nav.classList.toggle('can-next', max > 4 && row.scrollLeft < max - 4);
   }
-  nav.querySelector('.secnav-arrow.next').addEventListener('click', function(){ row.scrollBy({ left: row.clientWidth * 0.6, behavior: 'smooth' }); });
-  nav.querySelector('.secnav-arrow.prev').addEventListener('click', function(){ row.scrollBy({ left: -row.clientWidth * 0.6, behavior: 'smooth' }); });
+  nav.querySelector('.secnav-arrow.next').addEventListener('click', function(){ row.scrollBy({ left: row.clientWidth * 0.6, behavior: 'auto' }); });
+  nav.querySelector('.secnav-arrow.prev').addEventListener('click', function(){ row.scrollBy({ left: -row.clientWidth * 0.6, behavior: 'auto' }); });
   row.addEventListener('scroll', update, { passive: true });
   window.addEventListener('resize', update);
   update();
@@ -4052,13 +4413,19 @@ document.querySelectorAll('.mk-fold .mk-tog').forEach(function(b){
 })();
 </script>
 <script>
-/* Section views: each menu item shows only its own section (like app tabs). */
+/* Section views: each menu item shows only its own section (like app tabs).
+   Agents & Controls (owner, 13 Dec 2026) is one tab holding two views, 'agentic' then 'controls': both show together.
+   #agentic lands on the Agents part and #controls on the Controls part. The view names, and data-cur on <html>,
+   stay 'agentic' and 'controls' so tab tracking keeps working. */
 (function(){
   var views = Array.prototype.slice.call(document.querySelectorAll('[data-view]'));
   var links = Array.prototype.slice.call(document.querySelectorAll('.secnav a'));
-  var current = null;
+  var current = null, GROUP = { controls: 'agentic' };
+  function grp(v){ return GROUP[v] || v; }
+  function land(view){ return view === 'controls' ? document.getElementById('controls') : null; }
   function viewOf(id){
     if (!id) return null;
+    if (/^markets-[a-z]+$/.test(id)) return 'markets';
     var el = document.getElementById(id);
     if (el) { var v = el.closest('[data-view]'); return v ? v.getAttribute('data-view') : null; }
     return document.querySelector('[data-view="' + id + '"]') ? id : null;
@@ -4068,19 +4435,20 @@ document.querySelectorAll('.mk-fold .mk-tog').forEach(function(b){
     if (!view) view = 'top';
     document.documentElement.setAttribute('data-cur', view);
     views.forEach(function(s){
-      var on = s.getAttribute('data-view') === view;
+      var on = grp(s.getAttribute('data-view')) === grp(view);
       s.classList.toggle('view-on', on);
       if (on && s.classList.contains('reveal')) s.classList.add('in');
     });
     links.forEach(function(a){
-      if (a.getAttribute('href') === '#' + view) {
+      if (a.getAttribute('href') === '#' + grp(view)) {
         a.setAttribute('aria-current', 'true');
         var p = a.parentNode, r = a.getBoundingClientRect(), pr = p.getBoundingClientRect();
-        if (r.left < pr.left || r.right > pr.right) p.scrollTo({ left: a.offsetLeft - 16, behavior: 'smooth' });
+        if (r.left < pr.left || r.right > pr.right) p.scrollTo({ left: a.offsetLeft - 16, behavior: 'auto' });
       } else a.removeAttribute('aria-current');
     });
     current = view;
     if (view === 'markets') startTicker();
+    try { document.dispatchEvent(new CustomEvent('ait:view', { detail: { view: view } })); } catch (e) {}
   }
   // The TradingView tape freezes after its frame has been hidden (another tab, phone locked, app in background)
   // and does not always resume. Rebuild it whenever Markets comes back into view, at most once every 2 s.
@@ -4107,19 +4475,131 @@ document.querySelectorAll('.mk-fold .mk-tog').forEach(function(b){
     if (!a || e.button !== 0 || e.metaKey || e.ctrlKey) return;
     var id = a.getAttribute('href').slice(1), view = viewOf(id);
     if (!view) return;
-    var isRoot = (id === view);
-    if (view === current && !isRoot) return;          // e.g. "All sections" inside the briefing: let it scroll
+    var isRoot = (id === view), same = current !== null && grp(view) === grp(current);
+    if (same && !isRoot) return;          // e.g. "All sections" inside the briefing: let it scroll
     e.preventDefault(); e.stopPropagation();
     show(view);
+    var tg = isRoot ? land(view) : document.getElementById(id);
+    if (same && isRoot && !tg) tg = document.getElementById(view);   // Agents: the top of the Agentic Automation part
+    if (same) {                           // Agents | Controls inside the one tab: jump straight to the part, just under the sticky bars
+      if (tg) tg.scrollIntoView({ behavior: 'auto', block: 'start' }); else window.scrollTo({ top: 0, behavior: 'auto' });
+      if (history.replaceState) history.replaceState({ v: view }, '', '#' + view);
+      return;
+    }
     window.scrollTo(0, 0);
-    if (!isRoot) { var tg = document.getElementById(id); if (tg) tg.scrollIntoView(); }
-    if (history.pushState) history.pushState({ v: view }, '', view === 'top' ? location.pathname : '#' + view);
+    if (tg) tg.scrollIntoView();
+    if (history.pushState) history.pushState({ v: view }, '', view === 'top' ? location.pathname : '#' + (/^markets-[a-z]+$/.test(id) ? id : view));
   }, true);
-  window.addEventListener('popstate', function(){ show(viewOf(location.hash.slice(1)) || 'top'); window.scrollTo(0, 0); });
+  window.addEventListener('popstate', function(){ var v = viewOf(location.hash.slice(1)) || 'top'; show(v); window.scrollTo(0, 0); var lt = land(v); if (lt) lt.scrollIntoView(); });
   if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
   show(viewOf(location.hash.slice(1)) || 'top');
-  if (location.hash) setTimeout(function(){ window.scrollTo(0, 0); }, 0);
+  if (location.hash) setTimeout(function(){
+    window.scrollTo(0, 0);
+    var lt = land(current); if (!lt) return;
+    lt.scrollIntoView();
+    // fonts, images and the walkthrough above the Controls part can still move it while the page settles:
+    // land again a few times in the first two seconds, unless the reader has started to scroll or tap
+    var moved = false, stop = function(){ moved = true; };
+    ['wheel', 'touchstart', 'keydown', 'pointerdown'].forEach(function(ev){ window.addEventListener(ev, stop, { once: true, passive: true }); });
+    [200, 600, 1200, 2000].forEach(function(ms){ setTimeout(function(){ if (!moved && location.hash === '#controls') lt.scrollIntoView(); }, ms); });
+  }, 0);
   window.showView = function(v){ if (v !== current && history.pushState) history.pushState({ v: v }, '', v === 'top' ? location.pathname : '#' + v); show(v); };
+})();
+</script>
+<script>
+/* Agents | Controls toggle (owner, 13 Dec 2026): jumps between the two parts of the tab (the section-view script
+   handles the click) and lights the part in view. */
+(function(){
+  var seg = document.querySelector('.agc-seg'), fw = document.getElementById('framework'); if (!seg || !fw) return;
+  var aA = seg.querySelector('a[href="#agentic"]'), aC = seg.querySelector('a[href="#controls"]'), lock = 0;
+  function mark(c){ aA.setAttribute('aria-current', c ? 'false' : 'true'); aC.setAttribute('aria-current', c ? 'true' : 'false'); }
+  function spy(){
+    if (!seg.offsetHeight) return;
+    var r = seg.getBoundingClientRect(), sn = document.querySelector('.secnav');
+    seg.classList.toggle('stuck', r.top <= (sn ? sn.getBoundingClientRect().bottom : 0) + 1 && window.scrollY > 0);
+    if (Date.now() < lock) return;
+    mark(fw.getBoundingClientRect().top <= r.bottom + Math.min(160, window.innerHeight * 0.3));
+  }
+  var tk = false;
+  window.addEventListener('scroll', function(){ if (!tk) { tk = true; requestAnimationFrame(function(){ tk = false; spy(); }); } }, { passive: true });
+  window.addEventListener('resize', spy);
+  // a tap lights its half at once; the jump is instant, so the scroll spy takes over again almost straight away
+  seg.addEventListener('click', function(e){ var a = e.target.closest && e.target.closest('a'); if (!a) return; mark(a === aC); lock = Date.now() + 300; setTimeout(spy, 320); }, true);
+  document.addEventListener('ait:view', function(e){ var v = e.detail && e.detail.view; if (v === 'agentic' || v === 'controls') { mark(v === 'controls'); setTimeout(spy, 60); } });
+  spy();
+})();
+</script>
+<script>
+/* Spell out on first visible use in each section (owner, 13 Dec 2026): the first QCB and SOFR a reader can see in a
+   section read "Qatar Central Bank (QCB)" and "Secured Overnight Financing Rate (SOFR)"; later uses keep the short
+   form. A tile that shows the short form with a tooltip (abbr title) counts as the first use. Runs again whenever
+   a section's text is redrawn (window.aitSpell). Figures and wording are not otherwise touched.
+   Markets Top story (owner, 13 Dec 2026): the hero headline and the 'Also today' headlines (.ait-nox) keep the short
+   forms. A term in the hero headline is spelled out in the Top story's 'Why it matters' line if it appears there;
+   otherwise a small muted note under that line lists it ("QCB: Qatar Central Bank"). Either counts as first use. */
+(function(){
+  var TERMS = [['QCB', 'Qatar Central Bank'], ['SOFR', 'Secured Overnight Financing Rate']];
+  var GROUP = { controls: 'agentic' }, SKIP = { SCRIPT: 1, STYLE: 1, NOSCRIPT: 1, TEXTAREA: 1, OPTION: 1, TEMPLATE: 1 };
+  function visible(el, top){
+    for (var n = el; n && n !== top && n.nodeType === 1; n = n.parentNode) {
+      if (SKIP[n.nodeName] || n.hidden || n.namespaceURI === 'http://www.w3.org/2000/svg') return false;
+      var p = n.parentNode; if (p && p.nodeName === 'DETAILS' && !p.open && n.nodeName !== 'SUMMARY') return false;
+      var cs = getComputedStyle(n); if (cs.display === 'none' || cs.visibility === 'hidden') return false;
+    }
+    return true;
+  }
+  function nox(el, top){ for (var n = el; n && n !== top && n.nodeType === 1; n = n.parentNode) if (n.classList && n.classList.contains('ait-nox')) return true; return false; }
+  // first visible use of term t inside root: spell it out, or stop at an existing long form / abbr. Returns true when settled.
+  function first(root, top, t){
+    var re = new RegExp('\\b' + t[0] + '\\b'), w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null), n;
+    while ((n = w.nextNode())) {
+      var v = n.nodeValue; if (v.indexOf(t[0]) < 0 && v.indexOf(t[1]) < 0) continue;
+      if (nox(n.parentNode, top) || !visible(n.parentNode, top)) continue;
+      var ab = n.parentNode.closest ? n.parentNode.closest('abbr[title]') : null, iF = v.indexOf(t[1]), m = re.exec(v);
+      if (ab || (iF > -1 && (!m || iF <= m.index))) return true;
+      if (!m) continue;
+      var x = document.createElement('span'); x.className = 'ait-x'; x.setAttribute('data-short', t[0]); x.textContent = t[1] + ' (' + t[0] + ')';
+      var rest = n.splitText(m.index); rest.nodeValue = rest.nodeValue.slice(t[0].length); rest.parentNode.insertBefore(x, rest);
+      return true;
+    }
+    return false;
+  }
+  function topStory(done){
+    var h = document.getElementById('mk-title'), wl = document.getElementById('mk2-ts-w'), gl = document.getElementById('mk2-ts-gl');
+    if (!h) return;
+    h.classList.add('ait-nox');
+    document.querySelectorAll('#mk2-hl-list .mk2-hl-h').forEach(function(e){ e.classList.add('ait-nox'); });
+    var sec = h.closest('[data-view]'), notes = [];
+    if (wl && !wl.hidden && sec && visible(h, sec)) {
+      var wt = wl.querySelector('.mk2-hl-wt') || wl, ht = h.textContent || '';
+      TERMS.forEach(function(t, i){
+        if (!new RegExp('\\b' + t[0] + '\\b').test(ht)) return;
+        done[i] = true;
+        if (!first(wt, sec, t)) notes.push(t[0] + ': ' + t[1]);
+      });
+    }
+    if (!notes.length) { if (gl) gl.hidden = true; return; }
+    if (!gl) { gl = document.createElement('p'); gl.id = 'mk2-ts-gl'; gl.className = 'mk2-ts-gl ait-nox'; wl.parentNode.insertBefore(gl, wl.nextSibling); }
+    gl.textContent = notes.join(' · '); gl.hidden = false;
+  }
+  function run(){
+    var groups = {}, order = [];
+    document.querySelectorAll('[data-view]').forEach(function(s){ var g = GROUP[s.getAttribute('data-view')] || s.getAttribute('data-view'); if (!groups[g]) { groups[g] = []; order.push(g); } groups[g].push(s); });
+    order.forEach(function(g){
+      var secs = groups[g], done = {};
+      secs.forEach(function(s){ s.querySelectorAll('span.ait-x').forEach(function(x){ var p = x.parentNode; p.replaceChild(document.createTextNode(x.getAttribute('data-short')), x); p.normalize(); }); });
+      if (g === 'markets') topStory(done);
+      TERMS.forEach(function(t, i){
+        if (done[i]) return;
+        for (var k = 0; k < secs.length; k++) if (first(secs[k], secs[k], t)) break;
+      });
+    });
+  }
+  var tm; function soon(){ clearTimeout(tm); tm = setTimeout(function(){ try { run(); } catch (e) {} }, 40); }
+  window.aitSpell = soon;
+  document.addEventListener('ait:view', soon);
+  window.addEventListener('load', function(){ soon(); setTimeout(soon, 1500); });
+  soon();
 })();
 </script>
 <script>
@@ -4514,7 +4994,7 @@ document.querySelectorAll('.mk-fold .mk-tog').forEach(function(b){
     var top0 = parseFloat(host.style.getPropertyValue('--fwx-top')) || 0;
     var dk = dock(), off = top0 + (dk.hidden ? 0 : dk.offsetHeight);
     var r = t.getBoundingClientRect();
-    if (force || r.top < off || r.top > window.innerHeight * 0.6) t.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+    if (force || r.top < off || r.top > window.innerHeight * 0.6) t.scrollIntoView({ behavior: 'auto', block: 'start' });
   }
 
   host.textContent = '';
@@ -4586,7 +5066,7 @@ document.querySelectorAll('.mk-fold .mk-tog').forEach(function(b){
   var again = el('button', 'fwx-btn', 'Start again'); again.type = 'button';
   again.addEventListener('click', function(){ w = 0; resetGaps(); render(true); nudge(); });
   next.addEventListener('click', function(){
-    if (w === 4) { var nb = document.querySelector('.next-band[data-view="controls"] a'); if (nb) nb.click(); else location.hash = '#agentic'; return; }
+    if (w === 4) { var nb = document.querySelector('.next-band[data-view="controls"] a'); if (nb) nb.click(); else location.hash = '#about'; return; }
     w++; render(true); nudge();
   });
   sw.addEventListener('click', function(){ gaps[w] = !gaps[w]; render(false); });
@@ -4695,7 +5175,7 @@ document.querySelectorAll('.mk-fold .mk-tog').forEach(function(b){
 
   var ticking = false, raf = window.requestAnimationFrame ? window.requestAnimationFrame.bind(window) : function(f){ return setTimeout(f, 16); };
   function updateStuck(){
-    var sn = document.querySelector('.secnav'), top0 = sn ? sn.offsetHeight : 0;
+    var sn = document.querySelector('.secnav'), sg = document.querySelector('.agc-seg'), top0 = (sn ? sn.offsetHeight : 0) + (sg ? sg.offsetHeight : 0);
     host.style.setProperty('--fwx-top', top0 + 'px');
     var dk = dock(), other = dk === stepRow ? foundRow : stepRow;
     other.classList.remove('stuck');
@@ -4774,7 +5254,7 @@ document.querySelectorAll('.mk-fold .mk-tog').forEach(function(b){
       if (gaps[w]) { var m = el('div', 'fwx-miss'); m.appendChild(el('b', null, 'What goes wrong without ' + steps[w].name)); m.appendChild(document.createTextNode(S.miss[w])); c.appendChild(m); }
       panel.appendChild(c); panel.appendChild(recBox(S.head, rows));
       if (w === 4) { panel.appendChild(summary()); }
-      back.disabled = w === 0; next.textContent = w === 4 ? 'Next: Agentic Automation \u2192' : 'Next step'; again.hidden = w !== 4;
+      back.disabled = w === 0; next.textContent = w === 4 ? 'Next: About \u2192' : 'Next step'; again.hidden = w !== 4;
       prog.textContent = 'Step ' + (w + 1) + ' of 5';
       sw.setAttribute('aria-checked', String(gaps[w])); swl.textContent = gaps[w] ? steps[w].name + ' control removed. Restore it' : 'Remove the ' + steps[w].name + ' control';
     }
@@ -4838,7 +5318,7 @@ document.querySelectorAll('.mk-fold .mk-tog').forEach(function(b){
     var s = document.querySelector('#ag-map .ag-tools') || document.getElementById('ag-status'); if (!s) return;
     var h = (document.querySelector('.secnav') || {}).offsetHeight || 0, k = document.querySelector('.ag-jump');
     h += (k && getComputedStyle(k).position === 'sticky') ? k.offsetHeight : 0;
-    window.scrollTo({ top: s.getBoundingClientRect().top + window.pageYOffset - h - 12, behavior: 'smooth' });
+    window.scrollTo({ top: s.getBoundingClientRect().top + window.pageYOffset - h - 12, behavior: 'auto' });
   }); });
 })();
 </script>
@@ -4923,7 +5403,7 @@ document.querySelectorAll('video[data-playlist]').forEach(function(v){
 window.agvShow = function(box){
   // Bring an opened video fully on screen (owner, 28 Nov 2026): it opens below the button and was playing out of view.
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  requestAnimationFrame(function(){ try { box.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'nearest' }); } catch (e) { box.scrollIntoView(false); } });
+  requestAnimationFrame(function(){ try { box.scrollIntoView({ behavior: 'auto', block: 'nearest' }); } catch (e) { box.scrollIntoView(false); } });
 };
 (function(){
   document.querySelectorAll('.agv-go').forEach(function(b){
@@ -4989,7 +5469,7 @@ window.agvShow = function(box){
     var S = QD.series, n = S.length - 1, c = qeCalc();
     var p = path(S.map(function(x){ return x[1]; }), 600, 110, 10);
     var idx = [0, Math.round(n/4), Math.round(n/2), Math.round(3*n/4), n].filter(function(v, i, a){ return a.indexOf(v) === i; });
-    var lab = idx.map(function(i){ return '<span style="left:' + (i/n*100).toFixed(1) + '%;transform:translateX(-50%);white-space:nowrap">' + dd(S[i][0]) + '</span>'; }).join('');
+    var lab = idx.map(function(i){ return '<span style="left:' + (i/n*100).toFixed(1) + '%;transform:translateX(-' + (i/n*100).toFixed(1) + '%);white-space:nowrap">' + dd(S[i][0]) + '</span>'; }).join('');
     var lo = S.reduce(function(a, x){ return x[1] < a[1] ? x : a; }, S[0]);
     var sec = QD.sectors.map(function(s){ var v = s[1], up = v === null ? s[2] !== 'down' : v > 0, w = v === null ? 0 : Math.min(Math.abs(v)/2.5*50, 50), cls = up ? 'up' : 'dn', col = up ? '#9DBBFA' : '#F0A35E';
       return '<div class="row"><span>' + esc(s[0]) + '</span><div style="position:relative;height:28px"><div style="position:absolute;left:50%;top:4px;bottom:4px;border-left:1px solid #3A4F73"></div>' + (v === null ? '' : '<div style="position:absolute;top:9px;height:10px;border-radius:3px;background:' + col + ';left:' + (up ? 50 : 50-w).toFixed(1) + '%;width:' + Math.max(w,1).toFixed(1) + '%"></div>') + '</div><span class="' + cls + '" style="text-align:right">' + (v === null ? (up ? '&#9650; rose' : '&#9660; fell') : arw(v) + Math.abs(v).toFixed(1) + '%') + '</span></div>'; }).join('');
@@ -5007,6 +5487,7 @@ window.agvShow = function(box){
     document.getElementById('mk2-act').textContent = p.a;
     document.getElementById('mk2-body').innerHTML = p.eq ? eqHtml() : '<ul>' + p.pts.map(function(t){ return '<li>' + esc(t) + '</li>'; }).join('') + '</ul>';
     var c = document.getElementById('mk2-cta'); c.textContent = p.c; c.setAttribute('href', p.h);
+    if (window.aitSpell) window.aitSpell();
   }
   root.querySelectorAll('.mk2-prof button').forEach(function(b){ b.addEventListener('click', function(){ pick(b.getAttribute('data-p')); }); });
   pick('cash');
@@ -5021,15 +5502,69 @@ window.agvShow = function(box){
 
   /* Daily text (owner, 9 Dec 2026): market_view.py writes data/market_view.json each morning from the official
      figures, checked by a second model. When the file loads, it replaces the headline, summary rows and the
-     surplus cash, exporter and importer actions above. If it is missing, the text written into the page stays. */
-  J('/data/market_view.json').then(function(V){
+     surplus cash, exporter and importer actions above.
+     Freshness (owner, 13 Dec 2026): the view's data time (data_asof_utc, else its generated time, else its date) is
+     compared with data/markets.json generated_utc. More than 1 day older: "Written <date>; figures below are newer."
+     More than 3 days older, or the file is missing: the headline, summary rows and action panels stay hidden and
+     "Market summary updating" shows. The text typed into the page is never shown. */
+  Promise.all([J('/data/market_view.json'), J('/data/markets.json')]).then(function(r){
+    var V = r[0], M = r[1];
     if (!V || !V.headline || !V.rows || !V.profiles) return;
-    document.getElementById('mk-title').textContent = V.headline;
+    var vt = Date.parse(V.data_asof_utc || V.generated_utc || (V.date ? V.date + 'T00:00:00+03:00' : ''));
+    var mt = M && M.generated_utc ? Date.parse(M.generated_utc) : Date.now();
+    if (isNaN(vt)) return;
+    var lag = (mt - vt) / 864e5;
+    if (lag > 3) return;
     if (V.written_from) document.getElementById('mk2-written').textContent = V.written_from;
-    root.querySelectorAll('.mk2-brief [data-row]').forEach(function(d){ var t = V.rows[d.getAttribute('data-row')]; if (t) d.querySelector('span').textContent = t; });
+    root.querySelectorAll('.mk2-brief [data-row]').forEach(function(d){ var t = V.rows[d.getAttribute('data-row')]; if (t) var a = d.querySelector('.mk2-ai'); a.textContent = t; if (window.mk2FmtAI) window.mk2FmtAI(a); });
+    /* Top story (owner, 13 Dec 2026): the hero shows highlights[0] (ranked in market_view.py: a central bank decision
+       from the last 7 days first, then by score); 'Also today' lists highlights[1..2], numbered 2 and 3. The old AI
+       mood headline (V.headline) stays in the file but is no longer shown. Empty or quiet: the quiet-day line in the
+       hero and no 'Also today'. One highlight: no 'Also today'. A file written before highlights existed:
+       'Top story updating.' */
+    (function(){
+      var box = document.getElementById('mk2-hl-list'), also = document.getElementById('mk2-also');
+      var ttl = document.getElementById('mk-title'), lbl = document.getElementById('mk2-ts-lbl'), meta = document.getElementById('mk2-ts-meta'), why = document.getElementById('mk2-ts-w');
+      if (!box || !ttl) return;
+      function chipDate(h){ return (h.tag ? '<span class="mk2-hl-chip">' + esc(h.tag) + '</span>' : '') + (/^\d{4}-\d{2}-\d{2}/.test(h.date || '') ? '<span>' + dd(h.date.slice(0, 10)) + '</span>' : ''); }
+      var H = Array.isArray(V.highlights) ? V.highlights.filter(function(h){ return h && h.headline && h.why; }) : null;
+      if (also) also.hidden = true;
+      if (H === null) { ttl.textContent = 'Top story updating.'; return; }
+      if (V.quiet || !H.length) {
+        ttl.textContent = 'Quiet day: no major moves since the last trading day.'; ttl.classList.add('mk2-ts-q');
+        if (lbl) lbl.hidden = true; if (meta) meta.hidden = true; if (why) why.hidden = true; return;
+      }
+      var top = H[0];
+      ttl.textContent = top.headline; if (window.mk2FmtLine) window.mk2FmtLine(ttl);
+      if (meta) meta.innerHTML = chipDate(top);
+      if (why) { var wt0 = why.querySelector('.mk2-hl-wt'); wt0.textContent = top.why; if (window.mk2FmtLine) window.mk2FmtLine(wt0); why.hidden = false; }
+      if (H.length < 2) return;
+      var ol = document.createElement('ol'); ol.className = 'mk2-hl-l';
+      H.slice(1, 3).forEach(function(h, j){ var i = j + 1;
+        var li = document.createElement('li'); li.className = 'mk2-hl-i';
+        li.innerHTML = '<span class="mk2-hl-no" aria-hidden="true">' + (i + 1) + '</span><div class="mk2-hl-b"><div class="mk2-hl-meta">'
+          + (h.tag ? '<span class="mk2-hl-chip">' + esc(h.tag) + '</span>' : '') + (/^\d{4}-\d{2}-\d{2}/.test(h.date || '') ? '<span>' + dd(h.date.slice(0, 10)) + '</span>' : '')
+          + '</div><p class="mk2-hl-h"></p><p class="mk2-hl-w"><span class="mk2-hl-wl">Why it matters</span><span class="mk2-hl-wt"></span></p></div>';
+        var hd = li.querySelector('.mk2-hl-h'), wt = li.querySelector('.mk2-hl-wt');
+        hd.textContent = h.headline; wt.textContent = h.why;
+        if (window.mk2FmtLine) { window.mk2FmtLine(hd); window.mk2FmtLine(wt); }
+        ol.appendChild(li);
+      });
+      box.textContent = ''; box.appendChild(ol); if (also) also.hidden = false;
+    })();
+    /* Payment cost notes (owner, 13 Dec 2026): written by market_view.py and passed by its direction check (a currency
+       down against the dollar = payments in it cheaper in riyal). Missing or empty: the note stays hidden. */
+    [['mk2-fx-note','currencies'],['mk2-qpay','payments']].forEach(function(n){
+      var el = document.getElementById(n[0]), t = V.notes && V.notes[n[1]];
+      if (el && t) { el.querySelector('.mk2-nt').textContent = t; el.hidden = false; }
+    });
+    if (window.aitSpell) window.aitSpell();
     ['cash','exp','imp'].forEach(function(k){ var q = V.profiles[k]; if (q && q.a && q.pts && q.pts.length) { P[k].a = q.a; P[k].pts = q.pts; } });
+    var st = document.getElementById('mk2-stale');
+    if (lag > 1) { st.textContent = 'Written ' + (V.date ? dd(V.date, 1) : new Date(vt).toLocaleDateString('en-GB', {timeZone:'Asia/Qatar', day:'numeric', month:'long', year:'numeric'})) + '; figures below are newer.'; st.hidden = false; }
     var on = root.querySelector('.mk2-prof button[aria-pressed="true"]');
     pick(on ? on.getAttribute('data-p') : 'cash');
+    root.classList.remove('mk2-pending');
   });
 
   Promise.all([J('/data/market_history.json'), J('/data/policy_history.json'), J('/data/markets.json'), J('/data/markets_extra.json')]).then(function(r){
@@ -5047,18 +5582,111 @@ window.agvShow = function(box){
         + '<div class="mk2-src">' + esc(short(s.source_name)) + ' &middot; ' + dd(pts[pts.length-1][0], 1) + '</div></div>';
     }).join('');
 
+    /* Where markets stand cards (owner, 13 Dec 2026): each row gets one key figure, a change chip, a sparkline where
+       a real history exists, and its source and date, all taken from the files loaded above. The AI sentence under
+       each figure is left exactly as written. If a figure is missing, its card shows the sentence only. */
+    (function(){
+      function card(k){ return root.querySelector('.mk2-card[data-card="' + k + '"]'); }
+      function one(a, id){ return (a || []).filter(function(x){ return x && x.id === id; })[0] || null; }
+      function chip(el, cls, html){ var c = el.querySelector('.mk2-chip'); c.className = 'mk2-chip ' + cls; c.innerHTML = html; c.hidden = false; }
+      function bpChip(el, bp, since, basis){
+        if (typeof bp !== 'number' || isNaN(bp)) return;
+        chip(el, bp > 0 ? 'up' : bp < 0 ? 'dn' : 'fl', (bp > 0 ? '&#9650; +' + bp + ' bp' : bp < 0 ? '&#9660; &minus;' + Math.abs(bp) + ' bp' : '&#9654; No change') + (since ? ' &middot; ' + dd(since) + (basis === 'effective' ? ' (effective)' : '') : ''));
+      }
+      function fig(el, v, cap, src, stale){
+        el.querySelector('.mk2-big').textContent = v; el.querySelector('.mk2-cap').textContent = cap || '';
+        el.querySelector('.mk2-fr').hidden = false;
+        if (src) { var s = el.querySelector('.mk2-src'); s.innerHTML = esc(src) + (stale ? ' &middot; <span class="dn">Data delayed</span>' : ''); s.hidden = false; }
+      }
+      function mon(d){ return MO[+d.slice(5,7)-1] + ' ' + d.slice(0,4); }
+      // Sparkline: points [[yyyy-mm-dd, value], ...] placed by date; step = hold each value until the next decision.
+      function spark(el, pts, step, lab0, lab1, aria){
+        if (!pts || pts.length < 2) return;
+        var W = 160, Hh = 42, pad = 5, t = pts.map(function(p){ return Date.parse(p[0] + 'T00:00:00Z'); }), v = pts.map(function(p){ return p[1]; });
+        var t0 = t[0], t1 = t[t.length-1], lo = Math.min.apply(null, v), hi = Math.max.apply(null, v); if (hi - lo < 1e-9) { lo -= .5; hi += .5; }
+        if (step) t1 = Math.max(t1, Date.now());
+        var X = function(x){ return (x - t0) / (t1 - t0 || 1) * W; }, Y = function(y){ return pad + (Hh - 2*pad) * (1 - (y - lo) / (hi - lo)); };
+        var d = 'M' + X(t[0]).toFixed(1) + ',' + Y(v[0]).toFixed(1);
+        for (var i = 1; i < t.length; i++) d += (step ? ' H' + X(t[i]).toFixed(1) + ' V' : ' L' + X(t[i]).toFixed(1) + ',') + Y(v[i]).toFixed(1);
+        if (step) d += ' H' + W;
+        var ex = step ? W : X(t[t.length-1]), ey = Y(v[v.length-1]), col = el.classList.contains('mk2-key') ? '#D9B867' : '#7FA6F7';
+        var w = document.createElement('div'); w.className = 'mk2-spw';
+        w.innerHTML = '<div class="mk2-sw"><svg viewBox="0 0 ' + W + ' ' + Hh + '" preserveAspectRatio="none" role="img" aria-label="' + esc(aria) + '"><path d="' + d + ' L' + ex.toFixed(1) + ',' + Hh + ' L0,' + Hh + ' Z" fill="' + col + '" fill-opacity=".13"/><path d="' + d + '" fill="none" stroke="' + col + '" stroke-width="1.8" stroke-linejoin="round" vector-effect="non-scaling-stroke"/></svg>'
+          + '<i class="mk2-sd" style="left:' + (ex / W * 100).toFixed(2) + '%;top:' + (ey / Hh * 100).toFixed(2) + '%"></i></div>'
+          + '<div class="mk2-sc"><span>' + esc(lab0) + '</span><span>' + esc(lab1) + '</span></div>';
+        el.querySelector('.mk2-fr').appendChild(w);
+      }
+      var el;
+      // Rates: Fed target range from markets.json; steps of the upper bound from policy_history.json
+      var fed = one(M.policy, 'fed');
+      if ((el = card('rates')) && fed && fed.value) {
+        fig(el, fed.value, fed.label || 'Fed funds target range', short(fed.source_name) + ' · ' + dd(fed.checked || fed.asof, 1), fed.stale);
+        bpChip(el, fed.change_bp, fed.since, fed.since_basis);
+        var fp = PH.fed && PH.fed.points;
+        if (fp && fp.length > 1) spark(el, fp.map(function(p){ return [p[0], p[1]]; }), true, mon(fp[0][0]), 'Today', 'Fed target range upper bound at each decision since ' + mon(fp[0][0]) + ', now ' + fed.value);
+      }
+      // Currencies: EUR/USD from markets.json; 4 week change and 26 weekly closes from market_history.json
+      var eu = one(M.fx, 'eurusd'), eh = H.eurusd && H.eurusd.points;
+      if ((el = card('currencies')) && eu && eu.value) {
+        fig(el, eu.value, 'EUR/USD', String(eu.source_name || '').replace(/\s*\(.*\)\s*$/, '') + ' · ' + dd(eu.asof, 1), eu.stale);
+        if (eh && eh.length > 5) {
+          var a = eh[eh.length-5], b = eh[eh.length-1], pc = Math.round((b[1]/a[1] - 1) * 1000) / 10;
+          chip(el, pc > 0 ? 'up' : pc < 0 ? 'dn' : 'fl', (pc > 0 ? '&#9650; +' : pc < 0 ? '&#9660; &minus;' : '&#9654; ') + Math.abs(pc).toFixed(1) + '% &middot; 4 weeks');
+          var e26 = eh.slice(-26);
+          spark(el, e26, false, dd(e26[0][0]), dd(e26[e26.length-1][0]), 'EUR/USD weekly closes from ' + dd(e26[0][0], 1) + ' to ' + dd(e26[e26.length-1][0], 1));
+        }
+      }
+      // Riyal: the peg as stated in the markets.json notes 
+      var peg = typeof M.notes === 'string' && /QAR\s*([0-9]+\.[0-9]+)\s*per\s*USD/i.exec(M.notes);
+      if ((el = card('riyal')) && peg) { fig(el, peg[1], 'Riyal per US dollar', ''); chip(el, 'fl', '&#9654; Pegged to the dollar'); }
+      // Crude: latest reported Brent price in the Crude and Hormuz timeline. No arrow: the timeline is selected
+      // reported prices from different sources, not a daily close.
+      var cp = X.hormuz && X.hormuz.points ? X.hormuz.points.filter(function(p){ return p && /^\d{4}-\d{2}-\d{2}$/.test(p.d) && typeof p.v === 'number'; }) : [];
+      cp.sort(function(a, b){ return a.d < b.d ? -1 : a.d > b.d ? 1 : 0; });
+      if ((el = card('crude')) && cp.length) {
+        var lp = cp[cp.length-1];
+        fig(el, '$' + f(lp.v, 2), 'Brent, latest reported price', (lp.src && lp.src.name ? lp.src.name + ' · ' : '') + dd(lp.d, 1));
+        chip(el, 'fl', 'Reported ' + dd(lp.d));
+        spark(el, cp.map(function(p){ return [p.d, p.v]; }), false, dd(cp[0].d), dd(lp.d), 'Brent at each reported turning point from ' + dd(cp[0].d, 1) + ' to ' + dd(lp.d, 1));
+      }
+      // Qatar: QCB repo rate, read from the QCB row of markets.json by its label (deposit / repo / lending)
+      var q = one(M.policy, 'qcb');
+      if ((el = card('qatar')) && q && q.value && q.label) {
+        var ql = q.label.split('/').map(function(s){ return s.trim().toLowerCase(); }), qv = String(q.value).match(/\d+(\.\d+)?/g) || [], ri = ql.indexOf('repo');
+        if (ri >= 0 && qv.length === ql.length) { fig(el, qv[ri] + '%', 'QCB repo rate', short(q.source_name) + ' · ' + dd(q.checked || q.asof, 1), q.stale); bpChip(el, q.change_bp, q.since, q.since_basis); }
+      }
+    })();
+
     /* Policy rate ladder: 2% to 6% scale */
     var L = function(v){ return Math.max(0, Math.min(100, (v-2)/4*100)); }, NAMES = {fed:'Fed', ecb:'ECB', boe:'BoE', rbi:'RBI', pboc:'PBOC', qcb:'QCB'};
     var rows = (M.policy || []).filter(function(it){ return NAMES[it.id]; }).map(function(it){
       var nums = (String(it.value).match(/\d+(\.\d+)?/g) || []).map(Number), lo = Math.min.apply(null, nums), hi = Math.max.apply(null, nums);
-      var hs = PH[it.id] && PH[it.id].points, mv = '', dt = '';
-      if (hs && hs.length > 1) { var a = hs[hs.length-2], b = hs[hs.length-1], bp = Math.round((b[1]-a[1])*100); mv = (bp > 0 ? '&#9650; ' : '&#9660; ') + Math.abs(bp) + 'bp'; dt = dd(b[0], b[0].slice(0,4) !== '2026'); }
+      var S = PH[it.id], hs = S && S.points, mv = '', dt = '', yr = String(new Date().getFullYear());
+      if (typeof it.change_bp === 'number' && it.change_bp !== 0 && it.since) {
+        mv = (it.change_bp > 0 ? '&#9650; ' : '&#9660; ') + Math.abs(it.change_bp) + 'bp'; dt = dd(it.since, it.since.slice(0,4) !== yr) + (it.since_basis === 'effective' ? ' (effective)' : '');
+      } else if (hs && hs.length > 1) {
+        var a = hs[hs.length-2], b = hs[hs.length-1], bp = Math.round((b[1]-a[1])*100), an = S.announced && S.announced[b[0]], dday = an || b[0];
+        mv = (bp > 0 ? '&#9650; ' : '&#9660; ') + Math.abs(bp) + 'bp'; dt = dd(dday, dday.slice(0,4) !== yr) + (!an && S.date_basis !== 'announced' ? ' (effective)' : '');
+      }
       return { k: it.id, lo: lo, hi: hi, rate: lo === hi ? f(lo,2) + '%' : f(lo,2) + ' to ' + f(hi,2) + '%', mv: mv, dt: dt };
     }).sort(function(a, b){ return a.lo - b.lo; });
     var sofr = (M.money || []).filter(function(x){ return x.id === 'sofr'; })[0], sv = sofr ? parseFloat(sofr.value) : null;
     document.getElementById('mk2-lad').innerHTML = (sv ? '<div class="sofr" style="left:calc(120px + (100% - 120px) * ' + (L(sv)/100).toFixed(4) + ')" title="SOFR ' + f(sv,2) + '%"></div>' : '') + rows.map(function(x){
-      return '<div class="row"><div class="bk">' + NAMES[x.k] + '<i>' + x.mv + (x.dt ? ' &middot; ' + x.dt : '') + '</i></div><div class="tr"><div class="bar" style="left:' + Math.min(L(x.lo), 88).toFixed(2) + '%;width:' + Math.max(L(x.hi)-L(x.lo), 1.6).toFixed(2) + '%"></div><div class="rt" style="left:' + Math.min(L(x.lo), 80).toFixed(2) + '%">' + x.rate + '</div></div></div>';
+      return '<div class="row"><div class="bk">' + NAMES[x.k] + '<i>' + x.mv + (x.dt ? ' &middot; ' + x.dt : '') + '</i></div><div class="tr"><div class="bar" style="left:' + Math.min(L(x.lo), 88).toFixed(2) + '%;width:' + Math.max(L(x.hi)-L(x.lo), 1.6).toFixed(2) + '%"></div><div class="rt" style="left:' + L(x.lo).toFixed(2) + '%;transform:translateX(-' + L(x.lo).toFixed(2) + '%)">' + x.rate + '</div></div></div>';
     }).join('') + '<div class="ax"><span>2%</span><span>3%</span><span>4%</span><span>5%</span><span>6%</span></div>';
+
+    /* What it means for Qatar (owner, 13 Dec 2026): the QCB repo rate, SOFR and the gap between them are read from
+       markets.json and the gap is worked out here, so the sentence cannot go stale. Left out if a figure is missing or stale. */
+    (function(){
+      var el = document.getElementById('mk2-qgap'), q = (M.policy || []).filter(function(x){ return x.id === 'qcb'; })[0]; if (!el) return;
+      if (!q || !sofr || q.stale || sofr.stale || !q.label) return;
+      var ql = q.label.split('/').map(function(s){ return s.trim().toLowerCase(); }), qv = String(q.value).match(/\d+(\.\d+)?/g) || [], ri = ql.indexOf('repo');
+      if (ri < 0 || qv.length !== ql.length) return;
+      var rr = parseFloat(qv[ri]), ss = parseFloat(sofr.value); if (isNaN(rr) || isNaN(ss)) return;
+      var gap = Math.round((rr - ss) * 100);
+      el.textContent = 'QCB repo ' + f(rr, 2) + '% is ' + (gap === 0 ? 'level with' : Math.abs(gap) + ' bp ' + (gap > 0 ? 'above' : 'below')) + ' SOFR ' + f(ss, 2) + '%' + (sofr.asof ? ' (SOFR as of ' + dd(sofr.asof) + ')' : '') + '. ';
+    })();
+    if (window.aitSpell) window.aitSpell();
 
     /* Currencies against the dollar, 4 weeks */
     var FX = [['eurusd','EUR',0],['gbpusd','GBP',0],['usdjpy','JPY',1],['usdinr','INR',1],['usdcny','CNY',1],['audusd','AUD',0]], fr = [], d0, d1;
@@ -5128,7 +5756,148 @@ window.agvShow = function(box){
 
   /* Charts in the folded section measure their width when opened */
   var more = document.getElementById('mk2-more');
-  if (more) more.addEventListener('toggle', function(){ if (more.open) window.dispatchEvent(new Event('resize')); });
+  if (more) more.addEventListener('toggle', function(){ if (more.open) { var ev = new Event('resize'); ev.aitForce = true; window.dispatchEvent(ev); } });
+})();
+</script>
+<script>
+/* Today's highlights (owner, 13 Dec 2026): jump chips to the full data, signposted by a 'Full market data' label,
+   and the card commentary formatter. */
+(function(){
+  var root = document.getElementById('mk2'); if (!root) return;
+  /* Sub-tabs (owner, 13 Dec 2026): each Markets option shows only its own part. Choosing one shows it, puts the reader
+     at the top of the Markets tab at once, and gives it its own address (#markets is Today). Older in-page anchors
+     (#mk2-pol, #pr ...) open the sub-tab that holds them. The view name stays 'markets'; the sub-tab is in data-sub. */
+  var sbar = document.getElementById('mk2-sbar'), sec = document.getElementById('markets');
+  var HASH = { today: 'markets', snap: 'markets-snapshot', policy: 'markets-policy', money: 'markets-money', fx: 'markets-fx', crude: 'markets-crude', qatar: 'markets-qatar', charts: 'markets-charts' }, BYH = {};
+  Object.keys(HASH).forEach(function(k){ BYH[HASH[k]] = k; });
+  function subOf(id){
+    if (!id) return null;
+    if (BYH[id]) return BYH[id];
+    var el = document.getElementById(id);
+    if (!el || !sec || !sec.contains(el)) return null;
+    var p = el.closest('[data-mkp]'); return p ? p.getAttribute('data-mkp') : 'today';
+  }
+  function navH(){
+    var n = document.querySelector('.secnav'); if (!n) return 0;
+    var cs = getComputedStyle(n); return (cs.position === 'sticky' || cs.position === 'fixed') ? n.offsetHeight : 0;
+  }
+  function toTop(){
+    if (!sec || !sec.offsetParent) return;
+    var y = Math.max(0, Math.round(sec.getBoundingClientRect().top + window.pageYOffset - navH()));
+    if (window.pageYOffset <= y) return;
+    try { window.scrollTo({ top: y, left: 0, behavior: 'instant' }); } catch (e) { window.scrollTo(0, y); }
+    if (Math.abs(window.pageYOffset - y) > 1) window.scrollTo(0, y);
+  }
+  function chipIntoView(a){
+    var row = a && a.parentNode; if (!row || row.scrollWidth <= row.clientWidth) return;
+    var l = a.offsetLeft - row.offsetLeft, want = l - (row.clientWidth - a.offsetWidth) / 2;
+    row.scrollLeft = Math.max(0, Math.min(want, row.scrollWidth - row.clientWidth));
+  }
+  var cur = null;
+  function select(k, top){
+    if (!HASH[k]) k = 'today';
+    var changed = k !== cur; cur = k;
+    root.setAttribute('data-sub', k); if (sec) sec.setAttribute('data-sub', k);
+    var on = null;
+    if (sbar) Array.prototype.forEach.call(sbar.querySelectorAll('a[data-sub]'), function(a){ var s = a.getAttribute('data-sub') === k; a.setAttribute('aria-selected', s ? 'true' : 'false'); a.tabIndex = s ? 0 : -1; if (s) on = a; });
+    chipIntoView(on);
+    if (k === 'charts') { var d = document.getElementById('mk2-more'); if (d && !d.open) d.open = true; }
+    if (top) toTop();
+    if (changed) requestAnimationFrame(function(){ var ev = new Event('resize'); ev.aitForce = true; window.dispatchEvent(ev); });
+  }
+  function fromHash(top){ var k = subOf(location.hash.slice(1)); if (k) select(k, top); else if (!cur) select('today', false); }
+  if (sbar) {
+    sbar.addEventListener('keydown', function(e){
+      if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+      var as = Array.prototype.slice.call(sbar.querySelectorAll('a[data-sub]')), i = as.indexOf(document.activeElement); if (i < 0) return;
+      e.preventDefault(); var n = as[(i + (e.key === 'ArrowRight' ? 1 : as.length - 1)) % as.length]; n.focus(); n.click();
+    });
+  }
+  /* Runs after the tab router (also capture phase): any in-page link into Markets picks its sub-tab. */
+  document.addEventListener('click', function(e){
+    var a = e.target.closest && e.target.closest('a[href^="#"]');
+    if (!a || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey) return;
+    var k = subOf(a.getAttribute('href').slice(1)); if (!k) return;
+    e.preventDefault();
+    var h = '#' + HASH[k];
+    if (location.hash !== h && history.pushState) history.pushState({ v: 'markets', mk: k }, '', h);
+    select(k, true);
+    if (a.closest('#mk2-sbar')) { try { a.focus({ preventScroll: true }); } catch (x) {} }
+  }, true);
+  window.addEventListener('popstate', function(){ fromHash(true); });
+  /* An old anchor (#mk2-pol, #numbers ...) shows as the sub-tab's own address */
+  function tidy(){ var h = location.hash.slice(1), k = subOf(h); if (k && h !== HASH[k] && history.replaceState) history.replaceState(history.state, '', '#' + HASH[k]); }
+  window.addEventListener('hashchange', function(){ fromHash(true); tidy(); });
+  fromHash(false); tidy();
+  window.addEventListener('resize', function(){ if (sbar) chipIntoView(sbar.querySelector('a[aria-selected="true"]')); });
+
+  /* Card commentary formatter: split on ". " + capital/digit, wrap label, figures, signed moves and dates in spans.
+     Each row is checked against its sentence; any mismatch shows that sentence plain. */
+  window.mk2FmtAI = function(el){
+    var t = (el.textContent || '').replace(/\s+/g, ' ').trim(); if (!t) return;
+    var ss = [], re = /\.\s+(?=[A-Z0-9])/g, m, i = 0;
+    while ((m = re.exec(t))) { ss.push(t.slice(i, m.index + 1)); i = m.index + m[0].length; }
+    ss.push(t.slice(i));
+    var NAMES = /^(Fed|Brent|WTI|Gold|Qatar|Sterling|Euro|Yen|Yuan|Rupee|Riyal|Dollar|Treasury|Treasuries|Bitcoin)$/;
+    var QUAL = /^(deposit|repo|lending|policy|rate|overnight|index|yield|futures|\(\w+\))$/;
+    var MON = '(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*';
+    var TOK = new RegExp('([+\\-\\u2212]\\d[\\d,]*(?:\\.\\d+)?\\s?(?:bp|%))|((?:\\bon )?\\b\\d{1,2} ' + MON + '\\b(?: \\d{4})?)|(\\$?\\d[\\d,]*(?:\\.\\d+)?(?:\\s?(?:%|bp)|bp\\b)?)', 'g');
+    function sp(c, x){ var e = document.createElement('span'); e.className = c; e.textContent = x; return e; }
+    function row(s){
+      var li = document.createElement('li'), rest = s, w = s.split(' '), k = 0;
+      if (/\d/.test(s) && (/^[A-Z][a-z]?[A-Z]+\d*$/.test(w[0]) || NAMES.test(w[0]))) {
+        k = 1; while (k < w.length - 1 && (/^[A-Z][A-Za-z]*$/.test(w[k]) || QUAL.test(w[k])) && !/\d/.test(w[k])) k++;
+        var lab = w.slice(0, k).join(' '); li.appendChild(sp('mk2-al', lab)); rest = s.slice(lab.length);
+      }
+      var j = 0, x; TOK.lastIndex = 0;
+      while ((x = TOK.exec(rest))) {
+        if (x.index > j) li.appendChild(document.createTextNode(rest.slice(j, x.index)));
+        if (x[1]) li.appendChild(sp('mk2-mv ' + (x[1].charAt(0) === '+' ? 'up' : 'dn'), x[1]));
+        else if (x[2]) li.appendChild(sp('mk2-dt', x[2]));
+        else li.appendChild(sp('mk2-n', x[3]));
+        j = x.index + x[0].length; if (!x[0].length) TOK.lastIndex++;
+      }
+      if (j < rest.length) li.appendChild(document.createTextNode(rest.slice(j)));
+      if (li.textContent !== s) { li.textContent = s; }
+      return li;
+    }
+    try {
+      var ul = document.createElement('ul'); ul.className = 'mk2-ai-l';
+      ss.forEach(function(s){ if (s) ul.appendChild(row(s)); });
+      if (Array.prototype.map.call(ul.children, function(l){ return l.textContent; }).join(' ') !== t) return;
+      el.textContent = ''; el.appendChild(ul);
+    } catch (e) {}
+  };
+  Array.prototype.forEach.call(document.querySelectorAll('.mk2-brief .mk2-ai'), window.mk2FmtAI);
+  /* Highlight lines (owner, 13 Dec 2026): same figure, date and move-chip styling inline, no list. A move after a
+     direction word ('raises 25 bp', 'down 13 bp') gets an arrow chip. If the text would change, it stays plain. */
+  window.mk2FmtLine = function(el){
+    var t = (el.textContent || '').replace(/\s+/g, ' ').trim(); if (!t) return;
+    var MON = '(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*';
+    var UPW = 'up|raises?|raised|rose|rises|rise|lifts?|lifted|gains?|gained|climbs?|climbed|jumps?|jumped|hikes?|hiked|adds?|added|firms?|firmed';
+    var DNW = 'down|cuts?|falls?|fell|drops?|dropped|eases?|eased|loses?|lost|slips?|slipped|declines?|declined|weakens?|weakened';
+    var NUM = '\\d[\\d,]*(?:\\.\\d+)?\\s?(?:bp|%)';
+    var TOK = new RegExp('\\b(' + UPW + ')( by)? (' + NUM + ')|\\b(' + DNW + ')( by)? (' + NUM + ')|([+\\-\\u2212]\\d[\\d,]*(?:\\.\\d+)?\\s?(?:bp|%))|((?:\\bon )?\\b\\d{1,2} ' + MON + '\\b(?: \\d{4})?)|(\\$?\\d[\\d,]*(?:\\.\\d+)?(?:\\s?(?:%|bp)|bp\\b)?)(?![A-Za-z\\d])', 'gi');
+    function sp(c, x){ var e = document.createElement('span'); e.className = c; e.textContent = x; return e; }
+    try {
+      var frag = document.createDocumentFragment(), j = 0, x, out = '';
+      TOK.lastIndex = 0;
+      while ((x = TOK.exec(t))) {
+        if (!x[0].length) { TOK.lastIndex++; continue; }
+        if (x.index > j) frag.appendChild(document.createTextNode(t.slice(j, x.index)));
+        if (x[3]) { frag.appendChild(document.createTextNode(x[1] + (x[2] || '') + ' ')); frag.appendChild(sp('mk2-mv up', x[3])); }
+        else if (x[6]) { frag.appendChild(document.createTextNode(x[4] + (x[5] || '') + ' ')); frag.appendChild(sp('mk2-mv dn', x[6])); }
+        else if (x[7]) frag.appendChild(sp('mk2-mv ' + (x[7].charAt(0) === '+' ? 'up' : 'dn'), x[7]));
+        else if (x[8]) frag.appendChild(sp('mk2-dt', x[8]));
+        else frag.appendChild(sp('mk2-n', x[9]));
+        j = x.index + x[0].length;
+      }
+      if (j < t.length) frag.appendChild(document.createTextNode(t.slice(j)));
+      var tmp = document.createElement('span'); tmp.appendChild(frag.cloneNode(true));
+      if (tmp.textContent !== t) return;
+      el.textContent = ''; el.appendChild(frag);
+    } catch (e) {}
+  };
 })();
 </script>
 <script>
@@ -5148,6 +5917,76 @@ window.agvShow = function(box){
   document.addEventListener('visibilitychange', function(){ if (document.hidden) document.querySelectorAll('video').forEach(function(v){ if (!v.paused) v.pause(); }); });
 })();
 </script>
+<script>
+/* Floating 'Back to top' button (owner, 13 Dec 2026): shows once the reader is about a screen below the top of the
+   current tab and jumps there at once (Markets: the top of the Markets section, where the chips are). On phones it
+   sits just above the bottom tab bar and drops down with it when the bar hides. */
+(function(){
+  if (document.querySelector('.btt')) return;
+  var b = document.createElement('button');
+  b.type = 'button'; b.className = 'btt'; b.setAttribute('aria-label', 'Back to top'); b.title = 'Back to top';
+  b.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5.5 11.5 12 5l6.5 6.5"/></svg><span class="btt-t" aria-hidden="true">Top</span>';
+  document.body.appendChild(b);
+  var bar = document.querySelector('.tabbar'), ticking = false;
+  function navH(){
+    var n = document.querySelector('.secnav'); if (!n) return 0;
+    var cs = getComputedStyle(n); return (cs.position === 'sticky' || cs.position === 'fixed') ? n.offsetHeight : 0;
+  }
+  function anchor(){
+    var cur = document.documentElement.getAttribute('data-cur');
+    return cur && cur !== 'top' ? document.querySelector('[data-view].view-on') : null;
+  }
+  function topY(){
+    var a = anchor(); if (!a) return 0;
+    return Math.max(0, Math.round(a.getBoundingClientRect().top + window.pageYOffset - navH()));
+  }
+  function place(){
+    var up = 0;
+    if (bar && getComputedStyle(bar).display !== 'none' && !bar.classList.contains('tb-hide')) up = bar.offsetHeight;
+    if (up) up = Math.max(0, up + 12 - (parseFloat(getComputedStyle(b).bottom) || 0));
+    b.style.setProperty('--btt-y', (-up) + 'px');
+  }
+  function check(){
+    ticking = false; place();
+    b.classList.toggle('on', (window.pageYOffset || 0) > topY() + window.innerHeight * 0.9);
+  }
+  function soon(){ if (!ticking) { ticking = true; requestAnimationFrame(check); } }
+  b.addEventListener('click', function(){
+    var y = topY();
+    try { window.scrollTo({ top: y, left: 0, behavior: 'instant' }); } catch (e) { window.scrollTo(0, y); }
+    if (Math.abs((window.pageYOffset || 0) - y) > 1) window.scrollTo(0, y);
+    b.blur(); check();
+  });
+  window.addEventListener('scroll', soon, { passive: true });
+  window.addEventListener('resize', soon);
+  window.addEventListener('popstate', soon); window.addEventListener('hashchange', soon); window.addEventListener('pageshow', soon);
+  document.addEventListener('ait:view', soon);
+  if (bar && 'MutationObserver' in window) new MutationObserver(place).observe(bar, { attributes: true, attributeFilter: ['class'] });
+  check();
+})();
+</script>
 <script src="/rating.js" defer></script>
+<script>
+/* Bottom bar hides while reading down and returns on scroll up, near the top/bottom, on load and after any tab tap (owner, 13 Dec 2026). */
+(function(){
+  var bar = document.querySelector('.tabbar'); if (!bar || !window.requestAnimationFrame) return;
+  var last = window.scrollY || 0, ticking = false, hold = 0;
+  function show(){ bar.classList.remove('tb-hide'); }
+  function pin(){ hold = Date.now() + 700; show(); last = window.scrollY || 0; }
+  function check(){
+    ticking = false;
+    var y = window.scrollY || 0, max = document.documentElement.scrollHeight - window.innerHeight, d = y - last;
+    if (Date.now() < hold || y < 80 || y > max - 80) { show(); last = y; return; }
+    if (Math.abs(d) < 8) return;
+    if (d > 0 && !document.querySelector('.tb-more:not([hidden])') && !bar.contains(document.activeElement)) bar.classList.add('tb-hide'); else if (d < 0) show();
+    last = y;
+  }
+  window.addEventListener('scroll', function(){ if (!ticking) { ticking = true; requestAnimationFrame(check); } }, { passive: true });
+  bar.addEventListener('click', pin, true);
+  bar.addEventListener('focusin', show);
+  window.addEventListener('hashchange', pin); window.addEventListener('popstate', pin); window.addEventListener('pageshow', pin);
+  pin();
+})();
+</script>
 </body>
 </html>

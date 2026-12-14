@@ -903,7 +903,8 @@ def market_facts(content):
             continue
         move = ""
         if r.get("change_bp") is not None and r.get("since"):
-            move = "; last move %s, effective %s" % (_fmt_bp(r["change_bp"]), r["since"])
+            # dated by announcement (owner, 13 Dec 2026); "effective" only when no announcement date is known
+            move = "; last move %s, %s %s" % (_fmt_bp(r["change_bp"]), "effective" if r.get("since_basis") == "effective" else "announced", r["since"])
         facts["p_" + r["id"]] = {"text": "%s %s: %s%s (as of %s)" % (r.get("bank"), r.get("label"), r.get("value"), move, r.get("asof")),
                                  "name": r.get("source_name"), "url": r.get("source_url")}
     for g in ("money", "fx"):
@@ -1225,11 +1226,21 @@ def _items_html(items, beat=""):
     return "\n        ".join(out)
 
 
+def masthead_dateline(date_iso, date_human):
+    sep = '<span class="dl-sep" aria-hidden="true">&middot;</span>'
+    try:
+        d = datetime.date.fromisoformat(date_iso)
+        day = "%s %d %s" % (d.strftime("%A"), d.day, d.strftime("%B %Y"))
+    except (TypeError, ValueError):
+        return "<b>%s</b>%sDoha" % (esc(date_human), sep)
+    return "<b>%s</b>%sDoha" % (esc(day), sep)
+
+
 def render(content, date_human, edition_n, archive_entries):
     s = open(TEMPLATE, encoding="utf-8").read()
-    # dateline
-    dateline = '<span><b>%s</b></span><span class="dl-sep" aria-hidden="true">&middot;</span><span>Daily Roundup</span>' % esc(date_human)
-    s = s.replace("<!--DATELINE-->", dateline)
+    # masthead dateline: '<Weekday D Month YYYY> · Doha' (owner, 13 Dec 2026; no edition numbers per site rule)
+    cur = next((e for e in archive_entries if e.get("current")), None)
+    s = s.replace("<!--DATELINE-->", masthead_dateline(cur["date"] if cur else None, date_human))
     # editor note
     note = content["editor_note"]
     head = content.get("note_headline") or ""

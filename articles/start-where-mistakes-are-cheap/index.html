@@ -58,29 +58,39 @@
 
     /* Bottom tab bar on phones (owner, 29 Nov 2026), LinkedIn pattern: full width, five sections plus Today (Treasury Today, Markets); About is its own tab again (owner, 30 Nov 2026); a line marks the current tab. */
   .tabbar, .tb-more { display: none; }
+  /* Floating 'Back to top' button (owner, 13 Dec 2026): bottom-right on every page, just above the phone tab bar. */
+  .btt { position: fixed; right: max(16px, calc(env(safe-area-inset-right, 0px) + 12px)); bottom: max(20px, calc(env(safe-area-inset-bottom, 0px) + 14px)); z-index: 29; width: 48px; height: 48px; padding: 0; display: flex; align-items: center; justify-content: center; gap: 6px; border-radius: 999px; border: 0; background: #D9B867; color: #0D1A2C; font: 800 15px/1 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; letter-spacing: 0.01em; box-shadow: 0 0 0 2px #0D1A2C, 0 0 0 4px rgba(217,184,103,0.7), 0 0 16px 5px rgba(217,184,103,0.32), 0 10px 24px rgba(0,0,0,0.55); cursor: pointer; -webkit-tap-highlight-color: transparent; touch-action: manipulation; opacity: 0; visibility: hidden; transform: translateY(var(--btt-y, 0px)); transition: opacity .18s ease, visibility 0s .18s, transform 150ms ease; }
+  .btt.on { opacity: 1; visibility: visible; transition: opacity .18s ease, visibility 0s, transform 150ms ease; }
+  .btt:hover { background: #E8CB80; }
+  .btt:focus-visible { outline: 3px solid #FFFFFF; outline-offset: 6px; }
+  .btt svg { width: 22px; height: 22px; flex: none; fill: none; stroke: currentColor; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+  .btt-t { display: none; }
+  @media (max-width: 720px) { .btt { width: auto; min-width: 52px; height: 52px; padding: 0 18px 0 14px; } .btt-t { display: inline; } }
+  @media print { .btt { display: none !important; } }
   @media (max-width: 720px) {
-    .tabbar { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); position: fixed; left: 0; right: 0; bottom: 0; z-index: 30; background: #0D1A2C; border-top: 1px solid rgba(255,255,255,0.14); box-shadow: 0 -6px 18px rgba(5,20,36,0.22); padding: 0 max(6px, env(safe-area-inset-left, 0px)) max(14px, env(safe-area-inset-bottom, 0px)); }
-    .tabbar a, .tabbar button { appearance: none; border: 0; background: none; cursor: pointer; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; min-height: 66px; color: #AEBBCC; text-decoration: none; font: 600 12px/1.1 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; -webkit-tap-highlight-color: transparent; box-shadow: inset 0 3px 0 transparent; }
-    .tabbar svg, .tb-more svg { width: 26px; height: 26px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+    .tabbar { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); position: fixed; left: 0; right: 0; bottom: 0; z-index: 30; background: #0D1A2C; border-top: 1px solid rgba(255,255,255,0.14); box-shadow: 0 -6px 18px rgba(5,20,36,0.22); padding: 0 max(6px, env(safe-area-inset-left, 0px)) env(safe-area-inset-bottom, 0px); transition: transform 150ms ease; will-change: transform; }
+    .tabbar.tb-hide { transform: translateY(calc(100% + 20px)); }
+    .tabbar a, .tabbar button { appearance: none; border: 0; background: none; cursor: pointer; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; min-height: 55px; color: #AEBBCC; text-decoration: none; font: 600 11px/1.1 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; -webkit-tap-highlight-color: transparent; box-shadow: inset 0 3px 0 transparent; }
+    .tabbar svg, .tb-more svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
     .tabbar a, .tabbar button { touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
     .tabbar a[aria-current], .tabbar button[data-on] { color: #FFFFFF; box-shadow: inset 0 3px 0 #D9B867; }
     .tabbar a[aria-current] svg, .tabbar button[data-on] svg { stroke: #D9B867; }
-    .tb-more:not([hidden]) { display: block; position: fixed; left: 0; right: 0; bottom: calc(66px + max(14px, env(safe-area-inset-bottom, 0px))); z-index: 31; background: #0D1A2C; border-top: 1px solid rgba(217,184,103,0.45); box-shadow: 0 -10px 24px rgba(5,20,36,0.4); padding: 6px 20px 8px; }
+    .tb-more:not([hidden]) { display: block; position: fixed; left: 0; right: 0; bottom: calc(56px + env(safe-area-inset-bottom, 0px)); z-index: 31; background: #0D1A2C; border-top: 1px solid rgba(217,184,103,0.45); box-shadow: 0 -10px 24px rgba(5,20,36,0.4); padding: 6px 20px 8px; }
     .tb-more a { display: flex; align-items: center; gap: 14px; min-height: 58px; color: #FFFFFF; text-decoration: none; font: 600 17px/1.2 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; border-bottom: 1px solid rgba(255,255,255,0.08); }
     .tb-more a:last-child { border-bottom: 0; }
     .tb-more a svg { stroke: #D9B867; }
     .tb-more a[aria-current] { box-shadow: inset 3px 0 0 #B08D3C; padding-left: 12px; }
     /* More stands out (owner, 29 Nov 2026): plain like the other tabs, so gold keeps meaning 'you are here'; a gold dot each day until opened, and a one-time hint. */
-    .tabbar .tb-more-btn { position: relative; }
+    .tabbar .tb-more-btn, .tabbar .tb-today { position: relative; }
     .tabbar a.tb-press { color: #FFFFFF; box-shadow: inset 0 3px 0 #D9B867; }
     .tabbar a.tb-press svg { stroke: #D9B867; }
     .tb-more-h { margin: 6px 0 2px; font: 700 12px/1.2 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; letter-spacing: 0.1em; text-transform: uppercase; color: #D9B867; }
     .tb-date:not(:empty)::before { content: " \00B7 "; }
-    .tb-dot { position: absolute; top: 10px; left: calc(50% + 10px); width: 10px; height: 10px; border-radius: 50%; background: #E9CB85; box-shadow: 0 0 0 2px #0D1A2C; }
+    .tb-dot { position: absolute; top: 7px; left: calc(50% + 10px); width: 10px; height: 10px; border-radius: 50%; background: #E9CB85; box-shadow: 0 0 0 2px #0D1A2C; }
     .tb-dot[hidden] { display: none; }
-    .tb-hint { position: fixed; right: 10px; bottom: calc(76px + max(14px, env(safe-area-inset-bottom, 0px))); z-index: 32; max-width: 240px; border: 0; border-radius: 12px; padding: 12px 14px; background: #E9CB85; color: #0D1A2C; font: 600 14px/1.35 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; text-align: left; box-shadow: 0 8px 24px rgba(5,20,36,0.45); cursor: pointer; }
+    .tb-hint { position: fixed; right: 10px; bottom: calc(66px + env(safe-area-inset-bottom, 0px)); z-index: 32; max-width: 240px; border: 0; border-radius: 12px; padding: 12px 14px; background: #E9CB85; color: #0D1A2C; font: 600 14px/1.35 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; text-align: left; box-shadow: 0 8px 24px rgba(5,20,36,0.45); cursor: pointer; }
     .tb-hint::after { content: ""; position: absolute; right: 28px; bottom: -7px; border: 7px solid transparent; border-bottom: 0; border-top-color: #E9CB85; }
-    body { padding-bottom: calc(80px + env(safe-area-inset-bottom, 0px)); }
+    body { padding-bottom: calc(56px + env(safe-area-inset-bottom, 0px)); }
     /* The bottom bar (four tabs plus More) covers every section, so the top Menu row is hidden on phones to give the first screen its room back (owner, 29 Nov 2026). */
     .secnav { display: none; }
     /* With the menu row hidden, frozen bars (briefing topics, Agents jump bar) pin to the very top: no strip of moving text above them (owner, 29 Nov 2026). */
@@ -206,10 +216,9 @@
   <div class="sn-wrap" id="sn-list">
     <a href="/">Home</a>
     <a href="/insights/" aria-current="page">Insights</a>
-    <a href="/#agentic">Agentic Automation</a>
-    <a href="/#controls">AI Controls</a>
-    <a href="/#briefing">Treasury Today</a>
+    <a href="/#briefing">Briefing</a>
     <a href="/#markets">Markets</a>
+    <a href="/#agentic">Agents &amp; Controls</a>
     <a href="/#about">About</a>
   </div>
   <button type="button" class="sn-arrow prev" aria-label="Show earlier menu items"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.2"/></svg></button>
@@ -218,40 +227,22 @@
 <nav class="tabbar" aria-label="Main sections">
   <a href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg><span>Home</span></a>
   <a href="/insights/" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h4"/></svg><span>Insights</span></a>
+  <a class="tb-today" href="/#briefing"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h12v13a2 2 0 0 0 2 2H6a2 2 0 0 1-2-2z"/><path d="M16 9h4v9a2 2 0 0 1-4 0"/><path d="M7.5 9h5M7.5 12.5h5M7.5 16h3.5"/></svg><span>Brief</span></a>
+  <a href="/#markets"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19h16"/><path d="M5 15l4-4 3 3 6-7"/><path d="M15 7h3v3"/></svg><span>Markets</span></a>
   <a href="/#agentic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="5" r="2.2"/><circle cx="5" cy="18" r="2.2"/><circle cx="19" cy="18" r="2.2"/><path d="M12 7.2v4.3M12 11.5l-5.6 4.7M12 11.5l5.6 4.7"/></svg><span>Agents</span></a>
-  <a href="/#controls"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.2-7 10-4-1.8-7-5.5-7-10V6z"/><path d="M8.8 12.2l2.2 2.2 4.2-4.4"/></svg><span>Controls</span></a>
-  <button type="button" class="tb-more-btn" aria-expanded="false" aria-controls="tb-more"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h4l2.5-6 4 12 2.5-6H21"/></svg><span>Pulse</span></button>
   <a href="/#about"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.6"/><path d="M5 20c1.2-3.7 3.9-5.6 7-5.6s5.8 1.9 7 5.6"/></svg><span>About</span></a>
 </nav>
-<div class="tb-more" id="tb-more" hidden>
-  <p class="tb-more-h">Pulse<span class="tb-date"></span></p>
-  <a href="/#briefing"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h12v13a2 2 0 0 0 2 2H6a2 2 0 0 1-2-2z"/><path d="M16 9h4v9a2 2 0 0 1-4 0"/><path d="M7.5 9h5M7.5 12.5h5M7.5 16h3.5"/></svg><span>Treasury Today</span></a>
-  <a href="/#markets"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19h16"/><path d="M5 15l4-4 3 3 6-7"/><path d="M15 7h3v3"/></svg><span>Markets</span></a>
-</div>
 <script>
-/* Bottom bar: mirror the current section from the menu; More opens Treasury Today, Markets and About. */
+/* Bottom bar: mirror the current section from the menu. (owner, 13 Dec 2026: Home, Insights, Today, Markets, Agents, About). */
 (function(){
-  var bar = document.querySelector('.tabbar'), sheet = document.getElementById('tb-more'), btn = bar && bar.querySelector('.tb-more-btn'), list = document.getElementById('sn-list');
-  if (!bar || !sheet || !btn) return;
+  var bar = document.querySelector('.tabbar'), list = document.getElementById('sn-list');
+  if (!bar) return;
   function key(h){ h = (h || '').replace(/^\//, ''); return h === '' ? '#top' : h; }
-  function open(on){ sheet.hidden = !on; btn.setAttribute('aria-expanded', on ? 'true' : 'false'); }
   function sync(){
     if (!list) return;
-    var a = list.querySelector('a[aria-current]'), k = a ? key(a.getAttribute('href')) : '', inMore = false;
+    var a = list.querySelector('a[aria-current]'), k = a ? key(a.getAttribute('href')) : '';
     bar.querySelectorAll('a').forEach(function(t){ if (key(t.getAttribute('href')) === k) t.setAttribute('aria-current', 'page'); else t.removeAttribute('aria-current'); });
-    sheet.querySelectorAll('a').forEach(function(t){ if (key(t.getAttribute('href')) === k) { t.setAttribute('aria-current', 'page'); inMore = true; } else t.removeAttribute('aria-current'); });
-    if (inMore) btn.setAttribute('data-on', ''); else btn.removeAttribute('data-on');
   }
-  btn.addEventListener('click', function(){ open(sheet.hidden); });
-  // Window capture: the section-view script stops in-page link clicks at document level.
-  window.addEventListener('click', function(e){
-    if (sheet.hidden) return;
-    var t = e.target;
-    if (t.closest && t.closest('#tb-more a')) { open(false); return; }
-    if (!sheet.contains(t) && !btn.contains(t)) open(false);
-  }, true);
-  document.addEventListener('keydown', function(e){ if (e.key === 'Escape' && !sheet.hidden) { open(false); btn.focus(); } });
-  window.addEventListener('popstate', function(){ open(false); });
   if (list && 'MutationObserver' in window) new MutationObserver(sync).observe(list, { subtree: true, attributes: true, attributeFilter: ['aria-current'] });
   sync();
 })();
@@ -259,7 +250,7 @@
 <script>
 /* Today tab: a gold dot each day until opened (a new briefing is published daily), and no pop-up hint (owner removed it); formerly a one-time hint on a reader's first visit. */
 (function(){
-  var btn = document.querySelector('.tb-more-btn'); if (!btn || !window.matchMedia || !window.matchMedia('(max-width: 720px)').matches) return;
+  var btn = document.querySelector('.tb-today'); if (!btn || !window.matchMedia || !window.matchMedia('(max-width: 720px)').matches) return;
   var d = new Date(), today = d.getFullYear() + '-' + (d.getMonth() + 1) + '-' + d.getDate();
   function get(k){ try { return localStorage.getItem(k); } catch (e) { return '1'; } }
   function put(k, v){ try { localStorage.setItem(k, v); } catch (e) {} }
@@ -287,6 +278,77 @@
   bar.addEventListener('touchstart', function(e){ var a = e.target.closest && e.target.closest('a'); if (a && /^\/(insights\/)?$/.test(a.getAttribute('href') || '')) get(a.getAttribute('href')); }, { passive: true });
   function idle(){ get(onHome ? '/insights/' : '/'); }
   window.addEventListener('load', function(){ setTimeout(function(){ ('requestIdleCallback' in window) ? requestIdleCallback(idle, { timeout: 4000 }) : idle(); }, 1500); });
+})();
+</script>
+<script>
+/* Bottom bar hides while reading down and returns on scroll up, near the top/bottom, on load and after any tab tap (owner, 13 Dec 2026). */
+(function(){
+  var bar = document.querySelector('.tabbar'); if (!bar || !window.requestAnimationFrame) return;
+  var last = window.scrollY || 0, ticking = false, hold = 0;
+  function show(){ bar.classList.remove('tb-hide'); }
+  function pin(){ hold = Date.now() + 700; show(); last = window.scrollY || 0; }
+  function check(){
+    ticking = false;
+    var y = window.scrollY || 0, max = document.documentElement.scrollHeight - window.innerHeight, d = y - last;
+    if (Date.now() < hold || y < 80 || y > max - 80) { show(); last = y; return; }
+    if (Math.abs(d) < 8) return;
+    if (d > 0 && !document.querySelector('.tb-more:not([hidden])') && !bar.contains(document.activeElement)) bar.classList.add('tb-hide'); else if (d < 0) show();
+    last = y;
+  }
+  window.addEventListener('scroll', function(){ if (!ticking) { ticking = true; requestAnimationFrame(check); } }, { passive: true });
+  bar.addEventListener('click', pin, true);
+  bar.addEventListener('focusin', show);
+  window.addEventListener('hashchange', pin); window.addEventListener('popstate', pin); window.addEventListener('pageshow', pin);
+  pin();
+})();
+</script>
+<script>
+/* Floating 'Back to top' button (owner, 13 Dec 2026): shows once the reader is about a screen below the top of the
+   current tab and jumps there at once (Markets: the top of the Markets section, where the chips are). On phones it
+   sits just above the bottom tab bar and drops down with it when the bar hides. */
+(function(){
+  if (document.querySelector('.btt')) return;
+  var b = document.createElement('button');
+  b.type = 'button'; b.className = 'btt'; b.setAttribute('aria-label', 'Back to top'); b.title = 'Back to top';
+  b.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5.5 11.5 12 5l6.5 6.5"/></svg><span class="btt-t" aria-hidden="true">Top</span>';
+  document.body.appendChild(b);
+  var bar = document.querySelector('.tabbar'), ticking = false;
+  function navH(){
+    var n = document.querySelector('.secnav'); if (!n) return 0;
+    var cs = getComputedStyle(n); return (cs.position === 'sticky' || cs.position === 'fixed') ? n.offsetHeight : 0;
+  }
+  function anchor(){
+    var cur = document.documentElement.getAttribute('data-cur');
+    return cur && cur !== 'top' ? document.querySelector('[data-view].view-on') : null;
+  }
+  function topY(){
+    var a = anchor(); if (!a) return 0;
+    return Math.max(0, Math.round(a.getBoundingClientRect().top + window.pageYOffset - navH()));
+  }
+  function place(){
+    var up = 0;
+    if (bar && getComputedStyle(bar).display !== 'none' && !bar.classList.contains('tb-hide')) up = bar.offsetHeight;
+    if (up) up = Math.max(0, up + 12 - (parseFloat(getComputedStyle(b).bottom) || 0));
+    b.style.setProperty('--btt-y', (-up) + 'px');
+  }
+  function check(){
+    ticking = false; place();
+    b.classList.toggle('on', (window.pageYOffset || 0) > topY() + window.innerHeight * 0.9);
+  }
+  function soon(){ if (!ticking) { ticking = true; requestAnimationFrame(check); } }
+  b.addEventListener('click', function(){
+    var y = topY();
+    try { window.scrollTo({ top: y, left: 0, behavior: 'instant' }); } catch (e) { window.scrollTo(0, y); }
+    if (Math.abs((window.pageYOffset || 0) - y) > 1) window.scrollTo(0, y);
+    document.querySelectorAll('.mk2-back').forEach(function(k){ k.hidden = true; });
+    b.blur(); check();
+  });
+  window.addEventListener('scroll', soon, { passive: true });
+  window.addEventListener('resize', soon);
+  window.addEventListener('popstate', soon); window.addEventListener('hashchange', soon); window.addEventListener('pageshow', soon);
+  document.addEventListener('ait:view', soon);
+  if (bar && 'MutationObserver' in window) new MutationObserver(place).observe(bar, { attributes: true, attributeFilter: ['class'] });
+  check();
 })();
 </script>
 <script>
@@ -397,5 +459,27 @@
 <script>(function(){var n=document.querySelector(".secnav");function m(){if(n)document.documentElement.style.setProperty("--sn-h",n.offsetHeight+"px")}m();addEventListener("resize",m);addEventListener("load",m)})();</script>
 <script>(function(){var ls=[].slice.call(document.querySelectorAll(".rail-toc a"));if(!ls.length||!("IntersectionObserver" in window))return;var hs=ls.map(function(a){return document.getElementById(a.getAttribute("href").slice(1))});function on(id){ls.forEach(function(a){a.classList.toggle("on",a.getAttribute("href")==="#"+id)})}var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)on(e.target.id)})},{rootMargin:"0px 0px -70% 0px"});hs.forEach(function(h){if(h)io.observe(h)})})();</script>
 <script src="/rating.js" defer></script>
+<script>
+/* Bottom bar hides while reading down and returns on scroll up, near the top/bottom, on load and after any tab tap (owner, 13 Dec 2026). */
+(function(){
+  var bar = document.querySelector('.tabbar'); if (!bar || !window.requestAnimationFrame) return;
+  var last = window.scrollY || 0, ticking = false, hold = 0;
+  function show(){ bar.classList.remove('tb-hide'); }
+  function pin(){ hold = Date.now() + 700; show(); last = window.scrollY || 0; }
+  function check(){
+    ticking = false;
+    var y = window.scrollY || 0, max = document.documentElement.scrollHeight - window.innerHeight, d = y - last;
+    if (Date.now() < hold || y < 80 || y > max - 80) { show(); last = y; return; }
+    if (Math.abs(d) < 8) return;
+    if (d > 0 && !document.querySelector('.tb-more:not([hidden])') && !bar.contains(document.activeElement)) bar.classList.add('tb-hide'); else if (d < 0) show();
+    last = y;
+  }
+  window.addEventListener('scroll', function(){ if (!ticking) { ticking = true; requestAnimationFrame(check); } }, { passive: true });
+  bar.addEventListener('click', pin, true);
+  bar.addEventListener('focusin', show);
+  window.addEventListener('hashchange', pin); window.addEventListener('popstate', pin); window.addEventListener('pageshow', pin);
+  pin();
+})();
+</script>
 </body>
 </html>

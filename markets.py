@@ -162,6 +162,27 @@ def hist_boe(start):
             "points": _steps(rows), "asof": rows[-1][0]}
 
 
+# ------------------------------------------------------------- date rule
+# Owner, 13 Dec 2026: every policy move on the site is dated by the day it was ANNOUNCED. The official daily series
+# (NY Fed, ECB) record the day a new rate took EFFECT, usually one or more days later. policy_rates.json maps those
+# effective dates to announcement dates in each bank's "announced" field, with the press release in
+# "announced_sources". Bank of England changes take effect on the day they are announced. A move with no known
+# announcement date keeps its effective date and is labelled "effective" on the site (since_basis = "effective").
+SAME_DAY = {"boe"}
+
+
+def announced_date(seed, eff):
+    """(date, basis) for a move that took effect on `eff` (yyyy-mm-dd)."""
+    ann = (seed.get("announced") or {}).get(eff)
+    if ann:
+        return ann, "announced"
+    if seed.get("id") in SAME_DAY:
+        return eff, "announced"
+    LOG.append("%s: move effective %s has no announcement date; add it to 'announced' in policy_rates.json "
+               "(it shows as 'effective' until then)" % (seed.get("id"), eff))
+    return eff, "effective"
+
+
 INCREMENTAL_DAYS = 45   # daily runs re-read only the recent window and append new moves
 
 
@@ -196,6 +217,18 @@ def build_history():
             LOG.append("history %s: %s" % (key, e))
             if old:
                 series[key] = old
+    # Date basis of each series (see the date rule above), and announcement dates for moves the series date by effect
+    try:
+        seeds = {s["id"]: s for s in json.load(open(POLICY, encoding="utf-8"))["rates"]}
+    except Exception:
+        seeds = {}
+    for key in ("fed", "ecb", "boe"):
+        if key in series:
+            series[key]["date_basis"] = "announced" if key in SAME_DAY else "effective"
+            if (seeds.get(key) or {}).get("announced"):
+                series[key]["announced"] = seeds[key]["announced"]
+            else:
+                series[key].pop("announced", None)
     # RBI, PBOC and QCB: researched decision histories kept by hand in policy_rates.json
     try:
         for s in json.load(open(POLICY, encoding="utf-8"))["rates"]:
@@ -204,11 +237,14 @@ def build_history():
                 series[s["id"]] = {"bank": s["bank"], "label": s.get("history_label") or s["label"],
                                    "source_name": s.get("history_source_name") or s["source_name"], "source_url": s["source_url"],
                                    "sources": s.get("history_sources") or {}, "points": pts,
-                                   "asof": max(pts[-1][0], s.get("checked") or pts[-1][0]), "manual": True}
+                                   "asof": max(pts[-1][0], s.get("checked") or pts[-1][0]), "manual": True,
+                                   "date_basis": s.get("history_basis") or "mixed"}
+                if s.get("announced"):
+                    series[s["id"]]["announced"] = s["announced"]
     except Exception as e:
         LOG.append("history hand-kept: %s" % e)
     return {"start": HIST_START.isoformat(), "series": series,
-            "notes": "Official daily series reduced to the dates each rate changed. Fed shows the target range (upper and lower bound) by effective date."}
+            "notes": "Official daily series reduced to the dates each rate changed. Fed and ECB points are effective dates; 'announced' maps an effective date to its announcement date where known. Fed shows the target range (upper and lower bound)."}
 
 
 # ------------------------------------------------- money-market, yield and FX history
@@ -440,10 +476,13 @@ def build():
         # hand-maintained fields always come from the seed file (it is the record of truth)
         base = {k: s.get(k) for k in ("bank", "label", "source_name", "source_url")}
         value, change_bp, since, checked = s["value"], s.get("change_bp"), s.get("decided"), s.get("checked")
+        eff = s.get("effective")   # date the seed's move took effect, when it differs from the announcement
         if s.get("auto"):
-            # keep any auto-detected change from earlier runs if newer than the seed
-            if p.get("since") and (not since or p["since"] > since):
-                value, change_bp, since = p["value"], p.get("change_bp"), p["since"]
+            # keep any auto-detected change from earlier runs if it is a different decision, newer than the seed.
+            # Compared by effective date: that is what the official series report.
+            pe = p.get("since_effective") or p.get("since")
+            if pe and p.get("value") != value and (not (eff or since) or pe > (eff or since)):
+                value, change_bp, since, eff = p["value"], p.get("change_bp"), None, pe
             try:
                 if s["id"] == "fed":
                     r = effr_rows.get("latest") or nyfed("unsecured/effr")[0]
@@ -451,26 +490,31 @@ def build():
                     obs = r["effectiveDate"]
                     old_top = _num(value.split("–")[-1])
                     if new != value:
-                        change_bp, since = bp(r["targetRateTo"], old_top), obs
+                        change_bp, since, eff = bp(r["targetRateTo"], old_top), None, obs
                     value = new
                 elif s["id"] == "ecb":
                     dfr = ecb_csv("FM/B.U2.EUR.4F.KR.DFR.LEV", 1)[0]
                     mro = ecb_csv("FM/B.U2.EUR.4F.KR.MRR_FR.LEV", 1)[0]
                     new = "%.2f / %.2f%%" % (dfr[1], mro[1])
                     if new != value:
-                        change_bp, since = bp(dfr[1], _num(value.split("/")[0])), dfr[0]
+                        change_bp, since, eff = bp(dfr[1], _num(value.split("/")[0])), None, dfr[0]
                     value = new
                 elif s["id"] == "boe":
                     d, v = boe_bank_rate()
                     new = fmt_pct(v)
                     if new != value:
-                        change_bp, since = bp(v, _num(value)), iso(d)
+                        change_bp, since, eff = bp(v, _num(value)), None, iso(d)
                     value = new
                 checked = iso(TODAY)
             except Exception as e:
                 LOG.append("%s: %s" % (s["id"], e))
                 checked = p.get("checked") or checked
-        item = dict(base, id=s["id"], value=value, change_bp=change_bp, since=since, checked=checked, asof=checked)
+        basis = "announced"
+        if since is None and eff:
+            since, basis = announced_date(s, eff)
+        item = dict(base, id=s["id"], value=value, change_bp=change_bp, since=since, since_basis=basis, checked=checked, asof=checked)
+        if eff and eff != since:
+            item["since_effective"] = eff
         policy.append(mark(item, POLICY_STALE_DAYS))
 
     doc = {
