@@ -460,7 +460,7 @@ PAGE = r'''<!DOCTYPE html>
 <main id="main">
   <header class="ins-band">
     <div class="wrap">
-      <div class="mast"><p class="mast-kick">The AI Treasurer &middot; Insights</p><h1 class="mast-t">Insights</h1><p class="mast-sf">Practical views for CFOs and Treasurers, by Gopakumar Menon, CA, CPA, CTP.</p><div class="mast-rule" aria-hidden="true"></div></div>
+      <div class="mast"><p class="mast-kick">The AI Treasurer &middot; Insights</p><h1 class="mast-t">Insights</h1><p class="mast-sf">Practical views for CFOs and Treasurers, by Gopakumar Menon, CA, CPA, CTP.</p></div>
     </div>
   </header>
   <div class="wrap">
