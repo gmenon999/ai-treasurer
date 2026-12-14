@@ -15,7 +15,7 @@ on:
         type: boolean
         default: false
       market_view_only:
-        description: "Market view was removed on 29 Nov 2026; only runs if BRIEF_MARKET_VIEW=on"
+        description: "Refresh only the Markets headline, summary and actions (news unchanged)"
         type: boolean
         default: false
       preview:
@@ -45,6 +45,7 @@ jobs:
         continue-on-error: true
         run: python generate.py --selftest && python market_view.py --selftest
       - name: Build today's edition
+        if: ${{ github.event.inputs.market_view_only != 'true' }}
         env:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
           BRIEF_TAKES: ${{ vars.BRIEF_TAKES }}
