@@ -5460,7 +5460,7 @@ window.agvShow = function(box){
     var el = document.getElementById('mk2-qe'); if (!el) return;
     var c = qeCalc(), w = QD.week_change_pct, dy = QD.day_change_pct, age = (Date.now() - Date.parse(QD.asof + 'T12:00:00Z'))/864e5;
     /* Daily closes (owner, 14 Dec 2026): 'this week' is worked out from the last Thursday close before asof in the
-       series; files without one fall back to week_change_pct. QSE trades Sunday to Thursday, so Stale after 4 days. */
+       series; files without one fall back to week_change_pct. QSE trades Sunday to Thursday, so Stale after 5 days (covers a weekend plus a market holiday). */
     var pw = null; QD.series.forEach(function(x){ if (x[0] < QD.asof && new Date(x[0] + 'T12:00:00Z').getUTCDay() === 4) pw = x; });
     var wk = pw ? (QD.close/pw[1]-1)*100 : null;
     var top = QD.sectors.filter(function(s){ return s[1] !== null; }).slice(0,3).map(function(s){ return esc(s[0]) + ' ' + arw(s[1]) + Math.abs(s[1]).toFixed(1) + '%'; }).join(' &middot; ');
@@ -5472,7 +5472,7 @@ window.agvShow = function(box){
       + '<div style="font-size:13px;color:#AFC0D8;margin-top:6px">' + (c.mtd === null ? '' : '<span class="' + (c.mtd >= 0 ? 'up' : 'dn') + '">' + arw(c.mtd) + Math.abs(c.mtd).toFixed(1) + '%</span> month to date &middot; ') + '<span class="' + (c.ytd >= 0 ? 'up' : 'dn') + '">' + arw(c.ytd) + Math.abs(c.ytd).toFixed(1) + '%</span> year to date</div>'
       + (top ? '<div style="font-size:13px;color:#AFC0D8;margin-top:8px">' + top + '</div>' : '')
       + (QD.market_cap_bn ? '<div style="font-size:13px;color:#AFC0D8;margin-top:4px">Market cap <b style="color:#fff">QR ' + f(QD.market_cap_bn,1) + 'bn</b> (' + dd(QD.market_cap_date || QD.asof) + ')</div>' : '')
-      + '<div class="mk2-src" style="margin-top:10px">Exchange data &middot; ' + dd(QD.asof, 1) + (age > 4 ? ' &middot; <span class="dn">Stale</span>' : '') + '</div>';
+      + '<div class="mk2-src" style="margin-top:10px">Exchange data &middot; ' + dd(QD.asof, 1) + (age > 5 ? ' &middot; <span class="dn">Stale</span>' : '') + '</div>';
   }
   function eqHtml(){
     var S = QD.series, n = S.length - 1, c = qeCalc();
