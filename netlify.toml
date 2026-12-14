@@ -1,6 +1,10 @@
 # The AI Treasurer — static site, pre-built. Netlify just publishes the folder.
 [build]
   command = ""
+
+# Netlify functions (owner, 14 Dec 2026): /api/news feeds the Markets news ticker.
+[functions]
+  directory = "netlify/functions"
 [[headers]]
   for = "/index.html"
   [headers.values]

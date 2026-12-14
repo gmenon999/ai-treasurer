@@ -2127,6 +2127,25 @@
   .markets-sec { overflow-x: hidden; }
   @supports (overflow: clip) { .markets-sec { overflow-x: clip; } }
   .live-feed iframe { width: 1px !important; min-width: 100% !important; }
+  /* News ticker under the price tape (owner, 14 Dec 2026): headlines from /api/news (Netlify function, cached 15 min). */
+  .live.live-mk:has(+ .live-news:not([hidden])) { margin-bottom: 0; }
+  .live.live-news { margin: -1px 0 24px; }
+  @media (min-width: 701px) { .live.live-mk .live-tag { box-sizing: border-box; min-width: 206px; } }
+  .live-news .live-tag i { background: #8FB3FF; }
+  .nt-feed { flex: 1; min-width: 0; overflow: hidden; display: flex; align-items: center; min-height: 46px; -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 24px, #000 calc(100% - 24px), transparent 100%); mask-image: linear-gradient(90deg, transparent 0, #000 24px, #000 calc(100% - 24px), transparent 100%); }
+  .nt-track { display: flex; width: max-content; animation: nt-scroll var(--nt-dur, 120s) linear infinite; }
+  .nt-feed:hover .nt-track, .nt-feed:focus-within .nt-track { animation-play-state: paused; }
+  .nt-list { display: flex; flex: none; }
+  .nt-list a { display: inline-flex; align-items: baseline; gap: 8px; padding: 0 22px; white-space: nowrap; font-size: 14px; color: var(--on-dark); text-decoration: none; border-right: 1px solid rgba(255,255,255,0.14); }
+  .nt-list a:hover, .nt-list a:focus-visible { color: var(--white); text-decoration: underline; text-underline-offset: 3px; }
+  .nt-list b { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--gold-light); font-weight: 700; }
+  .nt-list time { font-size: 12px; color: var(--on-dark-soft); }
+  @keyframes nt-scroll { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+  @media (prefers-reduced-motion: reduce) {
+    .nt-feed { overflow-x: auto; -webkit-mask-image: none; mask-image: none; }
+    .nt-track { animation: none; }
+    .nt-list[aria-hidden="true"] { display: none; }
+  }
   @media (prefers-reduced-motion: reduce) { .mk2-dot { animation: none; } }
   .fwx { --fwx-tile: rgba(255,255,255,0.07); --fwx-tile-hover: rgba(255,255,255,0.14); }
   .agentic.ag2 { --ag-tile: rgba(255,255,255,0.05); }
@@ -3020,6 +3039,10 @@
               <script type="application/json" id="tv-config">{"symbols":[{"proName":"FOREXCOM:SPXUSD","title":"S&P 500"},{"proName":"FOREXCOM:NSXUSD","title":"Nasdaq 100"},{"proName":"FOREXCOM:UKXGBP","title":"FTSE 100"},{"proName":"FOREXCOM:JP225","title":"Nikkei 225"},{"proName":"BSE:SENSEX","title":"Sensex"},{"proName":"TVC:UKOIL","title":"Brent"},{"proName":"TVC:GOLD","title":"Gold"},{"proName":"TVC:SILVER","title":"Silver"},{"proName":"BITSTAMP:BTCUSD","title":"Bitcoin"},{"proName":"BITSTAMP:ETHUSD","title":"Ethereum"}],"showSymbolLogo":false,"isTransparent":true,"displayMode":"adaptive","colorTheme":"dark","locale":"en"}</script>
             </div>
           </div>
+        </div>
+        <div class="live live-mk live-news" id="mk-news" aria-label="Latest market and Treasury headlines" hidden>
+          <div class="live-tag"><div><i aria-hidden="true"></i>News</div><span>Headlines, every 15 min</span></div>
+          <div class="nt-feed"><div class="nt-track" id="nt-track"></div></div>
         </div>
         <div class="mk2 mk2-pending" id="mk2" data-sub="today">
           <div class="mk2-top">
@@ -4450,7 +4473,7 @@ document.querySelectorAll('.mk-fold .mk-tog').forEach(function(b){
       } else a.removeAttribute('aria-current');
     });
     current = view;
-    if (view === 'markets') startTicker();
+    if (view === 'markets') { startTicker(); loadNews(); }
     try { document.dispatchEvent(new CustomEvent('ait:view', { detail: { view: view } })); } catch (e) {}
   }
   // The TradingView tape freezes after its frame has been hidden (another tab, phone locked, app in background)
@@ -4470,7 +4493,38 @@ document.querySelectorAll('.mk-fold .mk-tog').forEach(function(b){
       box.appendChild(sc);
     });
   }
-  document.addEventListener('visibilitychange', function(){ if (document.visibilityState === 'visible' && current === 'markets') startTicker(); });
+  // News ticker: headline, outlet and link only, from /api/news. Hidden if the feed is empty or unreachable.
+  var newsAt = 0, newsBusy = false;
+  function loadNews(){
+    var wrap = document.getElementById('mk-news'), track = document.getElementById('nt-track');
+    if (!wrap || !track || newsBusy || (Date.now() - newsAt < 600000 && track.firstChild)) return;
+    newsBusy = true;
+    fetch('/api/news', { headers: { Accept: 'application/json' } }).then(function(r){ return r.ok ? r.json() : null; }).then(function(j){
+      newsBusy = false;
+      var items = (j && j.items || []).filter(function(it){ return it && it.t && /^https?:\/\//.test(it.u || ''); });
+      if (!items.length) { if (!track.firstChild) wrap.hidden = true; return; }
+      newsAt = Date.now();
+      function ago(d){ var m = Math.max(1, Math.round((Date.now() - Date.parse(d)) / 60000)); return m < 60 ? m + 'm ago' : m < 1440 ? Math.round(m / 60) + 'h ago' : Math.round(m / 1440) + 'd ago'; }
+      function list(hide){
+        var ul = document.createElement('div'); ul.className = 'nt-list';
+        if (hide) ul.setAttribute('aria-hidden', 'true');
+        items.forEach(function(it){
+          var a = document.createElement('a'); a.href = it.u; a.target = '_blank'; a.rel = 'noopener nofollow';
+          if (hide) a.tabIndex = -1;
+          var b = document.createElement('b'); b.textContent = it.s || '';
+          var s = document.createElement('span'); s.textContent = it.t;
+          var t = document.createElement('time'); t.dateTime = it.d; t.textContent = ago(it.d);
+          a.appendChild(b); a.appendChild(s); a.appendChild(t); ul.appendChild(a);
+        });
+        return ul;
+      }
+      track.innerHTML = ''; track.appendChild(list(false)); track.appendChild(list(true));
+      wrap.hidden = false;
+      requestAnimationFrame(function(){ var w = track.firstChild.getBoundingClientRect().width; track.style.setProperty('--nt-dur', Math.max(40, Math.round(w / 55)) + 's'); });
+    }).catch(function(){ newsBusy = false; if (!track.firstChild) wrap.hidden = true; });
+  }
+  setInterval(function(){ if (current === 'markets' && document.visibilityState === 'visible') loadNews(); }, 300000);
+  document.addEventListener('visibilitychange', function(){ if (document.visibilityState === 'visible' && current === 'markets') { startTicker(); loadNews(); } });
   window.addEventListener('pageshow', function(e){ if (e.persisted && current === 'markets') startTicker(); });
   // Intercept in-page links before the smooth-scroll handler: switching view jumps to its top.
   document.addEventListener('click', function(e){
