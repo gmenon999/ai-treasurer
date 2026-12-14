@@ -5447,8 +5447,8 @@ window.agvShow = function(box){
     exp: { a: 'Plan where dollar inflows go before they arrive, and compare riyal and dollar deposit rates.', c: 'See why: crude and rates', h: '#mk2-crude', pts: ['Forecast crude linked receipts as a range tied to Hormuz shipping status.', 'QCB repo at 4.35% is above SOFR at 3.95%. Place surplus cash with that gap in mind.', 'Review credit limits for buyers on long payment terms.'] },
     imp: { a: 'List unhedged import payments and check hedges match the next payment dates.', c: 'See why: crude and FX', h: '#mk2-fxb', pts: ['A firmer dollar raises the cost of euro, sterling and yen imports in riyal terms.', 'Bigger fuel and freight bills widen the working capital swing. Confirm credit lines cover it.', 'Check the cash held for margin calls on hedges, and who can approve top ups.'] }
   };
-  /* QE index (owner, 11 Dec 2026): the figures live in data/qatar_equities.json, refreshed each week by the
-     policy rate scheduled task. Month to date and year to date are worked out here from that file. QD below is
+  /* QE index (owner, 11 Dec 2026): the figures live in data/qatar_equities.json, refreshed after each trading day's close
+     (Sunday to Thursday) by the policy rate scheduled task. Month to date and year to date are worked out here from that file. QD below is
      the fallback used if the file does not load. */
   var QD = {"asof":"2026-12-10","close":10508.83,"week_change_pct":2.13,"year_open":["2025-12-31",10762],"series":[["2026-09-24",9477.68],["2026-10-07",9209.53],["2026-10-22",8611],["2026-10-29",9151],["2026-11-05",10065.85],["2026-11-12",10028],["2026-11-19",10062],["2026-11-26",10024.39],["2026-11-30",10250.76],["2026-12-03",10289],["2026-12-07",10434.88],["2026-12-10",10508.83]],"sectors":[["Industrials",3.16,"up"],["Banks and financial services",2.04,"up"],["Telecoms",null,"up"],["Real estate",null,"up"],["Consumer goods and services",null,"up"],["Transportation",null,"up"],["Insurance",null,"up"]],"market_cap_bn":645.8,"market_cap_date":"2026-12-10"};
   var MONTHS = ['January','February','March','April','May','June','July','August','September','October','November','December'];
@@ -5462,14 +5462,21 @@ window.agvShow = function(box){
   function qeAction(){ var c = qeCalc(); return 'The QE index is ' + (c.mtd === null ? '' : upd(c.mtd) + Math.abs(c.mtd).toFixed(1) + '% month to date and ') + upd(c.ytd) + Math.abs(c.ytd).toFixed(1) + '% year to date, at ' + f(QD.close,0) + ' on ' + dd(QD.asof) + '.'; }
   function qePanel(){
     var el = document.getElementById('mk2-qe'); if (!el) return;
-    var c = qeCalc(), w = QD.week_change_pct, age = (Date.now() - Date.parse(QD.asof + 'T12:00:00Z'))/864e5;
+    var c = qeCalc(), w = QD.week_change_pct, dy = QD.day_change_pct, age = (Date.now() - Date.parse(QD.asof + 'T12:00:00Z'))/864e5;
+    /* Daily closes (owner, 14 Dec 2026): 'this week' is worked out from the last Thursday close before asof in the
+       series; files without one fall back to week_change_pct. QSE trades Sunday to Thursday, so Stale after 4 days. */
+    var pw = null; QD.series.forEach(function(x){ if (x[0] < QD.asof && new Date(x[0] + 'T12:00:00Z').getUTCDay() === 4) pw = x; });
+    var wk = pw ? (QD.close/pw[1]-1)*100 : null;
     var top = QD.sectors.filter(function(s){ return s[1] !== null; }).slice(0,3).map(function(s){ return esc(s[0]) + ' ' + arw(s[1]) + Math.abs(s[1]).toFixed(1) + '%'; }).join(' &middot; ');
+    if (top) top = 'Sectors, week to ' + dd(QD.sectors_asof || QD.asof) + ': ' + top;
     el.innerHTML = '<div class="mk2-lbl">QE index</div><div style="font-size:30px;font-weight:700;margin-top:8px;font-variant-numeric:tabular-nums">' + f(QD.close,0) + '</div>'
-      + (w === null || w === undefined ? '' : '<div class="' + (w >= 0 ? 'up' : 'dn') + '" style="margin-top:4px">' + arw(w) + Math.abs(w).toFixed(2) + '% in the week to ' + dd(QD.asof) + '</div>')
+      + (dy === null || dy === undefined ? '' : '<div class="' + (dy >= 0 ? 'up' : 'dn') + '" style="margin-top:4px">' + arw(dy) + Math.abs(dy).toFixed(2) + '% on ' + dd(QD.asof) + '</div>')
+      + (wk !== null ? '<div class="' + (wk >= 0 ? 'up' : 'dn') + '" style="margin-top:4px">' + arw(wk) + Math.abs(wk).toFixed(2) + '% since the ' + dd(pw[0]) + ' close</div>'
+         : (w === null || w === undefined ? '' : '<div class="' + (w >= 0 ? 'up' : 'dn') + '" style="margin-top:4px">' + arw(w) + Math.abs(w).toFixed(2) + '% in the week to ' + dd(QD.asof) + '</div>'))
       + '<div style="font-size:13px;color:#AFC0D8;margin-top:6px">' + (c.mtd === null ? '' : '<span class="' + (c.mtd >= 0 ? 'up' : 'dn') + '">' + arw(c.mtd) + Math.abs(c.mtd).toFixed(1) + '%</span> month to date &middot; ') + '<span class="' + (c.ytd >= 0 ? 'up' : 'dn') + '">' + arw(c.ytd) + Math.abs(c.ytd).toFixed(1) + '%</span> year to date</div>'
       + (top ? '<div style="font-size:13px;color:#AFC0D8;margin-top:8px">' + top + '</div>' : '')
       + (QD.market_cap_bn ? '<div style="font-size:13px;color:#AFC0D8;margin-top:4px">Market cap <b style="color:#fff">QR ' + f(QD.market_cap_bn,1) + 'bn</b> (' + dd(QD.market_cap_date || QD.asof) + ')</div>' : '')
-      + '<div class="mk2-src" style="margin-top:10px">Exchange data &middot; ' + dd(QD.asof, 1) + (age > 14 ? ' &middot; <span class="dn">Stale</span>' : '') + '</div>';
+      + '<div class="mk2-src" style="margin-top:10px">Exchange data &middot; ' + dd(QD.asof, 1) + (age > 4 ? ' &middot; <span class="dn">Stale</span>' : '') + '</div>';
   }
   function eqHtml(){
     var S = QD.series, n = S.length - 1, c = qeCalc();
@@ -5498,7 +5505,7 @@ window.agvShow = function(box){
   root.querySelectorAll('.mk2-prof button').forEach(function(b){ b.addEventListener('click', function(){ pick(b.getAttribute('data-p')); }); });
   pick('cash');
 
-  /* QE index: load the weekly figures and redraw the panel and the QE action (see data/qatar_equities.json). */
+  /* QE index: load the daily figures and redraw the panel and the QE action (see data/qatar_equities.json). */
   J('/data/qatar_equities.json').then(function(D){
     if (!D || !D.close || !D.asof || !D.series || !D.series.length || !D.year_open || !D.sectors) return;
     QD = D; P.qeq.a = qeAction(); qePanel();

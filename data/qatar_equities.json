@@ -1,8 +1,9 @@
 {
- "_note": "QE index view on the Markets tab (Qatar section and the 'QE equities' action). Maintained weekly by the policy rate scheduled task after each Thursday close. 'series' holds selected closes, oldest first, and MUST include the last close of every month it spans: month to date is worked out from the last point before the month of 'asof'. Year to date uses 'year_open' (the prior year's last close). 'sectors' are the week to 'asof': [name, percent or null, 'up' or 'down']; use null with a direction when the source gives only the direction. Every figure must come from a page actually opened, listed in 'sources'.",
+ "_note": "QE index view on the Markets tab (Qatar section and the 'QE equities' action). Maintained after every trading day's close (QSE trades Sunday to Thursday) by the 'Policy rates and QE index tracker' scheduled task. 'close' and 'asof' are the latest daily close; 'day_change_pct' is that day's reported % change. 'series' holds daily closes, oldest first (about the last 60 trading days), and MUST include every Thursday close and the last close of every month it spans: 'this week' is worked out from the last Thursday close before 'asof', and month to date from the last point before the month of 'asof'. Year to date uses 'year_open' (the prior year's last close). 'week_change_pct' is the reported % change for the week ending on the latest Thursday (fallback only). 'sectors' are the week to 'sectors_asof' (the latest Thursday): [name, percent or null, 'up' or 'down']; use null with a direction when the source gives only the direction. Every figure must come from a page actually opened, listed in 'sources'.",
  "asof": "2026-12-10",
  "close": 10508.83,
  "week_change_pct": 2.13,
+ "day_change_pct": null,
  "year_open": ["2025-12-31", 10762],
  "series": [
   ["2026-09-24", 9477.68],
@@ -35,5 +36,6 @@
   {"name": "The Peninsula, close 7 Dec 2026", "url": "https://thepeninsulaqatar.com/article/08/12/2026/qse-index-surges-over-10434-points-all-seven-sectors-post-gains"},
   {"name": "QNA via MENAFN, week to 3 Dec 2026", "url": "https://menafn.com/1112065701/QSE-Index-Benefits-From-Momentum-Of-Novembers-Surge-Amid-Anticipation-Of-US-Fed-Reserves-Decision"},
   {"name": "The Peninsula, November close (30 Nov 2026)", "url": "https://thepeninsulaqatar.com/article/01/12/2026/strong-gains-lift-qse-by-226-points-market-capitalisation-tops-qr627bn"}
- ]
+ ],
+ "sectors_asof": "2026-12-10"
 }
