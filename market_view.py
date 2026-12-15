@@ -19,8 +19,10 @@ against a normal move (policy: |bp|/25 if announced in the last 7 days; money ra
 1 week and 4 week bp change / 10; FX: |4 week %| / 1.5; Brent: |change vs the previous reported point| / 5%).
 Related rows are grouped so one event fills one slot (the Fed, the QCB, SOFR and the Fed funds effective rate move
 together; so do the US Treasury yields; so do the currencies against the dollar). Scores below 1 are dropped and the
-riyal peg is never a candidate (it cannot move). Groups are then ranked by score, except that a central bank
-decision announced in the last 7 days always leads (largest move first, ties by most recent; owner, 13 Dec 2026);
+riyal peg is never a candidate (it cannot move). Groups are then ranked by score, with two rules (owner, 15 Dec 2026,
+replacing the 7 day lead rule of 13 Dec): a central bank decision leads only while it is at most LEAD_DAYS days old
+(largest move first, ties by most recent), and no group leads more than LEAD_MAX mornings running unless there is a
+new decision or its score has grown by 1 or more. Past leads are kept in "lead_log" in the output file;
 --reorder applies this to the highlights already in the file without a model call. The top 3 groups go to the model, which writes a headline and a
 'why it matters' line for each; both pass the same figure check and checker model as every other line. No group
 at 1 or above: highlights = [] and quiet = true.
@@ -223,6 +225,8 @@ def derived(pts):
 
 HL_MAX = 3
 HL_MIN = 1.0
+LEAD_DAYS = 2  # a central bank decision leads for the two mornings after it, then ranks by score (owner, 15 Dec 2026)
+LEAD_MAX = 2   # no group leads more than this many mornings running without a new development
 # One event fills one slot: rows that move together share a group. The riyal peg is never scored (it cannot move).
 HL_GROUP = {"p_fed": "usd", "p_qcb": "usd", "sofr": "usd", "effr": "usd",
             "ust3m": "ust", "ust2y": "ust", "ust10y": "ust",
@@ -232,7 +236,33 @@ HL_GROUP = {"p_fed": "usd", "p_qcb": "usd", "sofr": "usd", "effr": "usd",
 HL_TAG = {"ust": "Money markets", "fx": "FX", "crude": "Crude"}
 
 
-def candidates(today=None):
+def lead_log():
+    """Past top stories, oldest first: [{date, group, score, policy_date}]."""
+    try:
+        v = json.load(open(OUT, encoding="utf-8")).get("lead_log")
+    except Exception:
+        v = None
+    return [e for e in v if isinstance(e, dict) and e.get("date") and e.get("group")] if isinstance(v, list) else []
+
+
+def rested(c, log, today):
+    """True when this group has led the last LEAD_MAX mornings and nothing new has happened since it first led."""
+    past = sorted((e for e in log if e["date"] < today.isoformat()), key=lambda e: e["date"], reverse=True)
+    run, nxt = [], today
+    for e in past:
+        d = datetime.date.fromisoformat(e["date"])
+        if e["group"] != c["id"] or (nxt - d).days > 3:
+            break
+        run.append(e)
+        nxt = d
+    if len(run) < LEAD_MAX:
+        return False
+    if c.get("event_date") and c["event_date"] > max(e.get("policy_date") or "" for e in run):
+        return False
+    return c["score"] - float(run[-1].get("score") or 0) < 1.0
+
+
+def candidates(today=None, log=None):
     """Score each fact by its move against a normal move, in code, before any model call. Returns
     (ranked groups kept for the model, every scored row, extra facts the groups cite)."""
     today = today or now_doha().date()
@@ -310,18 +340,24 @@ def candidates(today=None):
             if m["id"] + "_1w" in extra:
                 refs.append(m["id"] + "_1w")
         recent_pol = [m for m in pol if m["score"] > 0]  # policy score > 0 only when announced in the last 7 days
+        fresh = [m for m in recent_pol if (today - datetime.date.fromisoformat(str(m["date"])[:10])).days <= LEAD_DAYS]
         out.append({"id": gid, "tag": tag, "date": str(lead["date"])[:10], "score": max(m["score"] for m in mem),
                     "lead": lead["id"], "members": [m["id"] for m in mem], "facts": refs,
-                    "policy_bp": max((m["score"] * 25 for m in recent_pol), default=0),
-                    "policy_date": max((str(m["date"])[:10] for m in recent_pol), default="")})
+                    "event_date": max((str(m["date"])[:10] for m in recent_pol), default=""),
+                    "policy_bp": max((m["score"] * 25 for m in fresh), default=0),
+                    "policy_date": max((str(m["date"])[:10] for m in fresh), default="")})
+    log = lead_log() if log is None else log
+    for c in out:
+        c["rested"] = rested(c, log, today)
     out.sort(key=rank_key)
     return out[:HL_MAX], rows, extra
 
 
 def rank_key(c):
-    """Ranking rule (owner, 13 Dec 2026): a group led by a central bank decision announced in the last 7 days always
-    comes first, whatever its score; several such groups: the largest move first, ties by the most recent
-    announcement. Everything else by score."""
+    """Ranking rule (owner, 15 Dec 2026): a decision at most LEAD_DAYS days old first (largest move, then most
+    recent); then by score; a group that has already led LEAD_MAX mornings running goes last."""
+    if c.get("rested"):
+        return (2, 0, 0, -c["score"])
     if c.get("policy_bp"):
         return (0, -c["policy_bp"], -datetime.date.fromisoformat(c["policy_date"]).toordinal(), -c["score"])
     return (1, 0, 0, -c["score"])
@@ -350,8 +386,8 @@ def hl_prompt(cands):
                          ", ".join("[%s]" % m for m in c["members"] if m != c["lead"]) or "none",
                          ", ".join("[%s]" % f for f in c["facts"])) for i, c in enumerate(cands, 1))
     return ("5. highlights: exactly %d items, one per candidate below, in the same order (they are ranked in code: a central bank "
-            "decision from the last 7 days first, then by "
-            "the size of the move against a normal move). For each write:\n"
+            "decision from the last 2 days first, then by "
+            "the size of the move against a normal move; a story that has already led for 2 mornings goes last). For each write:\n"
             "   headline = 6 to 14 words, what moved, with its key figure and its date (for example 'Fed raises 25 bp "
             "to 4.00 to 4.25%% on 9 Dec; QCB follows the same day'). No full stop.\n"
             "   why = one sentence, 8 to 22 words, that STARTS with the consequence for a corporate Treasury (funding "
@@ -589,7 +625,18 @@ def main():
              {"id": "x10", "score": 0.4, "policy_bp": 10, "policy_date": "2026-12-11"},
              {"id": "fx", "score": 2.48, "policy_bp": 0, "policy_date": ""}]
         assert [c["id"] for c in sorted(t, key=rank_key)] == ["x50", "x10", "usd", "ust", "fx"], \
-            "a central bank decision in the last 7 days must rank first (largest move, then most recent)"
+            "a fresh central bank decision must rank first (largest move, then most recent)"
+        # lead rotation (owner, 15 Dec 2026)
+        day = datetime.date
+        lg = [{"date": "2026-12-13", "group": "usd", "score": 2.6, "policy_date": "2026-12-09"},
+              {"date": "2026-12-14", "group": "usd", "score": 2.6, "policy_date": "2026-12-09"}]
+        c0 = {"id": "usd", "score": 2.6, "event_date": "2026-12-09"}
+        assert rested(c0, lg, day(2026, 12, 15)), "a story that led two mornings must step down"
+        assert not rested(c0, lg[1:], day(2026, 12, 15)), "one morning is not enough to step down"
+        assert not rested(dict(c0, event_date="2026-12-15"), lg, day(2026, 12, 15)), "a new decision may lead again"
+        assert not rested(dict(c0, score=3.6), lg, day(2026, 12, 15)), "a much larger move may lead again"
+        assert not rested(dict(c0, id="ust"), lg, day(2026, 12, 15)), "another group is not affected"
+        assert rank_key(dict(c0, policy_bp=25, policy_date="2026-12-09", rested=True)) > rank_key({"score": 1.0}), "a rested story goes last"
         assert "qar_peg" not in [r["id"] for r in rows], "the riyal peg must never be a highlight"
         # payment cost direction (owner, 13 Dec 2026): weaker vs the dollar = cheaper in riyal; stronger = dearer
         dd = {"EUR": "cheaper", "GBP": "cheaper", "JPY": "cheaper", "AUD": "cheaper", "INR": "dearer"}
@@ -656,6 +703,11 @@ def main():
         mk_asof = None
     v["quiet"] = not v.get("highlights")
     v["highlight_scores"] = [{"id": r["id"], "score": r["score"], "basis": r["basis"]} for r in rows]
+    log = [e for e in lead_log() if e["date"] != d.date().isoformat()]
+    if cands:
+        log.append({"date": d.date().isoformat(), "group": cands[0]["id"], "score": cands[0]["score"],
+                    "policy_date": cands[0]["event_date"]})
+    v["lead_log"] = sorted(log, key=lambda e: e["date"])[-14:]
     v.update({"date": d.date().isoformat(), "written_from": human(d), "generated_utc":
               datetime.datetime.now(datetime.timezone.utc).replace(tzinfo=None).replace(microsecond=0).isoformat() + "Z", "data_asof_utc": mk_asof,
               "note": "AI generated from the official figures on the Markets page, checked by a second model, "

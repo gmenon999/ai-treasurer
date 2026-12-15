@@ -164,5 +164,25 @@
  "written_from": "Tuesday 15 December 2026",
  "generated_utc": "2026-12-15T01:08:52Z",
  "data_asof_utc": "2026-12-14T14:01:08Z",
- "note": "AI generated from the official figures on the Markets page, checked by a second model, not reviewed by hand. Not investment advice."
+ "note": "AI generated from the official figures on the Markets page, checked by a second model, not reviewed by hand. Not investment advice.",
+ "lead_log": [
+  {
+   "date": "2026-12-13",
+   "group": "usd",
+   "score": 2.6,
+   "policy_date": "2026-12-09"
+  },
+  {
+   "date": "2026-12-14",
+   "group": "usd",
+   "score": 2.6,
+   "policy_date": "2026-12-09"
+  },
+  {
+   "date": "2026-12-15",
+   "group": "usd",
+   "score": 2.6,
+   "policy_date": "2026-12-09"
+  }
+ ]
 }

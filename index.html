@@ -5536,7 +5536,7 @@ window.agvShow = function(box){
     if (V.written_from) document.getElementById('mk2-written').textContent = V.written_from;
     root.querySelectorAll('.mk2-brief [data-row]').forEach(function(d){ var t = V.rows[d.getAttribute('data-row')]; if (!t) return; var a = d.querySelector('.mk2-ai'); a.textContent = t; if (window.mk2FmtAI) window.mk2FmtAI(a); });
     /* Top story (owner, 13 Dec 2026): the hero shows highlights[0] (ranked in market_view.py: a central bank decision
-       from the last 7 days first, then by score); 'Also today' lists highlights[1..2], numbered 2 and 3. The old AI
+       from the last 2 days first, then by score; no story leads over 2 mornings running); 'Also today' lists highlights[1..2], numbered 2 and 3. The old AI
        mood headline (V.headline) stays in the file but is no longer shown. Empty or quiet: the quiet-day line in the
        hero and no 'Also today'. One highlight: no 'Also today'. A file written before highlights existed:
        'Top story updating.' */

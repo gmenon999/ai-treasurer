@@ -33,7 +33,7 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 26
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -44,6 +44,11 @@ jobs:
         id: selftest
         continue-on-error: true
         run: python generate.py --selftest && python market_view.py --selftest
+      - name: Refresh the market figures first, so today's text uses the latest published data (never blocks the briefing)
+        if: ${{ github.event.inputs.takes_only != 'true' }}
+        continue-on-error: true
+        timeout-minutes: 6
+        run: python markets.py
       - name: Build today's edition
         if: ${{ github.event.inputs.market_view_only != 'true' }}
         env:
@@ -84,7 +89,7 @@ jobs:
           set -e
           git config user.name  "AI Treasurer bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          rm -f build.log
+          rm -f build.log data/*.tmp
           git add -A
           if git diff --cached --quiet; then
             echo "No changes - edition already built today. Nothing to publish."
@@ -95,7 +100,7 @@ jobs:
           for i in 1 2 3 4 5; do
             if git push origin HEAD:main; then echo "Published; Netlify will deploy."; break; fi
             [ "$i" = 5 ] && { echo "::error::push failed after 5 tries"; exit 1; }
-            sleep $((i*10)); git fetch origin main; git rebase origin/main || { git rebase --abort || true; exit 1; }
+            sleep $((i*10)); git fetch origin main; git rebase origin/main || { git rebase --abort || true; git rebase -X theirs origin/main; } || { git rebase --abort || true; exit 1; }
           done
       - name: Check OpenRouter key cap and account balance (job turns red below $10 and names which one is low)
         if: ${{ always() && github.event.inputs.preview != 'true' }}
@@ -120,4 +125,18 @@ jobs:
                  *) echo "::error::Markets headline in data/market_view.json is dated '$got', not today ($today). Edition still published. See the 'Refresh the Markets headline' step log for the reason."; bad=1 ;;
                esac ;;
           esac
+          # QE index: the latest Sunday to Thursday close before today must be in the file (owner, 15 Dec 2026).
+          # A Qatar market holiday can trigger this once; ignore it on those days.
+          python - <<'PY' || bad=1
+          import json, datetime, sys
+          today = (datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(hours=3)).date()
+          d = today - datetime.timedelta(days=1)
+          while d.weekday() in (4, 5):
+              d -= datetime.timedelta(days=1)
+          got = json.load(open("data/qatar_equities.json"))["asof"]
+          if got < d.isoformat():
+              print("::error::QE index close is dated %s; expected %s. Check the QE tracker (or a Qatar market holiday)." % (got, d))
+              sys.exit(1)
+          print("QE index close is up to date (%s)." % got)
+          PY
           exit $bad
