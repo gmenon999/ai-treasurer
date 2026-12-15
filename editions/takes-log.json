@@ -3828,6 +3828,82 @@
     "reasons": ""
    },
    "edition_cost_usd": 1.948
+  },
+  {
+   "date": "2026-12-15",
+   "items": [
+    {
+     "headline": "Swift blockchain ledger enters controlled phase with 17 banks piloting tokenised deposits",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "Dollar index hits 21-month high of 105.93 on hawkish Fed outlook",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "Trovata agents on Amazon Bedrock cut TMS costs by 77%",
+     "status": "published",
+     "lens": "Cost & value"
+    },
+    {
+     "headline": "Airwallex launches agentic business accounts for 24/7 liquidity management",
+     "status": "published",
+     "lens": "Controls & audit"
+    },
+    {
+     "headline": "Sparkasse Bank Malta launches Speedbird API for direct payment automation",
+     "status": "published",
+     "lens": "Payments & operations"
+    },
+    {
+     "headline": "Rho opens read-only API and Model Context Protocol for live Treasury data",
+     "status": "published",
+     "lens": "Controls & audit"
+    },
+    {
+     "headline": "Ant International settles tokenised deposit transfers in five minutes on EnsembleTX",
+     "status": "published",
+     "lens": "Cash & liquidity"
+    },
+    {
+     "headline": "FedNow adds cross-border payments from 4 January 2027 using ISO 20022",
+     "status": "published",
+     "lens": "Payments & operations"
+    },
+    {
+     "headline": "SEC Chief Accountant says humans stay central to AI-driven reporting controls",
+     "status": "published",
+     "lens": "Controls & audit"
+    },
+    {
+     "headline": "Milltech finds record-low corporate hedge ratios despite 88% reporting FX losses",
+     "status": "published",
+     "lens": "Risk"
+    },
+    {
+     "headline": "DBS and Circle offer 24/7 USD-USDC settlement to Asian institutions",
+     "status": "published",
+     "lens": "Cash & liquidity"
+    },
+    {
+     "headline": "EU agrees 22nd Russia sanctions package, cutting 60 more banks from SWIFT",
+     "status": "published",
+     "lens": "Regulation & compliance"
+    },
+    {
+     "headline": "IASB proposes IFRS 18 change to separate taxes that substitute for income tax",
+     "status": "published",
+     "lens": "Accounting & reporting"
+    }
+   ],
+   "cost_usd": 0.4254,
+   "market_view": {
+    "status": "off",
+    "reasons": ""
+   },
+   "edition_cost_usd": 1.9155
   }
  ]
 }
