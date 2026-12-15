@@ -199,6 +199,15 @@
     .rail-back:hover { text-decoration: underline; text-decoration-color: var(--gold); text-underline-offset: 4px; }
     h2[id] { scroll-margin-top: calc(var(--sn-h, 52px) + 60px); }
   }
+  /* iPhone home screen app (owner, 15 Dec 2026): the page runs under the status bar there, so iOS blurred the logo and the
+     LinkedIn button. The header starts below it, and the hidden menu row becomes a navy strip behind the clock, so pinned
+     bars stop under it. The inset is 0 in a normal browser tab, where nothing changes. */
+  @media (max-width: 720px) {
+    :root { --sat: env(safe-area-inset-top, 0px); --secnav-h: var(--sat); }
+    header.band, .sh-band { padding-top: calc(var(--sat) * 1.15); }
+    .secnav { display: block; position: fixed; top: 0; left: 0; right: 0; height: var(--sat); z-index: 25; overflow: hidden; border: 0; box-shadow: none; background: #0D1A2C; }
+    .secnav > * { display: none !important; }
+  }
 </style>
 <link rel="alternate" type="application/rss+xml" title="The AI Treasurer: Insights" href="/insights/feed.xml">
 </head>
