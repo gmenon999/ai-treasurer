@@ -2587,7 +2587,6 @@
   /* ===== Information architecture, owner 13 Dec 2026 ===== */
   #pulse { position: absolute; top: 0; left: 0; width: 1px; height: 1px; overflow: hidden; pointer-events: none; }
   .ait-abbr { text-decoration: underline dotted; text-underline-offset: 3px; text-decoration-thickness: 1px; cursor: help; }
-  @media (max-width: 720px) { html body section#top.intro { min-height: 0; } }
   /* Home, owner 13 Dec 2026: Agents & Controls as one block (agents first, then the control trail), and Get in touch on its own. */
   .hac { background: var(--navy-deep); color: var(--white); border-top: 1px solid rgba(255,255,255,0.12); }
   .hac-head { padding-top: 64px; }
@@ -2684,6 +2683,8 @@
     .secnav > * { display: none !important; }
     html body .tabs { top: var(--sat); }
     .js .ag-pt { padding-top: calc(14px + var(--sat)); }
+    /* Landing screen ends at Spotlight again (owner, 30 Nov and 15 Dec 2026): the next section stays below the first screen. The menu strip is fixed and takes no room, so its height is added back. */
+    html body section#top.intro { min-height: calc(100vh - var(--chrome-h, 113px) - var(--tb-h, 56px) + var(--sat)); min-height: calc(100svh - var(--chrome-h, 113px) - var(--tb-h, 56px) + var(--sat)); }
     /* Home headline fits the phone width on one line each (owner, 15 Dec 2026): it was 40px and cut off at the right edge. */
     html body section#top.intro h1#front-h { font-size: min(40px, calc((100vw - 32px) / 10.6)) !important; }
   }
