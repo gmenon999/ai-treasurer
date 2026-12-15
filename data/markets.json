@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-14T14:01:08Z",
+ "generated_utc": "2026-12-15T04:49:47Z",
  "policy": [
   {
    "bank": "Fed",
@@ -11,8 +11,8 @@
    "change_bp": 25,
    "since": "2026-12-09",
    "since_basis": "announced",
-   "checked": "2026-12-14",
-   "asof": "2026-12-14",
+   "checked": "2026-12-15",
+   "asof": "2026-12-15",
    "since_effective": "2026-12-10",
    "stale": false
   },
@@ -26,8 +26,8 @@
    "change_bp": 25,
    "since": "2026-09-10",
    "since_basis": "announced",
-   "checked": "2026-12-14",
-   "asof": "2026-12-14",
+   "checked": "2026-12-15",
+   "asof": "2026-12-15",
    "since_effective": "2026-09-16",
    "stale": false
   },
@@ -41,8 +41,8 @@
    "change_bp": 25,
    "since": "2026-11-05",
    "since_basis": "announced",
-   "checked": "2026-12-14",
-   "asof": "2026-12-14",
+   "checked": "2026-12-15",
+   "asof": "2026-12-15",
    "stale": false
   },
   {
@@ -112,9 +112,9 @@
   },
   {
    "name": "€STR",
-   "value": "2.443%",
+   "value": "2.442%",
    "change_bp": 0,
-   "asof": "2026-12-10",
+   "asof": "2026-12-11",
    "source_name": "European Central Bank",
    "source_url": "https://www.ecb.europa.eu/stats/financial_markets_and_interest_rates/euro_short-term_rate/html/index.en.html",
    "id": "estr",
@@ -122,9 +122,9 @@
   },
   {
    "name": "US Treasury 3M",
-   "value": "4.37%",
-   "change_bp": 1,
-   "asof": "2026-12-11",
+   "value": "4.39%",
+   "change_bp": 2,
+   "asof": "2026-12-14",
    "source_name": "US Treasury",
    "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
    "id": "ust3m",
@@ -132,9 +132,9 @@
   },
   {
    "name": "US Treasury 2Y",
-   "value": "4.74%",
-   "change_bp": -4,
-   "asof": "2026-12-11",
+   "value": "4.72%",
+   "change_bp": -2,
+   "asof": "2026-12-14",
    "source_name": "US Treasury",
    "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
    "id": "ust2y",
@@ -142,9 +142,9 @@
   },
   {
    "name": "US Treasury 10Y",
-   "value": "4.88%",
-   "change_bp": -5,
-   "asof": "2026-12-11",
+   "value": "4.86%",
+   "change_bp": -2,
+   "asof": "2026-12-14",
    "source_name": "US Treasury",
    "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
    "id": "ust10y",
@@ -154,9 +154,9 @@
  "fx": [
   {
    "name": "EUR/USD",
-   "value": "1.0820",
-   "change_pct": -0.32,
-   "asof": "2026-12-11",
+   "value": "1.0754",
+   "change_pct": -0.61,
+   "asof": "2026-12-14",
    "source_name": "ECB reference rates (USD crosses derived)",
    "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
    "id": "eurusd",
@@ -164,9 +164,9 @@
   },
   {
    "name": "GBP/USD",
-   "value": "1.2957",
-   "change_pct": -0.43,
-   "asof": "2026-12-11",
+   "value": "1.2873",
+   "change_pct": -0.65,
+   "asof": "2026-12-14",
    "source_name": "ECB reference rates (USD crosses derived)",
    "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
    "id": "gbpusd",
@@ -174,9 +174,9 @@
   },
   {
    "name": "USD/JPY",
-   "value": "161.20",
-   "change_pct": 0.0,
-   "asof": "2026-12-11",
+   "value": "161.87",
+   "change_pct": 0.41,
+   "asof": "2026-12-14",
    "source_name": "ECB reference rates (USD crosses derived)",
    "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
    "id": "usdjpy",
@@ -184,9 +184,9 @@
   },
   {
    "name": "USD/INR",
-   "value": "92.43",
-   "change_pct": -0.38,
-   "asof": "2026-12-11",
+   "value": "92.19",
+   "change_pct": -0.25,
+   "asof": "2026-12-14",
    "source_name": "ECB reference rates (USD crosses derived)",
    "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
    "id": "usdinr",
@@ -194,9 +194,9 @@
   },
   {
    "name": "USD/CNY",
-   "value": "6.6806",
-   "change_pct": 0.13,
-   "asof": "2026-12-11",
+   "value": "6.6920",
+   "change_pct": 0.17,
+   "asof": "2026-12-14",
    "source_name": "ECB reference rates (USD crosses derived)",
    "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
    "id": "usdcny",
@@ -204,9 +204,9 @@
   },
   {
    "name": "AUD/USD",
-   "value": "0.6533",
-   "change_pct": -0.77,
-   "asof": "2026-12-11",
+   "value": "0.6485",
+   "change_pct": -0.74,
+   "asof": "2026-12-14",
    "source_name": "ECB reference rates (USD crosses derived)",
    "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
    "id": "audusd",
@@ -214,9 +214,5 @@
   }
  ],
  "notes": "Figures as published by the sources shown, on the dates shown. The Qatari riyal is pegged at QAR 3.64 per USD. Not live market data and not investment advice.",
- "errors": [
-  "estr: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=30)",
-  "history ecb: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=30)",
-  "market history estr: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=30)"
- ]
+ "errors": []
 }
