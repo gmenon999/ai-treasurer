@@ -24,7 +24,7 @@ permissions:
 jobs:
   refresh:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -33,6 +33,11 @@ jobs:
       - run: pip install --quiet requests
       - name: Refresh Treasury Markets data
         run: python markets.py
+      - name: Refresh the Latest strip, only when a figure changed (so it never causes a publish of its own)
+        continue-on-error: true
+        timeout-minutes: 5
+        run: |
+          if git diff --quiet -- data; then echo "No figure changed; strip left as is."; else python news_ticker.py; fi
       - name: Commit and push if changed
         run: |
           set -e
@@ -48,5 +53,5 @@ jobs:
           for i in 1 2 3 4 5; do
             if git push origin "HEAD:${BRANCH}"; then echo "Published."; break; fi
             [ "$i" = 5 ] && { echo "::error::push failed after 5 tries"; exit 1; }
-            sleep $((i*10)); git fetch origin "${BRANCH}"; git rebase "origin/${BRANCH}" || { git rebase --abort || true; exit 1; }
+            sleep $((i*10)); git fetch origin "${BRANCH}"; git rebase "origin/${BRANCH}" || { git rebase --abort || true; git rebase -X theirs "origin/${BRANCH}"; } || { git rebase --abort || true; exit 1; }
           done

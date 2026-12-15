@@ -503,6 +503,7 @@
 
   footer { border-top: 1px solid var(--line); padding: 24px 0 48px; font-size: 13px; color: var(--navy-soft); }
   .js:not([data-cur="briefing"]) footer .foot-brief { display: none; }
+  .js:not([data-cur="markets"]) footer .foot-mk { display: none; }
   .js[data-cur="about"] footer .foot-mail { display: none; }
   footer p { margin: 0 0 8px; max-width: 90ch; }
   footer a { color: var(--navy); }
@@ -521,6 +522,26 @@
   .live-feed iframe { pointer-events: none; }
   .live-feed .tradingview-widget-copyright { font-size: 11px; color: var(--on-dark-soft); padding: 0 0 6px 12px; }
   .live-feed .tradingview-widget-copyright a { color: var(--on-dark-soft); text-decoration: none; }
+  /* Official news strip under the price ticker: headlines from data/news_ticker.json (news_ticker.py). */
+  .live.nt { margin: -8px 0 24px; border-top: 0; align-items: center; }
+  .live.nt[hidden] { display: none; }
+  .nt-view { flex: 1; min-width: 0; overflow: hidden; }
+  .nt-track { display: flex; width: max-content; animation: nt-move var(--nt-t, 90s) linear infinite; }
+  .nt-view:hover .nt-track, .nt-view:focus-within .nt-track, .nt.nt-off .nt-track { animation-play-state: paused; }
+  .nt-track ul { display: flex; margin: 0; padding: 0; list-style: none; }
+  .nt-track li { flex: none; }
+  .nt-track a { display: flex; align-items: center; gap: 9px; min-height: 46px; padding: 0 22px; color: var(--white); text-decoration: none; font-size: 14.5px; white-space: nowrap; }
+  .nt-track a:hover, .nt-track a:focus-visible { text-decoration: underline; text-decoration-color: var(--gold); text-underline-offset: 4px; }
+  .nt-track a:focus-visible { outline: 2px solid var(--gold-light); outline-offset: -3px; }
+  .nt-track b { color: var(--gold-light); font-size: 13px; }
+  .nt-track time { color: var(--on-dark); font-size: 13px; }
+  .nt-btn { flex: none; width: 44px; height: 44px; padding: 0; border: 0; background: none; color: var(--on-dark); cursor: pointer; }
+  .nt-btn:focus-visible { outline: 2px solid var(--gold-light); outline-offset: -3px; }
+  .nt-btn svg { width: 16px; height: 16px; display: block; margin: auto; fill: currentColor; }
+  .nt-btn .p2, .nt-off .nt-btn .p1 { display: none; } .nt-off .nt-btn .p2 { display: block; }
+  @keyframes nt-move { to { transform: translateX(-50%); } }
+  @media (max-width: 700px) { .live.nt { display: grid; grid-template-columns: minmax(0,1fr) 44px; } .live.nt .live-tag { grid-column: 1; } .nt-btn { grid-column: 2; grid-row: 1; } .nt-view { grid-column: 1 / -1; } .nt-track a { padding: 0 24px 0 0; } }
+  @media (prefers-reduced-motion: reduce) { .nt-track { animation: none; } .nt-view { overflow-x: auto; } .nt-track ul + ul, .nt-btn { display: none; } }
   .mk { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 48px; }
   .mk-col h4 { font-family: var(--sans); font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; font-weight: 700; color: var(--white); margin: 0; padding-bottom: 12px; border-bottom: 2px solid var(--gold); display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
   .mk-col h4 small { font-size: 11px; letter-spacing: 0.04em; text-transform: none; font-weight: 400; color: var(--on-dark-soft); }
@@ -3021,6 +3042,11 @@
             </div>
           </div>
         </div>
+        <section class="live nt" id="nt" aria-label="Latest market moves and official releases" hidden>
+          <div class="live-tag"><div>Latest</div><span>Markets and official releases</span></div>
+          <div class="nt-view"><div class="nt-track" id="nt-track"></div></div>
+          <button class="nt-btn" id="nt-btn" type="button" aria-label="Pause the news strip"><svg class="p1" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg><svg class="p2" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5 14 8 3 14.5z"/></svg></button>
+        </section>
         <div class="mk2 mk2-pending" id="mk2" data-sub="today">
           <div class="mk2-top">
             <div class="mk2-kick"><b>Rates, Money Markets and FX</b></div>
@@ -3572,6 +3598,7 @@
 <footer>
   <div class="wrap">
     <p><a href="#about">About the author</a> &middot; &copy; 2026 The AI Treasurer. Views expressed are personal, are not financial or professional advice, and do not represent any employer or organisation.<span class="foot-mail"> Get in touch: <a href="mailto:gmenon@theaitreasurer.com">gmenon@theaitreasurer.com</a></span></p>
+    <p class="foot-mk">Official release titles in the Latest strip are shown as published and link to their source. Market and rate lines are worded by this site from the sources linked, as of the dates shown. Contains public sector information licensed under the <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/" target="_blank" rel="noopener">Open Government Licence v3.0</a>.</p>
     <p class="foot-brief">The daily briefing links to third-party publishers and summarises each item in its own words; it does not reproduce source articles. Articles on this site are the author's own work. Figures are as reported on the dates shown and are not live market data. Company and publication names are used only to identify the source.</p>
   </div>
 </footer>
@@ -6007,6 +6034,32 @@ window.agvShow = function(box){
   bar.addEventListener('focusin', show);
   window.addEventListener('hashchange', pin); window.addEventListener('popstate', pin); window.addEventListener('pageshow', pin);
   pin();
+})();
+</script>
+<script>
+/* Official news strip: hidden unless the file loads, has headlines and was checked in the last 3 days. */
+(function(){
+  var box = document.getElementById('nt'), track = document.getElementById('nt-track'), btn = document.getElementById('nt-btn');
+  if (!box || !window.fetch) return;
+  var M = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  fetch('/data/news_ticker.json').then(function(r){ return r.ok ? r.json() : null; }).then(function(D){
+    var L = D && Array.isArray(D.items) ? D.items.filter(function(i){ return /^https:\/\//.test(i.url || '') && i.title && /^\d{4}-\d\d-\d\d$/.test(i.date || ''); }) : [];
+    if (!L.length || !(Date.now() - Date.parse(D.checked_utc) < 2592e5)) return;
+    function list(copy){
+      var ul = document.createElement('ul'); if (copy) ul.setAttribute('aria-hidden', 'true');
+      L.forEach(function(i){
+        var li = document.createElement('li'), a = document.createElement('a'), b = document.createElement('b'), t = document.createElement('time'), s = document.createElement('span');
+        a.href = i.url; a.target = '_blank'; a.rel = 'noopener'; if (copy) a.tabIndex = -1;
+        b.textContent = i.source; t.dateTime = i.date; t.textContent = +i.date.slice(8) + ' ' + M[i.date.slice(5, 7) - 1]; s.textContent = i.title;
+        a.append(b, t, s); li.appendChild(a); ul.appendChild(li);
+      });
+      return ul;
+    }
+    track.append(list(false), list(true)); box.hidden = false;
+    function pace(){ var w = track.firstChild.offsetWidth; if (w) track.style.setProperty('--nt-t', Math.round(w / 55) + 's'); }
+    pace(); if (window.ResizeObserver) new ResizeObserver(pace).observe(track);
+    btn.addEventListener('click', function(){ var off = box.classList.toggle('nt-off'); btn.setAttribute('aria-label', off ? 'Play the news strip' : 'Pause the news strip'); });
+  }).catch(function(){});
 })();
 </script>
 </body>

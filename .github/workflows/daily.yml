@@ -73,6 +73,11 @@ jobs:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
           BRIEF_MK2_VIEW: ${{ vars.BRIEF_MK2_VIEW }}
         run: python market_view.py
+      - name: Refresh the Latest strip on Markets (official releases and our own dated figures; no AI; never blocks the briefing)
+        if: ${{ github.event.inputs.takes_only != 'true' }}
+        continue-on-error: true
+        timeout-minutes: 5
+        run: python news_ticker.py
       - name: Push preview branch (never main)
         if: ${{ always() && github.event.inputs.preview == 'true' }}
         run: |
