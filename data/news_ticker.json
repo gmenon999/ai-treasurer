@@ -1,6 +1,12 @@
 {
- "checked_utc": "2026-12-15T05:00:59Z",
+ "checked_utc": "2026-12-15T12:01:00Z",
  "items": [
+  {
+   "source": "Bank for International Settlements",
+   "title": "Basel Committee finds Hong Kong SAR compliant with the Basel III credit and operational risk weighted asset standards",
+   "url": "https://www.bis.org/media-releases/20261215-basel-committee-finds-hong-kong-sar-compliant-basel-iii-credit-and-operational-risk-weighted",
+   "date": "2026-12-15"
+  },
   {
    "source": "Rates",
    "title": "US Treasury 10 year yield down 2 bp to 4.86%",
@@ -28,12 +34,6 @@
    "url": "https://www.fananews.com/language/en/qse-index-closes-higher-46/",
    "date": "2026-12-14",
    "own": true
-  },
-  {
-   "source": "UK Office for National Statistics",
-   "title": "GDP monthly estimate, UK: October 2026",
-   "url": "https://www.ons.gov.uk/releases/gdpmonthlyestimateukoctober2026",
-   "date": "2026-12-11"
   },
   {
    "source": "US Federal Reserve",
