@@ -4569,6 +4569,8 @@ document.querySelectorAll('.mk-fold .mk-tog').forEach(function(b){
   // a tap lights its half at once; the jump is instant, so the scroll spy takes over again almost straight away
   seg.addEventListener('click', function(e){ var a = e.target.closest && e.target.closest('a'); if (!a) return; mark(a === aC); lock = Date.now() + 300; setTimeout(spy, 320); }, true);
   document.addEventListener('ait:view', function(e){ var v = e.detail && e.detail.view; if (v === 'agentic' || v === 'controls') { mark(v === 'controls'); setTimeout(spy, 60); } });
+  // a direct link to #controls sets the view before this script runs, so light the right half on load too
+  if (document.documentElement.getAttribute('data-cur') === 'controls') mark(true);
   spy();
 })();
 </script>
