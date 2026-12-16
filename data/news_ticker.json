@@ -1,39 +1,39 @@
 {
- "checked_utc": "2026-12-15T12:01:00Z",
+ "checked_utc": "2026-12-16T01:08:06Z",
  "items": [
+  {
+   "source": "Rates",
+   "title": "US Treasury 10 year yield down 2 bp to 4.84%",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
+   "date": "2026-12-15",
+   "own": true
+  },
+  {
+   "source": "Currencies",
+   "title": "EUR/USD down 0.20% to 1.0733",
+   "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
+   "date": "2026-12-15",
+   "own": true
+  },
+  {
+   "source": "Currencies",
+   "title": "USD/INR down 0.22% to 92.00",
+   "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
+   "date": "2026-12-15",
+   "own": true
+  },
+  {
+   "source": "Qatar equities",
+   "title": "QE index closes down 0.20% at 10,492.67",
+   "url": "https://al-sharq.com/article/15/12/2026/%D9%85%D8%A4%D8%B4%D8%B1-%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D9%82%D8%B7%D8%B1-%D9%8A%D8%BA%D9%84%D9%82-%D8%AA%D8%AF%D8%A7%D9%88%D9%84%D8%A7%D8%AA%D9%87-%D9%85%D9%86%D8%AE%D9%81%D8%B6%D8%A7-138",
+   "date": "2026-12-15",
+   "own": true
+  },
   {
    "source": "Bank for International Settlements",
    "title": "Basel Committee finds Hong Kong SAR compliant with the Basel III credit and operational risk weighted asset standards",
    "url": "https://www.bis.org/media-releases/20261215-basel-committee-finds-hong-kong-sar-compliant-basel-iii-credit-and-operational-risk-weighted",
    "date": "2026-12-15"
-  },
-  {
-   "source": "Rates",
-   "title": "US Treasury 10 year yield down 2 bp to 4.86%",
-   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
-   "date": "2026-12-14",
-   "own": true
-  },
-  {
-   "source": "Currencies",
-   "title": "EUR/USD down 0.61% to 1.0754",
-   "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
-   "date": "2026-12-14",
-   "own": true
-  },
-  {
-   "source": "Currencies",
-   "title": "USD/INR down 0.25% to 92.19",
-   "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
-   "date": "2026-12-14",
-   "own": true
-  },
-  {
-   "source": "Qatar equities",
-   "title": "QE index closes up 0.52% at 10,513.65",
-   "url": "https://www.fananews.com/language/en/qse-index-closes-higher-46/",
-   "date": "2026-12-14",
-   "own": true
   },
   {
    "source": "US Federal Reserve",
@@ -53,24 +53,6 @@
    "title": "Federal Reserve issues FOMC statement",
    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
    "date": "2026-12-09"
-  },
-  {
-   "source": "Bank for International Settlements",
-   "title": "Basel Committee publishes a targeted review of the Principles for Sound Liquidity Risk Management and Supervision",
-   "url": "https://www.bis.org/media-releases/20261208-basel-committee-publishes-targeted-review-principles-sound-liquidity-risk-management-and",
-   "date": "2026-12-08"
-  },
-  {
-   "source": "US Bureau of Economic Analysis",
-   "title": "U.S. International Trade in Goods and Services, October 2026",
-   "url": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026",
-   "date": "2026-12-08"
-  },
-  {
-   "source": "US Energy Information Administration",
-   "title": "EIA sees global oil stocks increasing amidst shifting dynamics for global oil trade",
-   "url": "https://www.eia.gov/pressroom/releases/press595.php",
-   "date": "2026-12-08"
   }
  ],
  "errors": []

@@ -1,178 +1,6 @@
 {
  "days": [
   {
-   "date": "2026-12-01",
-   "note_headline": "Money now settles around the clock, and Finance controls must keep pace",
-   "note_opening": "Corporate money no longer waits for banking hours. DBS and JPMorgan Kinexys launched 24/7 USD tokenised deposit transfers between the US and Singapore on 16 November 2026, and the HKMA's CMU Digital Asset Platform began ",
-   "items": [
-    {
-     "headline": "Bottomline launches Bea, an AI agent for autonomous cash management",
-     "urls": [
-      "https://tradetreasurypayments.com/news/bottomline-to-launch-advanced-ai-agent-bea-for-cash-and-treasury-management"
-     ],
-     "beat": "ai_agentic",
-     "summary": "Bottomline has introduced Bea, an AI agent built to automate cash management and Treasury operations. The launch shows vendors racing to embed autonomous workflows in corporate Finance systems, so treasurers will need clear limits on what any agent may decide.",
-     "sources": [
-      {
-       "name": "Trade Treasury Payments",
-       "url": "https://tradetreasurypayments.com/news/bottomline-to-launch-advanced-ai-agent-bea-for-cash-and-treasury-management"
-      }
-     ]
-    },
-    {
-     "headline": "HSBCnio gives client AI tools read-only access to live Treasury data",
-     "urls": [
-      "https://www.about.hsbc.com.hk/-/media/hong-kong/en/news-and-media/261026-hsbc-launches-new-ai-enabled-solution-to-transform-transaction-banking-en.pdf"
-     ],
-     "beat": "treasury_tech",
-     "summary": "On 26 October 2026, HSBC launched HSBCnio, whose Model Context Protocol (MCP) link lets client AI applications query authorised balances and transactions. Access is read-only within existing permissions, and MCP cannot yet initiate payments, keeping agent risk to data rather than cash.",
-     "sources": [
-      {
-       "name": "HSBC Hong Kong",
-       "url": "https://www.about.hsbc.com.hk/-/media/hong-kong/en/news-and-media/261026-hsbc-launches-new-ai-enabled-solution-to-transform-transaction-banking-en.pdf"
-      }
-     ]
-    },
-    {
-     "headline": "DBS and JPMorgan Kinexys launch 24/7 USD tokenised transfers between US and Singapore",
-     "urls": [
-      "https://www.dbs.com/newsroom/DBS_and_Kinexys_by_JP_Morgan_launch_industry_first_247_interoperability_solution_for_cross_border_tokenised_deposit_transfers",
-      "https://www.straitstimes.com/business/dbs-jpmorgan-launch-us-singapore-tokenised-deposit-service-for-institutions"
-     ],
-     "beat": "cash",
-     "summary": "On 16 November 2026, DBS and JPMorgan Kinexys went live with interoperability for instant 24/7 USD transfers between blockchain-based accounts in the United States and Singapore, weekends included. Multinational treasurers can now deploy on-chain liquidity on demand across time zones.",
-     "sources": [
-      {
-       "name": "DBS Newsroom",
-       "url": "https://www.dbs.com/newsroom/DBS_and_Kinexys_by_JP_Morgan_launch_industry_first_247_interoperability_solution_for_cross_border_tokenised_deposit_transfers"
-      },
-      {
-       "name": "The Straits Times",
-       "url": "https://www.straitstimes.com/business/dbs-jpmorgan-launch-us-singapore-tokenised-deposit-service-for-institutions"
-      }
-     ]
-    },
-    {
-     "headline": "HKMA launches CMU Digital Asset Platform with 24-hour tokenised settlement",
-     "urls": [
-      "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261125-3/"
-     ],
-     "beat": "payments",
-     "summary": "On 25 November 2026, the Hong Kong Monetary Authority opened the CMU Digital Asset Platform, offering atomic delivery-versus-payment for tokenised securities and 24-hour multi-currency settlement in cash tokens. It links directly to RTGS systems and CBDCs including e-HKD, removing the gap between delivery and payment.",
-     "sources": [
-      {
-       "name": "Hong Kong Monetary Authority",
-       "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261125-3/"
-      }
-     ]
-    },
-    {
-     "headline": "COSO 2026 makes in-period AI documentation the evidence standard for ICFR",
-     "urls": [
-      "https://www.ey.com/en_us/cro-risk/coso-2026-and-the-shift-in-ai-governance"
-     ],
-     "beat": "regulation",
-     "summary": "COSO 2026 guidance requires CFOs to document AI-assisted controls and judgments as in-period evidence. Auditors reviewing financial reporting controls will apply a higher evidence bar, so controllers relying on undocumented AI work risk exposed documentation gaps.",
-     "sources": [
-      {
-       "name": "EY",
-       "url": "https://www.ey.com/en_us/cro-risk/coso-2026-and-the-shift-in-ai-governance"
-      }
-     ]
-    },
-    {
-     "headline": "ECB set for final 25bp hike on 17 December, taking deposit rate to 2.75%",
-     "urls": [
-      "https://generalassets.eu/insights/ecb-decision-december-2026",
-      "https://finance.yahoo.com/economy/policy/articles/ecb-governors-see-december-hike-153504372.html"
-     ],
-     "beat": "risk",
-     "summary": "ECB sources on 29 October called a 25bp hike on 17 December near-certain, lifting the deposit rate to 2.75%. Policymakers signalled a pause in 2027 as inflation stays broadly stable despite elevated energy prices, giving euro borrowers a likely ceiling for funding costs.",
-     "sources": [
-      {
-       "name": "General Assets",
-       "url": "https://generalassets.eu/insights/ecb-decision-december-2026"
-      },
-      {
-       "name": "Yahoo Finance (Reuters)",
-       "url": "https://finance.yahoo.com/economy/policy/articles/ecb-governors-see-december-hike-153504372.html"
-      }
-     ]
-    },
-    {
-     "headline": "MAS sandbox lets AI agents manage corporate liquidity through tokenised deposits",
-     "urls": [
-      "https://www.mas.gov.sg/news/speeches/2026/keynote-address-by-md-at-the-singapore-fintech-festival-2026"
-     ],
-     "beat": "digital",
-     "summary": "On 19 November, Singapore's Monetary Authority unveiled a Future of Finance sandbox letting AI agents monitor positions, decide fund movements and execute transactions via tokenised deposits. DBS and OCBC take part with Standard Chartered and UOB, with agents bound by corporate mandates and bank-set controls.",
-     "sources": [
-      {
-       "name": "Monetary Authority of Singapore",
-       "url": "https://www.mas.gov.sg/news/speeches/2026/keynote-address-by-md-at-the-singapore-fintech-festival-2026"
-      }
-     ]
-    },
-    {
-     "headline": "Markets price 98.4% odds of 9 December Fed hike as dollar hits 20-month high",
-     "urls": [
-      "https://chase-dream.cn/en/digests/fed_macro-20261201-am/",
-      "https://www.cnbc.com/2026/11/30/dollar-ai-federal-reserve-forex-currency-euro.html"
-     ],
-     "beat": "markets_macro",
-     "summary": "Markets priced 98.4% odds of a 25bp Fed hike on 9 December, with the 10-year Treasury yield at 4.94% on 1 December 2026. The dollar index neared 104.47, a 20-month high, the highest since March 2025, lifting dollar funding costs.",
-     "sources": [
-      {
-       "name": "Chase Dream / NightIndex",
-       "url": "https://chase-dream.cn/en/digests/fed_macro-20261201-am/"
-      },
-      {
-       "name": "CNBC",
-       "url": "https://www.cnbc.com/2026/11/30/dollar-ai-federal-reserve-forex-currency-euro.html"
-      }
-     ]
-    },
-    {
-     "headline": "OFAC expands Operation Economic Outcast against Iran's shadow banking networks",
-     "urls": [
-      "https://home.treasury.gov/news/press-releases/sb0699",
-      "https://ofac.treasury.gov/recent-actions/20261123"
-     ],
-     "beat": "financial_crime",
-     "summary": "On 23 November 2026, OFAC designated more than two dozen Iranian exchange houses, front companies and key personnel to disrupt Iran's global shadow banking infrastructure. Counterparty and payment-route screening must now reflect the updated SDN List designations, which reach foreign trade and financial sector operations.",
-     "sources": [
-      {
-       "name": "U.S. Department of the Treasury",
-       "url": "https://home.treasury.gov/news/press-releases/sb0699"
-      },
-      {
-       "name": "OFAC Recent Actions",
-       "url": "https://ofac.treasury.gov/recent-actions/20261123"
-      }
-     ]
-    },
-    {
-     "headline": "IASB opens IFRS 9 hedge accounting review, with feedback due 26 January 2027",
-     "urls": [
-      "https://www.ifrs.org/news-and-events/news/2026/09/iasb-stakeholder-feedback-hedge-accounting-ifrs9-ifrs7/",
-      "https://www.ifrs.org/projects/work-plan/post-implementation-review-of-ifrs-9-hedge-accounting/"
-     ],
-     "beat": "reporting",
-     "summary": "On 28 September 2026, the IASB issued a Request for Information on whether IFRS 9 hedge accounting and IFRS 7 disclosures work as intended, including initial and ongoing application costs. Treasurers and auditors carrying those costs have until 26 January 2027 to respond.",
-     "sources": [
-      {
-       "name": "IFRS",
-       "url": "https://www.ifrs.org/news-and-events/news/2026/09/iasb-stakeholder-feedback-hedge-accounting-ifrs9-ifrs7/"
-      },
-      {
-       "name": "IFRS Post-implementation Review Project Page",
-       "url": "https://www.ifrs.org/projects/work-plan/post-implementation-review-of-ifrs-9-hedge-accounting/"
-      }
-     ]
-    }
-   ]
-  },
-  {
    "date": "2026-12-02",
    "note_headline": "Finance Teams are bypassing their own AI controls while vendors design them in",
    "note_opening": "Finance Teams are overriding AI governance just as the blueprint for governed agents arrives. EY finds 47% of organisations have bypassed their own AI governance processes for urgent deployments, while 69% of surveyed senior AI executives w",
@@ -3003,6 +2831,243 @@
       {
        "name": "IFRS",
        "url": "https://www.ifrs.org/news-and-events/news/2026/12/iasb-proposes-amendments-ifrs-18-presentation-tax-charges/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "note_headline": "Regulators now expect Finance to replay every agent decision, not just approve it",
+   "note_opening": "AI governance is shifting from policy to auditable evidence. The Financial Stability Board now requires institutions to reconstruct agent activity: which agent acted, what triggered it, what oversight applied and which t",
+   "items": [
+    {
+     "headline": "FSB finalises AI sound practices requiring reconstructable agent activity",
+     "urls": [
+      "https://www.skadden.com/insights/publications/2026/12/fsb-finalizes-its-sound-practices"
+     ],
+     "beat": "ai_agentic",
+     "summary": "The Financial Stability Board has finalised AI governance principles requiring records that reconstruct which agent acted, what triggered it, what human oversight applied and which tools it accessed. Boards and senior management carry accountability, so Treasury agents need audit-grade activity logs.",
+     "sources": [
+      {
+       "name": "Skadden, Arps",
+       "url": "https://www.skadden.com/insights/publications/2026/12/fsb-finalizes-its-sound-practices"
+      }
+     ]
+    },
+    {
+     "headline": "RBI mandates independent internal audit assurance on AI governance and controls",
+     "urls": [
+      "https://rbidocs.rbi.org.in/rdocs/Content/PDFs/MRMGUIDANCE0312202632D6A6E27E794381A0C63B8338258FE7.PDF"
+     ],
+     "beat": "ai_agentic",
+     "summary": "Reserve Bank of India guidance requires internal audit or another independent function to give objective assurance on AI risk management and internal control arrangements, including periodic review of model outputs. For Treasury and Finance, AI controls become a third-line matter, not just an operational one.",
+     "sources": [
+      {
+       "name": "RBI",
+       "url": "https://rbidocs.rbi.org.in/rdocs/Content/PDFs/MRMGUIDANCE0312202632D6A6E27E794381A0C63B8338258FE7.PDF"
+      }
+     ]
+    },
+    {
+     "headline": "Datos Insights sets three control pillars for Treasury agent governance",
+     "urls": [
+      "https://datos-insights.com/blog/ai-agents-corporate-treasury-bank-access/"
+     ],
+     "beat": "ai_agentic",
+     "summary": "Datos Insights research defines three pillars for agentic Treasury systems: permissions covering what agents may do, traceability of what they did, and behavioural rules for how they act. Governance designed before deployment addresses hallucination fears better than incident response.",
+     "sources": [
+      {
+       "name": "Datos Insights",
+       "url": "https://datos-insights.com/blog/ai-agents-corporate-treasury-bank-access/"
+      }
+     ]
+    },
+    {
+     "headline": "Atlar TMS buyer guide prioritises API statements and cross-bank cash transfers",
+     "urls": [
+      "https://www.atlar.com/blog/the-mid-market-buyers-guide-to-tms-bank-connectivity"
+     ],
+     "beat": "treasury_tech",
+     "summary": "Atlar's mid-market TMS selection guide favours API-first design with camt.053 ISO 20022 statements, intraday reporting and company-controlled bank connections. It argues payment approval belongs in the TMS, not bank portals, with sweeping and pooling that work across banks, beyond single-bank limits.",
+     "sources": [
+      {
+       "name": "Atlar",
+       "url": "https://www.atlar.com/blog/the-mid-market-buyers-guide-to-tms-bank-connectivity"
+      }
+     ]
+    },
+    {
+     "headline": "Treasury APIs replace nightly file drops with real-time cash visibility, Spark Research finds",
+     "urls": [
+      "https://www.spark.money/research/fintech-treasury-api-real-time-cash-visibility"
+     ],
+     "beat": "treasury_tech",
+     "summary": "Spark Research finds API-first Treasury platforms remove nightly file drops, letting teams query current balances, pending transactions and intraday movements on demand. Event-driven architecture replaces batch reporting, giving real-time cash positions across banks and entities.",
+     "sources": [
+      {
+       "name": "Spark",
+       "url": "https://www.spark.money/research/fintech-treasury-api-real-time-cash-visibility"
+      }
+     ]
+    },
+    {
+     "headline": "Top performers convert working capital in 24.2 days versus 44.4 for laggards",
+     "urls": [
+      "https://www.pymnts.com/loans/working-capital/2026/top-cfos-are-78percent-more-likely-to-use-working-capital-for-growth/"
+     ],
+     "beat": "cash",
+     "summary": "PYMNTS' 2026 Growth Corporates Working Capital Index shows top performers turn investments and receivables into cash in 24.2 days, against 44.4 days for lower-tier firms. That 20-day lead funds investment without extra borrowing; only 3% of top performers cite emergency cash needs versus 67%.",
+     "sources": [
+      {
+       "name": "PYMNTS",
+       "url": "https://www.pymnts.com/loans/working-capital/2026/top-cfos-are-78percent-more-likely-to-use-working-capital-for-growth/"
+      }
+     ]
+    },
+    {
+     "headline": "FedNow adds cross-border payments from 4 January 2027 using enhanced ISO 20022",
+     "urls": [
+      "https://www.frbservices.org/news/press-releases/fednow-enables-cross-border-capabilities/"
+     ],
+     "beat": "payments",
+     "summary": "Federal Reserve Financial Services confirms FedNow cross-border capability from 4 January 2027, with participating institutions connecting to international correspondents through enhanced ISO 20022 messages. Richer transaction data should improve transparency and end-to-end traceability of cross-border flows.",
+     "sources": [
+      {
+       "name": "Federal Reserve Financial Services",
+       "url": "https://www.frbservices.org/news/press-releases/fednow-enables-cross-border-capabilities/"
+      }
+     ]
+    },
+    {
+     "headline": "FEI sets five questions for AI controls in financial reporting",
+     "urls": [
+      "https://www.financialexecutives.org/FEI-Daily/December-2026/five-questions-ai-controls-financial-reporting.aspx"
+     ],
+     "beat": "regulation",
+     "summary": "Financial Executives International sets out five core questions for designing AI controls in financial reporting. Where AI-prepared information gets direct, precise human review, existing controls may suffice in some situations, but a one-size-fits-all approach is inappropriate across AI uses.",
+     "sources": [
+      {
+       "name": "Financial Executives Institute",
+       "url": "https://www.financialexecutives.org/FEI-Daily/December-2026/five-questions-ai-controls-financial-reporting.aspx"
+      }
+     ]
+    },
+    {
+     "headline": "RBI model risk guidance targets automation bias and decision fatigue",
+     "urls": [
+      "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT3279A4EF3511E8347C38CEDAB3E2650DB1A.PDF"
+     ],
+     "beat": "regulation",
+     "summary": "The RBI's 2026 model risk management guidance calls for periodic human review of model outputs and model-driven decisions to spot anomalies. Oversight must address automation bias, over-reliance on outputs and the decision fatigue that continuous automation creates for reviewers.",
+     "sources": [
+      {
+       "name": "RBI",
+       "url": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT3279A4EF3511E8347C38CEDAB3E2650DB1A.PDF"
+      }
+     ]
+    },
+    {
+     "headline": "BOJ set to lift policy rate to 1.5%, highest since 1995",
+     "urls": [
+      "https://english.kyodonews.net/articles/-/93644",
+      "https://asia.nikkei.com/economy/bank-of-japan/boj-to-raise-its-policy-rate-to-1.5-next-week"
+     ],
+     "beat": "risk",
+     "summary": "On 17-18 December the Bank of Japan is set to raise its policy rate to 1.5% from 1.25%, its third hike in 2026 and highest since 1995. Yen weakness and oil-driven inflation prompt the move; signalled 2027 hikes reshape carry trades and hedging.",
+     "sources": [
+      {
+       "name": "Kyodo News",
+       "url": "https://english.kyodonews.net/articles/-/93644"
+      },
+      {
+       "name": "Nikkei Asia",
+       "url": "https://asia.nikkei.com/economy/bank-of-japan/boj-to-raise-its-policy-rate-to-1.5-next-week"
+      }
+     ]
+    },
+    {
+     "headline": "FX hedging costs peak as dollar index climbs to 105.93",
+     "urls": [
+      "https://fxpanic.com/news/33369520/Dollar-Hedging-Costs-Hit-Eight-Month-High-as-US-Data-Fed-Loom",
+      "https://mufgresearch.com/fx/fx-weekly-11-december-2026/"
+     ],
+     "beat": "risk",
+     "summary": "One-week implied dollar volatility topped 8% in early December 2026 for the first time since April, pushing hedging premiums to their highest in nearly two years. With the dollar index at 105.93 by mid-December, treasurers face costlier protection and hedge-ratio reviews.",
+     "sources": [
+      {
+       "name": "Bloomberg Markets/FXPanic",
+       "url": "https://fxpanic.com/news/33369520/Dollar-Hedging-Costs-Hit-Eight-Month-High-as-US-Data-Fed-Loom"
+      },
+      {
+       "name": "MUFG Research",
+       "url": "https://mufgresearch.com/fx/fx-weekly-11-december-2026/"
+      }
+     ]
+    },
+    {
+     "headline": "Euroclear and Banque de France take tokenised commercial paper live with Pontes",
+     "urls": [
+      "https://www.euroclear.com/newsandinsights/en/press/2026/mr-37-bdf-and-euroclear-bring-tokenised-commercial-paper-into-live-market-use.html"
+     ],
+     "beat": "digital",
+     "summary": "On 15 December 2026, Euroclear and Banque de France brought tokenised NEU commercial paper into live use on Euroclear's DLT, interoperating with Pontes for synchronised delivery-versus-payment in Eurosystem central bank money. Short-term funding desks gain a tokenised route with central bank settlement.",
+     "sources": [
+      {
+       "name": "Euroclear",
+       "url": "https://www.euroclear.com/newsandinsights/en/press/2026/mr-37-bdf-and-euroclear-bring-tokenised-commercial-paper-into-live-market-use.html"
+      }
+     ]
+    },
+    {
+     "headline": "Dollar index hits 21-month high of 105.76 as USD/JPY nears 161.6",
+     "urls": [
+      "https://mufgresearch.com/fx/fx-weekly-11-december-2026/",
+      "https://www.investing.com/news/forex-news/asia-fx-yen-hovers-near-intervention-zone-as-dollar-firms-after-fed-hike-5078107"
+     ],
+     "beat": "markets_macro",
+     "summary": "On 11 December the dollar index reached a 21-month high of 105.76 on hawkish Fed communications and broad USD strength. USD/JPY traded near 161.6, close to Tokyo's historical intervention threshold, keeping hedging costs and volatility in major crosses elevated.",
+     "sources": [
+      {
+       "name": "MUFG Research",
+       "url": "https://mufgresearch.com/fx/fx-weekly-11-december-2026/"
+      },
+      {
+       "name": "Investing.com",
+       "url": "https://www.investing.com/news/forex-news/asia-fx-yen-hovers-near-intervention-zone-as-dollar-firms-after-fed-hike-5078107"
+      }
+     ]
+    },
+    {
+     "headline": "EU adopts 22nd Russia sanctions package, cutting about 60 banks from SWIFT",
+     "urls": [
+      "https://www.reuters.com/3fec1b0a85a0/world/eu-countries-politically-agree-22nd-package-russia-sanctions-diplomats-say-2026-12-14/",
+      "https://agenceurope.eu/en/bulletin/article/14003/6/european-foreign-ministers-approve-22nd-sanctions-package"
+     ],
+     "beat": "financial_crime",
+     "summary": "On 14 December 2026 the EU adopted its 22nd Russia package, excluding approximately 60 more banks from SWIFT, banning two more ports and refineries and extending sectoral sanctions from six to 36 months. It targets 160 individuals and entities, including 12 shipping insurers.",
+     "sources": [
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/3fec1b0a85a0/world/eu-countries-politically-agree-22nd-package-russia-sanctions-diplomats-say-2026-12-14/"
+      },
+      {
+       "name": "AGENCE EUROPE",
+       "url": "https://agenceurope.eu/en/bulletin/article/14003/6/european-foreign-ministers-approve-22nd-sanctions-package"
+      }
+     ]
+    },
+    {
+     "headline": "IASB to propose mandatory disclosure of IFRS 16 lease cash outflows",
+     "urls": [
+      "https://www.ifrs.org/news-and-events/updates/iasb/2026/iasb-update-december-2026/"
+     ],
+     "beat": "reporting",
+     "summary": "In December 2026 the IASB tentatively decided to propose amending IFRS 16 so lessees disclose total cash outflow for lease payments classified as operating activities, with descriptions of payment types. Treasury and reporting teams gain clearer visibility of lease-related cash flows.",
+     "sources": [
+      {
+       "name": "IFRS",
+       "url": "https://www.ifrs.org/news-and-events/updates/iasb/2026/iasb-update-december-2026/"
       }
      ]
     }

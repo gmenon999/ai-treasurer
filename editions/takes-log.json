@@ -3904,6 +3904,94 @@
     "reasons": ""
    },
    "edition_cost_usd": 1.9155
+  },
+  {
+   "date": "2026-12-16",
+   "items": [
+    {
+     "headline": "RBI mandates independent internal audit assurance on AI governance and controls",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "Datos Insights sets three control pillars for Treasury agent governance",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "FEI sets five questions for AI controls in financial reporting",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "RBI model risk guidance targets automation bias and decision fatigue",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "FX hedging costs peak as dollar index climbs to 105.93",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "Euroclear and Banque de France take tokenised commercial paper live with Pontes",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "FSB finalises AI sound practices requiring reconstructable agent activity",
+     "status": "dropped",
+     "lens": "Controls & audit",
+     "reasons": "The source says AI governance must cover the actions agents are authorised to take as the law firm's own 'key implication', not as an FSB statement, so 'The FSB says' misattributes it. 'Auditors will ask what each agent could do unaided' is not in the source. 'Access foundation' is unexplained jargo"
+    },
+    {
+     "headline": "Atlar TMS buyer guide prioritises API statements and cross-bank cash transfers",
+     "status": "published",
+     "lens": "Controls & audit"
+    },
+    {
+     "headline": "Treasury APIs replace nightly file drops with real-time cash visibility, Spark Research finds",
+     "status": "published",
+     "lens": "Cash & liquidity"
+    },
+    {
+     "headline": "Top performers convert working capital in 24.2 days versus 44.4 for laggards",
+     "status": "published",
+     "lens": "Cash & liquidity"
+    },
+    {
+     "headline": "FedNow adds cross-border payments from 4 January 2027 using enhanced ISO 20022",
+     "status": "published",
+     "lens": "Payments & operations"
+    },
+    {
+     "headline": "BOJ set to lift policy rate to 1.5%, highest since 1995",
+     "status": "published",
+     "lens": "Risk"
+    },
+    {
+     "headline": "Dollar index hits 21-month high of 105.76 as USD/JPY nears 161.6",
+     "status": "published",
+     "lens": "Risk"
+    },
+    {
+     "headline": "EU adopts 22nd Russia sanctions package, cutting about 60 banks from SWIFT",
+     "status": "published",
+     "lens": "Regulation & compliance"
+    },
+    {
+     "headline": "IASB to propose mandatory disclosure of IFRS 16 lease cash outflows",
+     "status": "dropped",
+     "lens": "Accounting & reporting",
+     "reasons": "The source text never mentions IFRS 16, leases or lessee disclosure of operating-activity cash outflows, so the take's central fact is unsupported. The lease reconciliation action rests on that unsupported fact."
+    }
+   ],
+   "cost_usd": 0.5104,
+   "market_view": {
+    "status": "off",
+    "reasons": ""
+   },
+   "edition_cost_usd": 1.5572
   }
  ]
 }
