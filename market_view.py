@@ -22,7 +22,8 @@ together; so do the US Treasury yields; so do the currencies against the dollar)
 riyal peg is never a candidate (it cannot move). Groups are then ranked by score, with two rules (owner, 15 Dec 2026,
 replacing the 7 day lead rule of 13 Dec): a central bank decision leads only while it is at most LEAD_DAYS days old
 (largest move first, ties by most recent), and no group leads more than LEAD_MAX mornings running unless there is a
-new decision or its score has grown by 1 or more. Past leads are kept in "lead_log" in the output file;
+new decision or its score has grown by 1 or more. A decision that has led LEAD_MAX mornings in total
+does not come back to the top, even after a morning away (owner, 16 Dec 2026). Past leads are kept in "lead_log" in the output file;
 --reorder applies this to the highlights already in the file without a model call. The top 3 groups go to the model, which writes a headline and a
 'why it matters' line for each; both pass the same figure check and checker model as every other line. No group
 at 1 or above: highlights = [] and quiet = true.
@@ -226,6 +227,7 @@ def derived(pts):
 HL_MAX = 3
 HL_MIN = 1.0
 LEAD_DAYS = 2  # a central bank decision leads for the two mornings after it, then ranks by score (owner, 15 Dec 2026)
+SAME_DECISION_DAYS = 5
 LEAD_MAX = 2   # no group leads more than this many mornings running without a new development
 # One event fills one slot: rows that move together share a group. The riyal peg is never scored (it cannot move).
 HL_GROUP = {"p_fed": "usd", "p_qcb": "usd", "sofr": "usd", "effr": "usd",
@@ -245,6 +247,13 @@ def lead_log():
     return [e for e in v if isinstance(e, dict) and e.get("date") and e.get("group")] if isinstance(v, list) else []
 
 
+def newer(d, last):
+    """True when decision date d is a new decision, not the same one redated (announced 9 Dec, effective 10 Dec)."""
+    if not d or not last:
+        return bool(d)
+    return (datetime.date.fromisoformat(d) - datetime.date.fromisoformat(last)).days > SAME_DECISION_DAYS
+
+
 def rested(c, log, today):
     """True when this group has led the last LEAD_MAX mornings and nothing new has happened since it first led."""
     past = sorted((e for e in log if e["date"] < today.isoformat()), key=lambda e: e["date"], reverse=True)
@@ -257,9 +266,21 @@ def rested(c, log, today):
         nxt = d
     if len(run) < LEAD_MAX:
         return False
-    if c.get("event_date") and c["event_date"] > max(e.get("policy_date") or "" for e in run):
+    if newer(c.get("event_date"), max(e.get("policy_date") or "" for e in run)):
         return False
     return c["score"] - float(run[-1].get("score") or 0) < 1.0
+
+
+def spent(c, log, today):
+    """True when a central bank decision has already led LEAD_MAX mornings in total, running or not, and neither a newer
+    decision nor a score grown by 1 or more has come since. The money rates it moved stay high for four weeks, so
+    without this the same decision returns to the top after one morning away (seen 16 Dec 2026)."""
+    past = [e for e in log if e["date"] < today.isoformat() and e["group"] == c["id"]]
+    last = max((e.get("policy_date") or "" for e in past), default="")
+    if not last or newer(c.get("event_date"), last):
+        return False
+    led = sorted((e for e in past if (e.get("policy_date") or "") == last), key=lambda e: e["date"])
+    return len(led) >= LEAD_MAX and c["score"] - float(led[0].get("score") or 0) < 1.0
 
 
 def candidates(today=None, log=None):
@@ -349,13 +370,19 @@ def candidates(today=None, log=None):
     log = lead_log() if log is None else log
     for c in out:
         c["rested"] = rested(c, log, today)
+        c["spent"] = spent(c, log, today)
     out.sort(key=rank_key)
+    if out and out[0]["spent"]:
+        out = []  # nothing else moved: the page shows its quiet day line, not the used decision
     return out[:HL_MAX], rows, extra
 
 
 def rank_key(c):
     """Ranking rule (owner, 15 Dec 2026): a decision at most LEAD_DAYS days old first (largest move, then most
-    recent); then by score; a group that has already led LEAD_MAX mornings running goes last."""
+    recent); then by score; then a group that has already led LEAD_MAX mornings running; last, a decision that has
+    had its LEAD_MAX mornings (owner, 16 Dec 2026: it does not come back to the top)."""
+    if c.get("spent"):
+        return (3, 0, 0, -c["score"])
     if c.get("rested"):
         return (2, 0, 0, -c["score"])
     if c.get("policy_bp"):
@@ -375,6 +402,10 @@ def reorder_file(today=None):
         c = cands.get(h.get("group")) or {"score": h.get("score") or 0}
         return rank_key(c)
     v["highlights"] = sorted(hls, key=key)
+    top = v["highlights"][0].get("group")  # the log must record the story that really leads
+    for e in v.get("lead_log") or []:
+        if e.get("date") == v.get("date") and top in cands and e.get("group") != top:
+            e.update({"group": top, "score": cands[top]["score"], "policy_date": cands[top]["event_date"]})
     return v
 
 
@@ -617,7 +648,7 @@ def main():
         fx.update(extra)
         p = prompt(fx, human(d), None, cands)
         assert len(fx) >= 10 and "FACTS:" in p, "prompt did not build"
-        assert all(c["score"] >= HL_MIN or c["policy_bp"] for c in cands) and len(cands) <= HL_MAX, "highlight ranking broken"
+        assert all(c["score"] >= HL_MIN or c["event_date"] for c in cands) and len(cands) <= HL_MAX, "highlight ranking broken"
         assert [rank_key(c) for c in cands] == sorted(rank_key(c) for c in cands), "highlights not in rank order"
         t = [{"id": "ust", "score": 2.7, "policy_bp": 0, "policy_date": ""},
              {"id": "usd", "score": 0.4, "policy_bp": 10, "policy_date": "2026-12-09"},
@@ -637,6 +668,14 @@ def main():
         assert not rested(dict(c0, score=3.6), lg, day(2026, 12, 15)), "a much larger move may lead again"
         assert not rested(dict(c0, id="ust"), lg, day(2026, 12, 15)), "another group is not affected"
         assert rank_key(dict(c0, policy_bp=25, policy_date="2026-12-09", rested=True)) > rank_key({"score": 1.0}), "a rested story goes last"
+        lg2 = lg + [{"date": "2026-12-15", "group": "fx", "score": 1.81, "policy_date": ""}]
+        assert spent(c0, lg2, day(2026, 12, 16)), "a decision must not return after a morning away"
+        assert spent(dict(c0, event_date=""), lg2, day(2026, 12, 20)), "nor through the money rates it moved"
+        assert not spent(c0, lg2[1:], day(2026, 12, 16)), "one morning does not use a decision up"
+        assert not spent(dict(c0, event_date="2026-12-16"), lg2, day(2026, 12, 16)), "a new decision may lead"
+        assert spent(dict(c0, event_date="2026-12-10"), lg2, day(2026, 12, 16)), "the same decision redated is not new"
+        assert not spent(dict(c0, score=3.6), lg2, day(2026, 12, 16)), "a much larger move may lead again"
+        assert rank_key(dict(c0, spent=True)) > rank_key(dict(c0, rested=True)), "a used decision goes last"
         assert "qar_peg" not in [r["id"] for r in rows], "the riyal peg must never be a highlight"
         # payment cost direction (owner, 13 Dec 2026): weaker vs the dollar = cheaper in riyal; stronger = dearer
         dd = {"EUR": "cheaper", "GBP": "cheaper", "JPY": "cheaper", "AUD": "cheaper", "INR": "dearer"}
@@ -707,7 +746,7 @@ def main():
     if cands:
         log.append({"date": d.date().isoformat(), "group": cands[0]["id"], "score": cands[0]["score"],
                     "policy_date": cands[0]["event_date"]})
-    v["lead_log"] = sorted(log, key=lambda e: e["date"])[-14:]
+    v["lead_log"] = sorted(log, key=lambda e: e["date"])[-42:]
     v.update({"date": d.date().isoformat(), "written_from": human(d), "generated_utc":
               datetime.datetime.now(datetime.timezone.utc).replace(tzinfo=None).replace(microsecond=0).isoformat() + "Z", "data_asof_utc": mk_asof,
               "note": "AI generated from the official figures on the Markets page, checked by a second model, "

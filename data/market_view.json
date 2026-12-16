@@ -34,14 +34,6 @@
  },
  "highlights": [
   {
-   "tag": "Rates",
-   "date": "2026-12-09",
-   "score": 2.6,
-   "group": "usd",
-   "headline": "Fed raises 25 bp to 4.00 to 4.25% on 9 Dec; QCB repo at 4.60%",
-   "why": "Dollar and riyal borrowing costs are higher; check floating rate loan resets and deposit renewals against SOFR at 4.14%."
-  },
-  {
    "tag": "FX",
    "date": "2026-12-15",
    "score": 2.24,
@@ -56,6 +48,14 @@
    "group": "crude",
    "headline": "Brent falls 7.8% to $83.17 on 15 Dec, a four month low",
    "why": "Fuel import budgets ease and export revenue forecasts fall; recalculate both using Brent at $83.17."
+  },
+  {
+   "tag": "Rates",
+   "date": "2026-12-09",
+   "score": 2.6,
+   "group": "usd",
+   "headline": "Fed raises 25 bp to 4.00 to 4.25% on 9 Dec; QCB repo at 4.60%",
+   "why": "Dollar and riyal borrowing costs are higher; check floating rate loan resets and deposit renewals against SOFR at 4.14%."
   }
  ],
  "notes": {
@@ -181,9 +181,9 @@
   },
   {
    "date": "2026-12-16",
-   "group": "usd",
-   "score": 2.6,
-   "policy_date": "2026-12-09"
+   "group": "fx",
+   "score": 2.24,
+   "policy_date": ""
   }
  ],
  "date": "2026-12-16",
