@@ -3992,6 +3992,74 @@
     "reasons": ""
    },
    "edition_cost_usd": 1.5572
+  },
+  {
+   "date": "2026-12-17",
+   "items": [
+    {
+     "headline": "Finextra says Treasury AI agents need guardrails before touching cash",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "MCP connectors give AI assistants live access to cash and forecasts",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "RBI requires kill switches and audit assurance for autonomous AI agents",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "68% of treasurers prioritise automated reconciliation and real-time reporting",
+     "status": "dropped",
+     "lens": "Cash & liquidity",
+     "reasons": "The source gives only the shares who are partially digitised (half) and mostly manual (18%). It says nothing about how cash positions are built or about bank lines being matched by hand. 'Partially digitised' does not imply manual matching, so the 'so many groups still build their cash position from"
+    },
+    {
+     "headline": "HSBC extends tokenised deposits to eight markets for 24/7 corporate liquidity",
+     "status": "published",
+     "lens": "Cash & liquidity"
+    },
+    {
+     "headline": "Swift puts ISO 20022 migration at 98%, shifting focus to data quality",
+     "status": "dropped",
+     "lens": "Payments & operations",
+     "reasons": "The take says the Bank of England release 'moved to November 2027'. The source says only that the BoE's current expectation is a 12-month slip into its November 2027 release, still subject to confirmation and co-ordination with Swift and others. That overstates a tentative position as settled. Treat"
+    },
+    {
+     "headline": "FX hedge ratios fall to record-low 43% as 94% of firms report losses",
+     "status": "published",
+     "lens": "Risk"
+    },
+    {
+     "headline": "DCP and OpenAssets link DCJPY tokenised deposits for cross-border settlement",
+     "status": "published",
+     "lens": "Risk"
+    },
+    {
+     "headline": "Dollar index hits 106.38 and USD/JPY nears 162 on hawkish Fed",
+     "status": "published",
+     "lens": "Risk"
+    },
+    {
+     "headline": "FATF puts US in enhanced follow-up over beneficial ownership gaps",
+     "status": "published",
+     "lens": "Regulation & compliance"
+    },
+    {
+     "headline": "IASB reviews IFRS 9 hedge accounting, seeking views on effectiveness tests",
+     "status": "published",
+     "lens": "Accounting & reporting"
+    }
+   ],
+   "cost_usd": 0.4189,
+   "market_view": {
+    "status": "off",
+    "reasons": ""
+   },
+   "edition_cost_usd": 1.4911
   }
  ]
 }

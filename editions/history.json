@@ -1,201 +1,6 @@
 {
  "days": [
   {
-   "date": "2026-12-02",
-   "note_headline": "Finance Teams are bypassing their own AI controls while vendors design them in",
-   "note_opening": "Finance Teams are overriding AI governance just as the blueprint for governed agents arrives. EY finds 47% of organisations have bypassed their own AI governance processes for urgent deployments, while 69% of surveyed senior AI executives w",
-   "items": [
-    {
-     "headline": "MongoDB sets out four-part governance model for agentic Treasury",
-     "urls": [
-      "https://www.mongodb.com/company/blog/innovation/agentic-treasury-how-ai-agents-turn-cash-blind-spots-into-real-time-governed-action"
-     ],
-     "beat": "ai_agentic",
-     "summary": "MongoDB has documented a governance model for agentic Treasury with four components: agent identity verification, control rules, a disposition engine checking policy compliance, and tamper-evident audit logs. It gives treasurers a reference design for controlling autonomous cash execution before agents touch payments.",
-     "sources": [
-      {
-       "name": "MongoDB Innovation Blog",
-       "url": "https://www.mongodb.com/company/blog/innovation/agentic-treasury-how-ai-agents-turn-cash-blind-spots-into-real-time-governed-action"
-      }
-     ]
-    },
-    {
-     "headline": "FedNow final rule lets participants route instant payments through intermediaries",
-     "urls": [
-      "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm"
-     ],
-     "beat": "treasury_tech",
-     "summary": "On 1 December 2026 the Federal Reserve finalised amendments letting FedNow participants use intermediaries for correspondent-bank transfers, moving beyond the two-bank limit. The change supports cross-border use cases and international corridors, adding correspondent links that payment controls must now cover.",
-     "sources": [
-      {
-       "name": "Federal Reserve Board",
-       "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm"
-      }
-     ]
-    },
-    {
-     "headline": "SWIFT November 2026 release adds ISO 20022 schemas for richer payment data",
-     "urls": [
-      "https://www.mashreq.com/en/international-banking/home/transparency/swift-iso20022/"
-     ],
-     "beat": "treasury_tech",
-     "summary": "SWIFT's November 2026 release deployed enhanced ISO 20022 message schemas carrying structured remitter and beneficiary information in cross-border payments. Trade-finance changes slipped to early 2027 pending further harmonisation, so treasurers gain cleaner screening and reconciliation data now but must wait on trade flows.",
-     "sources": [
-      {
-       "name": "Mashreq International Banking",
-       "url": "https://www.mashreq.com/en/international-banking/home/transparency/swift-iso20022/"
-      }
-     ]
-    },
-    {
-     "headline": "59% lack full real-time cash visibility, and only 19% move cash 24/7",
-     "urls": [
-      "https://fintech-index.com/reports/corporate-treasury-cash-visibility-statistics-2026/"
-     ],
-     "beat": "cash",
-     "summary": "A survey of Treasury professionals and $500M+ CFOs finds 59% lack complete real-time cash visibility, though 76% call 24/7 movement critical. Only 35% have fully connected Finance and Treasury data, and just 19% can move cash 24/7, a gap that leaves liquidity idle.",
-     "sources": [
-      {
-       "name": "The Fintech Index",
-       "url": "https://fintech-index.com/reports/corporate-treasury-cash-visibility-statistics-2026/"
-      }
-     ]
-    },
-    {
-     "headline": "DBS and JPMorgan Kinexys go live with 24/7 USD tokenised deposit transfers",
-     "urls": [
-      "https://www.dbs.com/newsroom/DBS_and_Kinexys_by_JP_Morgan_launch_industry_first_247_interoperability_solution_for_cross_border_tokenised_deposit_transfers"
-     ],
-     "beat": "payments",
-     "summary": "On 16 November 2026 DBS Bank and JPMorgan Chase went live, linking DBS Token Services with Kinexys' permissioned tokenised deposit ecosystem. Institutional clients can now make instant 24/7 USD transfers between blockchain-based accounts in the United States and Singapore, beyond banking hours.",
-     "sources": [
-      {
-       "name": "DBS Newsroom",
-       "url": "https://www.dbs.com/newsroom/DBS_and_Kinexys_by_JP_Morgan_launch_industry_first_247_interoperability_solution_for_cross_border_tokenised_deposit_transfers"
-      }
-     ]
-    },
-    {
-     "headline": "EY: 69% of senior AI executives fear an AI governance skills gap, 47% bypassed controls",
-     "urls": [
-      "https://www.ey.com/en_us/ey-center-for-executive-leadership/beyond-cost-and-returns-cfos-focusing-on-ai-governance"
-     ],
-     "beat": "regulation",
-     "summary": "EY surveyed 202 senior AI executives at organisations with at least US$1 billion in annual revenue. 69% worry their organisation lacks the expertise to keep its AI governance controls up to date. Separately, 47% said their organisation had bypassed its governance process for urgent deployments. Each workaround raises ICFR and audit-readiness risk that controllers and treasurers will have to evidence.",
-     "sources": [
-      {
-       "name": "EY",
-       "url": "https://www.ey.com/en_us/ey-center-for-executive-leadership/beyond-cost-and-returns-cfos-focusing-on-ai-governance"
-      }
-     ]
-    },
-    {
-     "headline": "Fed held at 3.75%-4.00% on 28 October in a 10-2 vote, with two dissents for a hike",
-     "urls": [
-      "https://www.newsquawk.com/content/research_sheets/production/original/000/042/792/Hawks___Doves___Federal_Reserve__Dec_2026___2_.pdf"
-     ],
-     "beat": "risk",
-     "summary": "The Federal Open Market Committee held the federal funds target range at 3.75%-4.00% on 28 October 2026 in a 10-2 vote. Lisa Cook and Beth Hammack dissented, preferring a 25bp hike. The next meeting is 8-9 December 2026.",
-     "sources": [
-      {
-       "name": "NewsQuawk - Hawks & Doves Federal Reserve December 2026",
-       "url": "https://www.newsquawk.com/content/research_sheets/production/original/000/042/792/Hawks___Doves___Federal_Reserve__Dec_2026___2_.pdf"
-      }
-     ]
-    },
-    {
-     "headline": "Money markets price 96-99% odds of 25bp ECB hike to 2.75%",
-     "urls": [
-      "https://global.morningstar.com/en-eu/economy/eurozone-inflation-slows-more-than-expected-ecb-rate-hike-remains-track",
-      "https://25bp.eu/en/ecb/meeting/2026-12-17/"
-     ],
-     "beat": "risk",
-     "summary": "On 1 December 2026, money markets priced a 96-99% probability that the ECB lifts its deposit rate 25bp to 2.75% on 17 December, with energy inflation still elevated despite recent moderation. Euro borrowers face higher floating costs, depositors better returns.",
-     "sources": [
-      {
-       "name": "Morningstar Europe - Eurozone Inflation",
-       "url": "https://global.morningstar.com/en-eu/economy/eurozone-inflation-slows-more-than-expected-ecb-rate-hike-remains-track"
-      },
-      {
-       "name": "25bp - ECB rate decision December 2026",
-       "url": "https://25bp.eu/en/ecb/meeting/2026-12-17/"
-      }
-     ]
-    },
-    {
-     "headline": "ING separates tokenised deposits from stablecoins by Treasury use case",
-     "urls": [
-      "https://www.ingwb.com/en/insights/news/switzerland/from-experimental-to-expected-stablecoins-tokenised-deposits-and-the-rise-of-programmable-liquidity-in-treasury"
-     ],
-     "beat": "digital",
-     "summary": "ING's guidance says tokenised deposits remain commercial bank money settled within banking networks for intraday liquidity, while stablecoins move value across networks. Infrastructure is still evolving and both may coexist on different Treasury corridors, shaping how treasurers weigh settlement and counterparty risk.",
-     "sources": [
-      {
-       "name": "ING Wholesale Banking",
-       "url": "https://www.ingwb.com/en/insights/news/switzerland/from-experimental-to-expected-stablecoins-tokenised-deposits-and-the-rise-of-programmable-liquidity-in-treasury"
-      }
-     ]
-    },
-    {
-     "headline": "Derivatives price 93% odds of final 25bp ECB hike to 2.75%",
-     "urls": [
-      "https://global.morningstar.com/en-eu/economy/eurozone-inflation-slows-more-than-expected-ecb-rate-hike-remains-track",
-      "https://doxa.pro/events/european-central-bank-rate-decision-in-december",
-      "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html"
-     ],
-     "beat": "markets_macro",
-     "summary": "On 1 December, derivatives markets priced about 93% odds of a 25bp rise in the ECB deposit rate to 2.75% on 17 December, below the 96-99% money-market reading. Commentary sees this ending the tightening cycle as eurozone inflation eases.",
-     "sources": [
-      {
-       "name": "Morningstar Europe",
-       "url": "https://global.morningstar.com/en-eu/economy/eurozone-inflation-slows-more-than-expected-ecb-rate-hike-remains-track"
-      },
-      {
-       "name": "DOXA",
-       "url": "https://doxa.pro/events/european-central-bank-rate-decision-in-december"
-      },
-      {
-       "name": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html"
-      }
-     ]
-    },
-    {
-     "headline": "EU extends human rights sanctions framework to 2031, renews listings to 2027",
-     "urls": [
-      "https://www.consilium.europa.eu/en/press/press-releases/2026/12/01/human-rights-council-renews-eu-sanctions-regime-for-five-years/"
-     ],
-     "beat": "financial_crime",
-     "summary": "On 1 December 2026 the EU Council renewed its restrictive measures against individuals and entities responsible for serious human rights violations worldwide until 8 December 2031, keeping all current listings until 8 December 2027. Sanctions screening obligations for payments stay unchanged for now.",
-     "sources": [
-      {
-       "name": "Council of the European Union",
-       "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/01/human-rights-council-renews-eu-sanctions-regime-for-five-years/"
-      }
-     ]
-    },
-    {
-     "headline": "IASB moves to require lessees to disclose total lease cash outflows",
-     "urls": [
-      "https://www.ifrs.org/news-and-events/updates/iasb/2026/iasb-update-october-2026/",
-      "https://www.ifrs.org/content/dam/ifrs/project/pir-ifrs-16/pir-ifrs16-feedbackstatement-2026.pdf"
-     ],
-     "beat": "reporting",
-     "summary": "In October 2026 the IASB tentatively decided to amend IFRS 16 so lessees disclose total lease payment cash outflows for the period, split across operating, investing and financing activities with payment-type descriptions. Treasury and reporting teams will need aligned lease cash data.",
-     "sources": [
-      {
-       "name": "IFRS",
-       "url": "https://www.ifrs.org/news-and-events/updates/iasb/2026/iasb-update-october-2026/"
-      },
-      {
-       "name": "IFRS Project Summary",
-       "url": "https://www.ifrs.org/content/dam/ifrs/project/pir-ifrs-16/pir-ifrs16-feedbackstatement-2026.pdf"
-      }
-     ]
-    }
-   ]
-  },
-  {
    "date": "2026-12-03",
    "note_headline": "Finance AI must now earn its autonomy, and auditors will test it",
    "note_opening": "Autonomy for Finance AI is becoming something agents earn and auditors verify, not something vendors grant. Airwallex's Shadow Treasurer starts in proposal mode and gains bounded autonomy only after 20 clean reconciled p",
@@ -3068,6 +2873,192 @@
       {
        "name": "IFRS",
        "url": "https://www.ifrs.org/news-and-events/updates/iasb/2026/iasb-update-december-2026/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "note_headline": "Finance must build the off switch before AI agents touch cash",
+   "note_opening": "Guardrails now come before autonomy, and AI agents must earn access to cash. India's Reserve Bank on 10 December 2026 required kill switches, defined permission boundaries and reconstructable activity logs, with independ",
+   "items": [
+    {
+     "headline": "Finextra says Treasury AI agents need guardrails before touching cash",
+     "urls": [
+      "https://www.finextra.com/blogposting/33761/from-spreadsheets-to-conversations-how-ai-is-rewriting-the-treasury-playbook"
+     ],
+     "beat": "ai_agentic",
+     "summary": "Finextra's December 2026 analysis of control frameworks argues that Treasury Teams must set defined guardrails, role-based access controls and full audit logging before AI agents reach cash or payments. Sequencing matters: controls bolted on after go-live leave payment authority exposed.",
+     "sources": [
+      {
+       "name": "Finextra",
+       "url": "https://www.finextra.com/blogposting/33761/from-spreadsheets-to-conversations-how-ai-is-rewriting-the-treasury-playbook"
+      }
+     ]
+    },
+    {
+     "headline": "MCP connectors give AI assistants live access to cash and forecasts",
+     "urls": [
+      "https://treasurytoday.com/technology/treasury-intelligence-is-key-to-an-agentic-ai-future/"
+     ],
+     "beat": "treasury_tech",
+     "summary": "Treasury Today reports that connected Treasury platforms are replacing file-based bank connectivity with event-driven APIs and Model Context Protocol (MCP) connectors. AI assistants can now query live cash, transactions and forecasts from ERPs and banking systems, so role-based permissions become the main control.",
+     "sources": [
+      {
+       "name": "Treasury Today",
+       "url": "https://treasurytoday.com/technology/treasury-intelligence-is-key-to-an-agentic-ai-future/"
+      }
+     ]
+    },
+    {
+     "headline": "68% of treasurers prioritise automated reconciliation and real-time reporting",
+     "urls": [
+      "https://treasury-management.com/news/treasury-professionals-put-a-premium-on-automation-and-real-time-information-td-survey-finds"
+     ],
+     "beat": "treasury_tech",
+     "summary": "A TD Bank survey of 187 Treasury professionals at AFP's 2026 conference on 10 December found 68% ranked automated reconciliation and real-time reporting as top technology priorities, per Treasury Management International. Manual matching is now the gap treasurers want closed by 2027.",
+     "sources": [
+      {
+       "name": "Treasury Management International",
+       "url": "https://treasury-management.com/news/treasury-professionals-put-a-premium-on-automation-and-real-time-information-td-survey-finds"
+      }
+     ]
+    },
+    {
+     "headline": "HSBC extends tokenised deposits to eight markets for 24/7 corporate liquidity",
+     "urls": [
+      "https://paymentexpert.com/2026/12/16/hsbc-strategy-for-tokenised-deposits/",
+      "https://www.about.us.hsbc.com/newsroom/press-releases/hsbc-expands-tokenized-deposit-service-to-the-united-states"
+     ],
+     "beat": "cash",
+     "summary": "On 16 December, HSBC expanded its tokenised deposit service, letting corporates move funds instantly 24/7 across eight markets, including the US, UK and Singapore, in six currencies. Treasurers gain just-in-time cross-border funding and fewer cash flow forecasting constraints.",
+     "sources": [
+      {
+       "name": "Payment Expert",
+       "url": "https://paymentexpert.com/2026/12/16/hsbc-strategy-for-tokenised-deposits/"
+      },
+      {
+       "name": "HSBC USA",
+       "url": "https://www.about.us.hsbc.com/newsroom/press-releases/hsbc-expands-tokenized-deposit-service-to-the-united-states"
+      }
+     ]
+    },
+    {
+     "headline": "Swift puts ISO 20022 migration at 98%, shifting focus to data quality",
+     "urls": [
+      "https://treasurytoday.com/cash-liquidity-management/iso-20022-address-field-delay-debated/"
+     ],
+     "beat": "payments",
+     "summary": "Over 98% of Swift payment messages now use ISO 20022, so the industry's task has moved from adoption to data quality, including standardised address fields. For treasurers, end-to-end payment transparency now depends on how clean and structured their own payment data is.",
+     "sources": [
+      {
+       "name": "Treasury Today",
+       "url": "https://treasurytoday.com/cash-liquidity-management/iso-20022-address-field-delay-debated/"
+      }
+     ]
+    },
+    {
+     "headline": "RBI requires kill switches and audit assurance for autonomous AI agents",
+     "urls": [
+      "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13782",
+      "https://www.moneycontrol.com/news/business/banks/rbi-asks-financial-entities-to-put-kill-switches-in-place-for-autonomous-ai-systems-14100910.html"
+     ],
+     "beat": "regulation",
+     "summary": "On 10 December 2026, India's Reserve Bank told financial entities to build kill switches, defined permission boundaries and reconstructable activity logs for autonomous AI agents, backed by independent internal audit assurance on AI governance and controls frameworks. It sets a template for agent controls.",
+     "sources": [
+      {
+       "name": "Reserve Bank of India - Guidance on Responsible Adoption of Artificial Intelligence (RAAI Guidance) in the Financial Sector, 2026",
+       "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13782"
+      },
+      {
+       "name": "Moneycontrol - RBI asks financial entities to put kill switches in place for autonomous AI systems",
+       "url": "https://www.moneycontrol.com/news/business/banks/rbi-asks-financial-entities-to-put-kill-switches-in-place-for-autonomous-ai-systems-14100910.html"
+      }
+     ]
+    },
+    {
+     "headline": "FX hedge ratios fall to record-low 43% as 94% of firms report losses",
+     "urls": [
+      "https://milltech.com/resources/blog/hedge-ratios-hit-new-low-as-unhedged-fx-losses-rise"
+     ],
+     "beat": "risk",
+     "summary": "Milltech's 1 December 2026 survey of 250 Finance leaders found Q3 2026 hedge ratios averaged 43% (US: 41%), the lowest since tracking began in Q1 2024. Yet 94% reported FX losses, with averages rising to £750,000, and the share losing over £1 million doubled versus Q2.",
+     "sources": [
+      {
+       "name": "MillTech",
+       "url": "https://milltech.com/resources/blog/hedge-ratios-hit-new-low-as-unhedged-fx-losses-rise"
+      }
+     ]
+    },
+    {
+     "headline": "DCP and OpenAssets link DCJPY tokenised deposits for cross-border settlement",
+     "urls": [
+      "https://www.dcjpy.com/en/pressrelease/pr-20261216.html"
+     ],
+     "beat": "digital",
+     "summary": "On 16 December 2026, DCP and OpenAssets announced a partnership to use DCJPY tokenised bank deposits for cross-border payments, trade and investment, including settlement between stablecoins and tokenised deposits. Commercial release is targeted for 2027, giving treasurers time to assess the model.",
+     "sources": [
+      {
+       "name": "DCP",
+       "url": "https://www.dcjpy.com/en/pressrelease/pr-20261216.html"
+      }
+     ]
+    },
+    {
+     "headline": "Dollar index hits 106.38 and USD/JPY nears 162 on hawkish Fed",
+     "urls": [
+      "https://www.cnbc.com/2026/12/16/dollar-price-today-euro-federal-reserve.html",
+      "https://www.mufgresearch.com/fx/jpy-weekly-14-december-2026/"
+     ],
+     "beat": "markets_macro",
+     "summary": "The US dollar index rose to 106.38 on 16 December, its highest since March 2025 and up 1.5% since the Fed meeting. USD/JPY touched 161.74, close to 162, after the December CPI release, while Bessent and Katayama had discussed coordinated vigilance on 3 December.",
+     "sources": [
+      {
+       "name": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/16/dollar-price-today-euro-federal-reserve.html"
+      },
+      {
+       "name": "MUFG Research",
+       "url": "https://www.mufgresearch.com/fx/jpy-weekly-14-december-2026/"
+      }
+     ]
+    },
+    {
+     "headline": "FATF puts US in enhanced follow-up over beneficial ownership gaps",
+     "urls": [
+      "https://www.fatf-gafi.org/content/dam/fatf-gafi/mer/us-mer-2026.pdf",
+      "https://infobytes.orrick.com/2026-12-11/fatf-places-u-s-in-enhanced-follow-up-over-beneficial-ownership-and-gatekeeper-gaps/"
+     ],
+     "beat": "financial_crime",
+     "summary": "In December 2026, the Financial Action Task Force placed the US in enhanced follow-up, with key recommended actions due within three years. It cited beneficial ownership transparency gaps after the Corporate Transparency Act was narrowed to foreign-owned companies, complicating KYC on US entities.",
+     "sources": [
+      {
+       "name": "FATF Mutual Evaluation Report of the United States 2026",
+       "url": "https://www.fatf-gafi.org/content/dam/fatf-gafi/mer/us-mer-2026.pdf"
+      },
+      {
+       "name": "Orrick Infobytes",
+       "url": "https://infobytes.orrick.com/2026-12-11/fatf-places-u-s-in-enhanced-follow-up-over-beneficial-ownership-and-gatekeeper-gaps/"
+      }
+     ]
+    },
+    {
+     "headline": "IASB reviews IFRS 9 hedge accounting, seeking views on effectiveness tests",
+     "urls": [
+      "https://www.ifrs.org/news-and-events/news/2026/09/iasb-stakeholder-feedback-hedge-accounting-ifrs9-ifrs7/",
+      "https://www.ifrs.org/projects/work-plan/post-implementation-review-of-ifrs-9-hedge-accounting/"
+     ],
+     "beat": "reporting",
+     "summary": "In September 2026, the IASB published a request for information on IFRS 9 and IFRS 7 hedge accounting, testing whether the rules deliver expected benefits and work as intended. Effectiveness tests, rebalancing and economic relationships are in scope, giving treasurers and controllers a direct say.",
+     "sources": [
+      {
+       "name": "IFRS",
+       "url": "https://www.ifrs.org/news-and-events/news/2026/09/iasb-stakeholder-feedback-hedge-accounting-ifrs9-ifrs7/"
+      },
+      {
+       "name": "IFRS",
+       "url": "https://www.ifrs.org/projects/work-plan/post-implementation-review-of-ifrs-9-hedge-accounting/"
       }
      ]
     }
