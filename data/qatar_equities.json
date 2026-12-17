@@ -1,9 +1,9 @@
 {
  "_note": "QE index view on the Markets tab (Qatar section and the 'QE equities' action). Maintained after every trading day's close (QSE trades Sunday to Thursday) by the 'Policy rates and QE index tracker' scheduled task. 'close' and 'asof' are the latest daily close; 'day_change_pct' is that day's reported % change. 'series' holds daily closes, oldest first (about the last 60 trading days), and MUST include every Thursday close and the last close of every month it spans: 'this week' is worked out from the last Thursday close before 'asof', and month to date from the last point before the month of 'asof'. Year to date uses 'year_open' (the prior year's last close). 'week_change_pct' is the reported % change for the week ending on the latest Thursday (fallback only). 'sectors' are the week to 'sectors_asof' (the latest Thursday): [name, percent or null, 'up' or 'down']; use null with a direction when the source gives only the direction. Every figure must come from a page actually opened, listed in 'sources'.",
- "asof": "2026-12-16",
- "close": 10448.62,
- "week_change_pct": 2.13,
- "day_change_pct": -0.42,
+ "asof": "2026-12-17",
+ "close": 10436.54,
+ "week_change_pct": -0.69,
+ "day_change_pct": -0.12,
  "year_open": ["2025-12-31", 10762],
  "series": [
   ["2026-09-24", 9477.68],
@@ -21,20 +21,24 @@
   ["2026-12-13", 10459.22],
   ["2026-12-14", 10513.65],
   ["2026-12-15", 10492.67],
-  ["2026-12-16", 10448.62]
+  ["2026-12-16", 10448.62],
+  ["2026-12-17", 10436.54]
  ],
  "sectors": [
-  ["Industrials", 3.16, "up"],
-  ["Banks and financial services", 2.04, "up"],
-  ["Telecoms", null, "up"],
+  ["Telecoms", 3.54, "up"],
+  ["Banks and financial services", -2.95, "down"],
+  ["Transportation", -0.83, "down"],
+  ["Industrials", null, "up"],
   ["Real estate", null, "up"],
   ["Consumer goods and services", null, "up"],
-  ["Transportation", null, "up"],
   ["Insurance", null, "up"]
  ],
- "market_cap_bn": 639.5,
- "market_cap_date": "2026-12-16",
+ "market_cap_bn": 637.7,
+ "market_cap_date": "2026-12-17",
  "sources": [
+  {"name": "The Peninsula, close, day change and market cap 17 Dec 2026", "url": "https://thepeninsulaqatar.com/article/17/12/2026/qse-index-closes-lower-35"},
+  {"name": "QNA via Marsal Qatar (Arabic), close, day change and market cap 17 Dec 2026", "url": "https://marsalqatar.qa/post/94304/%D9%85%D8%A4%D8%B4%D8%B1-%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D9%82%D8%B7%D8%B1-%D9%8A%D8%BA%D9%84%D9%82-%D8%AA%D8%AF%D8%A7%D9%88%D9%84%D8%A7%D8%AA%D9%87-%D8%B9"},
+  {"name": "Mubasher (Arabic), week and sectors to 17 Dec 2026", "url": "https://www.mubasher.info/news/21593552/%D9%85%D8%AD%D8%B5%D9%84%D8%A9-%D8%A3%D8%B3%D8%A8%D9%88%D8%B9%D9%8A%D8%A9-%D8%AD%D9%85%D8%B1%D8%A7%D8%A1-%D9%84%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D9%82%D8%B7%D8%B1-%D9%88%D8%A7%D9%84%D8%B3%D9%8A%D9%88%D9%84%D8%A9-%D8%AA%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-8-%D9%85%D9%84%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-%D8%B1%D9%8A%D8%A7%D9%84"},
   {"name": "QNA via Marsal Qatar (Arabic), close, day change and market cap 16 Dec 2026", "url": "https://marsalqatar.qa/post/94254/%D9%85%D8%A4%D8%B4%D8%B1-%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D9%82%D8%B7%D8%B1-%D9%8A%D8%BA%D9%84%D9%82-%D8%AA%D8%AF%D8%A7%D9%88%D9%84%D8%A7%D8%AA%D9%87-%D9%85"},
   {"name": "Mubasher (Arabic), close and day change 16 Dec 2026", "url": "https://www.mubasher.info/news/21593275/%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D9%82%D8%B7%D8%B1-%D8%AA%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-0-42-%D9%81%D9%8A-%D8%A7%D9%84%D8%AE%D8%AA%D8%A7%D9%85-%D8%A8%D8%B6%D8%BA%D8%B7-5-%D9%82%D8%B7%D8%A7%D8%B9%D8%A7%D8%AA"},
   {"name": "QNA via Al Sharq (Arabic), close, day change and market cap 15 Dec 2026", "url": "https://al-sharq.com/article/15/12/2026/%D9%85%D8%A4%D8%B4%D8%B1-%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D9%82%D8%B7%D8%B1-%D9%8A%D8%BA%D9%84%D9%82-%D8%AA%D8%AF%D8%A7%D9%88%D9%84%D8%A7%D8%AA%D9%87-%D9%85%D9%86%D8%AE%D9%81%D8%B6%D8%A7-138"},
@@ -48,5 +52,5 @@
   {"name": "QNA via MENAFN, week to 3 Dec 2026", "url": "https://menafn.com/1112065701/QSE-Index-Benefits-From-Momentum-Of-Novembers-Surge-Amid-Anticipation-Of-US-Fed-Reserves-Decision"},
   {"name": "The Peninsula, November close (30 Nov 2026)", "url": "https://thepeninsulaqatar.com/article/01/12/2026/strong-gains-lift-qse-by-226-points-market-capitalisation-tops-qr627bn"}
  ],
- "sectors_asof": "2026-12-10"
+ "sectors_asof": "2026-12-17"
 }
