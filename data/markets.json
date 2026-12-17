@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-17T13:00:38Z",
+ "generated_utc": "2026-12-17T19:45:15Z",
  "policy": [
   {
    "bank": "Fed",
@@ -22,13 +22,12 @@
    "source_name": "European Central Bank",
    "source_url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp260910~314e508016.en.html",
    "id": "ecb",
-   "value": "2.50 / 2.65%",
+   "value": "2.75 / 2.90%",
    "change_bp": 25,
-   "since": "2026-09-10",
-   "since_basis": "announced",
+   "since": "2026-12-23",
+   "since_basis": "effective",
    "checked": "2026-12-17",
    "asof": "2026-12-17",
-   "since_effective": "2026-09-16",
    "stale": false
   },
   {
@@ -104,7 +103,7 @@
    "name": "Fed funds effective",
    "value": "4.14%",
    "change_bp": 0,
-   "asof": "2026-12-15",
+   "asof": "2026-12-16",
    "source_name": "Federal Reserve Bank of New York",
    "source_url": "https://www.newyorkfed.org/markets/reference-rates/effr",
    "id": "effr",
@@ -154,9 +153,9 @@
  "fx": [
   {
    "name": "EUR/USD",
-   "value": "1.0704",
-   "change_pct": -0.27,
-   "asof": "2026-12-16",
+   "value": "1.0711",
+   "change_pct": 0.07,
+   "asof": "2026-12-17",
    "source_name": "ECB reference rates (USD crosses derived)",
    "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
    "id": "eurusd",
@@ -164,9 +163,9 @@
   },
   {
    "name": "GBP/USD",
-   "value": "1.2760",
-   "change_pct": -0.51,
-   "asof": "2026-12-16",
+   "value": "1.2774",
+   "change_pct": 0.11,
+   "asof": "2026-12-17",
    "source_name": "ECB reference rates (USD crosses derived)",
    "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
    "id": "gbpusd",
@@ -174,9 +173,9 @@
   },
   {
    "name": "USD/JPY",
-   "value": "162.01",
-   "change_pct": -0.02,
-   "asof": "2026-12-16",
+   "value": "161.19",
+   "change_pct": -0.51,
+   "asof": "2026-12-17",
    "source_name": "ECB reference rates (USD crosses derived)",
    "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
    "id": "usdjpy",
@@ -184,9 +183,9 @@
   },
   {
    "name": "USD/INR",
-   "value": "92.10",
-   "change_pct": 0.11,
-   "asof": "2026-12-16",
+   "value": "92.30",
+   "change_pct": 0.22,
+   "asof": "2026-12-17",
    "source_name": "ECB reference rates (USD crosses derived)",
    "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
    "id": "usdinr",
@@ -194,9 +193,9 @@
   },
   {
    "name": "USD/CNY",
-   "value": "6.7118",
-   "change_pct": 0.2,
-   "asof": "2026-12-16",
+   "value": "6.7051",
+   "change_pct": -0.1,
+   "asof": "2026-12-17",
    "source_name": "ECB reference rates (USD crosses derived)",
    "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
    "id": "usdcny",
@@ -204,9 +203,9 @@
   },
   {
    "name": "AUD/USD",
-   "value": "0.6401",
-   "change_pct": -0.64,
-   "asof": "2026-12-16",
+   "value": "0.6440",
+   "change_pct": 0.62,
+   "asof": "2026-12-17",
    "source_name": "ECB reference rates (USD crosses derived)",
    "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
    "id": "audusd",
@@ -215,6 +214,9 @@
  ],
  "notes": "Figures as published by the sources shown, on the dates shown. The Qatari riyal is pegged at QAR 3.64 per USD. Not live market data and not investment advice.",
  "errors": [
-  "ecb: 504 Server Error: Gateway Time-out for url: https://data-api.ecb.europa.eu/service/data/FM/B.U2.EUR.4F.KR.MRR_FR.LEV?lastNObservations=1&format=csvdata"
+  "estr: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=30)",
+  "ecb: move effective 2026-12-23 has no announcement date; add it to 'announced' in policy_rates.json (it shows as 'effective' until then)",
+  "history ecb: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=30)",
+  "market history estr: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=30)"
  ]
 }
