@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-17T19:45:15Z",
+ "generated_utc": "2026-12-18T00:33:03Z",
  "policy": [
   {
    "bank": "Fed",
@@ -11,8 +11,8 @@
    "change_bp": 25,
    "since": "2026-12-09",
    "since_basis": "announced",
-   "checked": "2026-12-17",
-   "asof": "2026-12-17",
+   "checked": "2026-12-18",
+   "asof": "2026-12-18",
    "since_effective": "2026-12-10",
    "stale": false
   },
@@ -26,8 +26,8 @@
    "change_bp": 25,
    "since": "2026-12-23",
    "since_basis": "effective",
-   "checked": "2026-12-17",
-   "asof": "2026-12-17",
+   "checked": "2026-12-18",
+   "asof": "2026-12-18",
    "stale": false
   },
   {
@@ -40,8 +40,8 @@
    "change_bp": 25,
    "since": "2026-11-05",
    "since_basis": "announced",
-   "checked": "2026-12-17",
-   "asof": "2026-12-17",
+   "checked": "2026-12-18",
+   "asof": "2026-12-18",
    "stale": false
   },
   {
@@ -121,9 +121,9 @@
   },
   {
    "name": "US Treasury 3M",
-   "value": "4.39%",
-   "change_bp": 0,
-   "asof": "2026-12-16",
+   "value": "4.40%",
+   "change_bp": 1,
+   "asof": "2026-12-17",
    "source_name": "US Treasury",
    "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
    "id": "ust3m",
@@ -131,9 +131,9 @@
   },
   {
    "name": "US Treasury 2Y",
-   "value": "4.71%",
-   "change_bp": 4,
-   "asof": "2026-12-16",
+   "value": "4.81%",
+   "change_bp": 10,
+   "asof": "2026-12-17",
    "source_name": "US Treasury",
    "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
    "id": "ust2y",
@@ -141,9 +141,9 @@
   },
   {
    "name": "US Treasury 10Y",
-   "value": "4.90%",
-   "change_bp": 6,
-   "asof": "2026-12-16",
+   "value": "4.99%",
+   "change_bp": 9,
+   "asof": "2026-12-17",
    "source_name": "US Treasury",
    "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
    "id": "ust10y",
@@ -214,9 +214,6 @@
  ],
  "notes": "Figures as published by the sources shown, on the dates shown. The Qatari riyal is pegged at QAR 3.64 per USD. Not live market data and not investment advice.",
  "errors": [
-  "estr: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=30)",
-  "ecb: move effective 2026-12-23 has no announcement date; add it to 'announced' in policy_rates.json (it shows as 'effective' until then)",
-  "history ecb: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=30)",
-  "market history estr: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=30)"
+  "ecb: move effective 2026-12-23 has no announcement date; add it to 'announced' in policy_rates.json (it shows as 'effective' until then)"
  ]
 }
