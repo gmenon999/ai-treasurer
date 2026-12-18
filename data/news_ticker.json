@@ -1,6 +1,13 @@
 {
- "checked_utc": "2026-12-18T17:42:45Z",
+ "checked_utc": "2026-12-18T21:57:51Z",
  "items": [
+  {
+   "source": "Rates",
+   "title": "US Treasury 10 year yield down 1 bp to 4.98%",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
+   "date": "2026-12-18",
+   "own": true
+  },
   {
    "source": "Currencies",
    "title": "EUR/USD down 0.07% to 1.0704",
@@ -26,13 +33,6 @@
    "title": "Statement from Fabio Panetta, Chair of the BIS Board, on the confirmation of Pablo Hernández de Cos as European Central Bank President",
    "url": "https://www.bis.org/media-releases/20261218-statement-fabio-panetta-chair-bis-board-confirmation-pablo-hernandez-de-cos-european-central",
    "date": "2026-12-18"
-  },
-  {
-   "source": "Rates",
-   "title": "US Treasury 10 year yield up 9 bp to 4.99%",
-   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
-   "date": "2026-12-17",
-   "own": true
   },
   {
    "source": "Qatar equities",
