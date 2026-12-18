@@ -1,79 +1,6 @@
 {
  "days": [
   {
-   "date": "2026-10-09",
-   "items": [
-    {
-     "headline": "Capgemini says agentic AI is now standard in leading TMS platforms",
-     "status": "no source text",
-     "reasons": "source not readable"
-    },
-    {
-     "headline": "Circle and Tereina embed USDC and EURC payments in SAP Pay",
-     "status": "no source text",
-     "reasons": "source not readable"
-    },
-    {
-     "headline": "Audit committees urged to keep quarterly evidence packs for material AI systems",
-     "status": "no source text",
-     "reasons": "source not readable"
-    },
-    {
-     "headline": "Centalion's governed AI agent on Komgo cuts issuance processing time by 55%",
-     "status": "published",
-     "lens": "Controls & audit"
-    },
-    {
-     "headline": "2026 TMS benchmark rates leading platforms on AI, forecasting and connectivity",
-     "status": "dropped",
-     "lens": "Payments & operations",
-     "reasons": "no verdict from checker"
-    },
-    {
-     "headline": "Hackett puts North American working capital opportunity at record $1.94 trillion",
-     "status": "published",
-     "lens": "Cash & liquidity"
-    },
-    {
-     "headline": "Money market fund assets near $7.94 trillion as SOFR reaches 3.90%",
-     "status": "published",
-     "lens": "Cash & liquidity"
-    },
-    {
-     "headline": "RTP network clears 150 million payments worth $621 billion in Q3 2026",
-     "status": "published",
-     "lens": "Payments & operations"
-    },
-    {
-     "headline": "Dollar Index hits 17-month high as midterms sharpen FX focus",
-     "status": "published",
-     "lens": "Risk"
-    },
-    {
-     "headline": "PayPal moves $1 billion intercompany in two hours using PYUSD",
-     "status": "published",
-     "lens": "Payments & operations"
-    },
-    {
-     "headline": "HSBC tokenised deposits go live in UAE through Ant International",
-     "status": "published",
-     "lens": "Cash & liquidity"
-    },
-    {
-     "headline": "Fed range at 3.75-4% after September rise; October hold seen at 67%",
-     "status": "published",
-     "lens": "Risk"
-    },
-    {
-     "headline": "OFAC issues Iran General License EE and amends Russia General License 13S",
-     "status": "published",
-     "lens": "Regulation & compliance"
-    }
-   ],
-   "cost_usd": 0.31,
-   "edition_cost_usd": 0.31
-  },
-  {
    "date": "2026-10-10",
    "items": [
     {
@@ -4060,6 +3987,103 @@
     "reasons": ""
    },
    "edition_cost_usd": 1.4911
+  },
+  {
+   "date": "2026-12-18",
+   "items": [
+    {
+     "headline": "Hyundai Card tests agent-to-agent settlement with JP Morgan's Kinexys",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "Bank of America adds AI Payments Insights to CashPro",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "Fragmented systems cost treasurers 17.3 hours a week proving cash",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "ISO 20022 migration hits 98%, but 65% of cross-border addresses stay unclear",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "FedNow to reach correspondent banks for cross-border payments from 4 January 2027",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "SEC Chief Accountant says management owns AI-generated financial statements",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "Bain tells CFOs to manage AI agents like employees",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "AICPA launches certification testing for Finance AI agents",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "Tokenised deposits bring programmable intercompany transfers and cash concentration",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "91% of Finance chiefs expect AI agents to lift margins, few delegate",
+     "status": "published",
+     "lens": "Controls & audit"
+    },
+    {
+     "headline": "JPMorgan Payments API goes live with Atlar and Embat",
+     "status": "dropped",
+     "lens": "Payments & operations",
+     "reasons": "'With no settling-in period' is not in the source. It says only that the agents begin reviewing payments and reconciling transactions from activation or day one, so the take overstates it. The focus also mostly restates the source rather than adding a point beyond the summary."
+    },
+    {
+     "headline": "Deutsche Bank launches 24/7 real-time cash reporting over SWIFT API",
+     "status": "published",
+     "lens": "Cash & liquidity"
+    },
+    {
+     "headline": "Hybrid cash pools help APAC treasurers move liquidity where it is needed",
+     "status": "published",
+     "lens": "Cash & liquidity"
+    },
+    {
+     "headline": "Hedge funds unwind EM carry trades as the dollar rallies",
+     "status": "published",
+     "lens": "Risk"
+    },
+    {
+     "headline": "USD/JPY nears 162 as Bank of Japan readies third hike to 1.5%",
+     "status": "published",
+     "lens": "Risk"
+    },
+    {
+     "headline": "EU adopts 22nd Russia sanctions package, adding 74 shadow fleet vessels",
+     "status": "published",
+     "lens": "Regulation & compliance"
+    },
+    {
+     "headline": "IFRS Foundation compares ISSB nature disclosure proposals with TNFD",
+     "status": "published",
+     "lens": "Accounting & reporting"
+    }
+   ],
+   "cost_usd": 0.315,
+   "market_view": {
+    "status": "off",
+    "reasons": ""
+   },
+   "edition_cost_usd": 0.9034
   }
  ]
 }

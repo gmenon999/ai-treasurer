@@ -273,7 +273,7 @@
  "hormuz": {
   "title": "Crude has followed Hormuz headlines: about $72 before the war, under $75 at the June reopening, about $83 on 15 December",
   "note": "Selected Brent prices as reported on the dates shown, from different sources and contracts (futures or intraday). Not a daily series and not a forecast. Shipping status is as reported; sources differ on whether the strait is fully closed today.",
-  "asof": "2026-12-17",
+  "asof": "2026-12-18",
   "view": "Budget crude-linked costs as a range that depends on whether ships can pass through the Strait of Hormuz, not as one price, and review the plan when the strait's status changes as well as when the price moves.",
   "points": [
    {
@@ -689,6 +689,15 @@
      "name": "Reuters via Yahoo News",
      "url": "https://www.yahoo.com/news/articles/iran-says-oil-tankers-fire-182239338.html"
     }
+   },
+   {
+    "d": "2026-12-17",
+    "t": "Iran strikes record eight tankers in single day across Gulf",
+    "kind": "war",
+    "src": {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war"
+    }
    }
   ],
   "bands": [
@@ -714,7 +723,7 @@
    },
    {
     "from": "2026-07-14",
-    "to": "2026-12-17",
+    "to": "2026-12-18",
     "state": "closed"
    }
   ]
