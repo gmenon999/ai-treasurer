@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-18T00:33:03Z",
+ "generated_utc": "2026-12-18T09:33:43Z",
  "policy": [
   {
    "bank": "Fed",
@@ -113,7 +113,7 @@
    "name": "€STR",
    "value": "2.443%",
    "change_bp": 0,
-   "asof": "2026-12-16",
+   "asof": "2026-12-17",
    "source_name": "European Central Bank",
    "source_url": "https://www.ecb.europa.eu/stats/financial_markets_and_interest_rates/euro_short-term_rate/html/index.en.html",
    "id": "estr",

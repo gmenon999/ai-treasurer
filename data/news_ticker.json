@@ -1,6 +1,18 @@
 {
- "checked_utc": "2026-12-18T01:06:28Z",
+ "checked_utc": "2026-12-18T09:33:54Z",
  "items": [
+  {
+   "source": "European Central Bank",
+   "title": "ECB wage tracker at 2.7% in 2027",
+   "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
+   "date": "2026-12-18"
+  },
+  {
+   "source": "Bank for International Settlements",
+   "title": "Statement from Fabio Panetta, Chair of the BIS Board, on the confirmation of Pablo Hernández de Cos as European Central Bank President",
+   "url": "https://www.bis.org/media-releases/20261218-statement-fabio-panetta-chair-bis-board-confirmation-pablo-hernandez-de-cos-european-central",
+   "date": "2026-12-18"
+  },
   {
    "source": "Rates",
    "title": "US Treasury 10 year yield up 9 bp to 4.99%",
