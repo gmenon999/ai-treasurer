@@ -1,163 +1,6 @@
 {
  "days": [
   {
-   "date": "2026-12-04",
-   "note_headline": "Costlier dollars and tighter disclosure make cash discipline Finance's first line of defence",
-   "note_opening": "Cash is getting dearer and more visible at once. Derivatives markets priced 94% odds of a 25-basis-point Fed hike on 9 December, lifting the range to 4.00%–4.25%, and the dollar index reached 105.10, its highest since Ma",
-   "items": [
-    {
-     "headline": "Noah and Catena launch platform for autonomous AI agents in cross-border payments",
-     "urls": [
-      "https://noah.com/blog/noah-agentic-finance-platform"
-     ],
-     "beat": "ai_agentic",
-     "summary": "Stablecoin infrastructure provider Noah launched its Agentic Finance Platform with Catena on 3 December 2026, letting autonomous AI agents run cross-border Treasury and digital payments with governance controls built in. The question for treasurers is whose limits apply when agents move cash.",
-     "sources": [
-      {
-       "name": "Noah",
-       "url": "https://noah.com/blog/noah-agentic-finance-platform"
-      }
-     ]
-    },
-    {
-     "headline": "TMS-ERP links move to APIs and webhooks for real-time reconciliation",
-     "urls": [
-      "https://www.embat.io/blog/api-driven-treasury-how-to-integrate-your-tms-with-erps-and-banks"
-     ],
-     "beat": "treasury_tech",
-     "summary": "Modern Treasury management systems now post to ERP systems through REST APIs, OData and webhooks, entering transactions immediately rather than via file exports. Treasurers can run cash, risk and payments from one interface, and controllers gain faster, cleaner reconciliation.",
-     "sources": [
-      {
-       "name": "Embat",
-       "url": "https://www.embat.io/blog/api-driven-treasury-how-to-integrate-your-tms-with-erps-and-banks"
-      }
-     ]
-    },
-    {
-     "headline": "Top corporates convert to cash in 24.2 days against 44.4 for laggards",
-     "urls": [
-      "https://www.pymnts.com/loans/working-capital/2026/chief-financial-officers-shift-working-capital-strategy-from-holding-cash-moving-it/"
-     ],
-     "beat": "cash",
-     "summary": "CFOs are moving working-capital strategy away from holding excess cash towards faster collections. Top performers turn investments and receivables into cash in 24.2 days versus 44.4 days for laggards, making invoicing speed and dispute resolution core cash-movement tools for treasurers.",
-     "sources": [
-      {
-       "name": "PYMNTS",
-       "url": "https://www.pymnts.com/loans/working-capital/2026/chief-financial-officers-shift-working-capital-strategy-from-holding-cash-moving-it/"
-      }
-     ]
-    },
-    {
-     "headline": "SWIFT delays SR2026 structured-address deadline as over 60% stay unstructured",
-     "urls": [
-      "https://thefintechlog.com/article/swift-defers-iso-20022-address-deadline-as-banks-struggle-with-structured-data/"
-     ],
-     "beat": "payments",
-     "summary": "SWIFT has postponed the mandatory structured-address requirement for ISO 20022 messages under SR2026 after finding over 60% of payment addresses remain unstructured. An industry consultation is under way, with a revised timeline due by December 2026, giving payments teams breathing room, not a reprieve.",
-     "sources": [
-      {
-       "name": "The Fintech Log",
-       "url": "https://thefintechlog.com/article/swift-defers-iso-20022-address-deadline-as-banks-struggle-with-structured-data/"
-      }
-     ]
-    },
-    {
-     "headline": "SEC Chair says human judgment stays central to AI controls in reporting",
-     "urls": [
-      "https://www.sec.gov/newsroom/speeches-statements/hohl-statement-responsible-use-of-super-intelligence-in-financial-reporting-the-guiding-principles-still-hold-120326"
-     ],
-     "beat": "regulation",
-     "summary": "In a 3 December 2026 statement on super-intelligence controls in financial reporting, the SEC Chair reaffirmed that management owns the precision controls preventing material misstatements. Entity-level, IT general and process-level controls must be tailored to AI-related risks, putting AI-assisted close processes in scope.",
-     "sources": [
-      {
-       "name": "SEC",
-       "url": "https://www.sec.gov/newsroom/speeches-statements/hohl-statement-responsible-use-of-super-intelligence-in-financial-reporting-the-guiding-principles-still-hold-120326"
-      }
-     ]
-    },
-    {
-     "headline": "Markets price 94% odds of 25bp Fed hike on 9 December",
-     "urls": [
-      "https://www.cnbc.com/2026/12/03/treasury-yields-bonds-fed.html",
-      "https://andramarkets.com/fed-rates/"
-     ],
-     "beat": "risk",
-     "summary": "On 3 December 2026, derivatives markets priced 94% odds of a 25bp Federal Reserve hike on 9 December, taking the policy range to 4.00%–4.25%. Treasury yields hit two-year highs and multiple further hikes are priced into early 2027, pressuring floating-rate corporate debt.",
-     "sources": [
-      {
-       "name": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/03/treasury-yields-bonds-fed.html"
-      },
-      {
-       "name": "Andra Markets",
-       "url": "https://andramarkets.com/fed-rates/"
-      }
-     ]
-    },
-    {
-     "headline": "ING separates tokenised deposits from stablecoins as distinct liquidity tools",
-     "urls": [
-      "https://www.ingwb.com/en/insights/news/switzerland/from-experimental-to-expected-stablecoins-tokenised-deposits-and-the-rise-of-programmable-liquidity-in-treasury"
-     ],
-     "beat": "digital",
-     "summary": "ING analysis argues tokenised deposits remain commercial bank money inside banking networks, suited to liquidity within connected environments, while stablecoins act as transferable settlement instruments between unconnected participants. The choice for treasurers depends on where counterparties actually sit.",
-     "sources": [
-      {
-       "name": "ING",
-       "url": "https://www.ingwb.com/en/insights/news/switzerland/from-experimental-to-expected-stablecoins-tokenised-deposits-and-the-rise-of-programmable-liquidity-in-treasury"
-      }
-     ]
-    },
-    {
-     "headline": "Dollar index hits 105.10, highest since March 2025, on Fed hike bets",
-     "urls": [
-      "https://www.cnbc.com/2026/12/03/dollar-rallies-on-us-growth-interest-rate-bets.html"
-     ],
-     "beat": "markets_macro",
-     "summary": "On 3 December the US dollar index rose to 105.10, its highest since March 2025, on expectations of a 25bp Fed hike on 9 December. The euro fell to 1.0805, sterling slipped below 1.30 and the yen weakened to near 161, leaving traders alert to intervention.",
-     "sources": [
-      {
-       "name": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/03/dollar-rallies-on-us-growth-interest-rate-bets.html"
-      }
-     ]
-    },
-    {
-     "headline": "FinCEN moves to cut United Bank Limited's UAE branches from U.S. correspondent banking",
-     "urls": [
-      "https://www.fincen.gov/news/news-releases/operation-economic-outcast-targets-uae-branches-pakistan-based-bank/",
-      "https://home.treasury.gov/news/press-releases/sb0702"
-     ],
-     "beat": "financial_crime",
-     "summary": "On 2 December 2026 FinCEN proposed cutting United Bank Limited's UAE branches from U.S. correspondent banking over $775 million in Iran-linked flows since January 2024. Alongside 30 exchange houses designated on 23 November, it identified $14.7 billion in suspected shadow banking, widening screening risk.",
-     "sources": [
-      {
-       "name": "U.S. Department of the Treasury / FinCEN",
-       "url": "https://www.fincen.gov/news/news-releases/operation-economic-outcast-targets-uae-branches-pakistan-based-bank/"
-      },
-      {
-       "name": "U.S. Department of the Treasury / FinCEN",
-       "url": "https://home.treasury.gov/news/press-releases/sb0702"
-      }
-     ]
-    },
-    {
-     "headline": "IASB closes IFRS 16 review and proposes lease cash-outflow disclosure",
-     "urls": [
-      "https://www.ifrs.org/news-and-events/news/2026/11/pir-ifrs-16-concludes-identifies-targeted-improvements/"
-     ],
-     "beat": "reporting",
-     "summary": "On 23 November 2026 the IASB completed its IFRS 16 post-implementation review, finding the standard works as intended but lease cash flows lack transparency. It tentatively decided lessees must disclose total cash outflow components in the Statement of Cash Flows, sharpening scrutiny of lease-driven cash.",
-     "sources": [
-      {
-       "name": "IFRS News",
-       "url": "https://www.ifrs.org/news-and-events/news/2026/11/pir-ifrs-16-concludes-identifies-targeted-improvements/"
-      }
-     ]
-    }
-   ]
-  },
-  {
    "date": "2026-12-05",
    "note_headline": "Treasury policy is becoming code, but the SEC keeps humans accountable for it",
    "note_opening": "Written policy is turning into executable rules, while accountability stays with management. Atlar launched AI agents on 4 December 2026 that test cash sweeps and payments against machine-readable policy before human rev",
@@ -3110,6 +2953,211 @@
       {
        "name": "IFRS Foundation",
        "url": "https://www.ifrs.org/news-and-events/news/2026/12/comparison-proposed-nature-related-disclosures-tnfd-recommendations-publication/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "note_headline": "Divergent central banks are lifting the dollar, and Finance forecasts must keep pace",
+   "note_opening": "Central bank divergence is now setting the price of corporate cash and hedging. The Bank of Japan raised its policy rate to 1.50% on 18 December 2026, yet the dollar index reached 106.11 the same day on expectations of f",
+   "items": [
+    {
+     "headline": "Citizens Bank launches Trovata-powered Treasury Intelligence with AI forecasting",
+     "urls": [
+      "https://finainews.com/banking/citizens-takes-governance-first-path-to-treasury-ai/",
+      "https://trovata.io/press/citizens-launches-citizens-treasury-intelligence-powered-by-trovata"
+     ],
+     "beat": "ai_agentic",
+     "summary": "Citizens Bank introduced Citizens Treasury Intelligence, powered by Trovata, on 15 December 2026. It gives commercial clients consolidated multi-bank cash visibility, analytics and AI-driven forecasting under governance guardrails. Full rollout follows in Q1 2027, giving treasurers time to test the controls.",
+     "sources": [
+      {
+       "name": "FinAi News",
+       "url": "https://finainews.com/banking/citizens-takes-governance-first-path-to-treasury-ai/"
+      },
+      {
+       "name": "Trovata",
+       "url": "https://trovata.io/press/citizens-launches-citizens-treasury-intelligence-powered-by-trovata"
+      }
+     ]
+    },
+    {
+     "headline": "Sparkasse Bank Malta opens Speedbird API for automated payments",
+     "urls": [
+      "https://maltabusinessreport.com/sparkasse-bank-malta-launches-banking-api/"
+     ],
+     "beat": "treasury_tech",
+     "summary": "Sparkasse Bank Malta deployed Speedbird on 2 December 2026, an API that gives professional customers direct access to account and transaction data alongside automated payment capabilities. Manual Treasury workflows shrink, but payment permissions granted to software need the same oversight as human approvers.",
+     "sources": [
+      {
+       "name": "Malta Business Report",
+       "url": "https://maltabusinessreport.com/sparkasse-bank-malta-launches-banking-api/"
+      }
+     ]
+    },
+    {
+     "headline": "Swift tokenised deposit ledger runs live transactions across 17 banks",
+     "urls": [
+      "https://www.swift.com/insights/news/swift-snapshot-2026",
+      "https://swiftuk.org.uk/blog/swift-blockchain-ledger-digital-payment-stack-uk/"
+     ],
+     "beat": "cash",
+     "summary": "Swift's blockchain ledger entered a controlled phase in July 2026, with 17 early-adopter banks transacting live in tokenised deposits. By August, HSBC and Standard Chartered had made the first live cross-border tokenised deposit payment, settling instantly outside banking hours and challenging cut-off assumptions.",
+     "sources": [
+      {
+       "name": "Swift",
+       "url": "https://www.swift.com/insights/news/swift-snapshot-2026"
+      },
+      {
+       "name": "Swift UK",
+       "url": "https://swiftuk.org.uk/blog/swift-blockchain-ledger-digital-payment-stack-uk/"
+      }
+     ]
+    },
+    {
+     "headline": "FedNow adds ISO 20022 cross-border payments from 4 January 2027",
+     "urls": [
+      "https://www.frbservices.org/news/press-releases/fednow-enables-cross-border-capabilities/"
+     ],
+     "beat": "payments",
+     "summary": "From 4 January 2027, FedNow Service participants can execute cross-border payments in enhanced ISO 20022 formats. The domestic US leg runs on FedNow and the international portion via correspondent banking. Richer data and better traceability should ease reconciliation of international transactions.",
+     "sources": [
+      {
+       "name": "Federal Reserve Financial Services",
+       "url": "https://www.frbservices.org/news/press-releases/fednow-enables-cross-border-capabilities/"
+      }
+     ]
+    },
+    {
+     "headline": "SEC Chief Accountant says management owns AI-assisted financial reporting",
+     "urls": [
+      "https://www.sec.gov/newsroom/speeches-statements/hohl-statement-responsible-use-of-super-intelligence-in-financial-reporting-the-guiding-principles-still-hold-120326",
+      "https://www.debevoise.com/insights/publications/2026/12/sec-chief-accountant-issues-guidance-on-use-of-ai"
+     ],
+     "beat": "regulation",
+     "summary": "SEC Chief Accountant Kurt Hohl issued 7,000-word guidance on 3 December 2026. Management stays responsible for AI-assisted financial reporting and cannot outsource accountability. Human judgment must remain central, with entity-level, IT general and process-level controls tailored to AI risks.",
+     "sources": [
+      {
+       "name": "SEC",
+       "url": "https://www.sec.gov/newsroom/speeches-statements/hohl-statement-responsible-use-of-super-intelligence-in-financial-reporting-the-guiding-principles-still-hold-120326"
+      },
+      {
+       "name": "Debevoise & Plimpton",
+       "url": "https://www.debevoise.com/insights/publications/2026/12/sec-chief-accountant-issues-guidance-on-use-of-ai"
+      }
+     ]
+    },
+    {
+     "headline": "Bank of Japan lifts policy rate to 1.50%, highest since 1995",
+     "urls": [
+      "https://finance.yahoo.com/economy/policy/articles/bank-japan-raise-rates-31-001758137.html"
+     ],
+     "beat": "risk",
+     "summary": "The Bank of Japan raised its policy rate to 1.50% on 18 December 2026, the highest since 1995, as Governor Kazuo Ueda warned that yen weakness was stoking inflation. A 250-275 basis point Japan-US gap keeps dollar carry attractive despite hawkish guidance.",
+     "sources": [
+      {
+       "name": "Reuters/Yahoo Finance",
+       "url": "https://finance.yahoo.com/economy/policy/articles/bank-japan-raise-rates-31-001758137.html"
+      }
+     ]
+    },
+    {
+     "headline": "EM currency carry positioning falls to weakest since mid-2020, BNY finds",
+     "urls": [
+      "https://www.fxstreet.com/news/em-fx-low-carry-positioning-and-dollar-pressure-bny-202612091335"
+     ],
+     "beat": "risk",
+     "summary": "BNY research on 9 December 2026 showed emerging market currency forward positioning at its lowest since mid-2020. Dollar strength and realised volatility running above implied, notably in Brazilian, Colombian and South African currencies, have dulled carry despite attractive EUR funding rates.",
+     "sources": [
+      {
+       "name": "BNY/FXStreet",
+       "url": "https://www.fxstreet.com/news/em-fx-low-carry-positioning-and-dollar-pressure-bny-202612091335"
+      }
+     ]
+    },
+    {
+     "headline": "Euroclear and Banque de France take tokenised commercial paper live",
+     "urls": [
+      "https://www.euroclear.com/newsandinsights/en/press/2026/mr-37-bdf-and-euroclear-bring-tokenised-commercial-paper-into-live-market-use.html",
+      "https://www.banque-france.fr/en/press-release/banque-de-france-and-euroclear-bring-tokenised-commercial-paper-market"
+     ],
+     "beat": "digital",
+     "summary": "Euroclear and Banque de France brought tokenised NEU CP into live market use on 15 December 2026, with synchronised delivery-versus-payment settlement through Pontes, the Eurosystem's DLT initiative. Eight issuers, including Crédit Agricole and BPI France, joined the first issuances.",
+     "sources": [
+      {
+       "name": "Euroclear",
+       "url": "https://www.euroclear.com/newsandinsights/en/press/2026/mr-37-bdf-and-euroclear-bring-tokenised-commercial-paper-into-live-market-use.html"
+      },
+      {
+       "name": "Banque de France",
+       "url": "https://www.banque-france.fr/en/press-release/banque-de-france-and-euroclear-bring-tokenised-commercial-paper-market"
+      }
+     ]
+    },
+    {
+     "headline": "Bank of Japan's third 2026 hike takes rate to 1.5% in 7-2 vote",
+     "urls": [
+      "https://www.investing.com/news/economy-news/boj-raises-interest-rates-to-31year-high-5094102"
+     ],
+     "beat": "markets_macro",
+     "summary": "On 18 December, the Bank of Japan raised its benchmark policy rate to 1.5% in a 7-2 vote, its third hike of 2026 and highest level since 1989. Governor Ueda cited strong recovery and inflation risks above the 2% target, keeping future hikes data-dependent.",
+     "sources": [
+      {
+       "name": "Reuters/Investing.com",
+       "url": "https://www.investing.com/news/economy-news/boj-raises-interest-rates-to-31year-high-5094102"
+      }
+     ]
+    },
+    {
+     "headline": "Dollar index reaches 106.11 as Fed and BoJ paths diverge",
+     "urls": [
+      "https://www.cnbc.com/2026/12/18/dollar-yen-price-today-forex-federal-reserve.html"
+     ],
+     "beat": "markets_macro",
+     "summary": "The dollar index reached 106.11 on 18 December, extending an eight-week rally on expectations of more Fed hikes in 2027 against slower BoJ tightening. USD/JPY touched 162.24 on 16 December, and US 10-year Treasury yields closed at 4.98% on 18 December.",
+     "sources": [
+      {
+       "name": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/18/dollar-yen-price-today-forex-federal-reserve.html"
+      }
+     ]
+    },
+    {
+     "headline": "FATF puts United States in enhanced follow-up over beneficial ownership",
+     "urls": [
+      "https://www.fatf-gafi.org/en/publications/Mutualevaluations/united-states-mer-2026.html",
+      "https://infobytes.orrick.com/2026-12-11/fatf-places-u-s-in-enhanced-follow-up-over-beneficial-ownership-and-gatekeeper-gaps/"
+     ],
+     "beat": "financial_crime",
+     "summary": "In December 2026, the Financial Action Task Force rated US beneficial ownership reporting 'low' effectiveness and placed the country in enhanced follow-up. The framework now covers only foreign companies, excludes domestic entities and lacks verification for US persons owning foreign entities, complicating counterparty KYC.",
+     "sources": [
+      {
+       "name": "FATF Mutual Evaluation Report of the United States 2026",
+       "url": "https://www.fatf-gafi.org/en/publications/Mutualevaluations/united-states-mer-2026.html"
+      },
+      {
+       "name": "Orrick Infobytes",
+       "url": "https://infobytes.orrick.com/2026-12-11/fatf-places-u-s-in-enhanced-follow-up-over-beneficial-ownership-and-gatekeeper-gaps/"
+      }
+     ]
+    },
+    {
+     "headline": "IASB plans lessee disclosure of total lease cash outflows after IFRS 16 review",
+     "urls": [
+      "https://www.ifrs.org/news-and-events/news/2026/11/pir-ifrs-16-concludes-identifies-targeted-improvements/",
+      "https://www.ifrs.org/content/dam/ifrs/project/pir-ifrs-16/pir-ifrs16-feedbackstatement-2026.pdf"
+     ],
+     "beat": "reporting",
+     "summary": "The IASB concluded on 23 November 2026 that IFRS 16 is working as intended. It will still pursue standard-setting requiring lessees to disclose total cash outflows for leases and where each component sits in the cash flow statement, sharpening scrutiny of lease cash.",
+     "sources": [
+      {
+       "name": "IFRS Foundation",
+       "url": "https://www.ifrs.org/news-and-events/news/2026/11/pir-ifrs-16-concludes-identifies-targeted-improvements/"
+      },
+      {
+       "name": "IASB Project Summary and Feedback Statement",
+       "url": "https://www.ifrs.org/content/dam/ifrs/project/pir-ifrs-16/pir-ifrs16-feedbackstatement-2026.pdf"
       }
      ]
     }
