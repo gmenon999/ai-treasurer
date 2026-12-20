@@ -1,6 +1,13 @@
 {
- "checked_utc": "2026-12-20T12:13:17Z",
+ "checked_utc": "2026-12-20T17:20:54Z",
  "items": [
+  {
+   "source": "Qatar equities",
+   "title": "QE index closes up 0.37% at 10,475.32",
+   "url": "https://marsalqatar.qa/post/94387/%D9%85%D8%A4%D8%B4%D8%B1-%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D9%82%D8%B7%D8%B1-%D9%8A%D8%BA%D9%84%D9%82-%D8%AA%D8%AF%D8%A7%D9%88%D9%84%D8%A7%D8%AA%D9%87-%D8%B9",
+   "date": "2026-12-20",
+   "own": true
+  },
   {
    "source": "Rates",
    "title": "US Treasury 10 year yield down 1 bp to 4.98%",
@@ -33,13 +40,6 @@
    "title": "Statement from Fabio Panetta, Chair of the BIS Board, on the confirmation of Pablo Hernández de Cos as European Central Bank President",
    "url": "https://www.bis.org/media-releases/20261218-statement-fabio-panetta-chair-bis-board-confirmation-pablo-hernandez-de-cos-european-central",
    "date": "2026-12-18"
-  },
-  {
-   "source": "Qatar equities",
-   "title": "QE index closes down 0.12% at 10,436.54",
-   "url": "https://thepeninsulaqatar.com/article/17/12/2026/qse-index-closes-lower-35",
-   "date": "2026-12-17",
-   "own": true
   },
   {
    "source": "US Federal Reserve",
