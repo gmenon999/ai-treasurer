@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-20T01:01:18Z",
+ "generated_utc": "2026-12-20T12:12:33Z",
  "policy": [
   {
    "bank": "Fed",
@@ -215,6 +215,6 @@
  "notes": "Figures as published by the sources shown, on the dates shown. The Qatari riyal is pegged at QAR 3.64 per USD. Not live market data and not investment advice.",
  "errors": [
   "ecb: move effective 2026-12-23 has no announcement date; add it to 'announced' in policy_rates.json (it shows as 'effective' until then)",
-  "history ecb: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=30)"
+  "market history estr: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=30)"
  ]
 }
