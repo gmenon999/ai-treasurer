@@ -271,9 +271,9 @@
   ]
  },
  "hormuz": {
-  "title": "Crude has followed Hormuz headlines: about $72 before the war, under $75 at the June reopening, about $83 on 15 December",
+  "title": "Crude has followed Hormuz headlines: about $72 before the war, under $75 at the June reopening, about $90 on 18 December",
   "note": "Selected Brent prices as reported on the dates shown, from different sources and contracts (futures or intraday). Not a daily series and not a forecast. Shipping status is as reported; sources differ on whether the strait is fully closed today.",
-  "asof": "2026-12-18",
+  "asof": "2026-12-20",
   "view": "Budget crude-linked costs as a range that depends on whether ships can pass through the Strait of Hormuz, not as one price, and review the plan when the strait's status changes as well as when the price moves.",
   "points": [
    {
@@ -516,6 +516,15 @@
      "name": "CNBC",
      "url": "https://www.cnbc.com/2026/12/15/oil-price-today-wti-brent-hormuz.html"
     }
+   },
+   {
+    "d": "2026-12-18",
+    "v": 90.02,
+    "label": "Brent rises on tanker attacks, risk premium",
+    "src": {
+     "name": "The National",
+     "url": "https://www.thenationalnews.com/business/energy/2026/12/19/oil-prices-post-5-per-cent-weekly-gain-as-iran-escalates-hormuz-attacks/"
+    }
    }
   ],
   "events": [
@@ -723,7 +732,7 @@
    },
    {
     "from": "2026-07-14",
-    "to": "2026-12-18",
+    "to": "2026-12-20",
     "state": "closed"
    }
   ]
