@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-21T05:29:28Z",
+ "generated_utc": "2026-12-21T13:43:48Z",
  "policy": [
   {
    "bank": "Fed",
@@ -62,15 +62,15 @@
   {
    "bank": "PBOC",
    "label": "1-year / 5-year LPR",
-   "source_name": "Xinhua (National Interbank Funding Center)",
-   "source_url": "https://english.news.cn/20261120/42b87ac0942a4f39b97de49db49cb9a0/c.html",
+   "source_name": "Reuters via AsiaOne (LPR hold, 21 Dec 2026)",
+   "source_url": "https://www.asiaone.com/china/china-holds-lending-benchmarks-december-19th-successive-month-0",
    "id": "pboc",
    "value": "3.00 / 3.50%",
    "change_bp": 0,
-   "since": "2026-11-20",
+   "since": "2026-12-21",
    "since_basis": "announced",
-   "checked": "2026-11-20",
-   "asof": "2026-11-20",
+   "checked": "2026-12-21",
+   "asof": "2026-12-21",
    "stale": false
   },
   {
@@ -92,9 +92,9 @@
  "money": [
   {
    "name": "SOFR",
-   "value": "4.17%",
-   "change_bp": -1,
-   "asof": "2026-12-17",
+   "value": "4.18%",
+   "change_bp": 1,
+   "asof": "2026-12-18",
    "source_name": "Federal Reserve Bank of New York",
    "source_url": "https://www.newyorkfed.org/markets/reference-rates/sofr",
    "id": "sofr",
@@ -112,9 +112,9 @@
   },
   {
    "name": "€STR",
-   "value": "2.443%",
+   "value": "2.447%",
    "change_bp": 0,
-   "asof": "2026-12-17",
+   "asof": "2026-12-18",
    "source_name": "European Central Bank",
    "source_url": "https://www.ecb.europa.eu/stats/financial_markets_and_interest_rates/euro_short-term_rate/html/index.en.html",
    "id": "estr",

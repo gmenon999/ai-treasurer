@@ -1,12 +1,24 @@
 {
- "checked_utc": "2026-12-21T05:30:31Z",
+ "checked_utc": "2026-12-21T13:44:14Z",
  "items": [
   {
    "source": "Qatar equities",
-   "title": "QE index closes up 0.37% at 10,475.32",
-   "url": "https://marsalqatar.qa/post/94387/%D9%85%D8%A4%D8%B4%D8%B1-%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D9%82%D8%B7%D8%B1-%D9%8A%D8%BA%D9%84%D9%82-%D8%AA%D8%AF%D8%A7%D9%88%D9%84%D8%A7%D8%AA%D9%87-%D8%B9",
-   "date": "2026-12-20",
+   "title": "QE index closes up 0.11% at 10,486.87",
+   "url": "https://thepeninsulaqatar.com/article/21/12/2026/qse-index-closes-higher-39",
+   "date": "2026-12-21",
    "own": true
+  },
+  {
+   "source": "European Central Bank",
+   "title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
+   "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
+   "date": "2026-12-21"
+  },
+  {
+   "source": "European Central Bank",
+   "title": "Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework",
+   "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html",
+   "date": "2026-12-21"
   },
   {
    "source": "Rates",
@@ -30,12 +42,6 @@
    "own": true
   },
   {
-   "source": "European Central Bank",
-   "title": "ECB wage tracker at 2.7% in 2027",
-   "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
-   "date": "2026-12-18"
-  },
-  {
    "source": "Bank for International Settlements",
    "title": "Statement from Fabio Panetta, Chair of the BIS Board, on the confirmation of Pablo Hernández de Cos as European Central Bank President",
    "url": "https://www.bis.org/media-releases/20261218-statement-fabio-panetta-chair-bis-board-confirmation-pablo-hernandez-de-cos-european-central",
@@ -52,12 +58,6 @@
    "source": "US Federal Reserve",
    "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
    "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
-   "date": "2026-12-17"
-  },
-  {
-   "source": "European Central Bank",
-   "title": "Monetary policy decisions",
-   "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
    "date": "2026-12-17"
   },
   {
