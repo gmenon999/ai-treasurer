@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-21T05:12:17Z",
+ "generated_utc": "2026-12-21T05:12:59Z",
  "policy": [
   {
    "bank": "Fed",
@@ -214,5 +214,7 @@
   }
  ],
  "notes": "Figures as published by the sources shown, on the dates shown. The Qatari riyal is pegged at QAR 3.64 per USD. Not live market data and not investment advice.",
- "errors": []
+ "errors": [
+  "history ecb: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=30)"
+ ]
 }
