@@ -145,3 +145,6 @@ jobs:
           print("QE index close is up to date (%s)." % got)
           PY
           exit $bad
+      - name: Freshness check across every tab (briefing, top story, figures, Latest strip, Qatar, Crude, Insights; job turns red and names each stale item)
+        if: ${{ always() && github.event.inputs.preview != 'true' && github.event.inputs.takes_only != 'true' }}
+        run: python check_stale.py

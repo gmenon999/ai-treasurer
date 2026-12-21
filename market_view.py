@@ -283,6 +283,36 @@ def spent(c, log, today):
     return len(led) >= LEAD_MAX and c["score"] - float(led[0].get("score") or 0) < 1.0
 
 
+REPEAT_DAYS = 7  # a story that has led once does not lead again within a week unless it grows (owner, 21 Dec 2026)
+MISSED_DAYS = 7  # a central bank decision that never led gets its turn within a week of the announcement (owner, 21 Dec 2026)
+
+
+def repeat(c, log, today):
+    """True when this same story (same group, same data date) already led on an earlier morning in the last
+    REPEAT_DAYS days and its score has not grown by 1 or more. Stops Friday's move leading again on Monday after a
+    morning away (seen 21 Dec 2026: AUD on 18 Dec data led 19 Dec and again 21 Dec). Older log entries carry no
+    data date, so for them the same group and the same score (to 0.01) counts as the same story."""
+    for e in log:
+        if e["date"] >= today.isoformat() or e["group"] != c["id"]:
+            continue
+        if (today - datetime.date.fromisoformat(e["date"])).days > REPEAT_DAYS:
+            continue
+        same = (e.get("data_date") == c.get("date")) if e.get("data_date") else abs(float(e.get("score") or 0) - c["score"]) < 0.01
+        if same and c["score"] - float(e.get("score") or 0) < 1.0:
+            return True
+    return False
+
+
+def missed(c, log, today):
+    """True when a central bank decision announced in the last MISSED_DAYS days has never led (for example because its
+    announcement date was missing when it was announced: ECB, 17 Dec 2026). It then ranks as a fresh decision."""
+    ev = c.get("event_date")
+    if not ev or (today - datetime.date.fromisoformat(ev)).days > MISSED_DAYS:
+        return False
+    return not any(e["group"] == c["id"] and e.get("policy_date") and not newer(ev, e["policy_date"])
+                   for e in log if e["date"] < today.isoformat())
+
+
 def candidates(today=None, log=None):
     """Score each fact by its move against a normal move, in code, before any model call. Returns
     (ranked groups kept for the model, every scored row, extra facts the groups cite)."""
@@ -371,9 +401,15 @@ def candidates(today=None, log=None):
     for c in out:
         c["rested"] = rested(c, log, today)
         c["spent"] = spent(c, log, today)
+        c["repeat"] = repeat(c, log, today)
+        if not c["policy_bp"] and missed(c, log, today):
+            c["missed"] = True
+            c["policy_date"] = c["event_date"]
+            c["policy_bp"] = max((m["score"] * 25 for m in groups[c["id"]] if m["kind"] == "policy" and m["score"] > 0), default=25)
+            c["repeat"] = False
     out.sort(key=rank_key)
-    if out and out[0]["spent"]:
-        out = []  # nothing else moved: the page shows its quiet day line, not the used decision
+    if out and (out[0]["spent"] or out[0]["repeat"]):
+        out = []  # nothing new: the page shows its quiet day line, not a story readers have already seen
     return out[:HL_MAX], rows, extra
 
 
@@ -383,7 +419,7 @@ def rank_key(c):
     had its LEAD_MAX mornings (owner, 16 Dec 2026: it does not come back to the top)."""
     if c.get("spent"):
         return (3, 0, 0, -c["score"])
-    if c.get("rested"):
+    if c.get("rested") or c.get("repeat"):
         return (2, 0, 0, -c["score"])
     if c.get("policy_bp"):
         return (0, -c["policy_bp"], -datetime.date.fromisoformat(c["policy_date"]).toordinal(), -c["score"])
@@ -676,6 +712,22 @@ def main():
         assert spent(dict(c0, event_date="2026-12-10"), lg2, day(2026, 12, 16)), "the same decision redated is not new"
         assert not spent(dict(c0, score=3.6), lg2, day(2026, 12, 16)), "a much larger move may lead again"
         assert rank_key(dict(c0, spent=True)) > rank_key(dict(c0, rested=True)), "a used decision goes last"
+        # repeats and missed decisions (owner, 21 Dec 2026)
+        lg3 = [{"date": "2026-12-19", "group": "fx", "score": 1.97, "policy_date": "", "data_date": "2026-12-18"},
+               {"date": "2026-12-20", "group": "ust", "score": 1.8, "policy_date": "", "data_date": "2026-12-18"}]
+        cf = {"id": "fx", "score": 1.97, "date": "2026-12-18", "event_date": ""}
+        assert repeat(cf, lg3, day(2026, 12, 21)), "a story that led once must not lead again after a morning away"
+        assert repeat(cf, [dict(lg3[0], data_date=None)], day(2026, 12, 21)), "old log entries match by score"
+        assert not repeat(dict(cf, date="2026-12-21", score=1.5), lg3, day(2026, 12, 22)), "new data is a new story"
+        assert not repeat(dict(cf, score=3.0), lg3, day(2026, 12, 21)), "a much larger move may lead again"
+        assert not repeat(cf, lg3, day(2026, 12, 30)), "after a week the rule lapses"
+        ce = {"id": "eur", "score": 1.0, "date": "2026-12-17", "event_date": "2026-12-17"}
+        assert missed(ce, lg3, day(2026, 12, 21)), "a decision that never led must get its turn"
+        assert not missed(ce, lg3 + [{"date": "2026-12-18", "group": "eur", "score": 1.0, "policy_date": "2026-12-17"}], day(2026, 12, 21)), \
+            "a decision that led is not missed"
+        assert not missed(ce, lg3, day(2026, 12, 28)), "a missed decision lapses after a week"
+        assert not missed(c0, lg2, day(2026, 12, 16)), "the Fed decision of 9 Dec led and is not missed"
+        assert rank_key(dict(cf, repeat=True)) > rank_key({"score": 1.0}), "a repeat goes behind any new story"
         assert "qar_peg" not in [r["id"] for r in rows], "the riyal peg must never be a highlight"
         # payment cost direction (owner, 13 Dec 2026): weaker vs the dollar = cheaper in riyal; stronger = dearer
         dd = {"EUR": "cheaper", "GBP": "cheaper", "JPY": "cheaper", "AUD": "cheaper", "INR": "dearer"}
@@ -745,7 +797,7 @@ def main():
     log = [e for e in lead_log() if e["date"] != d.date().isoformat()]
     if cands:
         log.append({"date": d.date().isoformat(), "group": cands[0]["id"], "score": cands[0]["score"],
-                    "policy_date": cands[0]["event_date"]})
+                    "policy_date": cands[0]["event_date"], "data_date": cands[0]["date"]})
     v["lead_log"] = sorted(log, key=lambda e: e["date"])[-42:]
     v.update({"date": d.date().isoformat(), "written_from": human(d), "generated_utc":
               datetime.datetime.now(datetime.timezone.utc).replace(tzinfo=None).replace(microsecond=0).isoformat() + "Z", "data_asof_utc": mk_asof,

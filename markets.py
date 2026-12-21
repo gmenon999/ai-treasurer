@@ -537,6 +537,12 @@ def main():
     doc = build()
     if not doc["money"] and not doc["fx"]:
         raise SystemExit("markets: no data at all; leaving previous file untouched. Errors: %s" % doc["errors"])
+    # Qatar card and Charts section: rebuilt from the live QCB, Fed, SOFR and QE figures (owner, 21 Dec 2026)
+    try:
+        import qatar_sync
+        print(qatar_sync.sync(doc))
+    except Exception as e:
+        print("qatar sync: skipped (%s)" % e)
     # rate history for the policy-rate chart (its own file; written only when it changed)
     hist = build_history()
     if hist["series"]:

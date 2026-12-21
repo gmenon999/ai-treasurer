@@ -4768,16 +4768,16 @@ document.querySelectorAll('.mk-fold .mk-tog').forEach(function(b){
       var Q = D.qatar, mx = Math.max.apply(null, Q.rates.map(function(r){ return r.value; }))*1.12;
       var bars = Q.rates.map(function(r){ return '<li class="'+(r.group==='usd'?'b2':'')+'"><span>'+link(r.label,r.source_url)+'</span><span class="bt"><span class="bf" style="width:'+(r.value/mx*100)+'%"></span></span><span class="bv">'+r.value.toFixed(2)+'%</span></li>'; }).join('');
       var kp = Q.equities.filter(function(r){ return r.id !== 'chg'; }).map(function(r){ return '<div><span>'+e(r.label)+'</span><b>'+e(r.value)+'</b></div>'; }).join('');
-      var tmx = Math.max.apply(null, Q.turnover.map(function(t){ return t.value; }))*1.1;
+      var tmx = Math.max.apply(null, (Q.turnover = Q.turnover || []).map(function(t){ return t.value; }).concat([1]))*1.1; Q.points = Q.points || [];
       var tb = Q.turnover.map(function(t){ return '<li><span>'+link(d(t.date),t.source_url)+'</span><span class="bt"><span class="bf" style="width:'+(t.value/tmx*100)+'%"></span></span><span class="bv">'+t.value.toFixed(0)+'</span></li>'; }).join('');
       var pts = Q.points.map(function(p){ var s = [[p.s1n,p.s1u],[p.s2n,p.s2u]].filter(function(x){ return x[0]; }).map(function(x){ return link(x[0],x[1]); }).join(' and ');
         return '<div class="cd"><h5>'+e(p.head)+'</h5><p>'+e(p.text)+'</p><span class="pill" data-tone="'+e(p.tone)+'">'+e(p.effect)+'</span><div class="vw"><b>AI-generated implications</b><p>'+e(p.view)+'</p></div>'+(s?'<div class="src">Source: '+s+'</div>':'')+'</div>'; }).join('');
       var ref = Q.equities[0] ? d(Q.equities[0].asof) : '';
-      return '<section class="mxs" aria-labelledby="qa-h"><h4 id="qa-h">Qatar money markets and equities</h4><p class="mxh">QCB deposit rate now sits above both SOFR and the top of the Fed range</p>'
+      return '<section class="mxs" aria-labelledby="qa-h"><h4 id="qa-h">Qatar money markets and equities</h4><p class="mxh">'+e(Q.head || 'QCB rates against the dollar benchmarks')+'</p>'
         +'<p class="mxsub">Central bank rates against the dollar benchmarks, and the equity market in brief. Compiled from the sources linked, as published on the dates shown; not live data.</p>'
         +'<div class="qgrid"><div><ul class="bars" aria-label="QCB rates against SOFR and the Fed upper bound, %">'+bars+'</ul><p class="cap">Gold: QCB rates. Blue: dollar benchmarks. The Fed bar is the upper bound of the target range.</p></div>'
-        +'<div><div class="kp">'+kp+'</div><ul class="bars" aria-label="Value traded, QR million">'+tb+'</ul><p class="cap">Value traded on the sessions reported, QR million. As at '+e(ref)+'.</p></div></div>'
-        +'<div class="cards">'+pts+'</div></section>';
+        +'<div><div class="kp">'+kp+'</div>'+(Q.turnover.length ? '<ul class="bars" aria-label="Value traded, QR million">'+tb+'</ul><p class="cap">Value traded on the sessions reported, QR million. As at '+e(ref)+'.</p>' : '<p class="cap">QE Index as at '+e(ref)+'. Exchange data, as reported.</p>')+'</div></div>'
+        +(pts ? '<div class="cards">'+pts+'</div>' : '')+'</section>';
     }
     function render(){
       box.innerHTML = crude() + hormuz() + qatar();
@@ -5795,7 +5795,7 @@ window.agvShow = function(box){
     var q = (X.qatar && X.qatar.rates) || [], by = {}; q.forEach(function(x){ by[x.id] = x; });
     if (by.qcb_dep) {
       document.getElementById('mk2-qcb').innerHTML = [['qcb_dep','Deposit'],['qcb_repo','Repo'],['qcb_lend','Lending']].map(function(x){ return by[x[0]] ? '<div><span>' + x[1] + '</span><b>' + f(by[x[0]].value, 2) + '%</b></div>' : ''; }).join('');
-      document.getElementById('mk2-qcb-src').innerHTML = 'Deposit rate since Jun 2025 &middot; Qatar Central Bank &middot; ' + dd(by.qcb_dep.asof, 1);
+      document.getElementById('mk2-qcb-src').innerHTML = 'Chart: deposit rate since Jun 2025 &middot; QCB decision of ' + dd(by.qcb_dep.asof, 1);
     }
     if (PH.qcb) {
       var ts = Date.parse('2025-06-01'), te = Date.now(), qp = PH.qcb.points, cv = qp.filter(function(p){ return Date.parse(p[0]) <= ts; }).pop(), seq = [[ts, cv ? cv[1] : qp[0][1]]].concat(qp.filter(function(p){ return Date.parse(p[0]) > ts; }).map(function(p){ return [Date.parse(p[0]), p[1]]; }));

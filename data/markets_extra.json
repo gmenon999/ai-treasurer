@@ -138,50 +138,52 @@
   }
  ],
  "qatar": {
+  "asof": "2026-12-20",
+  "head": "QCB deposit rate 4.35% sits above SOFR and the top of the Fed range",
   "rates": [
    {
     "id": "qcb_lend",
     "label": "QCB lending rate",
-    "value": 4.6,
+    "value": 4.85,
     "group": "qcb",
-    "asof": "2026-10-08",
-    "source_name": "Qatar News Agency",
-    "source_url": "https://qna.org.qa/en/News-Area/News/2026-9/16/qatar-central-bank-hikes-rates"
+    "asof": "2026-12-09",
+    "source_name": "The Peninsula (via MENAFN)",
+    "source_url": "https://menafn.com/1112091162/Qatar-Central-Bank-Increases-Interest-Rates"
    },
    {
     "id": "qcb_repo",
     "label": "QCB repo rate",
-    "value": 4.35,
+    "value": 4.6,
     "group": "qcb",
-    "asof": "2026-10-08",
-    "source_name": "Qatar News Agency",
-    "source_url": "https://qna.org.qa/en/News-Area/News/2026-9/16/qatar-central-bank-hikes-rates"
+    "asof": "2026-12-09",
+    "source_name": "The Peninsula (via MENAFN)",
+    "source_url": "https://menafn.com/1112091162/Qatar-Central-Bank-Increases-Interest-Rates"
    },
    {
     "id": "qcb_dep",
     "label": "QCB deposit rate",
-    "value": 4.1,
+    "value": 4.35,
     "group": "qcb",
-    "asof": "2026-10-08",
-    "source_name": "Qatar News Agency",
-    "source_url": "https://qna.org.qa/en/News-Area/News/2026-9/16/qatar-central-bank-hikes-rates"
+    "asof": "2026-12-09",
+    "source_name": "The Peninsula (via MENAFN)",
+    "source_url": "https://menafn.com/1112091162/Qatar-Central-Bank-Increases-Interest-Rates"
    },
    {
     "id": "sofr",
     "label": "SOFR",
-    "value": 3.88,
+    "value": 4.17,
     "group": "usd",
-    "asof": "2026-10-07",
+    "asof": "2026-12-17",
     "source_name": "Federal Reserve Bank of New York",
     "source_url": "https://www.newyorkfed.org/markets/reference-rates/sofr"
    },
    {
     "id": "fed",
     "label": "Fed target range",
-    "value": 4.0,
-    "low": 3.75,
+    "value": 4.25,
+    "low": 4.0,
     "group": "usd",
-    "asof": "2026-10-09",
+    "asof": "2026-12-09",
     "source_name": "Federal Reserve Bank of New York",
     "source_url": "https://www.newyorkfed.org/markets/reference-rates/effr"
    }
@@ -190,85 +192,31 @@
    {
     "id": "idx",
     "label": "QE Index close",
-    "value": "9,209.53",
-    "asof": "2026-10-07",
-    "source_name": "QNB Financial Services daily market report",
-    "source_url": "https://www.qnb.com/sites/qnb/qnbfs/document/en/enDMR08October2026"
+    "value": "10,475.32",
+    "asof": "2026-12-20",
+    "source_name": "QNA via Marsal Qatar (Arabic), close, day change and market cap 20 Dec 2026",
+    "source_url": "https://marsalqatar.qa/post/94387/%D9%85%D8%A4%D8%B4%D8%B1-%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D9%82%D8%B7%D8%B1-%D9%8A%D8%BA%D9%84%D9%82-%D8%AA%D8%AF%D8%A7%D9%88%D9%84%D8%A7%D8%AA%D9%87-%D8%B9"
    },
    {
     "id": "chg",
-    "label": "Change on the day",
-    "value": "-0.5%",
-    "asof": "2026-10-07",
-    "source_name": "QNB Financial Services daily market report",
-    "source_url": "https://www.qnb.com/sites/qnb/qnbfs/document/en/enDMR08October2026"
-   },
-   {
-    "id": "turn",
-    "label": "Value traded",
-    "value": "QR 200.7mn",
-    "asof": "2026-10-07",
-    "source_name": "QNB Financial Services daily market report",
-    "source_url": "https://www.qnb.com/sites/qnb/qnbfs/document/en/enDMR08October2026"
+    "label": "Day change",
+    "value": "+0.37%",
+    "asof": "2026-12-20",
+    "source_name": "QNA via Marsal Qatar (Arabic), close, day change and market cap 20 Dec 2026",
+    "source_url": "https://marsalqatar.qa/post/94387/%D9%85%D8%A4%D8%B4%D8%B1-%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D9%82%D8%B7%D8%B1-%D9%8A%D8%BA%D9%84%D9%82-%D8%AA%D8%AF%D8%A7%D9%88%D9%84%D8%A7%D8%AA%D9%87-%D8%B9"
    },
    {
     "id": "cap",
     "label": "Market capitalisation",
-    "value": "QR 558.7bn",
-    "asof": "2026-10-07",
-    "source_name": "QNB Financial Services daily market report",
-    "source_url": "https://www.qnb.com/sites/qnb/qnbfs/document/en/enDMR08October2026"
+    "value": "QR 639.2bn",
+    "asof": "2026-12-20",
+    "source_name": "QNA via Marsal Qatar (Arabic), close, day change and market cap 20 Dec 2026",
+    "source_url": "https://marsalqatar.qa/post/94387/%D9%85%D8%A4%D8%B4%D8%B1-%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D9%82%D8%B7%D8%B1-%D9%8A%D8%BA%D9%84%D9%82-%D8%AA%D8%AF%D8%A7%D9%88%D9%84%D8%A7%D8%AA%D9%87-%D8%B9"
    }
   ],
-  "turnover": [
-   {
-    "date": "2026-10-01",
-    "value": 355.7,
-    "source_url": "https://www.qnb.com/sites/qnb/qnbfs/document/en/enDMR05October2026"
-   },
-   {
-    "date": "2026-10-04",
-    "value": 257.4,
-    "source_url": "https://www.qnb.com/sites/qnb/qnbfs/document/en/enDMR05October2026"
-   },
-   {
-    "date": "2026-10-07",
-    "value": 200.7,
-    "source_url": "https://www.qnb.com/sites/qnb/qnbfs/document/en/enDMR08October2026"
-   }
-  ],
-  "points": [
-   {
-    "id": "money",
-    "head": "Qatar money markets",
-    "text": "QCB raised its deposit, repo and lending rates by 25 bp each from 17 September, to 4.10%, 4.35% and 4.60%. The deposit rate now sits above both SOFR (3.88%) and the top of the Fed range (4.00%), with the riyal pegged at QAR 3.64 per USD.",
-    "effect": "Local rates up",
-    "tone": "watch",
-    "action": "Compare",
-    "area": "Surplus cash and funding",
-    "view": "Before placing surplus cash, compare riyal deposit yields with dollar deposit yields for the same maturity, and keep counterparty limits unchanged while yields rise.",
-    "s1n": "Qatar News Agency",
-    "s1u": "https://qna.org.qa/en/News-Area/News/2026-9/16/qatar-central-bank-hikes-rates",
-    "s2n": "Federal Reserve Bank of New York",
-    "s2u": "https://www.newyorkfed.org/markets/reference-rates/sofr",
-    "title": "The QCB deposit rate of 4.10% now sits above SOFR and the top of the Fed range"
-   },
-   {
-    "id": "equity",
-    "head": "Qatar equities",
-    "text": "The QE Index closed at 9,209.53 on 7 October, with QR 200.7mn traded and a market capitalisation of QR 558.7bn.",
-    "effect": "Valuation date",
-    "tone": "watch",
-    "action": "Classify",
-    "area": "Listed holdings",
-    "view": "Value any listed investments at their closing price on the reporting date, and do not count them as cash equivalents; one day's closing price is not a reason to change the investment policy.",
-    "s1n": "QNB Financial Services, 8 Oct report",
-    "s1u": "https://www.qnb.com/sites/qnb/qnbfs/document/en/enDMR08October2026",
-    "s2n": "QNB Financial Services, 5 Oct report",
-    "s2u": "https://www.qnb.com/sites/qnb/qnbfs/document/en/enDMR05October2026",
-    "title": "The QE Index closed at 9,209.53 on 7 October, down 0.5% on the day"
-   }
-  ]
+  "turnover": [],
+  "points": [],
+  "synced_from": "markets.json (QCB, Fed, SOFR) and qatar_equities.json (QE Index); rebuilt by qatar_sync.py"
  },
  "hormuz": {
   "title": "Crude has followed Hormuz headlines: about $72 before the war, under $75 at the June reopening, about $91 on 20 December",
