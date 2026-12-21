@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-21T15:16:08Z",
+ "generated_utc": "2026-12-21T22:39:04Z",
  "policy": [
   {
    "bank": "Fed",
@@ -122,9 +122,9 @@
   },
   {
    "name": "US Treasury 3M",
-   "value": "4.42%",
-   "change_bp": 2,
-   "asof": "2026-12-18",
+   "value": "4.45%",
+   "change_bp": 3,
+   "asof": "2026-12-21",
    "source_name": "US Treasury",
    "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
    "id": "ust3m",
@@ -132,9 +132,9 @@
   },
   {
    "name": "US Treasury 2Y",
-   "value": "4.81%",
-   "change_bp": 0,
-   "asof": "2026-12-18",
+   "value": "4.86%",
+   "change_bp": 5,
+   "asof": "2026-12-21",
    "source_name": "US Treasury",
    "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
    "id": "ust2y",
@@ -142,9 +142,9 @@
   },
   {
    "name": "US Treasury 10Y",
-   "value": "4.98%",
-   "change_bp": -1,
-   "asof": "2026-12-18",
+   "value": "5.02%",
+   "change_bp": 4,
+   "asof": "2026-12-21",
    "source_name": "US Treasury",
    "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
    "id": "ust10y",
@@ -214,7 +214,5 @@
   }
  ],
  "notes": "Figures as published by the sources shown, on the dates shown. The Qatari riyal is pegged at QAR 3.64 per USD. Not live market data and not investment advice.",
- "errors": [
-  "ecb: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=30)"
- ]
+ "errors": []
 }
