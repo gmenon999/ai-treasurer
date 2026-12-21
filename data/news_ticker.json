@@ -1,5 +1,5 @@
 {
- "checked_utc": "2026-12-21T01:08:24Z",
+ "checked_utc": "2026-12-21T05:12:33Z",
  "items": [
   {
    "source": "Qatar equities",
@@ -40,6 +40,13 @@
    "title": "Statement from Fabio Panetta, Chair of the BIS Board, on the confirmation of Pablo Hernández de Cos as European Central Bank President",
    "url": "https://www.bis.org/media-releases/20261218-statement-fabio-panetta-chair-bis-board-confirmation-pablo-hernandez-de-cos-european-central",
    "date": "2026-12-18"
+  },
+  {
+   "source": "European Central Bank",
+   "title": "Deposit rate raised 25 bp to 2.75%",
+   "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+   "date": "2026-12-17",
+   "own": true
   },
   {
    "source": "US Federal Reserve",

@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-21T01:00:49Z",
+ "generated_utc": "2026-12-21T05:12:17Z",
  "policy": [
   {
    "bank": "Fed",
@@ -20,14 +20,15 @@
    "bank": "ECB",
    "label": "Deposit facility / MRO",
    "source_name": "European Central Bank",
-   "source_url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp260910~314e508016.en.html",
+   "source_url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
    "id": "ecb",
    "value": "2.75 / 2.90%",
    "change_bp": 25,
-   "since": "2026-12-23",
-   "since_basis": "effective",
+   "since": "2026-12-17",
+   "since_basis": "announced",
    "checked": "2026-12-21",
    "asof": "2026-12-21",
+   "since_effective": "2026-12-23",
    "stale": false
   },
   {
@@ -213,7 +214,5 @@
   }
  ],
  "notes": "Figures as published by the sources shown, on the dates shown. The Qatari riyal is pegged at QAR 3.64 per USD. Not live market data and not investment advice.",
- "errors": [
-  "ecb: move effective 2026-12-23 has no announcement date; add it to 'announced' in policy_rates.json (it shows as 'effective' until then)"
- ]
+ "errors": []
 }
