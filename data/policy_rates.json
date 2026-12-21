@@ -24,19 +24,21 @@
    "id": "ecb",
    "bank": "ECB",
    "label": "Deposit facility / MRO",
-   "value": "2.50 / 2.65%",
+   "value": "2.75 / 2.90%",
    "change_bp": 25,
-   "decided": "2026-09-10",
+   "decided": "2026-12-17",
    "source_name": "European Central Bank",
-   "source_url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp260910~314e508016.en.html",
-   "checked": "2026-10-07",
+   "source_url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+   "checked": "2026-12-21",
    "auto": true,
-   "effective": "2026-09-16",
+   "effective": "2026-12-23",
    "announced": {
-    "2026-09-16": "2026-09-10"
+    "2026-09-16": "2026-09-10",
+    "2026-12-23": "2026-12-17"
    },
    "announced_sources": {
-    "2026-09-16": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp260910~314e508016.en.html"
+    "2026-09-16": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp260910~314e508016.en.html",
+    "2026-12-23": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
    }
   },
   {
