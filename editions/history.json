@@ -1,243 +1,6 @@
 {
  "days": [
   {
-   "date": "2026-12-06",
-   "note_headline": "Multi-bank cash visibility is becoming a bank commodity, and control is the differentiator",
-   "note_opening": "Multi-bank cash visibility is turning into a standard bank offering rather than a project Finance must build. Huntington launched Intelligent Treasury with Kyriba, combining multi-bank reporting, daily forecasting and ER",
-   "items": [
-    {
-     "headline": "Treasury AI shifts from copilot to agent-to-agent dealing with banks",
-     "urls": [
-      "https://treasury-management.com/blog/from-copilot-to-agent-to-agent-the-evolution-of-ai-in-treasury"
-     ],
-     "beat": "ai_agentic",
-     "summary": "Treasury Management International describes corporate AI agents that identify an exposure, assess requirements and communicate directly with bank provider agents, all inside human-approved policy mandates and risk limits. Treasurers will need those mandates and limits defined precisely before any agent goes live.",
-     "sources": [
-      {
-       "name": "Treasury Management International",
-       "url": "https://treasury-management.com/blog/from-copilot-to-agent-to-agent-the-evolution-of-ai-in-treasury"
-      }
-     ]
-    },
-    {
-     "headline": "Huntington launches Intelligent Treasury with Kyriba for multi-bank forecasting",
-     "urls": [
-      "https://markets.ft.com/data/announce/detail?dockey=600-202611050830PR_NEWS_USPRX____CL89325-1"
-     ],
-     "beat": "treasury_tech",
-     "summary": "Huntington Bank has deployed a cloud-based Treasury platform built with Kyriba that combines consolidated multi-bank reporting, daily cash forecasting and ERP connectivity. Clients can consolidate balances, build forecasts and initiate payments from one dashboard across banking relationships, giving Treasury a single view of cash.",
-     "sources": [
-      {
-       "name": "FT Markets",
-       "url": "https://markets.ft.com/data/announce/detail?dockey=600-202611050830PR_NEWS_USPRX____CL89325-1"
-      }
-     ]
-    },
-    {
-     "headline": "Citizens offers free multi-bank cash visibility tier to AccessOPTIMA clients",
-     "urls": [
-      "https://markets.ft.com/data/announce/detail?dockey=600-202611090830BIZWIRE_USPRX____20261109_BW789246-1"
-     ],
-     "beat": "treasury_tech",
-     "summary": "Citizens has launched Treasury Intelligence, a digital platform delivering consolidated cash visibility across multiple banks, automated data aggregation and liquidity forecasting. AccessOPTIMA clients receive a free tier, with paid tiers for advanced Treasury needs, lowering the entry cost of a consolidated cash view.",
-     "sources": [
-      {
-       "name": "FT Markets",
-       "url": "https://markets.ft.com/data/announce/detail?dockey=600-202611090830BIZWIRE_USPRX____20261109_BW789246-1"
-      }
-     ]
-    },
-    {
-     "headline": "API-first TMS platforms replace file uploads with real-time ERP sync",
-     "urls": [
-      "https://www.datalog-finance.com/en/payment-bank-communication/datalog-tms-restful-api-powering-real-time-integrated-and-scalable-treasury-management/"
-     ],
-     "beat": "treasury_tech",
-     "summary": "Modern Treasury management systems use RESTful APIs for instant two-way data flow with ERPs, automating payment status updates, reconciliation and cash position syncing. Event-based workflows replace file uploads and manual processes, giving Treasury and accounting the same live numbers.",
-     "sources": [
-      {
-       "name": "Datalog Finance",
-       "url": "https://www.datalog-finance.com/en/payment-bank-communication/datalog-tms-restful-api-powering-real-time-integrated-and-scalable-treasury-management/"
-      }
-     ]
-    },
-    {
-     "headline": "Rate volatility and working capital tie at 48% as CFOs' top worry",
-     "urls": [
-      "https://www.cfo.com/news/interest-rates-remain-top-of-mind-for-finance-chiefs-at-2026s-end-sikich-survey/874300/"
-     ],
-     "beat": "cash",
-     "summary": "A SIKICH survey finds 48% of CFOs name interest-rate volatility as their biggest Treasury concern at year-end 2026, and an equal 48% cite working-capital optimisation. Funding cost and cash conversion now carry equal weight on the CFO agenda.",
-     "sources": [
-      {
-       "name": "CFO.com",
-       "url": "https://www.cfo.com/news/interest-rates-remain-top-of-mind-for-finance-chiefs-at-2026s-end-sikich-survey/874300/"
-      }
-     ]
-    },
-    {
-     "headline": "Citi goes live first on multi-market instant payments via Swift scheme",
-     "urls": [
-      "https://www.citigroup.com/global/news/press-release/2026/citi-first-bank-launch-multi-market-instant-payments-swift-payments-scheme"
-     ],
-     "beat": "payments",
-     "summary": "On 29 September 2026 Citi launched cross-border instant payments in AUD, GBP and INR through the Swift payments scheme from a single account structure. Built on ISO 20022 (MX) and established instant rails, it removes the need for separate local accounts and bilateral agreements.",
-     "sources": [
-      {
-       "name": "Citigroup Newsroom",
-       "url": "https://www.citigroup.com/global/news/press-release/2026/citi-first-bank-launch-multi-market-instant-payments-swift-payments-scheme"
-      }
-     ]
-    },
-    {
-     "headline": "CFO Dive: Finance leaders want AI agents kept under human control",
-     "urls": [
-      "https://www.cfodive.com/news/finance-next-hurdle-push-for-trusted-ai-agents/874715/"
-     ],
-     "beat": "regulation",
-     "summary": "Finance leaders cited by CFO Dive insist AI agents stay under human control, with approval required for consequential actions and clear operational guardrails. Audit trails must record the information used, the steps taken and the rationale behind each decision, a direct test for controllers.",
-     "sources": [
-      {
-       "name": "CFO Dive",
-       "url": "https://www.cfodive.com/news/finance-next-hurdle-push-for-trusted-ai-agents/874715/"
-      }
-     ]
-    },
-    {
-     "headline": "Finextra: agentic AI readiness depends on control built into execution",
-     "urls": [
-      "https://www.finextra.com/blogposting/32326/is-treasury-ready-for-agentic-ai-rethinking-control-in-an-era-of-autonomous-execution"
-     ],
-     "beat": "regulation",
-     "summary": "Finextra's analysis says Treasury must set clear thresholds for payments, liquidity moves and exception handling, backed by approval structures and escalation paths. Control has to be designed into the agent from the outset rather than bolted on afterwards, shaping how Finance specifies any deployment.",
-     "sources": [
-      {
-       "name": "Finextra",
-       "url": "https://www.finextra.com/blogposting/32326/is-treasury-ready-for-agentic-ai-rethinking-control-in-an-era-of-autonomous-execution"
-      }
-     ]
-    },
-    {
-     "headline": "Atlar agents test sweeps and payments against policy before approval",
-     "urls": [
-      "https://www.atlar.com/blog/atlars-ai-agents-follow-your-treasury-policy"
-     ],
-     "beat": "risk",
-     "summary": "Atlar's platform lets AI agents propose cash sweeps and payments, automatically checking each one against Treasury policy before a human approves it. Where an action fails, the agent flags the exception and names the rule it would break, giving approvers a clear audit point.",
-     "sources": [
-      {
-       "name": "Atlar Blog",
-       "url": "https://www.atlar.com/blog/atlars-ai-agents-follow-your-treasury-policy"
-      }
-     ]
-    },
-    {
-     "headline": "ING treats tokenised deposits and stablecoins as separate Treasury tools",
-     "urls": [
-      "https://www.scmp.com/presented/business/banking-finance/topics/tapping-cross-border-opportunities/article/3376057/when-artificial-intelligence-meets-programmable-finance"
-     ],
-     "beat": "digital",
-     "summary": "ING classifies tokenised deposits and stablecoins as distinct instruments for corporate Treasury and liquidity management. Tokenised deposits support 24/7 settlement within bank networks, while stablecoins serve different use cases, so Treasury policy needs to treat each instrument on its own terms.",
-     "sources": [
-      {
-       "name": "South China Morning Post",
-       "url": "https://www.scmp.com/presented/business/banking-finance/topics/tapping-cross-border-opportunities/article/3376057/when-artificial-intelligence-meets-programmable-finance"
-      }
-     ]
-    },
-    {
-     "headline": "Fed set to lift funds rate 25bp to 4.00%-4.25% on 9 December",
-     "urls": [
-      "https://www.investing.com/news/economy-news/fed-seen-sticking-to-rate-hike-next-week-5067579",
-      "https://centralbank.watch/federal-reserve/fomc-2026-12-09/"
-     ],
-     "beat": "markets_macro",
-     "summary": "The Federal Reserve's 9 December 2026 decision is set to deliver the second hike of the cycle, lifting the federal funds target by 25bp to 4.00%-4.25%. All 93 economists polled by Reuters expect it, traders price 98.1% odds, and further tightening into 2027 looks likely.",
-     "sources": [
-      {
-       "name": "Reuters/Investing.com",
-       "url": "https://www.investing.com/news/economy-news/fed-seen-sticking-to-rate-hike-next-week-5067579"
-      },
-      {
-       "name": "Central Bank Watch",
-       "url": "https://centralbank.watch/federal-reserve/fomc-2026-12-09/"
-      }
-     ]
-    },
-    {
-     "headline": "ECB's Lane and Stournaras back 17 December hike to 2.75%",
-     "urls": [
-      "https://www.investing.com/news/economy-news/ecb-chief-economist-tells-die-zeit-he-backs-december-rate-hike-5062101",
-      "https://www.fxstreet.com/news/ecbs-stournaras-says-december-rate-hike-highly-likely-2027-path-uncertain-202612031025"
-     ],
-     "beat": "markets_macro",
-     "summary": "On 2-3 December 2026, ECB Chief Economist Philip Lane and Governing Council member Yannis Stournaras backed a 25bp rise to 2.75% at the 17 December meeting, citing energy-driven inflation pressures. Lane called the move \"prudent\" even with eurozone inflation slowing to 3.7%.",
-     "sources": [
-      {
-       "name": "Reuters/Die Zeit",
-       "url": "https://www.investing.com/news/economy-news/ecb-chief-economist-tells-die-zeit-he-backs-december-rate-hike-5062101"
-      },
-      {
-       "name": "FX Street",
-       "url": "https://www.fxstreet.com/news/ecbs-stournaras-says-december-rate-hike-highly-likely-2027-path-uncertain-202612031025"
-      }
-     ]
-    },
-    {
-     "headline": "FATF puts US in enhanced follow-up over beneficial ownership gaps",
-     "urls": [
-      "https://www.fatf-gafi.org/en/publications/Mutualevaluations/united-states-mer-2026.html",
-      "https://www.investing.com/news/stock-market-news/us-financial-crime-defenses-strong-but-gaps-remain-fatf-says-5058510"
-     ],
-     "beat": "financial_crime",
-     "summary": "The FATF's mutual evaluation report, published on 1 December 2026, places the US in enhanced follow-up, citing beneficial ownership transparency gaps linked to exemptions for domestic legal entities. A roadmap of recommended actions runs for three years, keeping counterparty KYC under scrutiny.",
-     "sources": [
-      {
-       "name": "FATF",
-       "url": "https://www.fatf-gafi.org/en/publications/Mutualevaluations/united-states-mer-2026.html"
-      },
-      {
-       "name": "Reuters/Investing.com",
-       "url": "https://www.investing.com/news/stock-market-news/us-financial-crime-defenses-strong-but-gaps-remain-fatf-says-5058510"
-      }
-     ]
-    },
-    {
-     "headline": "FinCEN moves to cut US correspondent access for UBL's UAE branches",
-     "urls": [
-      "https://www.fincen.gov/news/news-releases/operation-economic-outcast-targets-uae-branches-pakistan-based-bank",
-      "https://www.federalregister.gov/documents/2026/12/04/2026-24633/proposal-of-special-measure-regarding-united-bank-limited-uae-as-a-financial-institution-operating"
-     ],
-     "beat": "financial_crime",
-     "summary": "On 4 December 2026 FinCEN proposed a special measure under Operation Economic Outcast naming United Bank Limited's UAE branches a primary money laundering concern. US financial institutions would be barred from opening correspondent accounts and required to apply due diligence to existing accounts to block Iran-related transactions.",
-     "sources": [
-      {
-       "name": "FinCEN",
-       "url": "https://www.fincen.gov/news/news-releases/operation-economic-outcast-targets-uae-branches-pakistan-based-bank"
-      },
-      {
-       "name": "Federal Register",
-       "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24633/proposal-of-special-measure-regarding-united-bank-limited-uae-as-a-financial-institution-operating"
-      }
-     ]
-    },
-    {
-     "headline": "SEC guidance keeps human judgment central to super intelligence in reporting",
-     "urls": [
-      "https://www.sec.gov/newsroom/speeches-statements/hohl-statement-responsible-use-of-super-intelligence-in-financial-reporting-the-guiding-principles-still-hold-120326"
-     ],
-     "beat": "reporting",
-     "summary": "SEC officials issued guidance on 3 December 2026 for using super intelligence systems in financial reporting, keeping human involvement central to managing the risks. Alternatives to 100% runtime validation are permitted where governance frameworks and IT general controls are sufficiently mature, rewarding strong controls.",
-     "sources": [
-      {
-       "name": "SEC.gov",
-       "url": "https://www.sec.gov/newsroom/speeches-statements/hohl-statement-responsible-use-of-super-intelligence-in-financial-reporting-the-guiding-principles-still-hold-120326"
-      }
-     ]
-    }
-   ]
-  },
-  {
    "date": "2026-12-07",
    "note_headline": "Cash now moves around the clock, and AI controls must prove they keep pace",
    "note_opening": "Money is starting to move around the clock just as AI-driven controls fall within audit scope. SWIFT confirmed on 25 November that 17 banks completed live tokenised deposit transactions on its shared ledger, settling 24/",
@@ -3186,6 +2949,216 @@
       {
        "name": "IFRS",
        "url": "https://www.ifrs.org/news-and-events/updates/iasb/2026/iasb-update-october-2026/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "note_headline": "Bank APIs give AI agents direct reach into cash, and auditors are following",
+   "note_opening": "AI in Treasury and Finance has crossed from recommending to executing. BCG finds frontrunner treasurers letting agents route payments directly on cost, speed and policy criteria, while JPMorgan's framework sets permissio",
+   "items": [
+    {
+     "headline": "JPMorgan sets out permission thresholds for agentic AI in Treasury",
+     "urls": [
+      "https://www.jpmorgan.com/payments/newsroom/agentic-ai-corporate-cash-treasury-management"
+     ],
+     "beat": "ai_agentic",
+     "summary": "JPMorgan has published guidance tracing agentic AI from data aggregation through recommendations to autonomous execution. It stresses permission thresholds and control frameworks for teams using agents in cash management and payment routing, giving treasurers a reference model for deciding what agents may execute.",
+     "sources": [
+      {
+       "name": "JPMorgan Payments",
+       "url": "https://www.jpmorgan.com/payments/newsroom/agentic-ai-corporate-cash-treasury-management"
+      }
+     ]
+    },
+    {
+     "headline": "BCG finds frontrunner treasurers letting AI agents execute payments directly",
+     "urls": [
+      "https://www.bcg.com/publications/2026/ai-agents-reshaping-corporate-treasury"
+     ],
+     "beat": "ai_agentic",
+     "summary": "Boston Consulting Group analysis shows leading treasurers deploying AI agents that route transactions in real time on cost, speed and policy criteria, replacing manual bank portal access. Execution happens within defined governance frameworks, which become the main line of defence for cash.",
+     "sources": [
+      {
+       "name": "Boston Consulting Group",
+       "url": "https://www.bcg.com/publications/2026/ai-agents-reshaping-corporate-treasury"
+      }
+     ]
+    },
+    {
+     "headline": "Embat deploys JPMorgan's BAS API to connect accounts in days",
+     "urls": [
+      "https://www.pymnts.com/partnerships/2026/embat-turns-to-j-p-morgan-for-better-bank-treasury-connectivity/",
+      "https://disrupts.disruptsmedia.com/fintech/embat-and-jp-morgan-cut-treasury-onboarding-months-days"
+     ],
+     "beat": "treasury_tech",
+     "summary": "On 4 November 2026, Embat deployed JPMorgan's Banking Authorisation Service (BAS) API, letting corporate clients link bank accounts to its TMS in days rather than months. Real-time balance, transaction and payment data then flows into ERP systems, shortening connectivity projects for Treasury.",
+     "sources": [
+      {
+       "name": "PYMNTS",
+       "url": "https://www.pymnts.com/partnerships/2026/embat-turns-to-j-p-morgan-for-better-bank-treasury-connectivity/"
+      },
+      {
+       "name": "Disrupts Media",
+       "url": "https://disrupts.disruptsmedia.com/fintech/embat-and-jp-morgan-cut-treasury-onboarding-months-days"
+      }
+     ]
+    },
+    {
+     "headline": "Embat integration connects JPMorgan accounts to Treasury platforms in seconds",
+     "urls": [
+      "https://www.embat.io/blog/embat-jp-morgan-payments-bank-connectivity"
+     ],
+     "beat": "cash",
+     "summary": "On 5 November 2026, Embat integrated JPMorgan Payments' Banking Authorization Service API, so Treasury Teams can authenticate and connect JPMorgan accounts in seconds without IT development. Real-time balances, transactions and payment data land directly in enterprise systems, sharpening cash visibility.",
+     "sources": [
+      {
+       "name": "Embat",
+       "url": "https://www.embat.io/blog/embat-jp-morgan-payments-bank-connectivity"
+      }
+     ]
+    },
+    {
+     "headline": "FedNow opens cross-border payments via correspondent banks on 4 January 2027",
+     "urls": [
+      "https://www.frbservices.org/news/press-releases/fednow-enables-cross-border-capabilities/",
+      "https://clearingpost.com/insights/fednow-cross-border-transfers-take-effect-on-january-4-2027-with-enrolment-optio/"
+     ],
+     "beat": "payments",
+     "summary": "From 4 January 2027, FedNow participants can send cross-border payments through correspondent banks using enhanced ISO 20022 messages. Richer data, greater transparency and improved traceability give treasurers clearer sight of international transfers and stronger support for reconciliation.",
+     "sources": [
+      {
+       "name": "Federal Reserve Financial Services",
+       "url": "https://www.frbservices.org/news/press-releases/fednow-enables-cross-border-capabilities/"
+      },
+      {
+       "name": "ClearingPost",
+       "url": "https://clearingpost.com/insights/fednow-cross-border-transfers-take-effect-on-january-4-2027-with-enrolment-optio/"
+      }
+     ]
+    },
+    {
+     "headline": "SEC Chief Accountant says reporting accountability stays with management, not AI providers",
+     "urls": [
+      "https://www.sec.gov/newsroom/speeches-statements/hohl-statement-responsible-use-of-super-intelligence-in-financial-reporting-the-guiding-principles-still-hold-120326",
+      "https://www.debevoise.com/insights/publications/2026/12/sec-chief-accountant-issues-guidance-on-use-of-ai"
+     ],
+     "beat": "regulation",
+     "summary": "December 2026 guidance from the SEC confirms management cannot outsource responsibility for financial reporting to AI providers. Effective controls are required at entity, process and IT general levels to prevent material misstatements from super-intelligence systems, keeping CFOs and controllers accountable.",
+     "sources": [
+      {
+       "name": "SEC",
+       "url": "https://www.sec.gov/newsroom/speeches-statements/hohl-statement-responsible-use-of-super-intelligence-in-financial-reporting-the-guiding-principles-still-hold-120326"
+      },
+      {
+       "name": "Debevoise & Plimpton",
+       "url": "https://www.debevoise.com/insights/publications/2026/12/sec-chief-accountant-issues-guidance-on-use-of-ai"
+      }
+     ]
+    },
+    {
+     "headline": "Bank of Japan lifts policy rate to 1.5% as USD/JPY breaches 162",
+     "urls": [
+      "https://www.centralbanking.com/central-banks/monetary-policy/monetary-policy-decisions/7978250/boj-tightens-policy-as-expected-rounding-out-historic-year",
+      "https://www.investing.com/news/economy-news/bank-of-japan-to-raise-rates-to-31year-high-signal-more-hikes-5093498",
+      "https://www.aibni.co.uk/fxcentre/i-want-to/read-news.urncolonnewsmlcolonreuters_comcolon20261217colonnL2N47S046"
+     ],
+     "beat": "risk",
+     "summary": "On 18 December, the Bank of Japan raised its policy rate 25 basis points to 1.5%, the highest since 1995, by a 7-2 vote, its third hike of 2026. USD/JPY breached 162 on 16 December and the dollar index climbed to 106.65, pressuring yen hedges.",
+     "sources": [
+      {
+       "name": "Central Banking",
+       "url": "https://www.centralbanking.com/central-banks/monetary-policy/monetary-policy-decisions/7978250/boj-tightens-policy-as-expected-rounding-out-historic-year"
+      },
+      {
+       "name": "Reuters (via Investing.com)",
+       "url": "https://www.investing.com/news/economy-news/bank-of-japan-to-raise-rates-to-31year-high-signal-more-hikes-5093498"
+      },
+      {
+       "name": "Reuters (via AIBNI)",
+       "url": "https://www.aibni.co.uk/fxcentre/i-want-to/read-news.urncolonnewsmlcolonreuters_comcolon20261217colonnL2N47S046"
+      }
+     ]
+    },
+    {
+     "headline": "ING separates tokenised deposits and stablecoins by Treasury use case",
+     "urls": [
+      "https://www.ingwb.com/en/insights/news/switzerland/from-experimental-to-expected-stablecoins-tokenised-deposits-and-the-rise-of-programmable-liquidity-in-treasury"
+     ],
+     "beat": "digital",
+     "summary": "ING compares tokenised deposits, which are bank liabilities on existing networks, with stablecoins, which are transferable fiat-backed instruments. Tokenised deposits currently suit intra-bank liquidity, while stablecoins enable cross-network settlement, a distinction that helps treasurers match each instrument to the right flow.",
+     "sources": [
+      {
+       "name": "ING",
+       "url": "https://www.ingwb.com/en/insights/news/switzerland/from-experimental-to-expected-stablecoins-tokenised-deposits-and-the-rise-of-programmable-liquidity-in-treasury"
+      }
+     ]
+    },
+    {
+     "headline": "Fed, ECB and Bank of Japan all raise rates in December",
+     "urls": [
+      "https://fxrecap.com/forex-news/top-stories/december-central-bank-decisions-recap",
+      "https://macronotebook.com/central-banks/"
+     ],
+     "beat": "markets_macro",
+     "summary": "The Fed lifted its target range to 4.00%-4.25% by a 12-0 vote on 9 December, the ECB raised its deposit rate to 2.75% on 17 December, and the BoJ moved to 1.50% on 18 December by 7-2. Divergent 2027 paths complicate hedging.",
+     "sources": [
+      {
+       "name": "FX Recap",
+       "url": "https://fxrecap.com/forex-news/top-stories/december-central-bank-decisions-recap"
+      },
+      {
+       "name": "Macro Notebook",
+       "url": "https://macronotebook.com/central-banks/"
+      }
+     ]
+    },
+    {
+     "headline": "Dollar index hits 21-month high as policy divergence widens",
+     "urls": [
+      "https://www.investing.com/news/forex-news/asia-fx-yen-holds-gains-after-boj-hike-as-dollar-eyes-eighth-weekly-advance-5094170",
+      "https://www.fxstreet.com/news/japanese-yen-weakens-further-as-us-dollar-extends-rally-us-pmi-in-focus-202612161144"
+     ],
+     "beat": "markets_macro",
+     "summary": "On 18 December, the dollar index reached 106.44, its highest in over 21 months, as USD/JPY approached 162.22. Fed hawkishness, set against other central banks' efforts to manage currency depreciation, is driving the move and keeping FX exposure high on the Treasury agenda.",
+     "sources": [
+      {
+       "name": "Investing.com",
+       "url": "https://www.investing.com/news/forex-news/asia-fx-yen-holds-gains-after-boj-hike-as-dollar-eyes-eighth-weekly-advance-5094170"
+      },
+      {
+       "name": "FXStreet",
+       "url": "https://www.fxstreet.com/news/japanese-yen-weakens-further-as-us-dollar-extends-rally-us-pmi-in-focus-202612161144"
+      }
+     ]
+    },
+    {
+     "headline": "EU 22nd sanctions package extends Russia transaction ban to 64 more banks",
+     "urls": [
+      "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/22nd-package-of-sanctions-eu-extends-sanctions-for-three-more-years-and-cuts-off-russias-financial-networks-revenue-streams-and-access-to-the-eu/"
+     ],
+     "beat": "financial_crime",
+     "summary": "On 17 December 2026, the EU's 22nd package imposed transaction bans on 64 additional Russian financial institutions and entities in third countries including Kyrgyzstan, Serbia and Vietnam, taking sanctioned banks above 160. SWIFT services for newly listed banks must end by 7 January 2027.",
+     "sources": [
+      {
+       "name": "EU Council",
+       "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/22nd-package-of-sanctions-eu-extends-sanctions-for-three-more-years-and-cuts-off-russias-financial-networks-revenue-streams-and-access-to-the-eu/"
+      }
+     ]
+    },
+    {
+     "headline": "PCAOB staff guidance tells auditors how to test super intelligence outputs",
+     "urls": [
+      "https://pcaobus.org/news-events/news-releases/news-release-detail/pcaob-publishes-staff-guidance-for-auditors-regarding-companies--use-of-super-intelligence-in-financial-reporting"
+     ],
+     "beat": "reporting",
+     "summary": "In December 2026, the PCAOB published staff guidance on applying auditing standards where super intelligence systems affect financial reporting. It covers the reliability of SI-generated outputs, risk assessment and professional scepticism, signalling closer audit scrutiny of AI-produced numbers for Finance Teams.",
+     "sources": [
+      {
+       "name": "PCAOB",
+       "url": "https://pcaobus.org/news-events/news-releases/news-release-detail/pcaob-publishes-staff-guidance-for-auditors-regarding-companies--use-of-super-intelligence-in-financial-reporting"
       }
      ]
     }
