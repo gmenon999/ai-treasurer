@@ -27,6 +27,9 @@
   html { background: #0D1A2C; }
   body { margin: 0; background: var(--white); color: var(--navy); font-family: var(--serif); font-size: 19.5px; line-height: 1.62; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
   a { color: var(--navy); }
+  /* Links in article text (owner, 22 Dec 2026): blue, solid underline; an arrow marks links that leave the site. */
+  .art-main > p a, .art-main > ul a, .art-main > ol a, .box p a, .glance p a { color: #185FA5; text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: 4px; -webkit-text-decoration-skip: none; text-decoration-skip-ink: none; }
+  .art-main > p a[target="_blank"], .art-main > ul a[target="_blank"], .art-main > ol a[target="_blank"], .box p a[target="_blank"], .glance p a[target="_blank"] { padding-right: 0.85em; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12' fill='none' stroke='%23185FA5' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2.5 9.5l7-7M4 2.5h5.5V8'/%3E%3C/svg%3E") no-repeat right 0.05em center / 0.62em; }
   a:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
   .wrap { max-width: 680px; margin: 0 auto; padding: 0 22px; }
   /*SITE-HEADER-CSS-START*/
@@ -416,7 +419,7 @@
 </div>
 
 <h2 id="summary" style="margin-top:20px">Summary of the guidance</h2>
-<p>On 17 December 2026, the Public Company Accounting Oversight Board (PCAOB) published <a href="https://assets.pcaobus.org/pcaob-dev/docs/default-source/standards/documents/staff-guidance---insights-for-auditors-auditing-considerations-regarding-companies-use-of-super-intelligence-in-financial-reporting-dec-2026.pdf" target="_blank" rel="noopener">guidance</a> on auditing companies that use AI in financial reporting. It uses the term &ldquo;super intelligence&rdquo; in place of AI.</p>
+<p>On 17 December 2026, the Public Company Accounting Oversight Board (PCAOB) <a href="https://assets.pcaobus.org/pcaob-dev/docs/default-source/standards/documents/staff-guidance---insights-for-auditors-auditing-considerations-regarding-companies-use-of-super-intelligence-in-financial-reporting-dec-2026.pdf" target="_blank" rel="noopener">published guidance</a> on auditing companies that use AI in financial reporting. It uses the term &ldquo;super intelligence&rdquo; in place of AI.</p>
 <p>This is staff guidance, not a new rule. It applies to audits carried out under PCAOB standards. If your auditor works under other standards, it does not apply directly, but the points below are still worth preparing for.</p>
 <p>The guidance is written for auditors. Companies have a message of their own: on 3 December, the Chief Accountant of the US Securities and Exchange Commission (SEC) <a href="https://www.sec.gov/newsroom/speeches-statements/hohl-statement-responsible-use-of-super-intelligence-in-financial-reporting-the-guiding-principles-still-hold-120326" target="_blank" rel="noopener">said</a> that management stays responsible for financial reporting and cannot pass that responsibility to an AI provider.</p>
 <p>The main points of the PCAOB guidance are:</p>
