@@ -6,7 +6,15 @@
     <atom:link href="https://theaitreasurer.com/insights/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Practical views for CFOs and Treasurers, by Gopakumar Menon.</description>
     <language>en-gb</language>
-    <lastBuildDate>Mon, 14 Dec 2026 07:13:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:18:37 +0000</lastBuildDate>
+    <item>
+      <title>Human in the Loop Alone Is Not Proof, Says New PCAOB Guidance</title>
+      <link>https://theaitreasurer.com/articles/pcaob-ai-guidance-treasury/</link>
+      <guid isPermaLink="true">https://theaitreasurer.com/articles/pcaob-ai-guidance-treasury/</guid>
+      <pubDate>Tue, 22 Dec 2026 06:00:00 +0000</pubDate>
+      <category>Controls and audit</category>
+      <description>The main facts for Treasury and Finance on auditing AI in financial reporting, and five tests to run on your own reviews.</description>
+    </item>
     <item>
       <title>Banks&#x27; free services were never free</title>
       <link>https://theaitreasurer.com/articles/free-banking-never-free/</link>

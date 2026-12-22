@@ -11,6 +11,15 @@
   ],
   "articles": [
     {
+      "slug": "pcaob-ai-guidance-treasury",
+      "title": "Human in the Loop Alone Is Not Proof, Says New PCAOB Guidance",
+      "summary": "The main facts for Treasury and Finance on auditing AI in financial reporting, and five tests to run on your own reviews.",
+      "date": "2026-12-22",
+      "topic": "Controls and audit",
+      "minutes": 5,
+      "image": "/articles/pcaob-ai-guidance-treasury/card.png"
+    },
+    {
       "slug": "free-banking-never-free",
       "title": "Banks' free services were never free",
       "summary": "You paid for them with idle cash and minimum balances. If AI agents move that cash, Banks may start charging fees. Five things to do now.",
