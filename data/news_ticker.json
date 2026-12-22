@@ -1,6 +1,13 @@
 {
- "checked_utc": "2026-12-22T16:45:26Z",
+ "checked_utc": "2026-12-22T23:05:53Z",
  "items": [
+  {
+   "source": "Rates",
+   "title": "US Treasury 10 year yield unchanged at 5.02%",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
+   "date": "2026-12-22",
+   "own": true
+  },
   {
    "source": "Currencies",
    "title": "EUR/USD down 0.16% to 1.0690",
@@ -27,13 +34,6 @@
    "title": "GDP quarterly national accounts, UK: July to September 2026",
    "url": "https://www.ons.gov.uk/releases/gdpquarterlynationalaccountsukjulytoseptember2026",
    "date": "2026-12-22"
-  },
-  {
-   "source": "Rates",
-   "title": "US Treasury 10 year yield up 4 bp to 5.02%",
-   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
-   "date": "2026-12-21",
-   "own": true
   },
   {
    "source": "US Federal Reserve",
