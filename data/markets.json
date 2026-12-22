@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-22T01:01:13Z",
+ "generated_utc": "2026-12-22T06:43:27Z",
  "policy": [
   {
    "bank": "Fed",
@@ -216,6 +216,6 @@
  "notes": "Figures as published by the sources shown, on the dates shown. The Qatari riyal is pegged at QAR 3.64 per USD. Not live market data and not investment advice.",
  "errors": [
   "estr: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=30)",
-  "ecb: 504 Server Error: Gateway Time-out for url: https://data-api.ecb.europa.eu/service/data/FM/B.U2.EUR.4F.KR.DFR.LEV?lastNObservations=1&format=csvdata"
+  "ecb: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=30)"
  ]
 }
