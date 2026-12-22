@@ -431,18 +431,18 @@
 </ul>
 <p>For Treasury and Finance, human review is the point to act on first. The guidance has auditors consider how the check is done. A review precise enough to catch the tool&rsquo;s likely errors can still support the audit.</p>
 
-<h2 id="example">Example: a bank reconciliation that balances but is wrong</h2>
-<p>Consider a simple example. An AI tool prepares the bank reconciliation. The ledger shows two receipts of 50,000 waiting to clear the bank, one from Customer A and one from Customer B. Only Customer A&rsquo;s money has reached the bank. The tool matches it to Customer B&rsquo;s entry.</p>
+<h2 id="example">Example: the totals agree, but the customer is wrong</h2>
+<p>Consider a simple example. Customer A and Customer B each owe 50,000. Customer A pays, but the payment arrives with no invoice number and an unclear payer name. The AI tool matches it to Customer B&rsquo;s invoice.</p>
 <figure class="fig">
 <svg viewBox="0 0 680 400" role="img" aria-labelledby="exT exD">
 <title id="exT">A wrong match, reviewed and signed</title>
-<desc id="exD">Money received from Customer A, 50,000. The AI tool matched it to Customer B, 50,000. The reconciliation was reviewed and signed.</desc>
+<desc id="exD">Money received from Customer A, 50,000. The AI tool matched it to Customer B, 50,000. The match was reviewed and signed.</desc>
 <rect width="680" height="400" rx="8" fill="#F6F3EC"/><g font-family="-apple-system,Segoe UI,Roboto,Arial,sans-serif"><rect x="40" y="28" width="600" height="92" rx="4" fill="#FFFFFF" stroke="#DDD8CE" stroke-width="2"/><text x="64" y="62" font-size="18" fill="#5A6779">Money received from</text><text x="64" y="98" font-size="27" font-weight="700" fill="#14263F">Customer A</text><text x="616" y="98" text-anchor="end" font-size="27" font-weight="700" fill="#14263F">50,000</text><rect x="40" y="132" width="600" height="92" rx="4" fill="#FFFFFF" stroke="#DDD8CE" stroke-width="2"/><text x="64" y="166" font-size="18" fill="#5A6779">AI matched it to</text><text x="64" y="202" font-size="27" font-weight="700" fill="#A6322A">Customer B</text><text x="616" y="202" text-anchor="end" font-size="27" font-weight="700" fill="#A6322A">50,000</text>
 <rect x="40" y="236" width="600" height="100" rx="4" fill="#14263F"/><text x="64" y="296" font-size="27" font-weight="700" fill="#FFFFFF">Reviewed and signed</text><path d="M560 288 C568 294 575 304 581 316 C592 288 606 268 624 254" fill="none" stroke="#E9CB85" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="340" y="374" text-anchor="middle" font-size="17" fill="#5A6779">Illustration only. The totals agree, but the customer is wrong.</text></g></svg>
 </figure>
-<p>The totals agree. One item of 50,000 stays open, as it should. But it carries the wrong name, so the receivables team queries the customer who paid and leaves alone the one whose money is missing.</p>
-<p>An analyst reads the reconciliation, finds it sensible and signs. The signature is genuine. The review had no step that could have found the mistake.</p>
+<p>The bank balance agrees with the ledger, and total receivables are right. But Customer A gets a reminder for an invoice already paid, and nobody chases Customer B.</p>
+<p>An analyst reviews the match, finds it sensible and signs. The signature is genuine. The review had no step that could have found the mistake.</p>
 
 <h2 id="tests">Five tests for your review</h2>
 <div class="glance" style="margin-bottom:28px">
@@ -482,7 +482,7 @@
 </article>
 <aside class="art-rail" aria-label="In this article"><div class="rail-in">
   <p class="rail-k">In this article</p>
-  <ol class="rail-toc"><li><a href="#summary">Summary of the guidance</a></li><li><a href="#example">A wrong reconciliation</a></li><li><a href="#tests">Five tests for your review</a></li><li><a href="#first">Which AI tasks to test first</a></li><li><a href="#reference">Reference</a></li></ol>
+  <ol class="rail-toc"><li><a href="#summary">Summary of the guidance</a></li><li><a href="#example">A wrong match</a></li><li><a href="#tests">Five tests for your review</a></li><li><a href="#first">Which AI tasks to test first</a></li><li><a href="#reference">Reference</a></li></ol>
   <a class="rail-back" href="/insights/">&larr; All Insights</a>
 </div></aside>
 </div>
