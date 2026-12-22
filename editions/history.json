@@ -1,201 +1,6 @@
 {
  "days": [
   {
-   "date": "2026-12-07",
-   "note_headline": "Cash now moves around the clock, and AI controls must prove they keep pace",
-   "note_opening": "Money is starting to move around the clock just as AI-driven controls fall within audit scope. SWIFT confirmed on 25 November that 17 banks completed live tokenised deposit transactions on its shared ledger, settling 24/",
-   "items": [
-    {
-     "headline": "Atlar agents test sweeps and payments against policy before treasurers approve",
-     "urls": [
-      "https://www.atlar.com/blog/atlars-ai-agents-follow-your-treasury-policy"
-     ],
-     "beat": "ai_agentic",
-     "summary": "Atlar's autonomous AI agents propose cash sweeps and payments and check each against corporate policy rules first, flagging exceptions such as breached bank concentration limits for human review. Connections span 100+ countries, so pre-execution policy testing can cover a wide banking footprint.",
-     "sources": [
-      {
-       "name": "Atlar Blog",
-       "url": "https://www.atlar.com/blog/atlars-ai-agents-follow-your-treasury-policy"
-      }
-     ]
-    },
-    {
-     "headline": "45% of Treasury leaders rank cash forecasting as top 2027 priority",
-     "urls": [
-      "https://events.economistenterprise.com/treasury-trends/wp-content/uploads/sites/42/2026/12/Treasury-Trends-2027.pdf"
-     ],
-     "beat": "treasury_tech",
-     "summary": "Treasurers are wiring API connectivity into ERPs from SAP and Oracle to Workday and NetSuite for real-time cash, forecasting and payment data. An Economist survey finds 45% of Treasury leaders name cash forecasting and liquidity visibility their top 12-month strategic priority for 2027.",
-     "sources": [
-      {
-       "name": "Economist Enterprise",
-       "url": "https://events.economistenterprise.com/treasury-trends/wp-content/uploads/sites/42/2026/12/Treasury-Trends-2027.pdf"
-      }
-     ]
-    },
-    {
-     "headline": "Deutsche Bank sees 2027 Treasury focus turning to internal liquidity",
-     "urls": [
-      "https://flow.db.com/Topics/cash-management/five-treasury-trends-for-2027"
-     ],
-     "beat": "cash",
-     "summary": "Deutsche Bank expects treasurers in 2027, facing elevated external financing costs, to treat internally generated liquidity as the most efficient working-capital source. Mobilising core balances means breaking operational silos, rationalising banking infrastructure and enforcing discipline on commercial terms.",
-     "sources": [
-      {
-       "name": "Deutsche Bank Flow",
-       "url": "https://flow.db.com/Topics/cash-management/five-treasury-trends-for-2027"
-      }
-     ]
-    },
-    {
-     "headline": "Bank of America sees Asia multinationals centralising surplus liquidity at headquarters",
-     "urls": [
-      "https://www.theasianbanker.com/updates-and-articles/bank-of-america-explains-how-multinational-companies-are-reshaping-treasury-operations-across-asia"
-     ],
-     "beat": "cash",
-     "summary": "Bank of America reports that multinationals operating across Asia are increasingly running surplus liquidity through headquarters or centralised cash structures. The aim is broader visibility of group liquidity and funding needs, and more efficient deployment of cash across regions.",
-     "sources": [
-      {
-       "name": "The Asian Banker",
-       "url": "https://www.theasianbanker.com/updates-and-articles/bank-of-america-explains-how-multinational-companies-are-reshaping-treasury-operations-across-asia"
-      }
-     ]
-    },
-    {
-     "headline": "SWIFT shared ledger carries live tokenised deposits for 17 banks, 24/7",
-     "urls": [
-      "https://coinmag.org/news/17-banks-complete-live-payments-on-swift-s-shared-ledger"
-     ],
-     "beat": "payments",
-     "summary": "SWIFT confirmed on 25 November that 17 banks had completed live transactions on its blockchain-based shared ledger for tokenised deposits, moving value across borders 24/7. Weekend settlements between Singapore and New York finished within minutes, a direct challenge to weekday-only liquidity planning.",
-     "sources": [
-      {
-       "name": "CoinMag",
-       "url": "https://coinmag.org/news/17-banks-complete-live-payments-on-swift-s-shared-ledger"
-      }
-     ]
-    },
-    {
-     "headline": "PCAOB AS 2201 changes bring AI models into ICFR audits from 15 December",
-     "urls": [
-      "https://www.journalofaccountancy.com/issues/2026/dec/what-cpas-can-do-to-prevent-ai-agents-from-failing/"
-     ],
-     "beat": "regulation",
-     "summary": "Amendments to the PCAOB's Auditing Standard 2201 take effect on 15 December 2026, requiring testing of AI-based models embedded in internal controls. CFOs face the next audit cycle needing documented model versions, guidance and run logs to support compliance.",
-     "sources": [
-      {
-       "name": "Journal of Accountancy",
-       "url": "https://www.journalofaccountancy.com/issues/2026/dec/what-cpas-can-do-to-prevent-ai-agents-from-failing/"
-      }
-     ]
-    },
-    {
-     "headline": "Fed priced at 97%+ odds of hiking 25bp to 4.00%-4.25%",
-     "urls": [
-      "https://www.investing.com/news/economy-news/fed-to-raise-interest-rates-this-month-and-again-early-next-year-reuters-poll-5061281",
-      "https://www.mnimarkets.com/events/115351-543"
-     ],
-     "beat": "risk",
-     "summary": "Markets price a 97%+ probability that the Federal Reserve lifts its benchmark rate by 25bp to 4.00%-4.25% on 9 December 2026, with an 11-1 vote expected. The move follows the second increase in three meetings, signalling continued tightening into 2027.",
-     "sources": [
-      {
-       "name": "Reuters",
-       "url": "https://www.investing.com/news/economy-news/fed-to-raise-interest-rates-this-month-and-again-early-next-year-reuters-poll-5061281"
-      },
-      {
-       "name": "MNI Markets",
-       "url": "https://www.mnimarkets.com/events/115351-543"
-      }
-     ]
-    },
-    {
-     "headline": "Standard Chartered runs 24/7 tokenised deposits on HKMA's EnsembleTX infrastructure",
-     "urls": [
-      "https://www.sc.com/en/news/corporate-investment-banking/when-intelligence-meets-programme-finance/"
-     ],
-     "beat": "digital",
-     "summary": "Since 2 November, Standard Chartered's Tokenised Deposits solution has run on the Hong Kong Monetary Authority's CMU Digital Asset Platform, supporting intragroup and cross-bank tokenised transfers with 24/7 settlement and money-market fund integration for real-time corporate Treasury workflows.",
-     "sources": [
-      {
-       "name": "Standard Chartered",
-       "url": "https://www.sc.com/en/news/corporate-investment-banking/when-intelligence-meets-programme-finance/"
-      }
-     ]
-    },
-    {
-     "headline": "New York Fed research favours letting stablecoins and tokenised deposits compete",
-     "urls": [
-      "https://www.stlouisfed.org/on-the-economy/2026/dec/rise-tokenized-assets-global-financial-system"
-     ],
-     "beat": "digital",
-     "summary": "New York Fed research suggests optimal policy lets stablecoins and tokenised bank deposits compete as settlement vehicles for tokenised transactions. Tokenised deposits on permissioned platforms differ from permissionless stablecoins, yet both could carry CFO-managed cross-border corporate cash, widening the choice of settlement rails.",
-     "sources": [
-      {
-       "name": "St. Louis Federal Reserve",
-       "url": "https://www.stlouisfed.org/on-the-economy/2026/dec/rise-tokenized-assets-global-financial-system"
-      }
-     ]
-    },
-    {
-     "headline": "Dollar index crosses 105.00 for first time since March 2025",
-     "urls": [
-      "https://www.fxstreet.com/news/10500-us-dollar-hits-21-month-high-as-fed-rate-hike-bets-intensify-202612031425",
-      "https://www.fxstreet.com/analysis/us-dollar-posts-its-strongest-month-since-july-2025-as-fed-hike-bets-build-202612011805"
-     ],
-     "beat": "markets_macro",
-     "summary": "The dollar index (DXY) crossed 105.00 on 3 December 2026 for the first time since March 2025, on bets of further Federal Reserve hikes. November brought a 2.43% gain, the dollar's strongest month in 16 months, a material move for dollar exposures.",
-     "sources": [
-      {
-       "name": "FXStreet",
-       "url": "https://www.fxstreet.com/news/10500-us-dollar-hits-21-month-high-as-fed-rate-hike-bets-intensify-202612031425"
-      },
-      {
-       "name": "FXStreet",
-       "url": "https://www.fxstreet.com/analysis/us-dollar-posts-its-strongest-month-since-july-2025-as-fed-hike-bets-build-202612011805"
-      }
-     ]
-    },
-    {
-     "headline": "FATF puts US in enhanced follow-up over beneficial ownership gaps",
-     "urls": [
-      "https://www.amlintelligence.com/2026/12/breaking-fatf-places-us-into-enhanced-follow-up-cites-gutting-corporate-transparency-act/",
-      "https://www.fatf-gafi.org/en/publications/Mutualevaluations/united-states-mer-2026.html"
-     ],
-     "beat": "financial_crime",
-     "summary": "FATF placed the US in enhanced follow-up after its 1 December 2026 mutual evaluation found beneficial ownership gaps, criticising the exclusion of domestic companies, over 99% of entities, from reporting. Competent authorities' access to accurate ownership information suffers, a concern for counterparty due diligence.",
-     "sources": [
-      {
-       "name": "AML Intelligence",
-       "url": "https://www.amlintelligence.com/2026/12/breaking-fatf-places-us-into-enhanced-follow-up-cites-gutting-corporate-transparency-act/"
-      },
-      {
-       "name": "FATF",
-       "url": "https://www.fatf-gafi.org/en/publications/Mutualevaluations/united-states-mer-2026.html"
-      }
-     ]
-    },
-    {
-     "headline": "Auditors must test AI-involved ICFR controls under AS 2201 from 15 December",
-     "urls": [
-      "https://pcaobus.org/oversight/standards/auditing-standards/details/as-2201--an-audit-of-internal-control-over-financial-reporting-that-is-integrated-with-an-audit-of-financial-statements-(effective-on-12-15-2026)",
-      "https://github.com/linus10x/finserv-agent-audit/blob/main/docs/pcaob_as_2201_amendments_2026_appendix.md"
-     ],
-     "beat": "reporting",
-     "summary": "From 15 December 2026, PCAOB amendments to AS 2201 explicitly require auditors to test the design and operating effectiveness of processes involving artificial intelligence within ICFR. Existing audit requirements will extend to AI-deployed control activities, so controllers own the evidence trail.",
-     "sources": [
-      {
-       "name": "PCAOB",
-       "url": "https://pcaobus.org/oversight/standards/auditing-standards/details/as-2201--an-audit-of-internal-control-over-financial-reporting-that-is-integrated-with-an-audit-of-financial-statements-(effective-on-12-15-2026)"
-      },
-      {
-       "name": "PCAOB Release No. 2024-005",
-       "url": "https://github.com/linus10x/finserv-agent-audit/blob/main/docs/pcaob_as_2201_amendments_2026_appendix.md"
-      }
-     ]
-    }
-   ]
-  },
-  {
    "date": "2026-12-08",
    "note_headline": "Tokenised cash is reaching production just as rising rates make idle balances costly",
    "note_opening": "Tokenised money is running in production at major banks. Lloyds became the first UK bank to let corporates tokenise deposits and trade tokenised money market funds atomically on 7 December, the day HKMA's EnsembleTX bega",
@@ -3155,6 +2960,183 @@
      ],
      "beat": "reporting",
      "summary": "In December 2026, the PCAOB published staff guidance on applying auditing standards where super intelligence systems affect financial reporting. It covers the reliability of SI-generated outputs, risk assessment and professional scepticism, signalling closer audit scrutiny of AI-produced numbers for Finance Teams.",
+     "sources": [
+      {
+       "name": "PCAOB",
+       "url": "https://pcaobus.org/news-events/news-releases/news-release-detail/pcaob-publishes-staff-guidance-for-auditors-regarding-companies--use-of-super-intelligence-in-financial-reporting"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "note_headline": "Tokenised cash is going mainstream, and auditors now test the AI behind reporting",
+   "note_opening": "Tokenised deposits have moved from pilot to production, and AI in reporting now faces formal audit scrutiny. Hazel Network opened to all US domestic banks on 21 December, and Swift's shared ledger has 17 banks transactin",
+   "items": [
+    {
+     "headline": "Atlar and Nilus show Treasury AI agents working inside policy guardrails",
+     "urls": [
+      "https://www.atlar.com/blog/atlars-ai-agents-follow-your-treasury-policy",
+      "https://www.nilus.com/blog/introducing-the-new-nilus/"
+     ],
+     "beat": "ai_agentic",
+     "summary": "Atlar and Nilus demonstrated agentic platforms that run cash sweeps and payment execution autonomously within predefined policy rules, checking every proposal against Treasury policy first. Human approval is still required before cash moves, giving treasurers a template for delegated control.",
+     "sources": [
+      {
+       "name": "Atlar",
+       "url": "https://www.atlar.com/blog/atlars-ai-agents-follow-your-treasury-policy"
+      },
+      {
+       "name": "Nilus",
+       "url": "https://www.nilus.com/blog/introducing-the-new-nilus/"
+      }
+     ]
+    },
+    {
+     "headline": "Deutsche Bank rolls out Swift Instant Cash Reporting API for 24/7 visibility",
+     "urls": [
+      "https://corporates.db.com/more/latest-news/deutsche-bank-launches-instant-cash-reporting",
+      "https://treasury-management.com/articles/youve-never-had-it-so-good"
+     ],
+     "beat": "treasury_tech",
+     "summary": "Deutsche Bank deployed Swift's Instant Cash Reporting (ICR) API in July 2025, expanding through 2026. It delivers ISO 20022-standardised real-time balances and transactions across connected banks in secure JSON, giving 24/7 multi-bank visibility and replacing manual cash reporting with automated workflows.",
+     "sources": [
+      {
+       "name": "Deutsche Bank Corporates",
+       "url": "https://corporates.db.com/more/latest-news/deutsche-bank-launches-instant-cash-reporting"
+      },
+      {
+       "name": "Treasury Management International",
+       "url": "https://treasury-management.com/articles/youve-never-had-it-so-good"
+      }
+     ]
+    },
+    {
+     "headline": "Hazel Network opens tokenised US dollar deposit platform to all domestic banks",
+     "urls": [
+      "https://www.prnewswire.com/news-releases/hazel-network-is-now-open-pilot-banks-proved-it-now-any-domestic-bank-can-use-tokenized-deposits-302972373.html"
+     ],
+     "beat": "cash",
+     "summary": "On 21 December, after successful pilot transactions, Hazel Network opened to all domestic banks, letting verified members send and receive tokenised US dollar deposits on a shared ledger alongside existing core systems. That puts real-time liquidity between member banks into production.",
+     "sources": [
+      {
+       "name": "PRNewswire",
+       "url": "https://www.prnewswire.com/news-releases/hazel-network-is-now-open-pilot-banks-proved-it-now-any-domestic-bank-can-use-tokenized-deposits-302972373.html"
+      }
+     ]
+    },
+    {
+     "headline": "Swift shared ledger goes live with 17 banks on tokenised deposit payments",
+     "urls": [
+      "https://www.swift.com/about-us/media-centre/press-releases/swifts-blockchain-ledger-ready-use-17-banks-set-pioneer-tokenised-cross-border-payments-trusted-global-infrastructure",
+      "https://www.sc.com/en/press-release/standard-chartered-and-hsbc-execute-first-live-tokenised-deposit-transaction-on-swifts-blockchain-based-ledger/"
+     ],
+     "beat": "payments",
+     "summary": "By September 2026, 17 banks were transacting live on Swift's blockchain-based shared ledger, with HSBC and Standard Chartered completing the first cross-border payment. Tokenised deposits settle 24/7 on the ledger before final completion through existing systems, extending payment windows beyond banking hours.",
+     "sources": [
+      {
+       "name": "Swift",
+       "url": "https://www.swift.com/about-us/media-centre/press-releases/swifts-blockchain-ledger-ready-use-17-banks-set-pioneer-tokenised-cross-border-payments-trusted-global-infrastructure"
+      },
+      {
+       "name": "Standard Chartered",
+       "url": "https://www.sc.com/en/press-release/standard-chartered-and-hsbc-execute-first-live-tokenised-deposit-transaction-on-swifts-blockchain-based-ledger/"
+      }
+     ]
+    },
+    {
+     "headline": "SEC Chief Accountant says management still owns controls over AI-generated reporting",
+     "urls": [
+      "https://www.sec.gov/newsroom/speeches-statements/hohl-statement-responsible-use-of-super-intelligence-in-financial-reporting-the-guiding-principles-still-hold-120326"
+     ],
+     "beat": "regulation",
+     "summary": "In guidance issued on 14 December, the SEC's Chief Accountant confirmed management stays accountable for financial-reporting controls even when AI or 'super intelligence' systems produce the data. Entity-level, IT general and process controls must address SI risks, putting controllers on the hook.",
+     "sources": [
+      {
+       "name": "SEC",
+       "url": "https://www.sec.gov/newsroom/speeches-statements/hohl-statement-responsible-use-of-super-intelligence-in-financial-reporting-the-guiding-principles-still-hold-120326"
+      }
+     ]
+    },
+    {
+     "headline": "Bank of Japan raises policy rate to 1.5%, highest since 1995",
+     "urls": [
+      "https://www.ir-tracker.com/en/columns/topics/boj-finances-and-fiscal-2026-11",
+      "https://capitaltimes.asia/economy/central-banks/bank-of-japan-raises-rates-1-5-percent-two-dissents/"
+     ],
+     "beat": "risk",
+     "summary": "On 18 December 2026 the Bank of Japan voted 7-2 to lift its overnight call rate to 1.5%, effective 21 December, the highest since 1995. Further rises to 1.75% in March 2027 and 2.0% by June 2027 are expected; floating-rate yen borrowers face contract resets.",
+     "sources": [
+      {
+       "name": "IR Tracker",
+       "url": "https://www.ir-tracker.com/en/columns/topics/boj-finances-and-fiscal-2026-11"
+      },
+      {
+       "name": "Capital Times",
+       "url": "https://capitaltimes.asia/economy/central-banks/bank-of-japan-raises-rates-1-5-percent-two-dissents/"
+      }
+     ]
+    },
+    {
+     "headline": "Standard Chartered extends tokenised deposits from Hong Kong to Singapore",
+     "urls": [
+      "https://www.sc.com/en/news/corporate-investment-banking/when-intelligence-meets-programme-finance/"
+     ],
+     "beat": "digital",
+     "summary": "Standard Chartered launched tokenised deposits on Hong Kong's EnsembleTX on 2 November, then expanded to Singapore on 19 November 2026. Clients gain 24/7 Treasury, liquidity and investment workflows across both markets, with settlement still running through existing systems.",
+     "sources": [
+      {
+       "name": "Standard Chartered",
+       "url": "https://www.sc.com/en/news/corporate-investment-banking/when-intelligence-meets-programme-finance/"
+      }
+     ]
+    },
+    {
+     "headline": "US 10-year yield rises above 5% as USD/JPY reaches 162.22",
+     "urls": [
+      "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
+      "https://gmteight.com/flash/detail/1560582",
+      "https://www.kvbplus.com/en/insights/market-analysis/115646"
+     ],
+     "beat": "markets_macro",
+     "summary": "The 10-year Treasury yield climbed to 5.125% on 22 December, above 5%, while the 2-year reached 4.86% and USD/JPY hit 162.22. Markets are pricing divergent Fed and BoJ tightening amid elevated US inflation data, a direct input to dollar funding and yen hedging.",
+     "sources": [
+      {
+       "name": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html"
+      },
+      {
+       "name": "GMT EIGHT",
+       "url": "https://gmteight.com/flash/detail/1560582"
+      },
+      {
+       "name": "KVB+",
+       "url": "https://www.kvbplus.com/en/insights/market-analysis/115646"
+      }
+     ]
+    },
+    {
+     "headline": "EU 22nd sanctions package bans transactions with 63 Russian credit institutions",
+     "urls": [
+      "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/22nd-package-of-sanctions-eu-extends-sanctions-for-three-more-years-and-cuts-off-russia-s-financial-networks-revenue-streams-and-access-to-the-eu/"
+     ],
+     "beat": "financial_crime",
+     "summary": "On 18 December the EU's 22nd package imposed transaction bans on 63 Russian credit institutions and 31 entities, including crypto and payment providers, in Russia and third countries. EU-based financial messaging is barred and SWIFT access winds down by 7 January 2027, a screening deadline.",
+     "sources": [
+      {
+       "name": "EU Council",
+       "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/22nd-package-of-sanctions-eu-extends-sanctions-for-three-more-years-and-cuts-off-russia-s-financial-networks-revenue-streams-and-access-to-the-eu/"
+      }
+     ]
+    },
+    {
+     "headline": "PCAOB staff guidance sets how auditors test super intelligence in reporting",
+     "urls": [
+      "https://pcaobus.org/news-events/news-releases/news-release-detail/pcaob-publishes-staff-guidance-for-auditors-regarding-companies--use-of-super-intelligence-in-financial-reporting"
+     ],
+     "beat": "reporting",
+     "summary": "The PCAOB published staff guidance in December 2026 on companies' use of super intelligence systems in financial reporting. Auditors are told to reassess risk, test SI system design and operation, and evaluate management's governance, so Finance Teams should expect sharper scrutiny of SI controls.",
      "sources": [
       {
        "name": "PCAOB",

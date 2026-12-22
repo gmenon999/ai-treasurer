@@ -1,74 +1,6 @@
 {
  "days": [
   {
-   "date": "2026-10-13",
-   "items": [
-    {
-     "headline": "FIS launches agentic AI suite for collections, liquidity and risk",
-     "status": "no source text",
-     "reasons": "source not readable"
-    },
-    {
-     "headline": "Deloitte sees agentic AI orchestrating receivables, payables and inventory together",
-     "status": "no source text",
-     "reasons": "source not readable"
-    },
-    {
-     "headline": "COSO GenAI framework sets controls across eight AI capability types",
-     "status": "no source text",
-     "reasons": "source not readable"
-    },
-    {
-     "headline": "Ripple Treasury guide splits TMS market into AI-native and bolt-on",
-     "status": "published",
-     "lens": "Cost & value"
-    },
-    {
-     "headline": "Swift defers November 2026 CBPR+ standards release by 12 months",
-     "status": "published",
-     "lens": "Payments & operations"
-    },
-    {
-     "headline": "Corporate hedge ratios fall to 46%, lowest since tracking began",
-     "status": "published",
-     "lens": "Risk"
-    },
-    {
-     "headline": "OCBC goes live with Ant International tokenised deposits via WhaleRTP",
-     "status": "published",
-     "lens": "Cash & liquidity"
-    },
-    {
-     "headline": "Fed holds at 3.75–4.00% as 10-year yield closes at 5.22%",
-     "status": "published",
-     "lens": "Payments & operations"
-    },
-    {
-     "headline": "OFAC Economic Outcast alert raises Iran sanctions risk for foreign banks",
-     "status": "published",
-     "lens": "Regulation & compliance"
-    },
-    {
-     "headline": "ISSB to open 120-day consultation on nature-related disclosures",
-     "status": "published",
-     "lens": "Accounting & reporting"
-    },
-    {
-     "headline": "IASB seeks feedback on IFRS 9 hedge accounting post-implementation review",
-     "status": "dropped",
-     "lens": "Accounting & reporting",
-     "reasons": "The source text only says the IASB published the Request for Information on 28 September 2026, with comments open until 26 January 2027. It does not say the request covers hedge accounting that 'costs more than it returns' or IFRS 7 disclosures that 'add little'. Those details come only from the new"
-    }
-   ],
-   "cost_usd": 0.3646,
-   "market_view": {
-    "status": "published",
-    "reasons": "",
-    "cost_usd": 0.1289
-   },
-   "edition_cost_usd": 0.8829
-  },
-  {
    "date": "2026-10-14",
    "items": [
     {
@@ -4047,6 +3979,69 @@
     "reasons": ""
    },
    "edition_cost_usd": 1.7033
+  },
+  {
+   "date": "2026-12-22",
+   "items": [
+    {
+     "headline": "Atlar and Nilus show Treasury AI agents working inside policy guardrails",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "EU 22nd sanctions package bans transactions with 63 Russian credit institutions",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "PCAOB staff guidance sets how auditors test super intelligence in reporting",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "Deutsche Bank rolls out Swift Instant Cash Reporting API for 24/7 visibility",
+     "status": "dropped",
+     "lens": "Cash & liquidity",
+     "reasons": "The claim 'Only Deutsche Bank is live' is not in the source. It says only that Deutsche Bank and Iberdrola are the first partners to implement ICR. The conclusion that balances 'cover Deutsche Bank accounts, not accounts held at other banks' is therefore inferred and overstated."
+    },
+    {
+     "headline": "Hazel Network opens tokenised US dollar deposit platform to all domestic banks",
+     "status": "published",
+     "lens": "Risk"
+    },
+    {
+     "headline": "Swift shared ledger goes live with 17 banks on tokenised deposit payments",
+     "status": "published",
+     "lens": "Payments & operations"
+    },
+    {
+     "headline": "SEC Chief Accountant says management still owns controls over AI-generated reporting",
+     "status": "dropped",
+     "lens": "Controls & audit",
+     "reasons": "'The Govern foundation' is not in the source, which says 'Effective governance is the cornerstone'. The take invents a named pillar and glosses it as 'who approves and oversees each AI use', which the source does not say. It also uses 'AI' where the source says 'SI', and the term is unexplained jarg"
+    },
+    {
+     "headline": "Bank of Japan raises policy rate to 1.5%, highest since 1995",
+     "status": "published",
+     "lens": "Risk"
+    },
+    {
+     "headline": "Standard Chartered extends tokenised deposits from Hong Kong to Singapore",
+     "status": "published",
+     "lens": "Cash & liquidity"
+    },
+    {
+     "headline": "US 10-year yield rises above 5% as USD/JPY reaches 162.22",
+     "status": "published",
+     "lens": "Risk"
+    }
+   ],
+   "cost_usd": 0.3212,
+   "market_view": {
+    "status": "off",
+    "reasons": ""
+   },
+   "edition_cost_usd": 1.7456
   }
  ]
 }
