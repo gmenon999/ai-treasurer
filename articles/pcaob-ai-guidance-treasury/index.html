@@ -411,7 +411,7 @@
   <div class="art-head">
 <div class="kicker">Insights &middot; Controls and audit</div>
 <h1>Human in the Loop Alone Is Not Proof, Says New PCAOB Guidance</h1>
-<p class="dek">The PCAOB, the US audit regulator, has issued guidance for auditors of companies that use AI in financial reporting. The main message for Treasury and Finance: having a person check AI output is not, on its own, proof that the output is right. This article sets out the main facts and five tests for your reviews.</p>
+<p class="dek">The PCAOB, the US audit regulator, has issued guidance for auditors of companies that use AI in financial reporting. The message I would act on first: having a person check AI output is not, on its own, proof that the output is right. This article sets out the main facts and five tests for your reviews.</p>
 <p class="byline"><span class="who">By Gopakumar Menon, CA, CPA, CTP</span> <span><span class="sep first">&middot;</span><time datetime="2026-12-22">22 December 2026</time></span> <span><span class="sep">&middot;</span>5 min read</span></p>
 </div>
 
@@ -429,7 +429,7 @@
 <li><strong>Evidence:</strong> Good input does not guarantee good output. In one PCAOB example, the bank data is reliable but the tool matches it wrongly, so the cash reconciliation cannot be relied on.</li>
 <li><strong>Bias:</strong> Management and auditors can both trust AI output too easily because it looks polished.</li>
 </ul>
-<p>For Treasury and Finance, human review is the point to act on first. The guidance has auditors consider how the check is done. A review precise enough to catch the tool&rsquo;s likely errors can still support the audit.</p>
+<p>In my view, human review matters most for Treasury and Finance. The guidance has auditors consider how the check is done. A review precise enough to catch the tool&rsquo;s likely errors can still support the audit.</p>
 
 <h2 id="example">Example: the totals agree, but the customer is wrong</h2>
 <p>Consider a simple example. Customer A and Customer B each owe 50,000. Customer A pays, but the payment arrives with no invoice number and an unclear payer name. The AI tool matches it to Customer B&rsquo;s invoice.</p>
@@ -443,6 +443,7 @@
 </figure>
 <p>The bank balance agrees with the ledger, and total receivables are right. But Customer A gets a reminder for an invoice already paid, and nobody chases Customer B.</p>
 <p>An analyst reviews the match, finds it sensible and signs. The signature is genuine. The review had no step that could have found the mistake.</p>
+<p>A better review would stop this match. When the payer is unclear and another customer owes the same amount, a person confirms who paid before the match is accepted.</p>
 
 <h2 id="tests">Five tests for your review</h2>
 <div class="glance" style="margin-bottom:28px">
@@ -452,7 +453,7 @@
 </div>
 <p>These tests are my own, drawn from the themes in the PCAOB guidance. They are not PCAOB requirements.</p>
 <p>Your accounting system (ERP) may already match by fixed rules. These tests are for tools that use AI to make a judgement, such as a match, an account code or an explanation.</p>
-<p>Start with test 2, Errors, because it shapes the rest of the review.</p>
+<p>Start with test 2, Errors, because it shapes the rest of the review. Give one person outside the daily process the job of running these tests.</p>
 <h3 class="t2">1. Source: what does the reviewer compare the output with?</h3><p>Reading the AI&rsquo;s summary is not a check. The reviewer should go back to the bank statement, the contract or the deal confirmation. If the only document on the desk is the one the AI wrote, the reviewer is judging how well it reads.</p><h3 class="t2">2. Errors: does the reviewer know what this tool gets wrong?</h3><p>Write down the likely mistakes for each task. For a bank reconciliation, they could include:</p><ul class="dots"><li>a receipt matched to the wrong entry for the same amount</li><li>an explanation that no document supports</li><li>a difference cleared that should have stayed open</li></ul><p>Then give each mistake on the list a step in the review that would find it.</p><h3 class="t2">3. Coverage: what does nobody look at?</h3><p>If the tool clears small differences without review, change that first. A person should approve what is cleared, in batches if needed. Record who set the limit and why, and add up the total each month. Items that are small one by one can be large in total.</p><h3 class="t2">4. Change: would you know if the tool started to behave differently?</h3><p>A vendor can update the model. Someone on the team can edit the instructions. Keep a fixed set of past cases with known answers. Run it after every change, and at set dates in between, because you may not be told about every update.</p><h3 class="t2">5. Evidence: can you show the review months later?</h3><p>Keep the input, the output, the tool&rsquo;s instructions and settings, what the reviewer checked, and how each exception was closed. Save them on the day. Some AI tools can give a different answer to the same question, so running it again at year end may not recreate what your reviewer saw.</p>
 <p class="key">A review counts when it could have caught the error.</p>
 
