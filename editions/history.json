@@ -2971,7 +2971,7 @@
   },
   {
    "date": "2026-12-22",
-   "note_headline": "Tokenised cash is going mainstream, and auditors now test the AI behind reporting",
+   "note_headline": "Tokenised cash is going mainstream, and AI in reporting faces closer audit attention",
    "note_opening": "Tokenised deposits have moved from pilot to production, and AI in reporting now faces formal audit scrutiny. Hazel Network opened to all US domestic banks on 21 December, and Swift's shared ledger has 17 banks transactin",
    "items": [
     {
@@ -3051,7 +3051,7 @@
       "https://www.sec.gov/newsroom/speeches-statements/hohl-statement-responsible-use-of-super-intelligence-in-financial-reporting-the-guiding-principles-still-hold-120326"
      ],
      "beat": "regulation",
-     "summary": "In guidance issued on 14 December, the SEC's Chief Accountant confirmed management stays accountable for financial-reporting controls even when AI or 'super intelligence' systems produce the data. Entity-level, IT general and process controls must address SI risks, putting controllers on the hook.",
+     "summary": "In a statement issued on 3 December, the SEC's Chief Accountant confirmed management stays accountable for financial-reporting controls even when AI or 'super intelligence' systems produce the data. Entity-level, IT general and process controls must address SI risks, putting controllers on the hook.",
      "sources": [
       {
        "name": "SEC",
@@ -3131,12 +3131,12 @@
      ]
     },
     {
-     "headline": "PCAOB staff guidance sets how auditors test super intelligence in reporting",
+     "headline": "PCAOB staff set out considerations for auditing AI in financial reporting",
      "urls": [
       "https://pcaobus.org/news-events/news-releases/news-release-detail/pcaob-publishes-staff-guidance-for-auditors-regarding-companies--use-of-super-intelligence-in-financial-reporting"
      ],
      "beat": "reporting",
-     "summary": "The PCAOB published staff guidance in December 2026 on companies' use of super intelligence systems in financial reporting. Auditors are told to reassess risk, test SI system design and operation, and evaluate management's governance, so Finance Teams should expect sharper scrutiny of SI controls.",
+     "summary": "PCAOB staff published guidance on 17 December 2026. It adds no new rules. It covers risk assessment, which controls to test, and how to judge AI output used as evidence.",
      "sources": [
       {
        "name": "PCAOB",
