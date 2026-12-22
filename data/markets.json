@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-22T06:43:27Z",
+ "generated_utc": "2026-12-22T14:52:18Z",
  "policy": [
   {
    "bank": "Fed",
@@ -26,8 +26,8 @@
    "change_bp": 25,
    "since": "2026-12-17",
    "since_basis": "announced",
-   "checked": "2026-12-21",
-   "asof": "2026-12-21",
+   "checked": "2026-12-22",
+   "asof": "2026-12-22",
    "since_effective": "2026-12-23",
    "stale": false
   },
@@ -92,9 +92,9 @@
  "money": [
   {
    "name": "SOFR",
-   "value": "4.18%",
-   "change_bp": 1,
-   "asof": "2026-12-18",
+   "value": "4.17%",
+   "change_bp": -1,
+   "asof": "2026-12-21",
    "source_name": "Federal Reserve Bank of New York",
    "source_url": "https://www.newyorkfed.org/markets/reference-rates/sofr",
    "id": "sofr",
@@ -104,7 +104,7 @@
    "name": "Fed funds effective",
    "value": "4.14%",
    "change_bp": 0,
-   "asof": "2026-12-18",
+   "asof": "2026-12-21",
    "source_name": "Federal Reserve Bank of New York",
    "source_url": "https://www.newyorkfed.org/markets/reference-rates/effr",
    "id": "effr",
@@ -216,6 +216,6 @@
  "notes": "Figures as published by the sources shown, on the dates shown. The Qatari riyal is pegged at QAR 3.64 per USD. Not live market data and not investment advice.",
  "errors": [
   "estr: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=30)",
-  "ecb: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=30)"
+  "market history estr: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=30)"
  ]
 }

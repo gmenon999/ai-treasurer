@@ -138,7 +138,7 @@
   }
  ],
  "qatar": {
-  "asof": "2026-12-21",
+  "asof": "2026-12-22",
   "head": "QCB deposit rate 4.35% sits above SOFR and the top of the Fed range",
   "rates": [
    {
@@ -171,9 +171,9 @@
    {
     "id": "sofr",
     "label": "SOFR",
-    "value": 4.18,
+    "value": 4.17,
     "group": "usd",
-    "asof": "2026-12-18",
+    "asof": "2026-12-21",
     "source_name": "Federal Reserve Bank of New York",
     "source_url": "https://www.newyorkfed.org/markets/reference-rates/sofr"
    },
@@ -192,26 +192,26 @@
    {
     "id": "idx",
     "label": "QE Index close",
-    "value": "10,486.87",
-    "asof": "2026-12-21",
-    "source_name": "The Peninsula, close, day change and market cap 21 Dec 2026",
-    "source_url": "https://thepeninsulaqatar.com/article/21/12/2026/qse-index-closes-higher-39"
+    "value": "10,466.54",
+    "asof": "2026-12-22",
+    "source_name": "QNA via Al Sharq (Arabic), close, day change and market cap 22 Dec 2026",
+    "source_url": "https://al-sharq.com/article/22/12/2026/%D9%85%D8%A4%D8%B4%D8%B1-%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D9%82%D8%B7%D8%B1-%D9%8A%D8%BA%D9%84%D9%82-%D8%AA%D8%AF%D8%A7%D9%88%D9%84%D8%A7%D8%AA%D9%87-%D9%85%D9%86%D8%AE%D9%81%D8%B6%D8%A7-140"
    },
    {
     "id": "chg",
     "label": "Day change",
-    "value": "+0.11%",
-    "asof": "2026-12-21",
-    "source_name": "The Peninsula, close, day change and market cap 21 Dec 2026",
-    "source_url": "https://thepeninsulaqatar.com/article/21/12/2026/qse-index-closes-higher-39"
+    "value": "-0.19%",
+    "asof": "2026-12-22",
+    "source_name": "QNA via Al Sharq (Arabic), close, day change and market cap 22 Dec 2026",
+    "source_url": "https://al-sharq.com/article/22/12/2026/%D9%85%D8%A4%D8%B4%D8%B1-%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D9%82%D8%B7%D8%B1-%D9%8A%D8%BA%D9%84%D9%82-%D8%AA%D8%AF%D8%A7%D9%88%D9%84%D8%A7%D8%AA%D9%87-%D9%85%D9%86%D8%AE%D9%81%D8%B6%D8%A7-140"
    },
    {
     "id": "cap",
     "label": "Market capitalisation",
-    "value": "QR 638.6bn",
-    "asof": "2026-12-21",
-    "source_name": "The Peninsula, close, day change and market cap 21 Dec 2026",
-    "source_url": "https://thepeninsulaqatar.com/article/21/12/2026/qse-index-closes-higher-39"
+    "value": "QR 636.2bn",
+    "asof": "2026-12-22",
+    "source_name": "QNA via Al Sharq (Arabic), close, day change and market cap 22 Dec 2026",
+    "source_url": "https://al-sharq.com/article/22/12/2026/%D9%85%D8%A4%D8%B4%D8%B1-%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D9%82%D8%B7%D8%B1-%D9%8A%D8%BA%D9%84%D9%82-%D8%AA%D8%AF%D8%A7%D9%88%D9%84%D8%A7%D8%AA%D9%87-%D9%85%D9%86%D8%AE%D9%81%D8%B6%D8%A7-140"
    }
   ],
   "turnover": [],
