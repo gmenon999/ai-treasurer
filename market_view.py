@@ -161,6 +161,9 @@ _CHEAP = re.compile(r"\b(?:cheaper|cost less|costs less|less expensive|lower (?:
 # 'Dollar payments cost more for euro budgets' looks at the dollar from a non dollar budget: the direction flips.
 _FLIP = re.compile(r"\bdollar (?:payments|payables|bills|invoices|costs|imports|debt)\b[^.;]*\b(?:budgets?|based|earners?|"
                    r"revenues?|incomes?|companies|firms|subsidiaries)\b", re.I)
+# 'Euro funding costs rise' is about interest, not the riyal cost of paying a euro bill: not a payment direction.
+_RATE_COST = re.compile(r"\b(?:funding|borrowing|interest|financing|debt|loan|credit|hedg\w*|deposit|carry)\s+(?:costs?|rates?)\b", re.I)
+_PAY_WORD = re.compile(r"\b(?:payments?|payables?|bills?|invoices?|imports?|suppliers?)\b", re.I)
 _CLAUSE = re.compile(r"[.;:]\s+|\s*,\s*(?:and|but|while|whereas|though)\s+|\s+(?:but|while|whereas)\s+", re.I)
 
 
@@ -171,6 +174,8 @@ def direction_check(t, dirs):
     for cl in _CLAUSE.split(t or ""):
         dear, cheap = bool(_DEAR.search(cl)), bool(_CHEAP.search(cl))
         if dear == cheap:  # neither, or both in one clause: nothing to test
+            continue
+        if _RATE_COST.search(cl) and not _PAY_WORD.search(cl):  # interest cost, not payment cost
             continue
         said = "dearer" if dear else "cheaper"
         flip = bool(_FLIP.search(cl))
@@ -476,7 +481,7 @@ def shape_hl(data, cands):
     return out
 
 
-def prompt(fx, date_human, fixes=None, cands=None):
+def prompt(fx, date_human, fixes=None, cands=None, prev=None):
     lst = "\n".join("[%s] %s" % (k, v["text"]) for k, v in fx.items())
     p = ("You write the top of the Markets page for The AI Treasurer, read by CFOs and group treasurers, many in the "
          "Gulf. Today is %s. Use ONLY the facts below. Every figure you write must appear in a fact exactly as written "
@@ -498,7 +503,8 @@ def prompt(fx, date_human, fixes=None, cands=None):
          "check, list, compare, move, confirm) and pts = exactly 3 short supporting points (6 to 24 words each, at "
          "least one with a figure from the facts). Views:\n"
          "   cash = a company holding surplus cash;\n"
-         "   exp = an energy exporter earning dollars from crude or gas;\n"
+         "   exp = an energy exporter earning dollars from crude (the facts give Brent only: never mention gas, gas "
+         "prices or gas revenue);\n"
          "   imp = an energy importer paying for fuel and imports in foreign currency.\n"
          "4. notes: currencies = 12 to 34 words (never more than 40) for the Currencies panel: what the moves against the dollar mean for "
          "the riyal cost of payments in each currency, with figures; payments = 12 to 34 words (never more than 40) for 'Foreign payments' "
@@ -507,6 +513,11 @@ def prompt(fx, date_human, fixes=None, cands=None):
          "makes payments in it CHEAPER in riyal; a currency UP against the dollar makes them DEARER. Copy the direction "
          "from the [fxdir_...] facts, never work it out yourself, and write it from the riyal view (for example 'EUR "
          "payments got cheaper in riyal'), not from a euro or sterling budget.\n"
+         "CONSEQUENCES: state only what follows directly from a fact (a rate move changes funding cost and deposit "
+         "income; a currency move changes the riyal cost of payments in it; a Brent move changes crude export "
+         "revenue). Never add a link the facts do not give: no gas, no fuel bills or pass through, no budget "
+         "assumptions, no claims about what a budget or forecast uses.\n"
+         "LENGTH: the check rejects any line over its word limit, so aim for the middle of each range.\n"
          "RULES: commentary, not a forecast. Never recommend a named product, a trade, or buying or selling a security. "
          "Not investment advice. Neutral about every central bank; nothing negative toward Qatar, QatarEnergy or Woqod "
          "(the QCB and the riyal peg may be mentioned factually). Brand voice, no personal name. No dashes or hyphens "
@@ -518,6 +529,9 @@ def prompt(fx, date_human, fixes=None, cands=None):
     p = p.replace("@@HL@@", hl_prompt(cands))
     if fixes:
         p += "\n\nYOUR PREVIOUS DRAFT FAILED THE CHECK: %s. Fix every problem." % fixes
+    if prev:
+        p += ("\n\nYOUR PREVIOUS DRAFT (JSON):\n%s\nRewrite ONLY the lines named as failing above. Copy every other "
+              "line exactly as it is; they passed and are kept as they are." % json.dumps(prev, ensure_ascii=False))
     return p
 
 
@@ -625,6 +639,74 @@ def model_check(v, fx):
     return fails
 
 
+def _get(v, label):
+    return dict(texts(v)).get(label)
+
+
+def _set(v, label, t):
+    """Write one line back by its texts() label."""
+    w = label.split()
+    if label == "headline":
+        v["headline"] = t
+    elif w[0] == "row":
+        v["rows"][w[1]] = t
+    elif w[0] == "note":
+        v.setdefault("notes", {})[w[1]] = t
+    elif w[0] == "highlight":
+        i = int(w[1]) - 1
+        if i < len(v.get("highlights") or []):
+            v["highlights"][i][w[2]] = t
+    elif w[0] in PROFILES and w[1] == "action":
+        v["profiles"][w[0]]["a"] = t
+    elif w[0] in PROFILES and w[1] == "point":
+        pts = v["profiles"][w[0]]["pts"]
+        i = int(w[2]) - 1
+        if i < len(pts):
+            pts[i] = t
+
+
+def failed_labels(v, problems):
+    """Labels of the lines named in the problems; a profile with the wrong number of points fails as a whole."""
+    labels = [label for label, _ in texts(v)]
+    bad = set()
+    for p in problems:
+        p = re.sub(r"^(?:local figure and wording check|independent checker model): ", "", p)
+        for k in PROFILES:
+            if p.startswith(k + " needs"):
+                bad |= {x for x in labels if x.split()[0] == k}
+        for x in sorted(labels, key=len, reverse=True):
+            if p.startswith(x + " ") or p.startswith(x + ":"):
+                bad.add(x)
+                break
+        else:
+            if not any(p.startswith(k + " needs") for k in PROFILES):
+                return None  # a problem not tied to one line: redraft everything
+    return bad
+
+
+def merge(prev, new, bad):
+    """Keep every line of prev that passed; take only the failing lines from new."""
+    if not prev or bad is None:
+        return new
+    for k in PROFILES:
+        if len(prev["profiles"][k]["pts"]) != 3 or len(new["profiles"][k]["pts"]) != 3:
+            bad = bad | {x for x, _ in texts(prev) if x.split()[0] == k}
+    out = json.loads(json.dumps(prev))
+    for k in PROFILES:
+        if any(x.split()[0] == k for x in bad):
+            if len(new["profiles"][k]["pts"]) != len(prev["profiles"][k]["pts"]):
+                out["profiles"][k]["pts"] = list(new["profiles"][k]["pts"])
+    for label, _ in texts(out):
+        if label in bad:
+            t = _get(new, label)
+            if t is not None:
+                _set(out, label, t)
+    return out
+
+
+DRAFTS = 3  # owner, 23 Dec 2026: the 4 AM run must publish; redrafts change only the failing lines
+
+
 def build(date_human, cands=None, extra=None):
     fx = facts()
     fx.update(extra or {})
@@ -632,8 +714,11 @@ def build(date_human, cands=None, extra=None):
         raise ValueError("too few market facts (%d)" % len(fx))
     fixes = None
     problems = []
-    for attempt in range(1, 3):  # one redraft at most, to keep the daily cost low
-        raw = g._ask(prompt(fx, date_human, fixes, cands), DRAFT_MODEL, max_tokens=8000, search=False)
+    prev = None   # last well formed draft
+    bad = None    # its failing lines
+    for attempt in range(1, DRAFTS + 1):
+        raw = g._ask(prompt(fx, date_human, fixes, cands, prev if bad is not None else None), DRAFT_MODEL,
+                     max_tokens=8000, search=False)
         try:
             data = g._json(raw, "markets top")
         except ValueError:
@@ -641,7 +726,7 @@ def build(date_human, cands=None, extra=None):
         if not isinstance(data, dict):
             problems = ["the draft reply was not valid JSON (%d characters; cut off or malformed)" % len(raw or "")]
         else:
-            v = shape(data, cands)
+            v = merge(prev, shape(data, cands), bad)
             problems = local_check(v, fx)
             stage = "local figure and wording check"
             if not problems:
@@ -650,7 +735,8 @@ def build(date_human, cands=None, extra=None):
             if not problems:
                 return v, []
             problems = ["%s: %s" % (stage, x) for x in problems]
-        print("markets top: draft %d of 2 failed (%d problem%s):" % (attempt, len(problems), "" if len(problems) == 1 else "s"))
+            prev, bad = v, failed_labels(v, problems)
+        print("markets top: draft %d of %d failed (%d problem%s):" % (attempt, DRAFTS, len(problems), "" if len(problems) == 1 else "s"))
         for x in problems:
             print("  - " + x[:400])
         fixes = "; ".join(problems)[:3000]
@@ -746,6 +832,26 @@ def main():
             assert direction_check(t, dd), "direction check missed an inverted line: " + t
         for t in good:
             assert not direction_check(t, dd), "direction check rejected a correct line: %s (%s)" % (t, direction_check(t, dd))
+        assert not direction_check("Euro funding costs rise and euro deposit income improves.", {"EUR": "cheaper"}), \
+            "an interest cost is not a payment cost (23 Dec 2026)"
+        assert direction_check("Euro funding costs rise, so euro payments cost more.", {"EUR": "cheaper"}), \
+            "a payment line beside an interest cost must still be checked"
+        # redraft keeps the lines that passed (owner, 23 Dec 2026)
+        va = {"headline": "A", "rows": {k: "r" + k for k in ROWS}, "notes": {k: "n" + k for k in NOTES},
+              "profiles": {k: {"a": "a" + k, "pts": ["p1", "p2", "p3"]} for k in PROFILES},
+              "highlights": [{"headline": "h1", "why": "w1"}, {"headline": "h2", "why": "w2"}]}
+        vb = json.loads(json.dumps(va))
+        vb["profiles"]["exp"]["a"], vb["profiles"]["cash"]["a"] = "Bexp", "Bcash"
+        vb["highlights"][0]["why"], vb["highlights"][1]["why"] = "W1", "W2"
+        vb["rows"]["rates"] = "Rrates"
+        bd = failed_labels(va, ["independent checker model: exp action: invented gas link",
+                                "local figure and wording check: highlight 2 why direction: wrong"])
+        assert bd == {"exp action", "highlight 2 why"}, "failing lines not found: %s" % bd
+        mg = merge(va, vb, bd)
+        assert mg["profiles"]["exp"]["a"] == vb["profiles"]["exp"]["a"] and mg["highlights"][1]["why"] == "W2", "fix not taken"
+        assert mg["profiles"]["cash"]["a"] == "acash" and mg["highlights"][0]["why"] == "w1" and mg["rows"] == va["rows"], "passing line changed"
+        assert failed_labels(va, ["the draft reply was not valid JSON"]) is None, "an unplaced problem must redraft all"
+        assert failed_labels(va, ["local figure and wording check: imp needs exactly 3 points"]) >= {"imp action", "imp point 1"}
         assert direction_check("Yen payments got cheaper in riyal.", {"JPY": "dearer"}), "dearer case missed"
         assert not direction_check("Yen payments got cheaper in riyal.", {"JPY": "cheaper"}), "cheaper case rejected"
         for k, x in fx_directions(d.date()).items():
@@ -787,7 +893,7 @@ def main():
         return declined("Stopped by an error: %s: %s" % (type(e).__name__, str(e)[:400]))
     print("markets top: cost $%.4f" % (g.COST["usd"] - start))
     if not v:
-        return declined("Both drafts failed the checks: " + "; ".join(problems)[:700])
+        return declined("All %d drafts failed the checks: " % DRAFTS + "" + "; ".join(problems)[:700])
     try:
         mk_asof = json.load(open(g.MARKETS_JSON, encoding="utf-8")).get("generated_utc")
     except Exception:
