@@ -85,7 +85,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git checkout -B preview-takes
           git add -A
-          git add -f build.log
+          git add -f build.log 2>/dev/null || true
           git commit -m "Preview build $(date -u +'%d %B %Y %H:%M UTC')" || true
           git push -f origin preview-takes
       - name: Commit and push
