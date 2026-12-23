@@ -68,7 +68,7 @@ jobs:
       - name: Refresh the Markets headline, summary and actions (writes only text that passes both checks; never blocks the briefing)
         if: ${{ github.event.inputs.takes_only != 'true' }}
         continue-on-error: true
-        timeout-minutes: 5
+        timeout-minutes: 8
         env:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
           BRIEF_MK2_VIEW: ${{ vars.BRIEF_MK2_VIEW }}
