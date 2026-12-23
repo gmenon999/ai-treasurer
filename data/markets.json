@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-23T13:45:58Z",
+ "generated_utc": "2026-12-23T14:52:42Z",
  "policy": [
   {
    "bank": "Fed",
@@ -104,7 +104,7 @@
    "name": "Fed funds effective",
    "value": "4.14%",
    "change_bp": 0,
-   "asof": "2026-12-21",
+   "asof": "2026-12-22",
    "source_name": "Federal Reserve Bank of New York",
    "source_url": "https://www.newyorkfed.org/markets/reference-rates/effr",
    "id": "effr",
@@ -214,7 +214,5 @@
   }
  ],
  "notes": "Figures as published by the sources shown, on the dates shown. The Qatari riyal is pegged at QAR 3.64 per USD. Not live market data and not investment advice.",
- "errors": [
-  "market history estr: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=30)"
- ]
+ "errors": []
 }

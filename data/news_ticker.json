@@ -1,6 +1,13 @@
 {
- "checked_utc": "2026-12-23T13:46:35Z",
+ "checked_utc": "2026-12-23T14:53:07Z",
  "items": [
+  {
+   "source": "Qatar equities",
+   "title": "QE index closes up 0.16% at 10,483.21",
+   "url": "https://thepeninsulaqatar.com/article/23/12/2026/qse-index-closes-higher-40",
+   "date": "2026-12-23",
+   "own": true
+  },
   {
    "source": "US Bureau of Economic Analysis",
    "title": "Personal Income and Outlays, November 2026",
@@ -31,13 +38,6 @@
    "source": "Currencies",
    "title": "USD/INR up 0.45% to 92.79",
    "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
-   "date": "2026-12-22",
-   "own": true
-  },
-  {
-   "source": "Qatar equities",
-   "title": "QE index closes down 0.19% at 10,466.54",
-   "url": "https://al-sharq.com/article/22/12/2026/%D9%85%D8%A4%D8%B4%D8%B1-%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D9%82%D8%B7%D8%B1-%D9%8A%D8%BA%D9%84%D9%82-%D8%AA%D8%AF%D8%A7%D9%88%D9%84%D8%A7%D8%AA%D9%87-%D9%85%D9%86%D8%AE%D9%81%D8%B6%D8%A7-140",
    "date": "2026-12-22",
    "own": true
   },
