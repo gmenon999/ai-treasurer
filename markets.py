@@ -532,6 +532,17 @@ def _num(s):
     return float(str(s).replace("%", "").strip())
 
 
+def visible(d):
+    """markets.json without the fields a reader never sees change on their own."""
+    def strip(o):
+        if isinstance(o, dict):
+            return {k: strip(v) for k, v in o.items() if k not in ("checked",)}
+        if isinstance(o, list):
+            return [strip(v) for v in o]
+        return o
+    return strip({k: v for k, v in d.items() if k not in ("generated_utc", "errors")})
+
+
 def main():
     os.makedirs(DATA, exist_ok=True)
     doc = build()
@@ -569,13 +580,20 @@ def main():
             json.dump(mh, open(MKT_HIST + ".tmp", "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
             os.replace(MKT_HIST + ".tmp", MKT_HIST)
             print("market_history.json written: %d series" % len(mh["series"]))
-    # only rewrite when something other than the run timestamp changed (avoids empty deploys)
+    # Only rewrite when a reader-visible figure changed: every push to main is a Netlify deploy (~15 credits).
+    # Ignored: the run timestamp, the source-error list and "checked" stamps (owner, 24 Dec 2026).
+    # Heartbeat: if the published file is over 20 hours old, write anyway so "Last refreshed" and the
+    # 30-hour freshness checks never go stale on a quiet weekend, and persistent source errors still surface.
     if os.path.exists(OUT):
         try:
             old = json.load(open(OUT, encoding="utf-8"))
-            if {k: v for k, v in old.items() if k != "generated_utc"} == {k: v for k, v in doc.items() if k != "generated_utc"}:
-                print("markets: no change since last run; file left as is.")
-                return
+            if visible(old) == visible(doc):
+                prev = datetime.datetime.strptime(old.get("generated_utc", ""), "%Y-%m-%dT%H:%M:%SZ")
+                age_h = (datetime.datetime.utcnow() - prev).total_seconds() / 3600
+                if age_h < 20:
+                    print("markets: no reader-visible change (file %.1f h old); file left as is." % age_h)
+                    return
+                print("markets: no reader-visible change, but file is %.1f h old; heartbeat write." % age_h)
         except Exception:
             pass
     tmp = OUT + ".tmp"
