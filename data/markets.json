@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-24T14:52:27Z",
+ "generated_utc": "2026-12-24T18:43:55Z",
  "policy": [
   {
    "bank": "Fed",
@@ -154,9 +154,9 @@
  "fx": [
   {
    "name": "EUR/USD",
-   "value": "1.0678",
-   "change_pct": -0.11,
-   "asof": "2026-12-23",
+   "value": "1.0695",
+   "change_pct": 0.16,
+   "asof": "2026-12-24",
    "source_name": "ECB reference rates (USD crosses derived)",
    "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
    "id": "eurusd",
@@ -164,9 +164,9 @@
   },
   {
    "name": "GBP/USD",
-   "value": "1.2762",
-   "change_pct": -0.19,
-   "asof": "2026-12-23",
+   "value": "1.2775",
+   "change_pct": 0.1,
+   "asof": "2026-12-24",
    "source_name": "ECB reference rates (USD crosses derived)",
    "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
    "id": "gbpusd",
@@ -174,9 +174,9 @@
   },
   {
    "name": "USD/JPY",
-   "value": "161.76",
-   "change_pct": 0.05,
-   "asof": "2026-12-23",
+   "value": "161.95",
+   "change_pct": 0.12,
+   "asof": "2026-12-24",
    "source_name": "ECB reference rates (USD crosses derived)",
    "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
    "id": "usdjpy",
@@ -184,9 +184,9 @@
   },
   {
    "name": "USD/INR",
-   "value": "92.85",
-   "change_pct": 0.06,
-   "asof": "2026-12-23",
+   "value": "92.89",
+   "change_pct": 0.05,
+   "asof": "2026-12-24",
    "source_name": "ECB reference rates (USD crosses derived)",
    "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
    "id": "usdinr",
@@ -194,9 +194,9 @@
   },
   {
    "name": "USD/CNY",
-   "value": "6.7030",
-   "change_pct": -0.05,
-   "asof": "2026-12-23",
+   "value": "6.6791",
+   "change_pct": -0.36,
+   "asof": "2026-12-24",
    "source_name": "ECB reference rates (USD crosses derived)",
    "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
    "id": "usdcny",
@@ -204,9 +204,9 @@
   },
   {
    "name": "AUD/USD",
-   "value": "0.6496",
-   "change_pct": 0.02,
-   "asof": "2026-12-23",
+   "value": "0.6517",
+   "change_pct": 0.31,
+   "asof": "2026-12-24",
    "source_name": "ECB reference rates (USD crosses derived)",
    "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
    "id": "audusd",
@@ -214,7 +214,5 @@
   }
  ],
  "notes": "Figures as published by the sources shown, on the dates shown. The Qatari riyal is pegged at QAR 3.64 per USD. Not live market data and not investment advice.",
- "errors": [
-  "market history estr: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=30)"
- ]
+ "errors": []
 }
