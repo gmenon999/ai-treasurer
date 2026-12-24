@@ -1,6 +1,13 @@
 {
- "checked_utc": "2026-12-23T20:40:39Z",
+ "checked_utc": "2026-12-24T01:07:38Z",
  "items": [
+  {
+   "source": "Rates",
+   "title": "US Treasury 10 year yield up 1 bp to 5.03%",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
+   "date": "2026-12-23",
+   "own": true
+  },
   {
    "source": "Currencies",
    "title": "EUR/USD down 0.11% to 1.0678",
@@ -33,13 +40,6 @@
    "title": "GDP, (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income, 3rd Quarter 2026",
    "url": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
    "date": "2026-12-23"
-  },
-  {
-   "source": "Rates",
-   "title": "US Treasury 10 year yield unchanged at 5.02%",
-   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
-   "date": "2026-12-22",
-   "own": true
   },
   {
    "source": "UK Office for National Statistics",

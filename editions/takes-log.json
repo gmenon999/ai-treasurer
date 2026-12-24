@@ -1,23 +1,6 @@
 {
  "days": [
   {
-   "date": "2026-10-15",
-   "items": [
-    {
-     "headline": "(all)",
-     "status": "error",
-     "reasons": "takes: no JSON in model response"
-    }
-   ],
-   "cost_usd": 0.2558,
-   "market_view": {
-    "status": "published",
-    "reasons": "",
-    "cost_usd": 0.2559
-   },
-   "edition_cost_usd": 1.1017
-  },
-  {
    "date": "2026-10-17",
    "items": [
     {
@@ -4037,6 +4020,74 @@
     "reasons": ""
    },
    "edition_cost_usd": 1.5217
+  },
+  {
+   "date": "2026-12-24",
+   "items": [
+    {
+     "headline": "OpenAI and PwC partner to build supervised AI agents for CFOs",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "Unstructured postal addresses now rejected on CBPR+ cross-border payments",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "JPMorgan upgrades receivables platform to release trapped working capital",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "Santander starts 24/7 instant cross-border payments via Iberpay One-Leg Out",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "45% of CFOs rank AI governance and security as top 2027 priority",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "Lloyds opens corporate wallet for tokenised deposits on public blockchain",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "Real-time balances top treasurers' banking wish list at 27%",
+     "status": "published",
+     "lens": "Payments & operations"
+    },
+    {
+     "headline": "Foreign pension funds and insurers keep FX hedge ratios low",
+     "status": "dropped",
+     "lens": "Risk",
+     "reasons": "copies wording from the source or summary"
+    },
+    {
+     "headline": "Dollar index reaches 21-month high as USD/JPY breaks through 162",
+     "status": "published",
+     "lens": "Risk"
+    },
+    {
+     "headline": "FATF puts US in enhanced follow-up over beneficial ownership gaps",
+     "status": "published",
+     "lens": "Regulation & compliance"
+    },
+    {
+     "headline": "IASB moves to require lessees to disclose total lease cash outflows",
+     "status": "dropped",
+     "lens": "Accounting & reporting",
+     "reasons": "no verdict from checker"
+    }
+   ],
+   "cost_usd": 0.2372,
+   "market_view": {
+    "status": "off",
+    "reasons": ""
+   },
+   "edition_cost_usd": 1.08
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-23T20:40:33Z",
+ "generated_utc": "2026-12-24T01:01:24Z",
  "policy": [
   {
    "bank": "Fed",
@@ -11,8 +11,8 @@
    "change_bp": 25,
    "since": "2026-12-09",
    "since_basis": "announced",
-   "checked": "2026-12-23",
-   "asof": "2026-12-23",
+   "checked": "2026-12-24",
+   "asof": "2026-12-24",
    "since_effective": "2026-12-10",
    "stale": false
   },
@@ -41,8 +41,8 @@
    "change_bp": 25,
    "since": "2026-11-05",
    "since_basis": "announced",
-   "checked": "2026-12-23",
-   "asof": "2026-12-23",
+   "checked": "2026-12-24",
+   "asof": "2026-12-24",
    "stale": false
   },
   {
@@ -122,9 +122,9 @@
   },
   {
    "name": "US Treasury 3M",
-   "value": "4.45%",
-   "change_bp": 0,
-   "asof": "2026-12-22",
+   "value": "4.46%",
+   "change_bp": 1,
+   "asof": "2026-12-23",
    "source_name": "US Treasury",
    "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
    "id": "ust3m",
@@ -132,9 +132,9 @@
   },
   {
    "name": "US Treasury 2Y",
-   "value": "4.85%",
-   "change_bp": -1,
-   "asof": "2026-12-22",
+   "value": "4.86%",
+   "change_bp": 1,
+   "asof": "2026-12-23",
    "source_name": "US Treasury",
    "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
    "id": "ust2y",
@@ -142,9 +142,9 @@
   },
   {
    "name": "US Treasury 10Y",
-   "value": "5.02%",
-   "change_bp": 0,
-   "asof": "2026-12-22",
+   "value": "5.03%",
+   "change_bp": 1,
+   "asof": "2026-12-23",
    "source_name": "US Treasury",
    "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
    "id": "ust10y",
@@ -214,5 +214,7 @@
   }
  ],
  "notes": "Figures as published by the sources shown, on the dates shown. The Qatari riyal is pegged at QAR 3.64 per USD. Not live market data and not investment advice.",
- "errors": []
+ "errors": [
+  "ecb: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=30)"
+ ]
 }

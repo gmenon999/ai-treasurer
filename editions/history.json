@@ -1,206 +1,6 @@
 {
  "days": [
   {
-   "date": "2026-12-09",
-   "note_headline": "Auditable evidence, not policy documents, now decides whether Finance can trust its agents",
-   "note_opening": "Evidence is becoming the price of automation across Treasury and Finance. At Noah, Catena's governance layer keeps every agent-driven settlement attributable, under permissions agents cannot override. SEC Chief Accountan",
-   "items": [
-    {
-     "headline": "Noah deploys Catena governance layer to let AI agents settle within policy limits",
-     "urls": [
-      "https://noah.com/blog/noah-agentic-finance-platform"
-     ],
-     "beat": "ai_agentic",
-     "summary": "Noah has deployed Catena's governance layer so AI agents can automate Treasury settlements and reconciliation inside human-controlled policy limits. Each action stays attributable and bound by deterministic permissions agents cannot override, giving Treasury an auditable route to agentic automation.",
-     "sources": [
-      {
-       "name": "Noah Blog",
-       "url": "https://noah.com/blog/noah-agentic-finance-platform"
-      }
-     ]
-    },
-    {
-     "headline": "Deutsche Bank launches 24/7 Balance API for live ERP and Treasury balances",
-     "urls": [
-      "https://developer.db.com/products/balance-api"
-     ],
-     "beat": "treasury_tech",
-     "summary": "Deutsche Bank deployed its 24/7 Balance API on 24 November, feeding live account balances and transaction data into ERP and Treasury systems through a secure JSON-based interface. Treasurers can automate liquidity management without waiting for batch files or delayed reports.",
-     "sources": [
-      {
-       "name": "Deutsche Bank Developer Portal",
-       "url": "https://developer.db.com/products/balance-api"
-      }
-     ]
-    },
-    {
-     "headline": "HKMA launches 7-day offshore yuan tender offering 10 billion yuan weekly",
-     "urls": [
-      "https://www.thestandard.com.hk/finance/article/350654/HKMA-introduces-offshore-yuan-7-day-liquidity-tender-facility",
-      "https://www.mas.gov.sg/news/media-releases/2026/singapore-and-china-strengthen-financial-cooperation-with-new-rmb-initiatives"
-     ],
-     "beat": "cash",
-     "summary": "On 7 December 2026 the HKMA opened a 7-day offshore yuan liquidity tender offering 10 billion yuan weekly to authorised institutions. It mirrors facilities developed by Singapore's MAS and China's central bank, widening RMB funding for regional working capital and trade financing.",
-     "sources": [
-      {
-       "name": "The Standard Hong Kong",
-       "url": "https://www.thestandard.com.hk/finance/article/350654/HKMA-introduces-offshore-yuan-7-day-liquidity-tender-facility"
-      },
-      {
-       "name": "Monetary Authority of Singapore",
-       "url": "https://www.mas.gov.sg/news/media-releases/2026/singapore-and-china-strengthen-financial-cooperation-with-new-rmb-initiatives"
-      }
-     ]
-    },
-    {
-     "headline": "Payments Canada's Real-Time Rail brings 24/7/365 ISO 20022 instant payments in Q4 2026",
-     "urls": [
-      "https://www.ffspotlight.com/news/canada-launches-the-real-time-rail-bringing-24-7-payment-infrastructure-to-the-n-30a5bc53"
-     ],
-     "beat": "payments",
-     "summary": "Payments Canada's Real-Time Rail, launching in Q4 2026, runs on the ISO 20022 messaging standard for data-rich instant payments available 24/7/365. Organisations gain sharper cash-flow visibility and automated reconciliation, but Treasury must be ready to monitor accounts around the clock.",
-     "sources": [
-      {
-       "name": "Payments Canada / FF Spotlight",
-       "url": "https://www.ffspotlight.com/news/canada-launches-the-real-time-rail-bringing-24-7-payment-infrastructure-to-the-n-30a5bc53"
-      }
-     ]
-    },
-    {
-     "headline": "SEC Chief Accountant Kurt Hohl keeps human judgement central to AI reporting controls",
-     "urls": [
-      "https://www.sec.gov/newsroom/speeches-statements/hohl-statement-responsible-use-of-super-intelligence-in-financial-reporting-the-guiding-principles-still-hold-120326"
-     ],
-     "beat": "regulation",
-     "summary": "SEC Chief Accountant Kurt Hohl said management must design controls at precision levels that prevent material misstatements, with human involvement central to super-intelligence risks. Companies must archive model inputs, outputs and evidence of human review in real time, raising Finance's evidence burden.",
-     "sources": [
-      {
-       "name": "SEC Newsroom",
-       "url": "https://www.sec.gov/newsroom/speeches-statements/hohl-statement-responsible-use-of-super-intelligence-in-financial-reporting-the-guiding-principles-still-hold-120326"
-      }
-     ]
-    },
-    {
-     "headline": "Dollar index tops 104.5 as markets price near-certain 25bp Fed hike",
-     "urls": [
-      "https://www.mufgresearch.com/fx/monthly-foreign-exchange-outlook-december-2026/"
-     ],
-     "beat": "risk",
-     "summary": "Ahead of the 9 December FOMC decision, derivatives priced a near-certain 25bp rise, lifting the dollar to 19-month highs above 104.5. Wider rate differentials raise corporate hedging costs, while year-end positioning and profit-taking could test the rally.",
-     "sources": [
-      {
-       "name": "MUFG Research",
-       "url": "https://www.mufgresearch.com/fx/monthly-foreign-exchange-outlook-december-2026/"
-      }
-     ]
-    },
-    {
-     "headline": "Widening rate differentials push up carry and hedging costs into 2027",
-     "urls": [
-      "https://www.marex.com/news/2026/12/fx-market-outlook-2027-desk-view-podcast"
-     ],
-     "beat": "risk",
-     "summary": "Wider interest-rate differentials are changing the cost of carrying and hedging currency exposure as multinational treasurers head into 2027. Corporates face pressure to reassess FX overlay programmes and working-capital hedges, testing whether current hedge policies still fit the cost of protection.",
-     "sources": [
-      {
-       "name": "Marex",
-       "url": "https://www.marex.com/news/2026/12/fx-market-outlook-2027-desk-view-podcast"
-      }
-     ]
-    },
-    {
-     "headline": "FCA roadmap moves CHAPS opening to 01:30 from September 2027",
-     "urls": [
-      "https://www.fca.org.uk/publication/corporate/tokenisation-roadmap-our-plan-wholesale-markets.pdf"
-     ],
-     "beat": "digital",
-     "summary": "The FCA's December 2026 tokenisation roadmap sets a September 2027 early-morning extension, moving the CHAPS start to 01:30 from 06:00. Longer settlement windows will support tokenised payments, digital asset transactions and always-on wholesale markets, reshaping UK cut-off planning for Treasury.",
-     "sources": [
-      {
-       "name": "Financial Conduct Authority",
-       "url": "https://www.fca.org.uk/publication/corporate/tokenisation-roadmap-our-plan-wholesale-markets.pdf"
-      }
-     ]
-    },
-    {
-     "headline": "Federal Reserve lifts funds rate 25 basis points to 4.00%-4.25%",
-     "urls": [
-      "https://ceoeconomy.com/article/fed-hikes-rates-a-quarter-point-to-4-00-4-25-new-chair-warsh-pledges-f",
-      "https://finance.yahoo.com/economy/live/fed-meeting-live-updates-federal-reserve-meets-for-final-interest-rate-decision-of-2026-with-dot-plot-in-focus-153511028.html"
-     ],
-     "beat": "markets_macro",
-     "summary": "On 9 December the Federal Reserve raised its benchmark funds rate by 25 basis points to 4.00%-4.25%, and new Chair Kevin Warsh pledged a timelier return to 2% inflation. The dollar index hit 21-month highs above 105 on hike expectations.",
-     "sources": [
-      {
-       "name": "CEO Economy",
-       "url": "https://ceoeconomy.com/article/fed-hikes-rates-a-quarter-point-to-4-00-4-25-new-chair-warsh-pledges-f"
-      },
-      {
-       "name": "Yahoo Finance",
-       "url": "https://finance.yahoo.com/economy/live/fed-meeting-live-updates-federal-reserve-meets-for-final-interest-rate-decision-of-2026-with-dot-plot-in-focus-153511028.html"
-      }
-     ]
-    },
-    {
-     "headline": "US 10-year yield holds at 5.01% as dollar index nears 21-month peak",
-     "urls": [
-      "https://fedgazette.com/10-year-treasury-yield/",
-      "https://kalshi.com/markets/kxusdx/x/kxusdx-26"
-     ],
-     "beat": "markets_macro",
-     "summary": "The 10-year Treasury yield stood at 5.01% on 8 December 2026, while the dollar index touched 105.31 intraday on 4 December, a 21-month high. Expected Fed tightening and weaker eurozone growth drove both, keeping US borrowing and hedging costs elevated.",
-     "sources": [
-      {
-       "name": "Federal Reserve",
-       "url": "https://fedgazette.com/10-year-treasury-yield/"
-      },
-      {
-       "name": "Kalshi Markets",
-       "url": "https://kalshi.com/markets/kxusdx/x/kxusdx-26"
-      }
-     ]
-    },
-    {
-     "headline": "FinCEN moves to cut UBL's UAE branches from US correspondent banking",
-     "urls": [
-      "https://www.fincen.gov/news/news-releases/operation-economic-outcast-targets-uae-branches-pakistan-based-bank",
-      "https://www.federalregister.gov/documents/2026/12/04/2026-24633/proposal-of-special-measure-regarding-united-bank-limited-uae-as-a-financial-institution-operating"
-     ],
-     "beat": "financial_crime",
-     "summary": "On 2 December 2026 FinCEN proposed a final rule severing the United Arab Emirates branches of Pakistan-based United Bank Limited from the U.S. financial system. It cited over $775 million processed since January 2024 for sanctions evasion networks benefiting Iran.",
-     "sources": [
-      {
-       "name": "FinCEN.gov - Operation Economic Outcast Targets UAE Branches",
-       "url": "https://www.fincen.gov/news/news-releases/operation-economic-outcast-targets-uae-branches-pakistan-based-bank"
-      },
-      {
-       "name": "Federal Register - Proposal of Special Measure Regarding United Bank Limited UAE",
-       "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24633/proposal-of-special-measure-regarding-united-bank-limited-uae-as-a-financial-institution-operating"
-      }
-     ]
-    },
-    {
-     "headline": "IASB to propose IFRS 16 change requiring total lease cash-outflow disclosure",
-     "urls": [
-      "https://www.iasplus.com/en/news/2026/11/iasb-meeting-notes",
-      "https://www.ifrs.org/content/dam/ifrs/meetings/2026/december/iasb/ap20b-reduced-disclosures.pdf"
-     ],
-     "beat": "reporting",
-     "summary": "On 28-29 October 2026 the IASB decided to propose amending IFRS 16:53(g) so lessees disclose total lease cash outflows, classified separately across operating, investing and financing activities. Treasury and reporting teams will need lease payment data mapped consistently.",
-     "sources": [
-      {
-       "name": "IASB Accounting Standards News",
-       "url": "https://www.iasplus.com/en/news/2026/11/iasb-meeting-notes"
-      },
-      {
-       "name": "IASB Staff Paper - December 2026 Meetings",
-       "url": "https://www.ifrs.org/content/dam/ifrs/meetings/2026/december/iasb/ap20b-reduced-disclosures.pdf"
-      }
-     ]
-    }
-   ]
-  },
-  {
    "date": "2026-12-10",
    "note_headline": "Rates are rising again while most CFOs still cannot measure risk in real time",
    "note_opening": "Rate risk is climbing faster than Finance can measure it. The Federal Reserve lifted the federal funds rate by 25 basis points to 4.00%-4.25% on 9 December 2026 and projects at least two more hikes in 2027. Kyriba finds ",
@@ -3102,6 +2902,182 @@
       {
        "name": "SEC",
        "url": "https://www.sec.gov/newsroom/speeches-statements/hohl-statement-responsible-use-of-super-intelligence-in-financial-reporting-the-guiding-principles-still-hold-120326"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "note_headline": "AI agents are entering Finance workflows, and governance now leads the budget",
+   "note_opening": "AI agents are moving into the core workflows of the Finance function, and governance spending is following them. OpenAI and PwC are building agents for CFOs across planning, reporting, payments and tax, executing work un",
+   "items": [
+    {
+     "headline": "OpenAI and PwC partner to build supervised AI agents for CFOs",
+     "urls": [
+      "https://www.cfodive.com/news/openai-pwc-partner-deploy-ai-agents-finance-accounting/819511/"
+     ],
+     "beat": "ai_agentic",
+     "summary": "OpenAI and PwC will build AI agents for CFOs spanning planning, forecasting, reporting, procurement, payments, Treasury, tax and accounting. Agents will execute practical, high-value workflows under human supervision, so Treasury and Finance leaders will need clear approval rights and accountability.",
+     "sources": [
+      {
+       "name": "CFO Dive",
+       "url": "https://www.cfodive.com/news/openai-pwc-partner-deploy-ai-agents-finance-accounting/819511/"
+      }
+     ]
+    },
+    {
+     "headline": "Real-time balances top treasurers' banking wish list at 27%",
+     "urls": [
+      "https://treasurytoday.com/insight-and-analysis/afp-2026-highlights-tms-implementation-ai-and-tokenisation/"
+     ],
+     "beat": "treasury_tech",
+     "summary": "An AFP 2026 conference survey of 187 Treasury professionals ranked real-time account balances and transaction reporting as the most wanted banking capability, at 27%. TMS implementation is accelerating, raising the bar for bank data feeds and cash visibility.",
+     "sources": [
+      {
+       "name": "Treasury Today",
+       "url": "https://treasurytoday.com/insight-and-analysis/afp-2026-highlights-tms-implementation-ai-and-tokenisation/"
+      }
+     ]
+    },
+    {
+     "headline": "Unstructured postal addresses now rejected on CBPR+ cross-border payments",
+     "urls": [
+      "https://www.finextra.com/blogposting/33848/what-the-new-year-2027-means-for-cash-management-systems-worldwide"
+     ],
+     "beat": "treasury_tech",
+     "summary": "Since 14 November 2026, CBPR+ payments carrying unstructured postal addresses are rejected at network level, and only fully structured or hybrid addresses pass. Any address gap in ERP, TMS or vendor master data now means failed cross-border payments under ISO 20022 rules.",
+     "sources": [
+      {
+       "name": "Finextra",
+       "url": "https://www.finextra.com/blogposting/33848/what-the-new-year-2027-means-for-cash-management-systems-worldwide"
+      }
+     ]
+    },
+    {
+     "headline": "JPMorgan upgrades receivables platform to release trapped working capital",
+     "urls": [
+      "https://www.cfodive.com/news/jpmorgan-updates-ar-platform-help-unstick-working-capital/874810/"
+     ],
+     "beat": "cash",
+     "summary": "JPMorgan has enhanced its accounts receivable platform to make working capital reconciliation more efficient. AR automation has historically been underinvested, so better reconciliation can free trapped liquidity for deployment across the business, a direct gain for Treasury and Finance Teams.",
+     "sources": [
+      {
+       "name": "CFO Dive",
+       "url": "https://www.cfodive.com/news/jpmorgan-updates-ar-platform-help-unstick-working-capital/874810/"
+      }
+     ]
+    },
+    {
+     "headline": "Santander starts 24/7 instant cross-border payments via Iberpay One-Leg Out",
+     "urls": [
+      "https://www.europapress.es/economia/finanzas-00340/noticia-santander-comienza-ofrecer-pagos-internacionales-instantaneos-traves-iberpay-20261217162925.html"
+     ],
+     "beat": "payments",
+     "summary": "On 17 December 2026, Banco Santander began instant international payments through Iberpay's One-Leg Out service, offering 24/7 transfers in multiple currencies averaging under 20 seconds. Santander also acts as intermediary for other international financial institutions, so cash can move outside banking hours.",
+     "sources": [
+      {
+       "name": "Europa Press",
+       "url": "https://www.europapress.es/economia/finanzas-00340/noticia-santander-comienza-ofrecer-pagos-internacionales-instantaneos-traves-iberpay-20261217162925.html"
+      }
+     ]
+    },
+    {
+     "headline": "45% of CFOs rank AI governance and security as top 2027 priority",
+     "urls": [
+      "https://www.cfodive.com/news/cfos-expect-ai-boost-2027-profits-grant-thornton-tech-roi/886088/"
+     ],
+     "beat": "regulation",
+     "summary": "A Grant Thornton survey found 45% of CFOs name governance and security as their highest AI investment priority heading into 2027, alongside cybersecurity and privacy controls. For Treasury and Finance, oversight of AI tools now sits alongside cyber risk.",
+     "sources": [
+      {
+       "name": "CFO Dive",
+       "url": "https://www.cfodive.com/news/cfos-expect-ai-boost-2027-profits-grant-thornton-tech-roi/886088/"
+      }
+     ]
+    },
+    {
+     "headline": "Foreign pension funds and insurers keep FX hedge ratios low",
+     "urls": [
+      "https://www.risk.net/latest"
+     ],
+     "beat": "risk",
+     "summary": "On 22 December 2026, foreign pension funds and insurers were holding FX hedge ratios low despite worries about a post-Liberation Day sell-off. These investors face hard trade-offs between asset allocation and hedging, a positioning risk corporate treasurers should watch in currency markets.",
+     "sources": [
+      {
+       "name": "Risk.net",
+       "url": "https://www.risk.net/latest"
+      }
+     ]
+    },
+    {
+     "headline": "Lloyds opens corporate wallet for tokenised deposits on public blockchain",
+     "urls": [
+      "https://www.finextra.com/newsarticle/48863/lloyds-launches-private-digital-asset-wallet-for-corporate-clients"
+     ],
+     "beat": "digital",
+     "summary": "Lloyds Bank has opened a digital wallet that lets corporate clients convert commercial bank deposits into tokenised deposits on public blockchain. Connections to tokenised money market fund marketplaces and atomic settlement give treasurers a route to move cash and investments simultaneously.",
+     "sources": [
+      {
+       "name": "Finextra",
+       "url": "https://www.finextra.com/newsarticle/48863/lloyds-launches-private-digital-asset-wallet-for-corporate-clients"
+      }
+     ]
+    },
+    {
+     "headline": "Dollar index reaches 21-month high as USD/JPY breaks through 162",
+     "urls": [
+      "https://www.fxstreet.com/news/united-states-dollar-index-eyes-eighth-straight-weekly-gain-amid-hawkish-fed-outlook-202612181405",
+      "https://www.staradvertiser.com/2026/12/16/breaking-news/dollar-tops-162-yen-hits-21-month-high-on-fed-rate-outlook/"
+     ],
+     "beat": "markets_macro",
+     "summary": "Expected early-2027 Fed hikes lifted the dollar index to 106.65 on 16 December 2026, a 21-month high last seen in March 2025, up about 1.3% from 15 December after the Fed's 9 December decision. A wider Fed-BoJ gap took USD/JPY through 162 to 162.22.",
+     "sources": [
+      {
+       "name": "FX Street",
+       "url": "https://www.fxstreet.com/news/united-states-dollar-index-eyes-eighth-straight-weekly-gain-amid-hawkish-fed-outlook-202612181405"
+      },
+      {
+       "name": "Honolulu Star-Advertiser",
+       "url": "https://www.staradvertiser.com/2026/12/16/breaking-news/dollar-tops-162-yen-hits-21-month-high-on-fed-rate-outlook/"
+      }
+     ]
+    },
+    {
+     "headline": "FATF puts US in enhanced follow-up over beneficial ownership gaps",
+     "urls": [
+      "https://www.fatf-gafi.org/en/publications/Mutualevaluations/united-states-mer-2026.html",
+      "https://infobytes.orrick.com/2026-12-11/fatf-places-u-s-in-enhanced-follow-up-over-beneficial-ownership-and-gatekeeper-gaps/"
+     ],
+     "beat": "financial_crime",
+     "summary": "FATF's 1 December 2026 mutual evaluation placed the US in enhanced follow-up, citing incomplete beneficial ownership transparency and fragmented state registries. FinCEN's framework excludes US persons as beneficial owners and covers only some entities, so KYC on US counterparties may need deeper checks.",
+     "sources": [
+      {
+       "name": "FATF Mutual Evaluation Report of the United States 2026",
+       "url": "https://www.fatf-gafi.org/en/publications/Mutualevaluations/united-states-mer-2026.html"
+      },
+      {
+       "name": "Orrick InfoBytes",
+       "url": "https://infobytes.orrick.com/2026-12-11/fatf-places-u-s-in-enhanced-follow-up-over-beneficial-ownership-and-gatekeeper-gaps/"
+      }
+     ]
+    },
+    {
+     "headline": "IASB moves to require lessees to disclose total lease cash outflows",
+     "urls": [
+      "https://www.ifrs.org/news-and-events/updates/iasb/2026/iasb-update-october-2026/",
+      "https://news.bloombergtax.com/financial-accounting/global-board-backs-more-lease-details-in-cash-flow-statements"
+     ],
+     "beat": "reporting",
+     "summary": "On 23 October 2026, the IASB tentatively decided IFRS 16 lessees must disclose total cash outflows to lessors for right-of-use assets in the period, plus cash flows excluded from lease liability measurement. Treasury and Finance gain clearer lease cash data for planning.",
+     "sources": [
+      {
+       "name": "IFRS Foundation - IASB Update October 2026",
+       "url": "https://www.ifrs.org/news-and-events/updates/iasb/2026/iasb-update-october-2026/"
+      },
+      {
+       "name": "Bloomberg Tax - Global Board Backs More Lease Details in Cash Flow Statements",
+       "url": "https://news.bloombergtax.com/financial-accounting/global-board-backs-more-lease-details-in-cash-flow-statements"
       }
      ]
     }
