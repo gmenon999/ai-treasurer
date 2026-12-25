@@ -219,9 +219,9 @@
   "synced_from": "markets.json (QCB, Fed, SOFR) and qatar_equities.json (QE Index); rebuilt by qatar_sync.py"
  },
  "hormuz": {
-  "title": "Crude has followed Hormuz headlines: about $72 before the war, under $75 at the June reopening, about $94 on 22 December",
+  "title": "Crude has followed Hormuz headlines: about $72 before the war, under $75 at the June reopening, about $91 on 23 December",
   "note": "Selected Brent prices as reported on the dates shown, from different sources and contracts (futures or intraday). Not a daily series and not a forecast. Shipping status is as reported; sources differ on whether the strait is fully closed today.",
-  "asof": "2026-12-24",
+  "asof": "2026-12-25",
   "view": "Budget crude-linked costs as a range that depends on whether ships can pass through the Strait of Hormuz, not as one price, and review the plan when the strait's status changes as well as when the price moves.",
   "points": [
    {
@@ -500,6 +500,15 @@
      "name": "Reuters",
      "url": "https://live.euronext.com/en/financial-news/oil-prices-more-3-escalating-middle-east-attacks"
     }
+   },
+   {
+    "d": "2026-12-23",
+    "v": 90.65,
+    "label": "Trump eases Iran fears, Brent down 3.5%",
+    "src": {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/23/oil-price-today-wti-brent-hormuz.html"
+    }
    }
   ],
   "events": [
@@ -682,6 +691,15 @@
      "name": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war"
     }
+   },
+   {
+    "d": "2026-12-24",
+    "t": "Iran reports 4 more tankers hit mines, strait closed to non compliant",
+    "kind": "closed",
+    "src": {
+     "name": "Newsquawk",
+     "url": "https://www.newsquawk.com/headlines/irans-army-says-four-more-tankers-caught-fire-after-hitting-mines-east-of-hormuz-and-that-11-vessels-hit-mines-in-the-past-two-days-adds-the-strait-remains-closed-to-non-compliant-vessels-according-to-tasnim-and-snn"
+    }
    }
   ],
   "bands": [
@@ -707,7 +725,7 @@
    },
    {
     "from": "2026-07-14",
-    "to": "2026-12-24",
+    "to": "2026-12-25",
     "state": "closed"
    }
   ]

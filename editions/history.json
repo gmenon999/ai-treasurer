@@ -1,248 +1,6 @@
 {
  "days": [
   {
-   "date": "2026-12-10",
-   "note_headline": "Rates are rising again while most CFOs still cannot measure risk in real time",
-   "note_opening": "Rate risk is climbing faster than Finance can measure it. The Federal Reserve lifted the federal funds rate by 25 basis points to 4.00%-4.25% on 9 December 2026 and projects at least two more hikes in 2027. Kyriba finds ",
-   "items": [
-    {
-     "headline": "Deutsche Bank and Ant map agentic AI for wholesale liquidity forecasting",
-     "urls": [
-      "https://www.finextra.com/newsarticle/48740/deutsche-bank-and-ant-set-out-roadmap-for-integrating-agentic-ai-into-wholesale-banking"
-     ],
-     "beat": "ai_agentic",
-     "summary": "Deutsche Bank and Ant have set out a roadmap for autonomous agents that forecast liquidity and execute compliantly across internal transfers, investments, financing and FX. Treasurers should expect bank-side agents to touch funding decisions, raising questions over mandate limits and oversight.",
-     "sources": [
-      {
-       "name": "Finextra",
-       "url": "https://www.finextra.com/newsarticle/48740/deutsche-bank-and-ant-set-out-roadmap-for-integrating-agentic-ai-into-wholesale-banking"
-      }
-     ]
-    },
-    {
-     "headline": "Ripple's GSmart puts Treasury agents behind deterministic policy checks and human approval",
-     "urls": [
-      "https://www.finextra.com/pressarticle/110881/ripple-launches-ai-capabilities-for-enterprise-treasury"
-     ],
-     "beat": "ai_agentic",
-     "summary": "Ripple has released GSmart for enterprise Treasury, keeping financial calculations separate from AI interpretation. Agents propose actions, each is tested against policy, and a human must approve before anything executes, giving treasurers a clear control point over automated decisions.",
-     "sources": [
-      {
-       "name": "Finextra",
-       "url": "https://www.finextra.com/pressarticle/110881/ripple-launches-ai-capabilities-for-enterprise-treasury"
-      }
-     ]
-    },
-    {
-     "headline": "iBanFirst links Claude AI to Excel for live Treasury data and reconciliations",
-     "urls": [
-      "https://www.finextra.com/pressarticle/110290/ibanfirst-connects-claude-ai-to-excel-to-turn-spreadsheet-into-a-live-treasury-agent"
-     ],
-     "beat": "treasury_tech",
-     "summary": "iBanFirst has connected Claude AI to Excel via API, letting Finance Teams pull live balances, payment history and FX trades and build reconciliation tables inside spreadsheets. Agent access to live data in Excel widens the control perimeter Treasury must govern.",
-     "sources": [
-      {
-       "name": "Finextra",
-       "url": "https://www.finextra.com/pressarticle/110290/ibanfirst-connects-claude-ai-to-excel-to-turn-spreadsheet-into-a-live-treasury-agent"
-      }
-     ]
-    },
-    {
-     "headline": "Embat raises €30M Series B for TellMe agentic AI Treasury analyst",
-     "urls": [
-      "https://www.finextra.com/newsarticle/47735/embat-secures-30-million-series-b"
-     ],
-     "beat": "treasury_tech",
-     "summary": "Embat has raised €30M in Series B funding for TellMe, an agentic AI analyst that detects cash flow patterns, automates reconciliations and suggests liquidity optimisation decisions. Investor appetite signals agentic analysts moving into mainstream Treasury and Finance workflows.",
-     "sources": [
-      {
-       "name": "Finextra",
-       "url": "https://www.finextra.com/newsarticle/47735/embat-secures-30-million-series-b"
-      }
-     ]
-    },
-    {
-     "headline": "Bottomline launches AI CFO Suite with traceable exception handling and human oversight",
-     "urls": [
-      "https://www.finextra.com/pressarticle/110111/bottomline-releases-ai-cfo-suite"
-     ],
-     "beat": "treasury_tech",
-     "summary": "Bottomline's AI CFO Suite lets Finance Teams monitor live cash flows, forecast, prioritise work and manage exceptions, with full traceability and human oversight controls. Auditable exception handling matters because controllers and auditors need to see who, or what, cleared each break.",
-     "sources": [
-      {
-       "name": "Finextra",
-       "url": "https://www.finextra.com/pressarticle/110111/bottomline-releases-ai-cfo-suite"
-      }
-     ]
-    },
-    {
-     "headline": "Over 80% of CFOs cannot quantify financial risk in real time, Kyriba finds",
-     "urls": [
-      "https://treasurytoday.com/risk-management/greater-clarity-required-around-financial-risk/"
-     ],
-     "beat": "cash",
-     "summary": "Kyriba's December 2026 survey finds over 80% of CFOs cannot quantify financial risk impact in real time, and fewer than one in four run continuous or automated liquidity modelling. With rates rising, that gap leaves funding and hedging decisions resting on stale numbers.",
-     "sources": [
-      {
-       "name": "Treasury Today",
-       "url": "https://treasurytoday.com/risk-management/greater-clarity-required-around-financial-risk/"
-      }
-     ]
-    },
-    {
-     "headline": "Tokenised deposits allow 24/7 liquidity deployment across time zones",
-     "urls": [
-      "https://www.tradefinanceglobal.com/posts/video-tokenisation-and-next-evolution-of-trade-finance/"
-     ],
-     "beat": "cash",
-     "summary": "Tokenising deposits removes dependence on traditional processing windows and settlement cycles, so corporates can deploy liquidity 24/7 across time zones. Treasurers gain flexibility to move cash dynamically and improve working capital efficiency, but need controls that operate outside banking hours.",
-     "sources": [
-      {
-       "name": "Trade Finance Global",
-       "url": "https://www.tradefinanceglobal.com/posts/video-tokenisation-and-next-evolution-of-trade-finance/"
-      }
-     ]
-    },
-    {
-     "headline": "SWIFT defers unstructured address mandate to 2027 as over 60% miss ISO 20022",
-     "urls": [
-      "https://paymentssignal.com/learn/cbpr-plus/iso-20022-migration-timeline"
-     ],
-     "beat": "payments",
-     "summary": "SWIFT has dropped enforcement of unstructured postal address deletion from SR 2027 and pushed Category 1 MT messages and other change requests to June and November 2027, as over 60% miss ISO 20022. Treasurers gain time, but data clean-up remains.",
-     "sources": [
-      {
-       "name": "Payments Signal",
-       "url": "https://paymentssignal.com/learn/cbpr-plus/iso-20022-migration-timeline"
-      }
-     ]
-    },
-    {
-     "headline": "Treasury AI governance hinges on mandate boundaries and attributable audit trails",
-     "urls": [
-      "https://www.finextra.com/blogposting/32326/is-treasury-ready-for-agentic-ai-rethinking-control-in-an-era-of-autonomous-execution"
-     ],
-     "beat": "regulation",
-     "summary": "Treasury experts argue agentic AI requires treasurers to set policy thresholds, approval structures and escalation paths upfront, with every action recorded, checked and attributable. Without those boundaries, Finance cannot demonstrate compliance for decisions an agent takes.",
-     "sources": [
-      {
-       "name": "Finextra",
-       "url": "https://www.finextra.com/blogposting/32326/is-treasury-ready-for-agentic-ai-rethinking-control-in-an-era-of-autonomous-execution"
-      }
-     ]
-    },
-    {
-     "headline": "Fed lifts funds rate 25bp to 4.00%-4.25% and signals two more 2027 hikes",
-     "urls": [
-      "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
-     ],
-     "beat": "risk",
-     "summary": "On 9 December 2026 the Fed raised the federal funds rate 25bp to 4.00%-4.25%, citing strong activity and elevated inflation. Projections now show at least two more quarter-point rises in 2027, up from one, lifting refinancing costs for corporate borrowers.",
-     "sources": [
-      {
-       "name": "Federal Reserve Board",
-       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
-      }
-     ]
-    },
-    {
-     "headline": "FCA and Bank of England publish 18-initiative tokenisation roadmap for UK wholesale markets",
-     "urls": [
-      "https://www.bankofengland.co.uk/news/2026/december/fca-and-bank-of-england-set-out-path-to-tranform-uk-wholesale-markets-through-tokenisation",
-      "https://www.fca.org.uk/news/press-releases/fca-bank-england-transform-uk-wholesale-markets-tokenisation"
-     ],
-     "beat": "digital",
-     "summary": "On 9 December 2026 the FCA and Bank of England set out an 18-initiative roadmap aiming to integrate tokenised activity fully with central bank money via the Bank's Synchronisation Service in 2028, with permanent settlement regime rules by mid-2028. Treasurers now have a planning horizon.",
-     "sources": [
-      {
-       "name": "Bank of England",
-       "url": "https://www.bankofengland.co.uk/news/2026/december/fca-and-bank-of-england-set-out-path-to-tranform-uk-wholesale-markets-through-tokenisation"
-      },
-      {
-       "name": "FCA",
-       "url": "https://www.fca.org.uk/news/press-releases/fca-bank-england-transform-uk-wholesale-markets-tokenisation"
-      }
-     ]
-    },
-    {
-     "headline": "Bank of Japan starts tokenised deposit trials, with 41 banks piloting from January",
-     "urls": [
-      "https://crypto.news/bank-of-japan-begins-testing-tokenized-deposits-for-blockchain-settlements/",
-      "https://paymentexpert.com/2026/12/09/tokenised-deposits-japan-bank-pilot/"
-     ],
-     "beat": "digital",
-     "summary": "The Bank of Japan began technical testing of tokenised deposits on 9 December 2026, with 41 domestic banks entering a live pilot in January 2027 covering interbank settlement, cross-border payments and tokenised Japanese government bond transactions. Treasurers with yen flows gain a live test case.",
-     "sources": [
-      {
-       "name": "Crypto.news",
-       "url": "https://crypto.news/bank-of-japan-begins-testing-tokenized-deposits-for-blockchain-settlements/"
-      },
-      {
-       "name": "Payment Expert",
-       "url": "https://paymentexpert.com/2026/12/09/tokenised-deposits-japan-bank-pilot/"
-      }
-     ]
-    },
-    {
-     "headline": "Unanimous Fed vote marks second hike since September, eyeing 4.6% by end-2027",
-     "urls": [
-      "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-      "https://www.investing.com/news/economy-news/fed-raises-rates-by-quarter-percentage-point-sees-multiple-hikes-in-2027-5077188"
-     ],
-     "beat": "markets_macro",
-     "summary": "The Federal Reserve voted unanimously on 9 December to raise rates 25 basis points to 4.00%-4.25%, its second hike since September. FOMC projections see the funds rate at 4.6% by end of 2027, implying at least two further quarter-point rises. Borrowing costs keep climbing.",
-     "sources": [
-      {
-       "name": "Federal Reserve Board",
-       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
-      },
-      {
-       "name": "Reuters/Investing.com",
-       "url": "https://www.investing.com/news/economy-news/fed-raises-rates-by-quarter-percentage-point-sees-multiple-hikes-in-2027-5077188"
-      }
-     ]
-    },
-    {
-     "headline": "FinCEN moves to cut United Bank Limited UAE branches from U.S. correspondent banking",
-     "urls": [
-      "https://www.fincen.gov/news/news-releases/operation-economic-outcast-targets-uae-branches-pakistan-based-bank/",
-      "https://www.federalregister.gov/documents/2026/12/04/2026-24633/proposal-of-special-measure-regarding-united-bank-limited-uae-as-a-financial-institution-operating"
-     ],
-     "beat": "financial_crime",
-     "summary": "On 2 December 2026 FinCEN proposed cutting the UAE branches of Pakistan-based United Bank Limited from U.S. correspondent banking, citing $775 million in Iranian shadow banking transactions by 18 front companies since January 2024. Corporates must update counterparty screening.",
-     "sources": [
-      {
-       "name": "FinCEN",
-       "url": "https://www.fincen.gov/news/news-releases/operation-economic-outcast-targets-uae-branches-pakistan-based-bank/"
-      },
-      {
-       "name": "Federal Register",
-       "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24633/proposal-of-special-measure-regarding-united-bank-limited-uae-as-a-financial-institution-operating"
-      }
-     ]
-    },
-    {
-     "headline": "IASB tentatively backs mandatory lease cash-outflow disclosure under IFRS 16",
-     "urls": [
-      "https://www.ifrs.org/content/dam/ifrs/meetings/2026/december/iasb/ap20-cover-paper.pdf",
-      "https://www.iasplus.com/en/meeting-types/iasb/2026/october/statement-of-cash-flows-and-related-matters"
-     ],
-     "beat": "reporting",
-     "summary": "In December 2026 the IASB tentatively decided to amend IFRS 16 paragraph 53(g), requiring lessees to disclose total cash outflows for lease payments in the period. Controllers and treasurers will face sharper scrutiny of lease-related cash flows in the statement of cash flows.",
-     "sources": [
-      {
-       "name": "IFRS Foundation",
-       "url": "https://www.ifrs.org/content/dam/ifrs/meetings/2026/december/iasb/ap20-cover-paper.pdf"
-      },
-      {
-       "name": "IAS Plus",
-       "url": "https://www.iasplus.com/en/meeting-types/iasb/2026/october/statement-of-cash-flows-and-related-matters"
-      }
-     ]
-    }
-   ]
-  },
-  {
    "date": "2026-12-11",
    "note_headline": "Agents are taking on Treasury work, but regulators want humans firmly in the lead",
    "note_opening": "Autonomy is reaching Treasury and Finance faster than accountability rules can absorb it. Ant International has launched autonomous AI agents across global Treasury operations. Regulators want people in charge: SEC Chief",
@@ -3078,6 +2836,178 @@
       {
        "name": "Bloomberg Tax - Global Board Backs More Lease Details in Cash Flow Statements",
        "url": "https://news.bloombergtax.com/financial-accounting/global-board-backs-more-lease-details-in-cash-flow-statements"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "note_headline": "New payment rails and wider Russian sanctions arrive together, stretching Finance controls",
+   "note_opening": "Payment and reporting controls face a double test within days. FedNow enables cross-border payments on 4 January 2027 using enhanced ISO 20022 formats, while the EU's 22nd sanctions package adds transaction bans on 64 Ru",
+   "items": [
+    {
+     "headline": "BCG finds leading treasurers letting AI agents execute payments directly",
+     "urls": [
+      "https://www.bcg.com/publications/2026/ai-agents-reshaping-corporate-treasury"
+     ],
+     "beat": "ai_agentic",
+     "summary": "Boston Consulting Group reports frontrunner corporate treasurers now use AI agents to execute payments for CFOs, routing transactions on cost and speed and managing FX exposure and cash pooling within policy guardrails. The control burden now sits in those guardrails.",
+     "sources": [
+      {
+       "name": "BCG",
+       "url": "https://www.bcg.com/publications/2026/ai-agents-reshaping-corporate-treasury"
+      }
+     ]
+    },
+    {
+     "headline": "Swift shared ledger goes live with 17 banks on tokenised deposits",
+     "urls": [
+      "https://thedefiant.io/converge/tradfi-and-fintech/swift-reiterates-blockchain-ledger-is-ready-for-early-use",
+      "https://www.blockhead.co/2026/12/04/asias-banks-are-answering-stablecoins-with-tokenised-deposits/"
+     ],
+     "beat": "treasury_tech",
+     "summary": "Swift's blockchain-based shared ledger entered live pilot operations in November 2026, with 17 banks processing real-time tokenised deposit transactions. By September 2026, DBS and Citi settled weekend USD payments between Singapore and New York within minutes. Liquidity planning must now cover weekends.",
+     "sources": [
+      {
+       "name": "The Defiant",
+       "url": "https://thedefiant.io/converge/tradfi-and-fintech/swift-reiterates-blockchain-ledger-is-ready-for-early-use"
+      },
+      {
+       "name": "Blockhead",
+       "url": "https://www.blockhead.co/2026/12/04/asias-banks-are-answering-stablecoins-with-tokenised-deposits/"
+      }
+     ]
+    },
+    {
+     "headline": "The Clearing House picks Quant to power its On-Chain Money Initiative",
+     "urls": [
+      "https://www.theclearinghouse.org/payment-systems/Articles/2026/09/The-Clearing-House-Partners-with-Quant-to-Advance-the--On-Chain-Money-Initiative"
+     ],
+     "beat": "cash",
+     "summary": "On 24 September 2026, The Clearing House named Quant as technology partner for its On-Chain Money Initiative, an interoperable network for clearing and settling tokenised deposits with immediate settlement and automatic payment triggering. Programmable payments will need the same approval controls as manual ones.",
+     "sources": [
+      {
+       "name": "The Clearing House",
+       "url": "https://www.theclearinghouse.org/payment-systems/Articles/2026/09/The-Clearing-House-Partners-with-Quant-to-Advance-the--On-Chain-Money-Initiative"
+      }
+     ]
+    },
+    {
+     "headline": "FedNow adds cross-border payments via correspondent banks on 4 January 2027",
+     "urls": [
+      "https://www.frbservices.org/news/press-releases/fednow-enables-cross-border-capabilities/"
+     ],
+     "beat": "payments",
+     "summary": "From 4 January 2027, FedNow supports cross-border payments, using enhanced ISO 20022 message formats to link with international correspondent partners. Richer transaction data and better traceability for inbound and outbound flows should sharpen reconciliation and sanctions screening, provided systems can read it.",
+     "sources": [
+      {
+       "name": "Federal Reserve Financial Services",
+       "url": "https://www.frbservices.org/news/press-releases/fednow-enables-cross-border-capabilities/"
+      }
+     ]
+    },
+    {
+     "headline": "Grant Thornton finds 45% of CFOs rank AI security controls first for 2027",
+     "urls": [
+      "https://www.grantthornton.com/content/dam/grantthornton/website/assets/content-page-files/campaigns/q4-cfo-survey-2026/261207-adv-2026-q4-cfo-survey-exec-summary-261211.pdf.coredownload.inline.pdf"
+     ],
+     "beat": "regulation",
+     "summary": "Grant Thornton's Q4 CFO Survey, published on 11 December 2026, found 45% of Finance leaders rank cybersecurity and privacy controls for AI as their top 2027 priority, while 25% stress AI governance, risk and compliance. Controls now rank alongside revenue-focused investment in budgets.",
+     "sources": [
+      {
+       "name": "Grant Thornton",
+       "url": "https://www.grantthornton.com/content/dam/grantthornton/website/assets/content-page-files/campaigns/q4-cfo-survey-2026/261207-adv-2026-q4-cfo-survey-exec-summary-261211.pdf.coredownload.inline.pdf"
+      }
+     ]
+    },
+    {
+     "headline": "US 10-year yield returns above 5% amid widening Bank of Japan divergence",
+     "urls": [
+      "https://qz.com/how-the-10-year-treasury-yield-rose-from-4-15-to-back-above-5",
+      "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all"
+     ],
+     "beat": "risk",
+     "summary": "The US 10-year Treasury yield closed above 5% on 21 December 2026, the first time since 8 December 2026, and reached 5.02-5.04% through 24 December 2026. Hawkish Fed and Bank of Japan guidance raises refinancing costs for corporates with floating-rate debt exposure.",
+     "sources": [
+      {
+       "name": "Quartz",
+       "url": "https://qz.com/how-the-10-year-treasury-yield-rose-from-4-15-to-back-above-5"
+      },
+      {
+       "name": "US Treasury Department",
+       "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all"
+      }
+     ]
+    },
+    {
+     "headline": "The Clearing House sets tokenised deposit standards ahead of H1 2027 launch",
+     "urls": [
+      "https://www.pymnts.com/loans/working-capital/2026/how-tokenized-deposits-could-streamline-corporate-treasury-and-liquidity-management/"
+     ],
+     "beat": "digital",
+     "summary": "The Clearing House said its On-Chain Money Initiative will launch in H1 2027, setting shared rules, standards and clearing infrastructure so tokenised deposits work across banks at scale. Common standards reduce the risk of fragmented, bank-specific tokenised cash.",
+     "sources": [
+      {
+       "name": "PYMNTS",
+       "url": "https://www.pymnts.com/loans/working-capital/2026/how-tokenized-deposits-could-streamline-corporate-treasury-and-liquidity-management/"
+      }
+     ]
+    },
+    {
+     "headline": "US 10-year yield hits 5.04% on inflation and Fed tightening signals",
+     "urls": [
+      "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all",
+      "https://macrodatahub.com/data/us-treasury-yields-and-yield-curve-451"
+     ],
+     "beat": "markets_macro",
+     "summary": "The US 10-year Treasury yield reached 5.04% on 24 December 2026, close to its 2026 highs, as persistent inflation and Fed guidance pointed to further rate rises. A compressed 10-2 year spread signals markets pricing more tightening into 2027. Funding stays costly.",
+     "sources": [
+      {
+       "name": "US Department of the Treasury",
+       "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all"
+      },
+      {
+       "name": "Macro Data Hub",
+       "url": "https://macrodatahub.com/data/us-treasury-yields-and-yield-curve-451"
+      }
+     ]
+    },
+    {
+     "headline": "EU's 22nd sanctions package adds transaction bans on 64 Russian institutions",
+     "urls": [
+      "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/22nd-package-of-sanctions-eu-extends-sanctions-for-three-more-years-and-cuts-off-russia-s-financial-networks-revenue-streams-and-access-to-the-eu/",
+      "https://www.morganlewis.com/pubs/2026/12/eu-adopts-broad-22nd-sanctions-package-and-extends-validity-of-sanctions-through-2029"
+     ],
+     "beat": "financial_crime",
+     "summary": "On 17 December 2026 the EU's 22nd package banned transactions with 64 more Russian financial institutions, froze assets of six more, and lifted the total under bans above 160 banks. Messaging use is prohibited after a 7 January 2027 wind-down; screening lists must reflect both.",
+     "sources": [
+      {
+       "name": "Council of the European Union",
+       "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/22nd-package-of-sanctions-eu-extends-sanctions-for-three-more-years-and-cuts-off-russia-s-financial-networks-revenue-streams-and-access-to-the-eu/"
+      },
+      {
+       "name": "Morgan Lewis",
+       "url": "https://www.morganlewis.com/pubs/2026/12/eu-adopts-broad-22nd-sanctions-package-and-extends-validity-of-sanctions-through-2029"
+      }
+     ]
+    },
+    {
+     "headline": "PCAOB staff guidance sets out how auditors test super intelligence in reporting",
+     "urls": [
+      "https://pcaobus.org/news-events/news-releases/news-release-detail/pcaob-publishes-staff-guidance-for-auditors-regarding-companies--use-of-super-intelligence-in-financial-reporting",
+      "https://assets.pcaobus.org/pcaob-dev/docs/default-source/standards/documents/staff-guidance---insights-for-auditors-auditing-considerations-regarding-companies-use-of-super-intelligence-in-financial-reporting-dec-2026.pdf"
+     ],
+     "beat": "reporting",
+     "summary": "On 17 December 2026 the PCAOB issued staff guidance on applying existing principles-based standards where companies use super intelligence systems in financial reporting, including how to judge the reliability of AI-generated outputs used as audit evidence. Controllers should expect harder questions on AI outputs.",
+     "sources": [
+      {
+       "name": "PCAOB",
+       "url": "https://pcaobus.org/news-events/news-releases/news-release-detail/pcaob-publishes-staff-guidance-for-auditors-regarding-companies--use-of-super-intelligence-in-financial-reporting"
+      },
+      {
+       "name": "PCAOB Staff Guidance Document",
+       "url": "https://assets.pcaobus.org/pcaob-dev/docs/default-source/standards/documents/staff-guidance---insights-for-auditors-auditing-considerations-regarding-companies-use-of-super-intelligence-in-financial-reporting-dec-2026.pdf"
       }
      ]
     }
