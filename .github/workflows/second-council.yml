@@ -1,0 +1,19 @@
+name: Second council (three model review)
+on:
+  push:
+    branches: [second-council]
+    paths: ["second_council/prompt.txt"]
+permissions:
+  contents: read
+concurrency:
+  group: second-council
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 17
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install --quiet requests
+      - env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+        run: python second_council/run.py

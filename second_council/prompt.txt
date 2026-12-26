@@ -1,0 +1,14 @@
+Independent fact and logic review for corporate Treasury readers (CFOs, Group Treasurers). Date: 26 Dec 2026. Search the web (max 2 searches) and be brief: under 350 words, no preamble.
+
+Claims to test:
+A. On 25 Dec 2026 Coinbase confirmed a deposit processing bug was exploited to take "a small amount" of corporate cash; bug patched; no access to systems or accounts; customer funds unaffected. No figure given and no link confirmed to withdrawals flagged by trackers.
+B. CyberSIXT counted 157 USDC payments, about $72.7M, to 21 addresses on Ethereum from 07:46 to 08:20 UTC. Trackers put the total at $80M to $86M.
+C. That is about one payment every 13 seconds, too fast for a human approver.
+D. Suggested company controls: (1) hourly total outflow limits, (2) automatic pause on many similar payments, (3) release funds only after the deposit matches an independent record, (4) lower limits on holidays with a named person who can stop payments.
+
+Return exactly:
+1. WRONG OR OVERSTATED: any claim or inference that fails, and why.
+2. MISSED: up to 3 connected facts a CFO would care about, each with a URL you opened and a label (confirmed / reported / inferred).
+3. CONTROLS: which already exist as standard in banks, TMS or ERP, and the single strongest missing control.
+4. BIGGEST IMPROVEMENT: one change that would most improve a short executive LinkedIn post on this, plus one sober opening line.
+5. NOT VERIFIED.
