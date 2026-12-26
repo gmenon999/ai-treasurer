@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-25T01:01:23Z",
+ "generated_utc": "2026-12-26T01:01:01Z",
  "policy": [
   {
    "bank": "Fed",
@@ -11,8 +11,8 @@
    "change_bp": 25,
    "since": "2026-12-09",
    "since_basis": "announced",
-   "checked": "2026-12-25",
-   "asof": "2026-12-25",
+   "checked": "2026-12-26",
+   "asof": "2026-12-26",
    "since_effective": "2026-12-10",
    "stale": false
   },
@@ -41,8 +41,8 @@
    "change_bp": 25,
    "since": "2026-11-05",
    "since_basis": "announced",
-   "checked": "2026-12-25",
-   "asof": "2026-12-25",
+   "checked": "2026-12-26",
+   "asof": "2026-12-26",
    "stale": false
   },
   {
@@ -215,8 +215,8 @@
  ],
  "notes": "Figures as published by the sources shown, on the dates shown. The Qatari riyal is pegged at QAR 3.64 per USD. Not live market data and not investment advice.",
  "errors": [
-  "estr: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=30)",
-  "history ecb: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=30)",
+  "ecb: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=30)",
+  "history ecb: 500 Server Error: Internal Server Error for url: https://data-api.ecb.europa.eu/service/data/FM/B.U2.EUR.4F.KR.DFR.LEV?startPeriod=2016-11-02&format=csvdata",
   "market history estr: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=30)"
  ]
 }

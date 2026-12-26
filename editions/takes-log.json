@@ -1,73 +1,6 @@
 {
  "days": [
   {
-   "date": "2026-10-18",
-   "items": [
-    {
-     "headline": "FSB finalises 12 sound practices for AI governance in financial institutions",
-     "status": "no source text",
-     "reasons": "source not readable"
-    },
-    {
-     "headline": "IASB opens IFRS 9 hedge accounting review, comments due 26 January 2027",
-     "status": "no source text",
-     "reasons": "source not readable"
-    },
-    {
-     "headline": "AICPA practice aid ties AI risks to material misstatement in ICFR audits",
-     "status": "published",
-     "lens": "Controls & audit"
-    },
-    {
-     "headline": "API-first TMS platforms replace overnight batch files with real-time bank data",
-     "status": "published",
-     "lens": "Cash & liquidity"
-    },
-    {
-     "headline": "Standard Chartered sets out four-step playbook for trapped corporate liquidity",
-     "status": "published",
-     "lens": "Cash & liquidity"
-    },
-    {
-     "headline": "European Payments Council defers SEPA Instant unstructured address cut-off",
-     "status": "published",
-     "lens": "Payments & operations"
-    },
-    {
-     "headline": "AICPA guidance tests auditors' skills in spotting AI-related control deficiencies",
-     "status": "published",
-     "lens": "Controls & audit"
-    },
-    {
-     "headline": "CommBank FX Barometer finds corporate hedge ratios steady despite costly basis",
-     "status": "published",
-     "lens": "Risk"
-    },
-    {
-     "headline": "OCBC and Ant International launch 24/7 tokenised deposit Treasury settlement",
-     "status": "published",
-     "lens": "Cash & liquidity"
-    },
-    {
-     "headline": "Traders price 72% chance the Fed holds rates at October meeting",
-     "status": "published",
-     "lens": "Risk"
-    },
-    {
-     "headline": "OFAC sanctions Iran-linked A7 Network as FinCEN moves to block transmittals",
-     "status": "published",
-     "lens": "Regulation & compliance"
-    }
-   ],
-   "cost_usd": 0.3385,
-   "market_view": {
-    "status": "published",
-    "reasons": "",
-    "cost_usd": 0.1102
-   },
-   "edition_cost_usd": 0.8309
-  },
-  {
    "date": "2026-10-19",
    "items": [
     {
@@ -4079,6 +4012,84 @@
     "reasons": ""
    },
    "edition_cost_usd": 1.8128
+  },
+  {
+   "date": "2026-12-26",
+   "items": [
+    {
+     "headline": "Embat syncs bank feeds and ERPs both ways, ending manual statement uploads",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "CBPR+ now rejects unstructured postal addresses in ISO 20022 payment messages",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "Bank of England sets structured address rules for CHAPS, HVPS+ and CBPR+",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "Slaughter and May highlights deal-contingent derivatives for M&A FX and rate risk",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "EU's 22nd sanctions package bans transactions with 64 more Russian banks",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "IASB clarifies IFRS 16 lessees must disclose total lease cash outflows",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "Hyundai Card and JPMorgan's Kinexys trial AI agents executing FX autonomously",
+     "status": "published",
+     "lens": "Controls & audit"
+    },
+    {
+     "headline": "First Interstate Bank rolls out Sympera AI to commercial banking and Treasury teams",
+     "status": "dropped",
+     "lens": "Cost & value",
+     "reasons": "The lens is forced. The story's key point is bank AI-driven outreach to clients, and nothing in it concerns cost or value. The claim that pitches 'start from the bank's growth goals, not your Treasury plan' and that clients should expect approaches 'timed to their own public news' goes beyond the so"
+    },
+    {
+     "headline": "Philips pools cash notionally across 24 currencies with JPMorgan and SAP",
+     "status": "published",
+     "lens": "Risk"
+    },
+    {
+     "headline": "PCAOB creates Super Intelligence Unit to oversee AI in public company audits",
+     "status": "published",
+     "lens": "Controls & audit"
+    },
+    {
+     "headline": "FXMETHODS sees policy divergence driving currency volatility into 2027",
+     "status": "published",
+     "lens": "Risk"
+    },
+    {
+     "headline": "Eurosystem Pontes to extend DLT settlement to 21.5 hours daily by mid-2027",
+     "status": "dropped",
+     "lens": "Payments & operations",
+     "reasons": "The take says 'From mid-2027 banks can settle... and keep that digital central bank money overnight' as settled fact. The source describes these as planned upgrades. Overnight holding of tokenised central bank money is only a listed 2027 enhancement, and the 21.5-hour window is a planned figure. The"
+    },
+    {
+     "headline": "Fed, ECB and BoJ each hike 25bp but signal diverging paths",
+     "status": "published",
+     "lens": "Risk"
+    }
+   ],
+   "cost_usd": 0.4338,
+   "market_view": {
+    "status": "off",
+    "reasons": ""
+   },
+   "edition_cost_usd": 1.5631
   }
  ]
 }

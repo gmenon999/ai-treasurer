@@ -1,187 +1,6 @@
 {
  "days": [
   {
-   "date": "2026-12-11",
-   "note_headline": "Agents are taking on Treasury work, but regulators want humans firmly in the lead",
-   "note_opening": "Autonomy is reaching Treasury and Finance faster than accountability rules can absorb it. Ant International has launched autonomous AI agents across global Treasury operations. Regulators want people in charge: SEC Chief",
-   "items": [
-    {
-     "headline": "Ant International launches autonomous AI agents for cross-border Treasury operations",
-     "urls": [
-      "https://beijingpost.com/ant-international-deploys-ai-agents-across-cross-border-financial-operations"
-     ],
-     "beat": "ai_agentic",
-     "summary": "Ant International has put autonomous AI agents to work automating global Treasury and financial operations, following broad uptake of agentic systems among Chinese fintech firms in payments and cash management. Treasurers should expect peers and providers to press similar autonomy into daily cash workflows.",
-     "sources": [
-      {
-       "name": "Beijing Post",
-       "url": "https://beijingpost.com/ant-international-deploys-ai-agents-across-cross-border-financial-operations"
-      }
-     ]
-    },
-    {
-     "headline": "Kyriba APIs link 1,000+ banks and ERPs through event-driven cash and FX data",
-     "urls": [
-      "https://www.kyriba.com/use-cases/api-integration/"
-     ],
-     "beat": "treasury_tech",
-     "summary": "Kyriba's API platform syncs ERP systems with 1,000+ bank partners in both directions, pushing payment status and accounting entry updates to downstream systems as events occur. That gives Treasury and accounting teams a shared real-time view of cash and FX positions.",
-     "sources": [
-      {
-       "name": "Kyriba",
-       "url": "https://www.kyriba.com/use-cases/api-integration/"
-      }
-     ]
-    },
-    {
-     "headline": "35% of treasurers rank real-time reporting as top capability, TD Bank finds",
-     "urls": [
-      "https://www.businesswire.com/news/home/20261210398372/en/Treasury-Professionals-Put-a-Premium-on-Automation-and-Real-Time-Information-TD-Survey-Finds"
-     ],
-     "beat": "treasury_tech",
-     "summary": "A December 2026 TD Bank survey found 35% of Treasury professionals rate real-time reporting and visibility as the most impactful capability for managing global cash flow, with 32% naming integration across systems second. Visibility and connectivity top the Treasury wish list.",
-     "sources": [
-      {
-       "name": "Business Wire",
-       "url": "https://www.businesswire.com/news/home/20261210398372/en/Treasury-Professionals-Put-a-Premium-on-Automation-and-Real-Time-Information-TD-Survey-Finds"
-      }
-     ]
-    },
-    {
-     "headline": "In-house banks act as liquidity hubs, with 90% pooling cash and 20% running payments",
-     "urls": [
-      "https://www.eurofinance.com/news/what-12-months-of-eurofinance-polling-reveals-about-corporate-treasury/"
-     ],
-     "beat": "cash",
-     "summary": "Twelve months of EuroFinance polling show 90% of respondents with in-house banks use cash pooling and 83% use netting, yet only 20% run day-to-day payments through them. For treasurers, the in-house bank remains a liquidity hub rather than a payment hub.",
-     "sources": [
-      {
-       "name": "EuroFinance",
-       "url": "https://www.eurofinance.com/news/what-12-months-of-eurofinance-polling-reveals-about-corporate-treasury/"
-      }
-     ]
-    },
-    {
-     "headline": "Belize Bank moves to ISO 20022-native messaging with Aqua Global and StoneX",
-     "urls": [
-      "https://fintech.global/2026/12/08/belize-bank-taps-aqua-global-and-stonex-for-payments-upgrade/"
-     ],
-     "beat": "payments",
-     "summary": "Belize Bank has partnered with Aqua Global and StoneX to adopt ISO 20022-native messaging, automating complex workflows and speeding ACH, RTGS and cross-border payments without legacy translation tools. For treasurers, fewer translation layers mean fewer points where cross-border payments can stall.",
-     "sources": [
-      {
-       "name": "Fintech Global",
-       "url": "https://fintech.global/2026/12/08/belize-bank-taps-aqua-global-and-stonex-for-payments-upgrade/"
-      }
-     ]
-    },
-    {
-     "headline": "PCAOB's amended AS 2201 brings AI model testing into ICFR audits",
-     "urls": [
-      "https://pcaobus.org/oversight/standards/auditing-standards/details/as-2201--an-audit-of-internal-control-over-financial-reporting-that-is-integrated-with-an-audit-of-financial-statements-(effective-on-12-15-2026)"
-     ],
-     "beat": "regulation",
-     "summary": "The PCAOB's amended AS 2201, effective 15 December 2026, requires auditors to evaluate AI model reliability, assess bias, test reproducibility and judge whether controls over generative AI in financial reporting are sufficient. Any AI the Finance function uses in reporting now faces direct audit testing.",
-     "sources": [
-      {
-       "name": "PCAOB",
-       "url": "https://pcaobus.org/oversight/standards/auditing-standards/details/as-2201--an-audit-of-internal-control-over-financial-reporting-that-is-integrated-with-an-audit-of-financial-statements-(effective-on-12-15-2026)"
-      }
-     ]
-    },
-    {
-     "headline": "Fed lifts rates 25bp to 4.00%-4.25% and signals two more hikes",
-     "urls": [
-      "https://us.finn.markets/business/news/fed-raises-rates-4-to-4-25-december-9-2026-business-cash-united-states",
-      "https://www.allspringglobal.com/insights/articles/fed-raises-rates-a-reset-of-rate-volatility-ahead-of-2027/"
-     ],
-     "beat": "risk",
-     "summary": "On 9 December 2026 the Fed unanimously raised rates 25bp to 4.00%-4.25%, its second hike since September, signalling two more in 2027 amid elevated inflation. Treasurers face refinancing pressure, repriced working capital and dearer hedging, with 10-year yields near 5% on 9 December 2026.",
-     "sources": [
-      {
-       "name": "US Finn Markets",
-       "url": "https://us.finn.markets/business/news/fed-raises-rates-4-to-4-25-december-9-2026-business-cash-united-states"
-      },
-      {
-       "name": "Allspring Global Investments",
-       "url": "https://www.allspringglobal.com/insights/articles/fed-raises-rates-a-reset-of-rate-volatility-ahead-of-2027/"
-      }
-     ]
-    },
-    {
-     "headline": "Standard Chartered urges a multi-rail approach to stablecoins and tokenised assets",
-     "urls": [
-      "https://www.sc.com/en/news/corporate-investment-banking/multi-rail-mindset-traditional-finance-blockchain/"
-     ],
-     "beat": "digital",
-     "summary": "Standard Chartered says stablecoins make most sense for cross-border payments, 24/7 transfers and tokenised-asset settlement, while traditional rails keep the edge for fast, cost-effective payments in established networks. The Treasury question becomes which rail suits each flow, not which rail wins.",
-     "sources": [
-      {
-       "name": "Standard Chartered",
-       "url": "https://www.sc.com/en/news/corporate-investment-banking/multi-rail-mindset-traditional-finance-blockchain/"
-      }
-     ]
-    },
-    {
-     "headline": "Dollar index hits 21-month high of 105.75 on hawkish Fed outlook",
-     "urls": [
-      "https://www.fxstreet.com/news/us-dollar-index-tests-21-month-high-as-cpi-bolsters-fed-outlook-202612101703",
-      "https://portfolio-terminal.com/markets/us-dollar-index/december-2026"
-     ],
-     "beat": "markets_macro",
-     "summary": "The dollar index rose to 105.75 on 10 December 2026, a 21-month high and its highest since March 2025, on expectations of Fed hikes in 2027. With the US 10-year Treasury yield near 4.93% on 10 December 2026, multinational hedging costs stay elevated.",
-     "sources": [
-      {
-       "name": "FXStreet",
-       "url": "https://www.fxstreet.com/news/us-dollar-index-tests-21-month-high-as-cpi-bolsters-fed-outlook-202612101703"
-      },
-      {
-       "name": "Portfolio Terminal",
-       "url": "https://portfolio-terminal.com/markets/us-dollar-index/december-2026"
-      }
-     ]
-    },
-    {
-     "headline": "FATF puts US in enhanced follow-up over beneficial ownership gaps",
-     "urls": [
-      "https://www.amlintelligence.com/2026/12/breaking-fatf-places-us-into-enhanced-follow-up-cites-gutting-corporate-transparency-act/",
-      "https://www.step.org/industry-news/fatf-report-finds-vulnerabilities-us-beneficial-ownership-transparency-regime"
-     ],
-     "beat": "financial_crime",
-     "summary": "In December 2026 FATF placed the US in enhanced follow-up over beneficial ownership gaps, citing BOI exemptions for US persons under the Corporate Transparency Act that limit authorities' ability to identify individuals behind companies. Ownership checks on US counterparties now carry more weight.",
-     "sources": [
-      {
-       "name": "AML Intelligence",
-       "url": "https://www.amlintelligence.com/2026/12/breaking-fatf-places-us-into-enhanced-follow-up-cites-gutting-corporate-transparency-act/"
-      },
-      {
-       "name": "STEP",
-       "url": "https://www.step.org/industry-news/fatf-report-finds-vulnerabilities-us-beneficial-ownership-transparency-regime"
-      }
-     ]
-    },
-    {
-     "headline": "SEC Chief Accountant insists humans stay in the lead on AI reporting",
-     "urls": [
-      "https://www.sec.gov/newsroom/speeches-statements/hohl-statement-responsible-use-of-super-intelligence-in-financial-reporting-the-guiding-principles-still-hold-120326",
-      "https://news.bloombergtax.com/financial-accounting/sec-warns-of-ai-risks-in-financial-reports-sets-guardrails"
-     ],
-     "beat": "reporting",
-     "summary": "On 3 December 2026, SEC Chief Accountant Kurt Hohl said human involvement must stay central to managing AI and super-intelligence risks in financial reporting, rejecting full automation. 'Human-in-the-lead' frameworks keep people responsible for system design, deployment, outputs and monitoring.",
-     "sources": [
-      {
-       "name": "SEC",
-       "url": "https://www.sec.gov/newsroom/speeches-statements/hohl-statement-responsible-use-of-super-intelligence-in-financial-reporting-the-guiding-principles-still-hold-120326"
-      },
-      {
-       "name": "Bloomberg Tax",
-       "url": "https://news.bloombergtax.com/financial-accounting/sec-warns-of-ai-risks-in-financial-reports-sets-guardrails"
-      }
-     ]
-    }
-   ]
-  },
-  {
    "date": "2026-12-12",
    "note_headline": "AI agents now touch cash and reporting, so SOX must cover model drift",
    "note_opening": "Control frameworks built for static systems are falling behind agents that act on cash and reporting. Ant International automates liquidity decisions through WorldFirst Treasury Autopilot, and Airwallex is building agent",
@@ -3008,6 +2827,210 @@
       {
        "name": "PCAOB Staff Guidance Document",
        "url": "https://assets.pcaobus.org/pcaob-dev/docs/default-source/standards/documents/staff-guidance---insights-for-auditors-auditing-considerations-regarding-companies-use-of-super-intelligence-in-financial-reporting-dec-2026.pdf"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "note_headline": "Regulators now demand structured data, from payment addresses to lease cash flows",
+   "note_opening": "Regulators and standard-setters are converging on one demand: data precise enough to verify. The Bank of England's December 2026 guidance mandates structured postal addresses across CHAPS, HVPS+ and CBPR+ from November 2",
+   "items": [
+    {
+     "headline": "Hyundai Card and JPMorgan's Kinexys trial AI agents executing FX autonomously",
+     "urls": [
+      "https://asianbankingandfinance.net/cash-management/news/hyundai-card-and-jp-morgans-kinexys-complete-ai-agent-treasury-trial",
+      "https://www.cnbc.com/2026/11/18/jpmorgan-hyundai-card-ai-agents-payments.html"
+     ],
+     "beat": "ai_agentic",
+     "summary": "On 18 November 2026, Hyundai Card and JPMorgan's Kinexys completed a proof of concept in which AI agents monitored balances, converted currencies and moved funds between hypothetical subsidiaries, all within predefined authorisation thresholds. Treasurers get a template for bounded agent autonomy.",
+     "sources": [
+      {
+       "name": "Asian Banking & Finance",
+       "url": "https://asianbankingandfinance.net/cash-management/news/hyundai-card-and-jp-morgans-kinexys-complete-ai-agent-treasury-trial"
+      },
+      {
+       "name": "CNBC",
+       "url": "https://www.cnbc.com/2026/11/18/jpmorgan-hyundai-card-ai-agents-payments.html"
+      }
+     ]
+    },
+    {
+     "headline": "First Interstate Bank rolls out Sympera AI to commercial banking and Treasury teams",
+     "urls": [
+      "https://sympera.ai/resources/first-interstate-accelerates-organic-growth"
+     ],
+     "beat": "ai_agentic",
+     "summary": "On 18 November 2026, First Interstate Bank, a regional lender operating across 10 US states, deployed Sympera AI across its commercial banking and Treasury teams for AI-powered actions and decision support. Corporate clients can expect bankers arriving with AI-prepared recommendations.",
+     "sources": [
+      {
+       "name": "Sympera AI",
+       "url": "https://sympera.ai/resources/first-interstate-accelerates-organic-growth"
+      }
+     ]
+    },
+    {
+     "headline": "Embat syncs bank feeds and ERPs both ways, ending manual statement uploads",
+     "urls": [
+      "https://www.embat.io/financial-integrations"
+     ],
+     "beat": "treasury_tech",
+     "summary": "Embat links bank feeds and ERPs in real time through corporate and open banking APIs, keeping balances, transactions and account data continuously aligned in both directions. Removing manual statement uploads cuts a source of reconciliation error and delay for Treasury.",
+     "sources": [
+      {
+       "name": "Embat",
+       "url": "https://www.embat.io/financial-integrations"
+      }
+     ]
+    },
+    {
+     "headline": "Philips pools cash notionally across 24 currencies with JPMorgan and SAP",
+     "urls": [
+      "https://www.jpmorgan.com/insights/treasury/liquidity-management/philips-multi-currency-notional-pooling"
+     ],
+     "beat": "cash",
+     "summary": "Amsterdam-based Philips has set up a single-entity notional cash pool with JPMorgan that offsets credit and debit balances across 24 currencies, integrated with SAP. Group Treasury gains consolidated cash management without physically moving funds across borders.",
+     "sources": [
+      {
+       "name": "JPMorgan Treasury Insights",
+       "url": "https://www.jpmorgan.com/insights/treasury/liquidity-management/philips-multi-currency-notional-pooling"
+      }
+     ]
+    },
+    {
+     "headline": "CBPR+ now rejects unstructured postal addresses in ISO 20022 payment messages",
+     "urls": [
+      "https://www.fsb.org/uploads/P161126.pdf"
+     ],
+     "beat": "payments",
+     "summary": "Cross-border payments on CBPR+ must now carry structured or hybrid postal addresses under ISO 20022 standards, and unstructured addresses are no longer compliant. Master data for suppliers and beneficiaries becomes a payment-failure risk for Treasury.",
+     "sources": [
+      {
+       "name": "FSB G20 Roadmap Progress Report",
+       "url": "https://www.fsb.org/uploads/P161126.pdf"
+      }
+     ]
+    },
+    {
+     "headline": "Bank of England sets structured address rules for CHAPS, HVPS+ and CBPR+",
+     "urls": [
+      "https://www.bankofengland.co.uk/-/media/boe/files/payments/rtgs-renewal-programme/iso-20022/iso20022-change-request-dec26-for-nov27-payment-system-operators.pdf"
+     ],
+     "beat": "payments",
+     "summary": "December 2026 guidance from the Bank of England mandates structured postal addresses across CHAPS, HVPS+ and CBPR+ under ISO 20022 base message updates effective November 2027. Finance teams have under a year to clean address data across ERP and payment systems.",
+     "sources": [
+      {
+       "name": "Bank of England",
+       "url": "https://www.bankofengland.co.uk/-/media/boe/files/payments/rtgs-renewal-programme/iso-20022/iso20022-change-request-dec26-for-nov27-payment-system-operators.pdf"
+      }
+     ]
+    },
+    {
+     "headline": "PCAOB creates Super Intelligence Unit to oversee AI in public company audits",
+     "urls": [
+      "https://www.debevoisedatablog.com/2026/12/21/pcaob-staff-issues-guidance-for-auditors-on-companies-use-of-ai-in-financial-reporting/"
+     ],
+     "beat": "regulation",
+     "summary": "The PCAOB has set up a dedicated Super Intelligence Unit to watch for misconduct linked to AI in financial statement audits, focused on audit quality and governance of AI-generated outputs in ICFR. Controllers using AI in reporting should expect sharper evidence requests.",
+     "sources": [
+      {
+       "name": "Debevoise & Plimpton LLP",
+       "url": "https://www.debevoisedatablog.com/2026/12/21/pcaob-staff-issues-guidance-for-auditors-on-companies-use-of-ai-in-financial-reporting/"
+      }
+     ]
+    },
+    {
+     "headline": "FXMETHODS sees central bank policy divergence driving currency volatility",
+     "urls": [
+      "https://www.fxmethods.com/post/fxmethods-treasury-desk-weekly-global-fx-treasury-outlook-14-18-december-2026"
+     ],
+     "beat": "risk",
+     "summary": "FXMETHODS analysis of 14-18 December 2026 market conditions finds divergence between the Federal Reserve, ECB and Bank of Japan replacing uniform easing and raising currency volatility. It argues for multi-scenario hedging, a prompt for treasurers to stress-test single-forecast hedge programmes.",
+     "sources": [
+      {
+       "name": "FXMETHODS Treasury Desk",
+       "url": "https://www.fxmethods.com/post/fxmethods-treasury-desk-weekly-global-fx-treasury-outlook-14-18-december-2026"
+      }
+     ]
+    },
+    {
+     "headline": "Slaughter and May highlights deal-contingent derivatives for M&A FX and rate risk",
+     "urls": [
+      "https://www.slaughterandmay.com/insights/treasury-essentials/treasury-essentials-december-2026/"
+     ],
+     "beat": "risk",
+     "summary": "Slaughter and May's Treasury advisory points to deal-contingent forwards and swaps as a way to manage FX exposure through M&A transactions and protect acquisition financing costs against rate increases. For treasurers supporting acquisitions, hedging becomes part of deal planning.",
+     "sources": [
+      {
+       "name": "Slaughter and May",
+       "url": "https://www.slaughterandmay.com/insights/treasury-essentials/treasury-essentials-december-2026/"
+      }
+     ]
+    },
+    {
+     "headline": "Eurosystem Pontes to extend DLT settlement to 21.5 hours daily by mid-2027",
+     "urls": [
+      "https://www.ecb.europa.eu/press/intro/events/shared/pdf/20261208/Pontes-in-motion.pdf",
+      "https://onchainbeat.com/news/2026/12/ecb-pontes-testing-to-start-may-3-2027-with-34-users/"
+     ],
+     "beat": "digital",
+     "summary": "On 8 December 2026, the ECB set out Pontes upgrades extending settlement to 21.5 hours daily by mid-2027, with tokenised central bank money finality replacing the T2 RTGS model. User testing starts 3 May 2027; 34 participants have connected since 21 September 2026.",
+     "sources": [
+      {
+       "name": "ECB Pontes in Motion",
+       "url": "https://www.ecb.europa.eu/press/intro/events/shared/pdf/20261208/Pontes-in-motion.pdf"
+      },
+      {
+       "name": "OnChain Beat",
+       "url": "https://onchainbeat.com/news/2026/12/ecb-pontes-testing-to-start-may-3-2027-with-34-users/"
+      }
+     ]
+    },
+    {
+     "headline": "Fed, ECB and BoJ each hike 25bp but signal diverging paths",
+     "urls": [
+      "https://financeintime.com/news/2026/12/18/three-central-banks-raised-rates-in-nine-days-and-the-fourth-held-5-4-over",
+      "https://fxnx.com/en/blog/central-bank-roundup-december-2026-fed-ecb-boe-boj"
+     ],
+     "beat": "markets_macro",
+     "summary": "Over 9-18 December, the Federal Reserve (12-0 vote) raised to 4.00%-4.25%, the ECB to 2.75% and the Bank of Japan (7-2 vote) to 1.50%, each by 25bp. The Fed signals more tightening into 2027 while the ECB may hold or hike; floating-rate borrowers face rising costs.",
+     "sources": [
+      {
+       "name": "Financial Times / FinanceInTime",
+       "url": "https://financeintime.com/news/2026/12/18/three-central-banks-raised-rates-in-nine-days-and-the-fourth-held-5-4-over"
+      },
+      {
+       "name": "Central Bank Roundup",
+       "url": "https://fxnx.com/en/blog/central-bank-roundup-december-2026-fed-ecb-boe-boj"
+      }
+     ]
+    },
+    {
+     "headline": "EU's 22nd sanctions package bans transactions with 64 more Russian banks",
+     "urls": [
+      "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/22nd-package-of-sanctions-eu-extends-sanctions-for-three-more-years-and-cuts-off-russia-s-financial-networks-revenue-streams-and-access-to-the-eu/"
+     ],
+     "beat": "financial_crime",
+     "summary": "Adopted on 17 December 2026, the EU's 22nd sanctions package extends economic sanctions through end of 2029 and bans transactions with 64 additional Russian banks, beyond the 160+ already sanctioned. Screening lists and counterparty controls need updating across payment and Treasury systems.",
+     "sources": [
+      {
+       "name": "Council of the European Union",
+       "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/22nd-package-of-sanctions-eu-extends-sanctions-for-three-more-years-and-cuts-off-russia-s-financial-networks-revenue-streams-and-access-to-the-eu/"
+      }
+     ]
+    },
+    {
+     "headline": "IASB clarifies IFRS 16 lessees must disclose total lease cash outflows",
+     "urls": [
+      "https://www.ifrs.org/content/dam/ifrs/meetings/2026/october/iasb/ap20a-disaggregation-of-specific-cash-flow-information.pdf"
+     ],
+     "beat": "reporting",
+     "summary": "In October 2026 the IASB advanced its IFRS 16 post-implementation review, clarifying that total lease cash outflows must include low-value assets, short-term leases, variable payments, prepayments and incentives. Controllers will need fuller lease payment data to close the reconciliation gaps users report.",
+     "sources": [
+      {
+       "name": "IFRS",
+       "url": "https://www.ifrs.org/content/dam/ifrs/meetings/2026/october/iasb/ap20a-disaggregation-of-specific-cash-flow-information.pdf"
       }
      ]
     }

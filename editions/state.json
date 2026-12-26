@@ -496,7 +496,14 @@
       "human": "Friday, 25 December 2026",
       "month": "December 2026",
       "file": "/editions/2026-12-25.html"
+    },
+    {
+      "n": 72,
+      "date": "2026-12-26",
+      "human": "Saturday, 26 December 2026",
+      "month": "December 2026",
+      "file": "/editions/2026-12-26.html"
     }
   ],
-  "last_n": 71
+  "last_n": 72
 }
