@@ -1,66 +1,66 @@
 {
- "headline": "Rates rising, the dollar firmer, Brent near $91.",
+ "headline": "Rates higher, the dollar firmer, Brent near $91.",
  "rows": {
-  "rates": "Fed +25 bp to 4.00 to 4.25% (9 Dec); ECB +25 bp, deposit 2.75% (17 Dec); BoE +25 bp to 4.00% (5 Nov); RBI +50 bp to 6.00% (4 Dec); QCB +25 bp, repo 4.60% (9 Dec).",
-  "currencies": "Since 27 Nov: GBP down 2.6%, EUR down 2.4% and AUD down 2.3% against the dollar; the dollar up 1.5% against JPY and 0.4% against CNY, but down 0.1% against INR.",
-  "crude": "Brent was $90.65 on 23 Dec, $26.99 (23%) below the $117.64 peak of 30 Oct and $18.65 (26%) above the pre war level of about $72.",
-  "qatar": "The QCB repo rate of 4.60% is +41 bp above SOFR at 4.19% on 23 Dec; the QCB deposit rate of 4.35% is +16 bp above SOFR."
+  "rates": "Fed 4.00 to 4.25% and QCB repo 4.60%, both up 25 bp on 9 Dec. ECB deposit 2.75%, up 25 bp on 17 Dec. BoE 4.00%, up 25 bp, 5 Nov; RBI 6.00%, up 50 bp, 4 Dec.",
+  "currencies": "Since 27 Nov the dollar firmed against most listed currencies: GBP down 2.6%, EUR down 2.4%, AUD down 2.3%. The dollar rose 1.5% against JPY and 0.4% against CNY, but fell 0.1% against INR.",
+  "crude": "Brent was $90.65 on 23 Dec, down 3.5% on the day. That is $26.99 (23%) below the $117.64 peak of 30 Oct and $18.65 (26%) above the pre war level of about $72.",
+  "qatar": "The QCB repo rate of 4.60% stands +41 bp above SOFR at 4.19% on 23 Dec. The QCB deposit rate of 4.35% sits +16 bp above SOFR."
  },
  "profiles": {
   "cash": {
-   "a": "Compare riyal deposit offers this week against the QCB deposit rate of 4.35% before renewing any deposits.",
+   "a": "Compare bank deposit offers in riyal with the QCB deposit rate of 4.35% before renewing deposits that mature this week.",
    "pts": [
-    "The QCB raised rates by +25 bp on 9 Dec, taking its deposit rate to 4.35%.",
-    "The QCB deposit rate sits +16 bp above SOFR, which was 4.19% on 23 Dec.",
-    "The US Treasury 3M yield is 4.46%, a change of +11 bp since 27 Nov."
+    "The QCB deposit rate of 4.35% is +16 bp above SOFR at 4.19%.",
+    "QCB raised its rates by 25 bp on 9 Dec, matching the Fed move that day.",
+    "The US Treasury 3M yield was 4.46% on 24 Dec, up 11 bp since 27 Nov."
    ]
   },
   "exp": {
-   "a": "Recalculate expected crude export revenue for the coming months using Brent at $90.65 on 23 Dec.",
+   "a": "Recalculate expected crude export revenue at Brent of $90.65, the 23 Dec price, rather than the $117.64 peak.",
    "pts": [
-    "Brent moved from $93.9 on 22 Dec to $90.65 on 23 Dec, a fall of 3.5%.",
-    "Brent remains $18.65 (26%) above the pre war level of about $72.",
-    "Brent is still $26.99 (23%) below the $117.64 peak of 30 Oct."
+    "Brent fell 3.5% on 23 Dec to $90.65 after Trump eased Iran fears.",
+    "Brent is $26.99 (23%) below the $117.64 peak of 30 Oct.",
+    "Against the pre war level of about $72, Brent is $18.65 (26%) higher."
    ]
   },
   "imp": {
-   "a": "List foreign currency payments due next month and check their riyal cost at current exchange rates.",
+   "a": "List foreign currency payments due in January by currency, then check each one against the moves since 27 Nov.",
    "pts": [
     "EUR payments got cheaper in riyal, with EUR down 2.4% vs USD since 27 Nov.",
-    "Sterling payments also got cheaper in riyal, with GBP down 2.6% since 27 Nov.",
-    "INR payments got dearer in riyal, with the dollar down 0.1% against INR since 27 Nov."
+    "GBP payments got cheaper in riyal, with GBP down 2.6% vs USD since 27 Nov.",
+    "INR payments got dearer in riyal, as the dollar fell 0.1% against INR since 27 Nov."
    ]
   }
  },
  "highlights": [
   {
-   "tag": "FX",
-   "date": "2026-12-24",
-   "score": 1.76,
-   "group": "fx",
-   "headline": "GBP down 2.6% against the dollar since 27 Nov, as of 24 Dec",
-   "why": "Payment costs in riyal fall for GBP, EUR and AUD bills; check the riyal amounts on invoices due next month."
-  },
-  {
    "tag": "Money markets",
    "date": "2026-12-24",
    "score": 1.6,
    "group": "ust",
-   "headline": "US Treasury 2Y yield at 4.85% on 24 Dec, +16 bp since 27 Nov",
-   "why": "Dollar borrowing costs rise with US yields; check floating rate loan reset dates and dollar deposit renewals."
+   "headline": "US 2 year yield 4.85% on 24 Dec, up 16 bp since 27 Nov",
+   "why": "Dollar borrowing costs are higher, with 10 year yields at 5.04%; check floating rate debt and refinancing dates."
   },
   {
    "tag": "Money markets",
    "date": "2026-12-23",
    "score": 2.54,
    "group": "eur",
-   "headline": "€STR, the euro overnight rate, rises +25 bp to 2.697% on 23 Dec",
-   "why": "Euro funding costs and euro deposit income rise; check euro loans and euro deposits due for renewal."
+   "headline": "€STR rises 25 bp to 2.697% on 23 Dec after the ECB increase",
+   "why": "Euro deposit income and euro borrowing costs rise; check euro deposit renewals and floating rate euro loans."
+  },
+  {
+   "tag": "FX",
+   "date": "2026-12-24",
+   "score": 1.76,
+   "group": "fx",
+   "headline": "GBP down 2.6% against the dollar since 27 Nov, EUR down 2.4%",
+   "why": "Sterling and euro payments cost less in riyal; check invoices due in GBP and EUR against 27 Nov rates."
   }
  ],
  "notes": {
-  "currencies": "Since 27 Nov, GBP, EUR and AUD payments got cheaper in riyal, with GBP down 2.6%, EUR down 2.4% and AUD down 2.3%; JPY and CNY payments are cheaper, INR payments dearer.",
-  "payments": "Bills in euros, sterling and Australian dollars now cost less in riyal than on 27 Nov; Indian rupee bills cost slightly more, with the dollar down 0.1% against INR."
+  "currencies": "With the riyal fixed at 3.64 to the dollar, GBP, EUR and AUD payments got cheaper in riyal since 27 Nov, as those currencies fell 2.6%, 2.4% and 2.3%. JPY and CNY payments are also cheaper; INR payments are dearer.",
+  "payments": "Bills in sterling and euros now cost fewer riyals than on 27 Nov, as GBP fell 2.6% and EUR fell 2.4%. Yen and yuan bills are also cheaper; rupee bills cost slightly more."
  },
  "quiet": false,
  "highlight_scores": [
@@ -132,32 +132,32 @@
   {
    "id": "p_fed",
    "score": 0.0,
-   "basis": "+25 bp announced 2026-12-09 (17 days ago)"
+   "basis": "+25 bp announced 2026-12-09 (18 days ago)"
   },
   {
    "id": "p_ecb",
    "score": 0.0,
-   "basis": "+25 bp announced 2026-12-17 (9 days ago)"
+   "basis": "+25 bp announced 2026-12-17 (10 days ago)"
   },
   {
    "id": "p_boe",
    "score": 0.0,
-   "basis": "+25 bp announced 2026-11-05 (51 days ago)"
+   "basis": "+25 bp announced 2026-11-05 (52 days ago)"
   },
   {
    "id": "p_rbi",
    "score": 0.0,
-   "basis": "+50 bp announced 2026-12-04 (22 days ago)"
+   "basis": "+50 bp announced 2026-12-04 (23 days ago)"
   },
   {
    "id": "p_pboc",
    "score": 0.0,
-   "basis": "+0 bp announced 2026-12-21 (5 days ago)"
+   "basis": "+0 bp announced 2026-12-21 (6 days ago)"
   },
   {
    "id": "p_qcb",
    "score": 0.0,
-   "basis": "+25 bp announced 2026-12-09 (17 days ago)"
+   "basis": "+25 bp announced 2026-12-09 (18 days ago)"
   }
  ],
  "lead_log": [
@@ -250,11 +250,18 @@
    "score": 1.76,
    "policy_date": "",
    "data_date": "2026-12-24"
+  },
+  {
+   "date": "2026-12-27",
+   "group": "ust",
+   "score": 1.6,
+   "policy_date": "",
+   "data_date": "2026-12-24"
   }
  ],
- "date": "2026-12-26",
- "written_from": "Saturday 26 December 2026",
- "generated_utc": "2026-12-26T01:09:26Z",
- "data_asof_utc": "2026-12-26T01:01:01Z",
+ "date": "2026-12-27",
+ "written_from": "Sunday 27 December 2026",
+ "generated_utc": "2026-12-27T01:08:03Z",
+ "data_asof_utc": "2026-12-27T01:00:45Z",
  "note": "AI generated from the official figures on the Markets page, checked by a second model, not reviewed by hand. Not investment advice."
 }

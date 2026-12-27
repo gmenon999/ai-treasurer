@@ -1,183 +1,6 @@
 {
  "days": [
   {
-   "date": "2026-12-12",
-   "note_headline": "AI agents now touch cash and reporting, so SOX must cover model drift",
-   "note_opening": "Control frameworks built for static systems are falling behind agents that act on cash and reporting. Ant International automates liquidity decisions through WorldFirst Treasury Autopilot, and Airwallex is building agent",
-   "items": [
-    {
-     "headline": "Airwallex builds agentic tool to move idle business cash autonomously",
-     "urls": [
-      "https://finainews.com/payments/airwallex-building-agentic-tool-that-moves-idle-business-cash-on-its-own/"
-     ],
-     "beat": "ai_agentic",
-     "summary": "Payments fintech Airwallex is developing an AI-driven Treasury service in which agents move idle corporate cash on their own. It extends agentic cash optimisation across multinationals and raises the question of which mandates, limits and approvals such agents would need.",
-     "sources": [
-      {
-       "name": "FinAi News",
-       "url": "https://finainews.com/payments/airwallex-building-agentic-tool-that-moves-idle-business-cash-on-its-own/"
-      }
-     ]
-    },
-    {
-     "headline": "Ant International embeds AI agents across its Treasury suite",
-     "urls": [
-      "https://www.ant-intl.com/en/news/detail/ant-international-launches-full-stack-ai-native-solutions-for-payment-account-fx-treasury-and-growth-operations-for-global-businesses/",
-      "https://www.scmp.com/tech/tech-trends/article/3367998/ant-international-embeds-ai-agents-across-all-platforms-biggest-ever-product-upgrade"
-     ],
-     "beat": "treasury_tech",
-     "summary": "In December 2026, Ant International added AI agents to its Treasury suite through WorldFirst Treasury Autopilot, pairing FalconTST real-time intelligence with WhaleRTP settlement. The agents forecast cash flows and automate liquidity decisions within policy-defined parameters, which makes policy design a live control.",
-     "sources": [
-      {
-       "name": "Ant International",
-       "url": "https://www.ant-intl.com/en/news/detail/ant-international-launches-full-stack-ai-native-solutions-for-payment-account-fx-treasury-and-growth-operations-for-global-businesses/"
-      },
-      {
-       "name": "South China Morning Post",
-       "url": "https://www.scmp.com/tech/tech-trends/article/3367998/ant-international-embeds-ai-agents-across-all-platforms-biggest-ever-product-upgrade"
-      }
-     ]
-    },
-    {
-     "headline": "Rate volatility and working capital tie at 48% as top CFO worry",
-     "urls": [
-      "https://www.cfo.com/news/interest-rates-remain-top-of-mind-for-finance-chiefs-at-2026s-end-sikich-survey/874300/"
-     ],
-     "beat": "cash",
-     "summary": "A survey shows CFOs split their top Treasury concern equally, with interest-rate volatility and working-capital optimisation tied at 48%. Trapped cash and uncollected receivables are already delaying hiring and deferring investment, which turns liquidity gaps into operating decisions.",
-     "sources": [
-      {
-       "name": "CFO.com",
-       "url": "https://www.cfo.com/news/interest-rates-remain-top-of-mind-for-finance-chiefs-at-2026s-end-sikich-survey/874300/"
-      }
-     ]
-    },
-    {
-     "headline": "Canada launches G7's first Real-Time Rail, running 24/7/365 on ISO 20022",
-     "urls": [
-      "https://www.payments.ca/canada-launches-real-time-rail-bringing-247-payment-infrastructure-national-economy",
-      "https://www.payments.ca/canadas-real-time-rail-quarterly-update-jude-pinto-2026-q4"
-     ],
-     "beat": "payments",
-     "summary": "On 9 November, Payments Canada launched the Real-Time Rail, a G7 first, running 24/7/365 on ISO 20022 with mandatory fraud services from day one. Interac e-Transfer migrates from early 2027, reaching over 90% of Canadians within year one, so Canadian receipts can settle instantly.",
-     "sources": [
-      {
-       "name": "Payments Canada",
-       "url": "https://www.payments.ca/canada-launches-real-time-rail-bringing-247-payment-infrastructure-national-economy"
-      },
-      {
-       "name": "Payments Canada Q4 Update",
-       "url": "https://www.payments.ca/canadas-real-time-rail-quarterly-update-jude-pinto-2026-q4"
-      }
-     ]
-    },
-    {
-     "headline": "Baker Tilly says AI in reporting needs controls beyond traditional SOX",
-     "urls": [
-      "https://www.bakertilly.com/insights/sox-compliance-and-ai-in-financial-reporting"
-     ],
-     "beat": "regulation",
-     "summary": "New Baker Tilly guidance flags control gaps when AI enters financial reporting, including data quality, agent access, and model and prompt changes. It calls for performance baselines, model-drift monitoring and escalation thresholds with named owners, giving controllers and treasurers a template for SOX compliance.",
-     "sources": [
-      {
-       "name": "Baker Tilly",
-       "url": "https://www.bakertilly.com/insights/sox-compliance-and-ai-in-financial-reporting"
-      }
-     ]
-    },
-    {
-     "headline": "Dollar hedging costs hit eight-month highs as USD index nears 105",
-     "urls": [
-      "https://www.fxbrokertrust.com/insights/dollar-hedging-costs-hit-8month-high-as-jobs-data-fed-decision-loom",
-      "https://www.yakauleu.com/post/currency-hedge-cost-forward-points/"
-     ],
-     "beat": "risk",
-     "summary": "Dollar hedging costs reached eight-month highs by early December, with the USD index near 105 and up 4% year-to-date. Wider rate differentials are lifting forward points, so treasurers face escalating costs on one-year FX hedges across major currency pairs.",
-     "sources": [
-      {
-       "name": "FXBrokerTrust",
-       "url": "https://www.fxbrokertrust.com/insights/dollar-hedging-costs-hit-8month-high-as-jobs-data-fed-decision-loom"
-      },
-      {
-       "name": "Y. Yakauleu",
-       "url": "https://www.yakauleu.com/post/currency-hedge-cost-forward-points/"
-      }
-     ]
-    },
-    {
-     "headline": "Siemens view: tokenised deposits and stablecoins complement rather than compete",
-     "urls": [
-      "https://treasurytoday.com/technology/pragmatic-advice-for-stablecoin-adoption/"
-     ],
-     "beat": "digital",
-     "summary": "Siemens and a banking perspective frame tokenised deposits as enabling cross-bank 24/7 liquidity outside cut-off times, with stablecoins possibly bridging networks. Corporates put business need ahead of technology and require clear custody, approval and reconciliation controls before adoption.",
-     "sources": [
-      {
-       "name": "Treasury Today",
-       "url": "https://treasurytoday.com/technology/pragmatic-advice-for-stablecoin-adoption/"
-      }
-     ]
-    },
-    {
-     "headline": "Bank of Japan expected to lift policy rate to 1.5% on 17-18 December",
-     "urls": [
-      "https://www.investing.com/news/economy-news/boj-to-raise-rates-in-december-and-twice-more-to-reach-2-next-year-reuters-poll-5077661",
-      "https://asia.nikkei.com/economy/bank-of-japan/boj-to-raise-policy-rate-to-1-5-poised-to-continue-hikes-in-2027"
-     ],
-     "beat": "markets_macro",
-     "summary": "The Bank of Japan is expected to lift rates to 1.5% from 1.25% at its 17-18 December meeting, its first year of three hikes in 37 years. Economists surveyed 1-9 December expect the 25bp move and further rises in 2027 as yen weakness worries policymakers.",
-     "sources": [
-      {
-       "name": "Reuters/Investing.com",
-       "url": "https://www.investing.com/news/economy-news/boj-to-raise-rates-in-december-and-twice-more-to-reach-2-next-year-reuters-poll-5077661"
-      },
-      {
-       "name": "Nikkei Asia",
-       "url": "https://asia.nikkei.com/economy/bank-of-japan/boj-to-raise-policy-rate-to-1-5-poised-to-continue-hikes-in-2027"
-      }
-     ]
-    },
-    {
-     "headline": "FATF places US in enhanced follow-up over beneficial ownership gaps",
-     "urls": [
-      "https://infobytes.orrick.com/2026-12-11/fatf-places-u-s-in-enhanced-follow-up-over-beneficial-ownership-and-gatekeeper-gaps/",
-      "https://www.fatf-gafi.org/en/publications/Mutualevaluations/united-states-mer-2026.html"
-     ],
-     "beat": "financial_crime",
-     "summary": "On 11 December 2026, FATF's mutual evaluation report put the US in enhanced follow-up, citing beneficial ownership vulnerabilities. The Corporate Transparency Act's rules exclude domestic companies and US persons, covering only part of the highest-risk legal persons and leaving more weight on counterparty KYC.",
-     "sources": [
-      {
-       "name": "Orrick InfoBytes",
-       "url": "https://infobytes.orrick.com/2026-12-11/fatf-places-u-s-in-enhanced-follow-up-over-beneficial-ownership-and-gatekeeper-gaps/"
-      },
-      {
-       "name": "FATF-GAFI",
-       "url": "https://www.fatf-gafi.org/en/publications/Mutualevaluations/united-states-mer-2026.html"
-      }
-     ]
-    },
-    {
-     "headline": "SEC Chief Accountant keeps management accountable for AI in financial reporting",
-     "urls": [
-      "https://www.sec.gov/newsroom/speeches-statements/hohl-statement-responsible-use-of-super-intelligence-in-financial-reporting-the-guiding-principles-still-hold-120326",
-      "https://www.debevoise.com/insights/publications/2026/12/sec-chief-accountant-issues-guidance-on-use-of-ai"
-     ],
-     "beat": "reporting",
-     "summary": "On 3 December 2026, SEC Chief Accountant Kurt Hohl issued guidance keeping management personally accountable for ICFR design, fair financial statements and certification, even when AI or 'super intelligence' systems do the work. Those duties cannot be outsourced, so sign-offs need evidence humans can stand behind.",
-     "sources": [
-      {
-       "name": "SEC",
-       "url": "https://www.sec.gov/newsroom/speeches-statements/hohl-statement-responsible-use-of-super-intelligence-in-financial-reporting-the-guiding-principles-still-hold-120326"
-      },
-      {
-       "name": "Debevoise & Plimpton",
-       "url": "https://www.debevoise.com/insights/publications/2026/12/sec-chief-accountant-issues-guidance-on-use-of-ai"
-      }
-     ]
-    }
-   ]
-  },
-  {
    "date": "2026-12-13",
    "note_headline": "The strongest dollar in 21 months makes FX hedging a whole-portfolio decision",
    "note_opening": "FX hedging has become a portfolio decision for Treasury and Finance, not a trade-by-trade one. The Federal Reserve lifted its target range to 4.00%-4.25% on 9 December and projects two more 25bp hikes in 2027. Two days l",
@@ -3031,6 +2854,182 @@
       {
        "name": "IFRS",
        "url": "https://www.ifrs.org/content/dam/ifrs/meetings/2026/october/iasb/ap20a-disaggregation-of-specific-cash-flow-information.pdf"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "note_headline": "Cash now settles around the clock, but most Treasury teams cannot see it live",
+   "note_opening": "Settlement is outrunning visibility. Raiffeisen Bank International has tested USDC-settled cross-border payments outside banking hours, and Lloyds Banking Group now offers atomic settlement of tokenised deposits. Deutsch",
+   "items": [
+    {
+     "headline": "Raiffeisen Bank International tests USDC settlement for cross-border corporate payments",
+     "urls": [
+      "https://www.rbinternational.com/en/raiffeisen/media-hub/press-releases/2026/stablecoin-pilot.html"
+     ],
+     "beat": "ai_agentic",
+     "summary": "RBI ran live tests of blockchain-based cross-border payments using USDC stablecoin to settle between USD, Canadian dollar and Polish zloty. Settlement can run outside traditional banking hours, giving treasurers faster and more flexible liquidity than correspondent banking models allow.",
+     "sources": [
+      {
+       "name": "Raiffeisen Bank International",
+       "url": "https://www.rbinternational.com/en/raiffeisen/media-hub/press-releases/2026/stablecoin-pilot.html"
+      }
+     ]
+    },
+    {
+     "headline": "Noah launches agentic Finance command centre governed by Catena's control layer",
+     "urls": [
+      "https://www.noah.io/blog/noah-agentic-finance-platform"
+     ],
+     "beat": "ai_agentic",
+     "summary": "Noah's agentic Finance command centre uses Catena's governance layer to enforce policy rules, approval thresholds and real-time control over actions executed by AI agents. Every transaction stays auditable and attributable, and human authorisation is required before cash moves, giving treasurers a defined control point.",
+     "sources": [
+      {
+       "name": "Noah Blog",
+       "url": "https://www.noah.io/blog/noah-agentic-finance-platform"
+      }
+     ]
+    },
+    {
+     "headline": "xfolio connects to HSBC Account Information API for real-time reconciliation",
+     "urls": [
+      "https://www.businesswire.com/news/home/20261222806975/en/xfolio-Announces-Direct-API-Integration-with-HSBC"
+     ],
+     "beat": "treasury_tech",
+     "summary": "xfolio announced a direct integration with HSBC's standard Account Information API on 22 December 2026. The connection feeds real-time balance and transaction data into Treasury platforms, supporting automated reconciliation and cash management and giving treasurers a live view of HSBC positions.",
+     "sources": [
+      {
+       "name": "Business Wire",
+       "url": "https://www.businesswire.com/news/home/20261222806975/en/xfolio-Announces-Direct-API-Integration-with-HSBC"
+      }
+     ]
+    },
+    {
+     "headline": "Deutsche Bank finds only 23% of treasurers see all accounts in real time",
+     "urls": [
+      "https://flow.db.com/Topics/cash-management/five-treasury-trends-for-2027"
+     ],
+     "beat": "cash",
+     "summary": "Deutsche Bank's 2027 outlook found 50% of treasurers expect real-time solutions to drive efficiency gains, yet only 23% have real-time visibility across substantially all accounts. A further 30% have intraday visibility, and 45% still rely on same-day or next-day reporting.",
+     "sources": [
+      {
+       "name": "Deutsche Bank Flow",
+       "url": "https://flow.db.com/Topics/cash-management/five-treasury-trends-for-2027"
+      }
+     ]
+    },
+    {
+     "headline": "FedNow adds cross-border capability from 4 January 2027 using ISO 20022 data",
+     "urls": [
+      "https://www.frbservices.org/news/press-releases/fednow-enables-cross-border-capabilities/"
+     ],
+     "beat": "payments",
+     "summary": "The Federal Reserve has enabled FedNow cross-border capability from 4 January 2027, carrying US domestic legs in enhanced ISO 20022 messages linked to international correspondent partners. Richer transaction data improves traceability, so payment data quality matters more for treasurers' international flows.",
+     "sources": [
+      {
+       "name": "Federal Reserve Financial Services",
+       "url": "https://www.frbservices.org/news/press-releases/fednow-enables-cross-border-capabilities/"
+      }
+     ]
+    },
+    {
+     "headline": "SEC Chief Accountant says management owns controls over super intelligence reporting",
+     "urls": [
+      "https://www.sec.gov/newsroom/speeches-statements/hohl-statement-responsible-use-of-super-intelligence-in-financial-reporting-the-guiding-principles-still-hold-120326"
+     ],
+     "beat": "regulation",
+     "summary": "SEC Chief Accountant Hohl stated on 3 December 2026 that management remains responsible for designing and implementing controls over super intelligence systems used in financial reporting. Human involvement stays central, with top-down, risk-based controls expected at entity, IT and process levels.",
+     "sources": [
+      {
+       "name": "SEC",
+       "url": "https://www.sec.gov/newsroom/speeches-statements/hohl-statement-responsible-use-of-super-intelligence-in-financial-reporting-the-guiding-principles-still-hold-120326"
+      }
+     ]
+    },
+    {
+     "headline": "US 10-year yield closes at 5.02%, second breach of 5% this month",
+     "urls": [
+      "https://fred.stlouisfed.org/series/DGS10/",
+      "https://durationdesk.com/us/rates/10-year-treasury-yield/"
+     ],
+     "beat": "risk",
+     "summary": "The 10-year US Treasury yield closed at 5.02% on 21 December 2026, the second break above 5% this month. Persistent inflation concerns and expected Fed tightening drive the move, extending an 89 basis point annual rise that lifts corporate borrowing costs and affects hedging.",
+     "sources": [
+      {
+       "name": "US Treasury / FRED",
+       "url": "https://fred.stlouisfed.org/series/DGS10/"
+      },
+      {
+       "name": "DurationDesk",
+       "url": "https://durationdesk.com/us/rates/10-year-treasury-yield/"
+      }
+     ]
+    },
+    {
+     "headline": "Lloyds launches corporate digital asset wallet with atomic settlement on public blockchain",
+     "urls": [
+      "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds/lloyds-launch-private-digital-asset-wallet.html"
+     ],
+     "beat": "digital",
+     "summary": "Lloyds Banking Group opened a private digital asset wallet for corporate and institutional clients, letting them convert commercial bank deposits into tokenised deposits on a public blockchain and trade tokenised money market funds. Atomic settlement removes settlement delay risk for treasurers.",
+     "sources": [
+      {
+       "name": "Lloyds Banking Group",
+       "url": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds/lloyds-launch-private-digital-asset-wallet.html"
+      }
+     ]
+    },
+    {
+     "headline": "US 10-year yield tops 5% as markets price a January 2027 Fed rise",
+     "urls": [
+      "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/current-month/par-yield-curve/csv/current-month.csv",
+      "https://admiralmarkets.com/analytics/traders-blog/10-year-treasury-yield-5-percent-december-2026"
+     ],
+     "beat": "markets_macro",
+     "summary": "On 21 December 2026 the 10-year US Treasury yield closed at 5.02%, its first close above 5% since 8 December, as markets priced further Fed increases in January 2027. Sticky inflation pressures added to the move, a direct input to borrowing and hedging decisions.",
+     "sources": [
+      {
+       "name": "US Treasury",
+       "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/current-month/par-yield-curve/csv/current-month.csv"
+      },
+      {
+       "name": "Admiral Markets",
+       "url": "https://admiralmarkets.com/analytics/traders-blog/10-year-treasury-yield-5-percent-december-2026"
+      }
+     ]
+    },
+    {
+     "headline": "EU 22nd sanctions package bans transactions with 64 Russian banks",
+     "urls": [
+      "https://finance.ec.europa.eu/news/eu-adopts-22nd-package-sanctions-against-russia-2026-12-17_en",
+      "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/22nd-package-of-sanctions-eu-extends-sanctions-for-three-more-years-and-cuts-off-russia-s-financial-networks-revenue-streams-and-access-to-the-eu/"
+     ],
+     "beat": "financial_crime",
+     "summary": "The EU's 22nd sanctions package, adopted on 17 December 2026, imposes transaction bans on 64 Russian financial institutions, cutting off financial messaging services and EU market access. Including asset freezes on six more banks, over 160 Russian institutions are now excluded, widening treasurers' screening scope.",
+     "sources": [
+      {
+       "name": "European Commission Finance",
+       "url": "https://finance.ec.europa.eu/news/eu-adopts-22nd-package-sanctions-against-russia-2026-12-17_en"
+      },
+      {
+       "name": "EU Council Press Release",
+       "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/22nd-package-of-sanctions-eu-extends-sanctions-for-three-more-years-and-cuts-off-russia-s-financial-networks-revenue-streams-and-access-to-the-eu/"
+      }
+     ]
+    },
+    {
+     "headline": "PCAOB staff guidance sets audit considerations for super intelligence in reporting",
+     "urls": [
+      "https://pcaobus.org/news-events/news-releases/news-release-detail/pcaob-publishes-staff-guidance-for-auditors-regarding-companies--use-of-super-intelligence-in-financial-reporting"
+     ],
+     "beat": "reporting",
+     "summary": "The Public Company Accounting Oversight Board published staff guidance on 17 December 2026 setting out considerations for auditors when companies use super intelligence systems in financial reporting. Its principles-based standards still apply, so Finance Teams can expect existing audit standards to reach SI-driven processes.",
+     "sources": [
+      {
+       "name": "PCAOB",
+       "url": "https://pcaobus.org/news-events/news-releases/news-release-detail/pcaob-publishes-staff-guidance-for-auditors-regarding-companies--use-of-super-intelligence-in-financial-reporting"
       }
      ]
     }

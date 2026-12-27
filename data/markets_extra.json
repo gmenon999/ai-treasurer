@@ -221,7 +221,7 @@
  "hormuz": {
   "title": "Crude has followed Hormuz headlines: about $72 before the war, under $75 at the June reopening, about $91 on 23 December",
   "note": "Selected Brent prices as reported on the dates shown, from different sources and contracts (futures or intraday). Not a daily series and not a forecast. Shipping status is as reported; sources differ on whether the strait is fully closed today.",
-  "asof": "2026-12-25",
+  "asof": "2026-12-27",
   "view": "Budget crude-linked costs as a range that depends on whether ships can pass through the Strait of Hormuz, not as one price, and review the plan when the strait's status changes as well as when the price moves.",
   "points": [
    {
@@ -700,6 +700,15 @@
      "name": "Newsquawk",
      "url": "https://www.newsquawk.com/headlines/irans-army-says-four-more-tankers-caught-fire-after-hitting-mines-east-of-hormuz-and-that-11-vessels-hit-mines-in-the-past-two-days-adds-the-strait-remains-closed-to-non-compliant-vessels-according-to-tasnim-and-snn"
     }
+   },
+   {
+    "d": "2026-12-26",
+    "t": "Five tankers ablaze after mine strikes reported by Iran",
+    "kind": "closed",
+    "src": {
+     "name": "Xinhua",
+     "url": "https://english.news.cn/20261226/11a01865df3f403b90aa827825c5e127/c.html"
+    }
    }
   ],
   "bands": [
@@ -725,7 +734,7 @@
    },
    {
     "from": "2026-07-14",
-    "to": "2026-12-25",
+    "to": "2026-12-27",
     "state": "closed"
    }
   ]

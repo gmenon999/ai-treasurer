@@ -1,23 +1,6 @@
 {
  "days": [
   {
-   "date": "2026-10-19",
-   "items": [
-    {
-     "headline": "(all)",
-     "status": "error",
-     "reasons": "check: unparseable JSON"
-    }
-   ],
-   "cost_usd": 0.2909,
-   "market_view": {
-    "status": "published",
-    "reasons": "",
-    "cost_usd": 0.1142
-   },
-   "edition_cost_usd": 0.8331
-  },
-  {
    "date": "2026-10-20",
    "items": [
     {
@@ -4090,6 +4073,74 @@
     "reasons": ""
    },
    "edition_cost_usd": 1.5631
+  },
+  {
+   "date": "2026-12-27",
+   "items": [
+    {
+     "headline": "xfolio connects to HSBC Account Information API for real-time reconciliation",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "Lloyds launches corporate digital asset wallet with atomic settlement on public blockchain",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "EU 22nd sanctions package bans transactions with 64 Russian banks",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "Raiffeisen Bank International tests USDC settlement for cross-border corporate payments",
+     "status": "published",
+     "lens": "Cost & value"
+    },
+    {
+     "headline": "Noah launches agentic Finance command centre governed by Catena's control layer",
+     "status": "published",
+     "lens": "Controls & audit"
+    },
+    {
+     "headline": "Deutsche Bank finds only 23% of treasurers see all accounts in real time",
+     "status": "dropped",
+     "lens": "Controls & audit",
+     "reasons": "The 23% figure is real-time visibility, not coverage of automatic transfers, so the take links two different things. 'An auditor will ask who authorised each automatic transfer' is not in the source. 'Control shifts to the Approve step' is unexplained jargon. The source's own point is about visibili"
+    },
+    {
+     "headline": "FedNow adds cross-border capability from 4 January 2027 using ISO 20022 data",
+     "status": "published",
+     "lens": "Payments & operations"
+    },
+    {
+     "headline": "SEC Chief Accountant says management owns controls over super intelligence reporting",
+     "status": "published",
+     "lens": "Controls & audit"
+    },
+    {
+     "headline": "US 10-year yield closes at 5.02%, second breach of 5% this month",
+     "status": "dropped",
+     "lens": "Risk",
+     "reasons": "The take treats the 10-year Treasury yield as the cost of fixing company debt for ten years and compares it with SOFR. The source gives no swap or corporate fixed rates, so 'fixing for ten years starts about 0.85 points above floating' overstates what the data shows. 'Fixing at today's rates' is als"
+    },
+    {
+     "headline": "US 10-year yield tops 5% as markets price a January 2027 Fed rise",
+     "status": "published",
+     "lens": "Risk"
+    },
+    {
+     "headline": "PCAOB staff guidance sets audit considerations for super intelligence in reporting",
+     "status": "published",
+     "lens": "Controls & audit"
+    }
+   ],
+   "cost_usd": 0.488,
+   "market_view": {
+    "status": "off",
+    "reasons": ""
+   },
+   "edition_cost_usd": 1.6955
   }
  ]
 }
