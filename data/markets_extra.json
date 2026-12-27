@@ -138,7 +138,7 @@
   }
  ],
  "qatar": {
-  "asof": "2026-12-24",
+  "asof": "2026-12-27",
   "head": "QCB deposit rate 4.35% sits above SOFR and the top of the Fed range",
   "rates": [
    {
@@ -192,26 +192,26 @@
    {
     "id": "idx",
     "label": "QE Index close",
-    "value": "10,492.84",
-    "asof": "2026-12-24",
-    "source_name": "QNA via Al Sharq (Arabic), close, day change and market cap 24 Dec 2026",
-    "source_url": "https://al-sharq.com/article/24/12/2026/%D9%85%D8%A4%D8%B4%D8%B1-%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D9%82%D8%B7%D8%B1-%D9%8A%D8%BA%D9%84%D9%82-%D8%AA%D8%AF%D8%A7%D9%88%D9%84%D8%A7%D8%AA%D9%87-%D9%85%D8%B1%D8%AA%D9%81%D8%B9%D8%A7-963-%D9%86%D9%82%D8%B7%D8%A9"
+    "value": "10,479.13",
+    "asof": "2026-12-27",
+    "source_name": "The Peninsula, close, day change and market cap 27 Dec 2026",
+    "source_url": "https://thepeninsulaqatar.com/article/27/12/2026/qatar-stock-exchange-closes-marginally-lower"
    },
    {
     "id": "chg",
     "label": "Day change",
-    "value": "+0.09%",
-    "asof": "2026-12-24",
-    "source_name": "QNA via Al Sharq (Arabic), close, day change and market cap 24 Dec 2026",
-    "source_url": "https://al-sharq.com/article/24/12/2026/%D9%85%D8%A4%D8%B4%D8%B1-%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D9%82%D8%B7%D8%B1-%D9%8A%D8%BA%D9%84%D9%82-%D8%AA%D8%AF%D8%A7%D9%88%D9%84%D8%A7%D8%AA%D9%87-%D9%85%D8%B1%D8%AA%D9%81%D8%B9%D8%A7-963-%D9%86%D9%82%D8%B7%D8%A9"
+    "value": "-0.13%",
+    "asof": "2026-12-27",
+    "source_name": "The Peninsula, close, day change and market cap 27 Dec 2026",
+    "source_url": "https://thepeninsulaqatar.com/article/27/12/2026/qatar-stock-exchange-closes-marginally-lower"
    },
    {
     "id": "cap",
     "label": "Market capitalisation",
-    "value": "QR 639.5bn",
-    "asof": "2026-12-24",
-    "source_name": "QNA via Al Sharq (Arabic), close, day change and market cap 24 Dec 2026",
-    "source_url": "https://al-sharq.com/article/24/12/2026/%D9%85%D8%A4%D8%B4%D8%B1-%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D9%82%D8%B7%D8%B1-%D9%8A%D8%BA%D9%84%D9%82-%D8%AA%D8%AF%D8%A7%D9%88%D9%84%D8%A7%D8%AA%D9%87-%D9%85%D8%B1%D8%AA%D9%81%D8%B9%D8%A7-963-%D9%86%D9%82%D8%B7%D8%A9"
+    "value": "QR 639.9bn",
+    "asof": "2026-12-27",
+    "source_name": "The Peninsula, close, day change and market cap 27 Dec 2026",
+    "source_url": "https://thepeninsulaqatar.com/article/27/12/2026/qatar-stock-exchange-closes-marginally-lower"
    }
   ],
   "turnover": [],
