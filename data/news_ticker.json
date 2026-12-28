@@ -1,32 +1,32 @@
 {
- "checked_utc": "2026-12-28T14:52:38Z",
+ "checked_utc": "2026-12-28T22:26:09Z",
  "items": [
+  {
+   "source": "Rates",
+   "title": "US Treasury 10 year yield unchanged at 5.04%",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
+   "date": "2026-12-28",
+   "own": true
+  },
+  {
+   "source": "Currencies",
+   "title": "EUR/USD down 0.17% to 1.0677",
+   "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
+   "date": "2026-12-28",
+   "own": true
+  },
+  {
+   "source": "Currencies",
+   "title": "USD/INR up 0.65% to 93.50",
+   "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
+   "date": "2026-12-28",
+   "own": true
+  },
   {
    "source": "Qatar equities",
    "title": "QE index closes up 0.79% at 10,562.12",
    "url": "https://al-sharq.com/article/28/12/2026/%D9%85%D8%A4%D8%B4%D8%B1-%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D9%82%D8%B7%D8%B1-%D9%8A%D8%BA%D9%84%D9%82-%D8%AA%D8%AF%D8%A7%D9%88%D9%84%D8%A7%D8%AA%D9%87-%D8%B9%D9%84%D9%89-%D8%A7%D8%B1%D8%AA%D9%81%D8%A7%D8%B9-36",
    "date": "2026-12-28",
-   "own": true
-  },
-  {
-   "source": "Rates",
-   "title": "US Treasury 10 year yield up 1 bp to 5.04%",
-   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
-   "date": "2026-12-24",
-   "own": true
-  },
-  {
-   "source": "Currencies",
-   "title": "EUR/USD up 0.16% to 1.0695",
-   "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
-   "date": "2026-12-24",
-   "own": true
-  },
-  {
-   "source": "Currencies",
-   "title": "USD/INR up 0.05% to 92.89",
-   "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
-   "date": "2026-12-24",
    "own": true
   },
   {
