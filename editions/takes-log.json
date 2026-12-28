@@ -1,75 +1,6 @@
 {
  "days": [
   {
-   "date": "2026-10-20",
-   "items": [
-    {
-     "headline": "Ripple Treasury adds approval-gated AI agents to GSmart",
-     "status": "no source text",
-     "reasons": "source not readable"
-    },
-    {
-     "headline": "Fed Chair Warsh ends rate previews before the 28 October decision",
-     "status": "no source text",
-     "reasons": "source not readable"
-    },
-    {
-     "headline": "Kyriba and Esker feed live AP/AR signals into Treasury cash forecasts",
-     "status": "dropped",
-     "lens": "Cash & liquidity",
-     "reasons": "The clause 'so current forecasting processes stay unchanged until then' is not in the source. The source gives only the 2027 availability target and the two initial capabilities, so this is an invented inference."
-    },
-    {
-     "headline": "49% of mid-market CFOs hold over 10% of operating cash idle",
-     "status": "published",
-     "lens": "Cash & liquidity"
-    },
-    {
-     "headline": "Swift Scheme links instant-payment systems as CBPR+ release slips 12 months",
-     "status": "published",
-     "lens": "Payments & operations"
-    },
-    {
-     "headline": "AICPA practice aid requires auditors to test AI controls within ICFR",
-     "status": "published",
-     "lens": "Controls & audit"
-    },
-    {
-     "headline": "Australian corporates hold FX hedge ratios despite costly cross-currency basis",
-     "status": "dropped",
-     "lens": "Risk",
-     "reasons": "copies wording from the source or summary"
-    },
-    {
-     "headline": "Sibos 2026 banks split roles between tokenised deposits and stablecoins",
-     "status": "published",
-     "lens": "Risk"
-    },
-    {
-     "headline": "OFAC issues Iran GL FF and amends Lukoil licences 128D and 130B",
-     "status": "published",
-     "lens": "Regulation & compliance"
-    },
-    {
-     "headline": "ISSB opens nature-related disclosures consultation for 120 days at COP17",
-     "status": "published",
-     "lens": "Accounting & reporting"
-    },
-    {
-     "headline": "IASB opens post-implementation review of IFRS 9 hedge accounting",
-     "status": "published",
-     "lens": "Accounting & reporting"
-    }
-   ],
-   "cost_usd": 0.4951,
-   "market_view": {
-    "status": "published",
-    "reasons": "",
-    "cost_usd": 0.3505
-   },
-   "edition_cost_usd": 1.2769
-  },
-  {
    "date": "2026-10-21",
    "items": [
     {
@@ -4141,6 +4072,81 @@
     "reasons": ""
    },
    "edition_cost_usd": 1.6955
+  },
+  {
+   "date": "2026-12-28",
+   "items": [
+    {
+     "headline": "Noah and Catena pair AI agents with approval thresholds and audit trails",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "FedNow opens cross-border payments via correspondent banks from 4 January 2027",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "Treasurers weigh stablecoins for round-the-clock liquidity and tokenised settlement",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "xfolio adds real-time HSBC balance and transaction feeds to its TMS",
+     "status": "dropped",
+     "lens": "Cash & liquidity",
+     "reasons": "Overstates the source. It says the integration 'reduces the need' to retrieve and import data manually, but the take says it 'removes' that step. The source also says only 'a more up-to-date view'. It never says the reported cash position can 'match the bank's own record'. The take also omits that t"
+    },
+    {
+     "headline": "SAP and Kyriba push payment status and balance updates straight into ERPs",
+     "status": "published",
+     "lens": "Controls & audit"
+    },
+    {
+     "headline": "Philips pools cash across 24 currencies with JPMorgan and SAP S/4HANA",
+     "status": "published",
+     "lens": "Cash & liquidity"
+    },
+    {
+     "headline": "SEC Chief Accountant says management, not AI vendors, owns AI reporting controls",
+     "status": "published",
+     "lens": "Controls & audit"
+    },
+    {
+     "headline": "Fed's December 2026 hike raises refinancing and working-capital costs into 2027",
+     "status": "dropped",
+     "lens": "Risk",
+     "reasons": "no verdict from checker"
+    },
+    {
+     "headline": "Fed lifts rates to 4.00%–4.25% and signals more hikes in 2027",
+     "status": "published",
+     "lens": "Cash & liquidity"
+    },
+    {
+     "headline": "ECB and Bank of Japan hike, narrowing the dollar's carry advantage",
+     "status": "dropped",
+     "lens": "Risk",
+     "reasons": "no verdict from checker"
+    },
+    {
+     "headline": "EU's 22nd sanctions package bans transactions with 64 Russian banks",
+     "status": "dropped",
+     "lens": "Regulation & compliance",
+     "reasons": "copies wording from the source or summary"
+    },
+    {
+     "headline": "ISSB extends reliefs across all 77 SASB Standards and IFRS S2 guidance",
+     "status": "published",
+     "lens": "Accounting & reporting"
+    }
+   ],
+   "cost_usd": 0.4152,
+   "market_view": {
+    "status": "off",
+    "reasons": ""
+   },
+   "edition_cost_usd": 1.4785
   }
  ]
 }
