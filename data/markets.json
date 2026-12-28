@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-28T11:27:06Z",
+ "generated_utc": "2026-12-28T14:52:20Z",
  "policy": [
   {
    "bank": "Fed",
@@ -92,9 +92,9 @@
  "money": [
   {
    "name": "SOFR",
-   "value": "4.19%",
-   "change_bp": 2,
-   "asof": "2026-12-23",
+   "value": "4.22%",
+   "change_bp": 3,
+   "asof": "2026-12-24",
    "source_name": "Federal Reserve Bank of New York",
    "source_url": "https://www.newyorkfed.org/markets/reference-rates/sofr",
    "id": "sofr",
@@ -104,7 +104,7 @@
    "name": "Fed funds effective",
    "value": "4.14%",
    "change_bp": 0,
-   "asof": "2026-12-23",
+   "asof": "2026-12-24",
    "source_name": "Federal Reserve Bank of New York",
    "source_url": "https://www.newyorkfed.org/markets/reference-rates/effr",
    "id": "effr",
