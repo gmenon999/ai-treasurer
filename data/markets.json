@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-28T01:00:49Z",
+ "generated_utc": "2026-12-28T11:27:06Z",
  "policy": [
   {
    "bank": "Fed",
@@ -112,9 +112,9 @@
   },
   {
    "name": "€STR",
-   "value": "2.697%",
-   "change_bp": 25,
-   "asof": "2026-12-23",
+   "value": "2.707%",
+   "change_bp": 1,
+   "asof": "2026-12-24",
    "source_name": "European Central Bank",
    "source_url": "https://www.ecb.europa.eu/stats/financial_markets_and_interest_rates/euro_short-term_rate/html/index.en.html",
    "id": "estr",
@@ -214,8 +214,5 @@
   }
  ],
  "notes": "Figures as published by the sources shown, on the dates shown. The Qatari riyal is pegged at QAR 3.64 per USD. Not live market data and not investment advice.",
- "errors": [
-  "history ecb: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=30)",
-  "market history estr: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=30)"
- ]
+ "errors": []
 }
