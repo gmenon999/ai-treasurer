@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-29T07:03:30Z",
+ "generated_utc": "2026-12-29T14:52:16Z",
  "policy": [
   {
    "bank": "Fed",
@@ -93,8 +93,8 @@
   {
    "name": "SOFR",
    "value": "4.22%",
-   "change_bp": 3,
-   "asof": "2026-12-24",
+   "change_bp": 0,
+   "asof": "2026-12-28",
    "source_name": "Federal Reserve Bank of New York",
    "source_url": "https://www.newyorkfed.org/markets/reference-rates/sofr",
    "id": "sofr",
@@ -104,7 +104,7 @@
    "name": "Fed funds effective",
    "value": "4.14%",
    "change_bp": 0,
-   "asof": "2026-12-24",
+   "asof": "2026-12-28",
    "source_name": "Federal Reserve Bank of New York",
    "source_url": "https://www.newyorkfed.org/markets/reference-rates/effr",
    "id": "effr",
@@ -112,9 +112,9 @@
   },
   {
    "name": "€STR",
-   "value": "2.707%",
-   "change_bp": 1,
-   "asof": "2026-12-24",
+   "value": "2.705%",
+   "change_bp": 0,
+   "asof": "2026-12-28",
    "source_name": "European Central Bank",
    "source_url": "https://www.ecb.europa.eu/stats/financial_markets_and_interest_rates/euro_short-term_rate/html/index.en.html",
    "id": "estr",
