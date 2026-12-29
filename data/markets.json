@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-28T22:26:03Z",
+ "generated_utc": "2026-12-29T07:03:30Z",
  "policy": [
   {
    "bank": "Fed",
@@ -11,8 +11,8 @@
    "change_bp": 25,
    "since": "2026-12-09",
    "since_basis": "announced",
-   "checked": "2026-12-28",
-   "asof": "2026-12-28",
+   "checked": "2026-12-29",
+   "asof": "2026-12-29",
    "since_effective": "2026-12-10",
    "stale": false
   },
@@ -26,8 +26,8 @@
    "change_bp": 25,
    "since": "2026-12-17",
    "since_basis": "announced",
-   "checked": "2026-12-28",
-   "asof": "2026-12-28",
+   "checked": "2026-12-29",
+   "asof": "2026-12-29",
    "since_effective": "2026-12-23",
    "stale": false
   },
@@ -41,8 +41,8 @@
    "change_bp": 25,
    "since": "2026-11-05",
    "since_basis": "announced",
-   "checked": "2026-12-28",
-   "asof": "2026-12-28",
+   "checked": "2026-12-29",
+   "asof": "2026-12-29",
    "stale": false
   },
   {

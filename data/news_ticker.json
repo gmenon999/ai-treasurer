@@ -1,5 +1,5 @@
 {
- "checked_utc": "2026-12-28T22:26:09Z",
+ "checked_utc": "2026-12-29T07:04:09Z",
  "items": [
   {
    "source": "Rates",
@@ -46,24 +46,6 @@
    "title": "GDP quarterly national accounts, UK: July to September 2026",
    "url": "https://www.ons.gov.uk/releases/gdpquarterlynationalaccountsukjulytoseptember2026",
    "date": "2026-12-22"
-  },
-  {
-   "source": "US Federal Reserve",
-   "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
-   "date": "2026-12-21"
-  },
-  {
-   "source": "European Central Bank",
-   "title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
-   "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
-   "date": "2026-12-21"
-  },
-  {
-   "source": "European Central Bank",
-   "title": "Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework",
-   "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html",
-   "date": "2026-12-21"
   }
  ],
  "errors": []
