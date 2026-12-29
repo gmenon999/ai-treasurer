@@ -1,6 +1,13 @@
 {
- "checked_utc": "2026-12-29T17:15:17Z",
+ "checked_utc": "2026-12-29T23:35:42Z",
  "items": [
+  {
+   "source": "Rates",
+   "title": "US Treasury 10 year yield up 3 bp to 5.07%",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
+   "date": "2026-12-29",
+   "own": true
+  },
   {
    "source": "Currencies",
    "title": "EUR/USD down 0.14% to 1.0662",
@@ -23,11 +30,10 @@
    "own": true
   },
   {
-   "source": "Rates",
-   "title": "US Treasury 10 year yield unchanged at 5.04%",
-   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
-   "date": "2026-12-28",
-   "own": true
+   "source": "US Federal Reserve",
+   "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
+   "date": "2026-12-29"
   },
   {
    "source": "US Bureau of Economic Analysis",
