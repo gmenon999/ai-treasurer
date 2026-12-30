@@ -1,34 +1,34 @@
 {
- "headline": "Rates higher, the dollar firmer, crude near $89.",
+ "headline": "Rates higher, the dollar firmer, Brent near $89.",
  "rows": {
-  "rates": "Fed and QCB each raised 25 bp on 9 Dec, to 4.00 to 4.25% and a 4.60% repo. ECB: 2.75% deposit, 25 bp, 17 Dec. BoE: 4.00%, 25 bp, 5 Nov. RBI: 6.00%, 50 bp, 4 Dec.",
-  "currencies": "Since 4 Dec the dollar has firmed: EUR and GBP each down 1.3% and AUD down 0.9%. The dollar is up 1.1% against JPY and 0.6% against INR, while USD/CNY is +0.0%.",
+  "rates": "Fed and QCB raised 25 bp on 9 Dec; Fed range 4.00 to 4.25%. ECB raised 25 bp on 17 Dec, BoE 25 bp on 5 Nov, RBI 50 bp on 4 Dec.",
+  "currencies": "Since 4 Dec the dollar rose 1.1% against JPY and 0.6% against INR; EUR down 1.3%, GBP down 1.3%, AUD down 0.9%, USD/CNY unchanged at +0.0%.",
   "crude": "Brent was $89.37 on 29 Dec, $28.27 (24%) below the $117.64 peak of 30 Oct and $17.37 (24%) above the pre war level of about $72.",
-  "qatar": "The QCB repo rate of 4.60% is +38 bp above SOFR at 4.22% (SOFR as of 28 Dec). The QCB deposit rate of 4.35% is +13 bp above SOFR."
+  "qatar": "The QCB repo rate of 4.60% is +38 bp above SOFR at 4.22% on 28 Dec; the QCB deposit rate of 4.35% is +13 bp above SOFR."
  },
  "profiles": {
   "cash": {
-   "a": "Compare deposit offers in riyal and dollars with the QCB deposit rate of 4.35% before renewing this week.",
+   "a": "Compare deposit offers in riyal and dollars against SOFR at 4.22% before renewing any deposit maturing in January.",
    "pts": [
-    "The QCB deposit rate of 4.35% sits 13 bp above SOFR at 4.22%.",
-    "The Fed and QCB both raised 25 bp on 9 Dec, lifting deposit income on renewals.",
-    "SOFR has risen 31 bp since 4 Dec and was unchanged in the week to 28 Dec."
+    "The QCB deposit rate is 4.35%, +13 bp above SOFR as of 28 Dec.",
+    "The Fed and the QCB each raised 25 bp on 9 Dec, lifting deposit income.",
+    "US Treasury 3M stood at 4.47% on 29 Dec, against 4.22% for SOFR."
    ]
   },
   "exp": {
-   "a": "Recalculate crude export revenue at the Brent price of $89.37 from 29 Dec and compare it with the peak.",
+   "a": "Recalculate expected crude export revenue at Brent $89.37, the 29 Dec price.",
    "pts": [
     "Brent is $28.27 (24%) below the $117.64 peak of 30 Oct.",
-    "Brent remains $17.37 (24%) above the pre war level of about $72.",
-    "Brent fell 1.4% from $90.65 on 23 Dec to $89.37 on 29 Dec."
+    "The price remains $17.37 (24%) above the pre war level of about $72.",
+    "Since 23 Dec, Brent fell 1.4% from $90.65 to $89.37."
    ]
   },
   "imp": {
-   "a": "List foreign currency payments due in January and recalculate the riyal cost of each at current exchange rates.",
+   "a": "List January payments in EUR, GBP and JPY with their riyal cost at current exchange rates.",
    "pts": [
-    "EUR and GBP payments got cheaper in riyal, with each currency down 1.3% against the dollar since 4 Dec.",
-    "JPY and INR payments got cheaper in riyal as the dollar rose 1.1% and 0.6% against them respectively.",
-    "AUD payments got cheaper in riyal, with AUD down 0.9% against the dollar since 4 Dec."
+    "EUR payments got cheaper in riyal, with EUR down 1.3% vs USD since 4 Dec.",
+    "JPY payments got cheaper in riyal, with the dollar up 1.1% against JPY since 4 Dec.",
+    "INR payments also got cheaper in riyal, with the dollar up 0.6% against INR."
    ]
   }
  },
@@ -38,29 +38,29 @@
    "date": "2026-12-28",
    "score": 2.6,
    "group": "eur",
-   "headline": "€STR, the euro overnight rate, holds at 2.705% on 28 Dec",
-   "why": "Euro funding costs and deposit income stay higher; check euro floating rate loans and deposit renewals against 2.705%."
+   "headline": "€STR at 2.705% on 28 Dec, up 26 bp since 4 Dec",
+   "why": "Euro funding costs and deposit income are higher; check euro floating rate loans and deposits resetting in January."
   },
   {
    "tag": "Money markets",
    "date": "2026-12-29",
    "score": 1.3,
    "group": "ust",
-   "headline": "US Treasury 3 month yield at 4.47% on 29 Dec, down 3 bp",
-   "why": "Dollar deposit income benchmarks hold near 4.47%; compare three month bank deposit quotes with the US Treasury 3M yield."
+   "headline": "US Treasury 3M at 4.47% on 29 Dec, up 13 bp since 4 Dec",
+   "why": "Dollar deposit income on short maturities is higher; compare bank deposit offers with the 4.47% three month Treasury yield."
   },
   {
    "tag": "Money markets",
    "date": "2026-12-28",
    "score": 3.1,
    "group": "usd",
-   "headline": "SOFR at 4.22% on 28 Dec, up 31 bp since 4 Dec",
-   "why": "Dollar floating rate borrowing costs are 31 bp higher since 4 Dec; check interest due on loans priced off SOFR."
+   "headline": "SOFR up 31 bp since 4 Dec to 4.22% on 28 Dec",
+   "why": "Dollar borrowing costs are higher; check which floating rate loans are priced on SOFR and their next reset date."
   }
  ],
  "notes": {
-  "currencies": "Since 4 Dec, payments in five currencies got cheaper in riyal: EUR and GBP each down 1.3%, AUD down 0.9%, and JPY and INR weaker as USD/JPY rose 1.1% and USD/INR 0.6%.",
-  "payments": "Euro and sterling payments cost less in riyal than on 4 Dec, each currency down 1.3% against the dollar. Yen, rupee and Australian dollar payments also got cheaper; dollar payments are unchanged."
+  "currencies": "Payments got cheaper in riyal since 4 Dec: EUR and GBP down 1.3%, AUD down 0.9%, and the dollar up 1.1% against JPY and 0.6% against INR.",
+  "payments": "Invoices in euros and sterling cost less in riyal than on 4 Dec, as both fell 1.3% against the dollar; yen, rupee and Australian dollar invoices are cheaper too."
  },
  "quiet": false,
  "highlight_scores": [
@@ -268,7 +268,7 @@
  ],
  "date": "2026-12-30",
  "written_from": "Wednesday 30 December 2026",
- "generated_utc": "2026-12-30T02:48:55Z",
+ "generated_utc": "2026-12-30T03:41:41Z",
  "data_asof_utc": "2026-12-30T02:14:48Z",
  "note": "AI generated from the official figures on the Markets page, checked by a second model, not reviewed by hand. Not investment advice."
 }

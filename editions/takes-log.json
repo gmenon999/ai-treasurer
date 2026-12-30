@@ -4079,45 +4079,94 @@
    "date": "2026-12-30",
    "items": [
     {
-     "headline": "DOJ compliance framework now covers super intelligence authority and controls",
+     "headline": "QKS Group names Kyriba Most Valuable Pioneer in AI-first cash management",
      "status": "no source text",
      "reasons": "source not readable"
     },
     {
-     "headline": "Deutsche Bank finds only 23% of treasurers see every account in real time",
-     "status": "dropped",
-     "lens": "Cash & liquidity",
-     "reasons": "Overstated: 'matters less than what it contains' is not what the source says. The Iberdrola quote says information must arrive early enough and carry the correct entity, currency and value date. Both conditions matter, and speed is not downgraded."
+     "headline": "MongoDB says Treasury agents need fresh context and governance checks before acting",
+     "status": "no source text",
+     "reasons": "source not readable"
     },
     {
-     "headline": "Philips pools 24 currencies notionally with JPMorgan and SAP S/4HANA",
+     "headline": "Swift pushes unstructured address removal to November 2027",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "Swift splits Standards Release 2027 into June and November deliveries",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "India's USD/INR 1-year forward premium tops 4.5%, deterring offshore borrowing",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "FCA and Bank of England publish tokenisation roadmap with 18 commitments",
+     "status": "no source text",
+     "reasons": "source not readable"
+    },
+    {
+     "headline": "APIs replace batch reconciliation with real-time data across TMS, ERP and banks",
      "status": "published",
      "lens": "Cash & liquidity"
     },
     {
-     "headline": "PCAOB narrows 2026 inspection reports after guidance on super intelligence audits",
+     "headline": "Atlar sets out who owns what between TMS and ERP",
      "status": "dropped",
      "lens": "Controls & audit",
-     "reasons": "'Under Govern' is unexplained jargon and does not appear in the source, so it is unsupported. It also makes the position unclear, because it is not obvious what 'Govern' refers to."
+     "reasons": "Overstates the source. The source says edits in two places make it 'hard to tell which change was legitimate', but the take says 'nobody can later show which change was legitimate'. The take also presents this as an inevitable outcome whenever both systems accept edits, which the source does not say"
     },
     {
-     "headline": "US 10-year Treasury yield rises to 5.07% on geopolitics and debt concerns",
+     "headline": "Hyundai Mobis wins first approval under China's Tianjin cross-border cash-pooling pilot",
+     "status": "published",
+     "lens": "Cash & liquidity"
+    },
+    {
+     "headline": "EuroFinance finds 90% of firms with in-house banks use them for pooling",
+     "status": "published",
+     "lens": "Cash & liquidity"
+    },
+    {
+     "headline": "First TReDS receivables securitisation executes on India's RXIL platform",
+     "status": "published",
+     "lens": "Cash & liquidity"
+    },
+    {
+     "headline": "SEC Chief Accountant says AI does not shift accountability for financial statements",
      "status": "dropped",
-     "lens": "Risk",
-     "reasons": "no verdict from checker"
+     "lens": "Accounting & reporting",
+     "reasons": "copies wording from the source or summary"
     },
     {
-     "headline": "FDIC rule gives tokenised deposits standard insurance but excludes stablecoins",
+     "headline": "AICPA's Mark Koziel names AI regulation the top 2027 issue",
+     "status": "published",
+     "lens": "Controls & audit"
+    },
+    {
+     "headline": "UK corporates hedge 90% of forecastable FX risk as costs rise 69%",
+     "status": "published",
+     "lens": "Risk"
+    },
+    {
+     "headline": "OCC opens licence applications for payment stablecoin issuers ahead of 18 January 2027",
+     "status": "published",
+     "lens": "Regulation & compliance"
+    },
+    {
+     "headline": "US 10-year Treasury yield climbs to 5.07% as auctions draw weak demand",
      "status": "published",
      "lens": "Risk"
     }
    ],
-   "cost_usd": 0.3082,
+   "cost_usd": 0.4044,
    "market_view": {
     "status": "off",
     "reasons": ""
    },
-   "edition_cost_usd": 1.1724
+   "edition_cost_usd": 1.0243
   }
  ]
 }

@@ -2590,95 +2590,235 @@
   },
   {
    "date": "2026-12-30",
-   "note_headline": "Prosecutors and auditors now expect Finance to prove who controls super intelligence",
-   "note_opening": "Oversight of super intelligence in Finance is now a matter for prosecutors and auditors alike. On 28 December 2026 the Department of Justice added super intelligence to its corporate compliance framework, probing delegat",
+   "note_headline": "AI can now execute Treasury tasks, but management still owns every number",
+   "note_opening": "AI is taking on real Treasury and Finance work, but accountability for the outcome stays exactly where it was. SEC Chief Accountant Kurt Hohl said in December 2026 that management keeps accountability for fair presentati",
    "items": [
     {
-     "headline": "Deutsche Bank finds only 23% of treasurers see every account in real time",
+     "headline": "QKS Group names Kyriba Most Valuable Pioneer in AI-first cash management",
      "urls": [
-      "https://flow.db.com/Topics/cash-management/five-treasury-trends-for-2027"
+      "https://www.kyriba.com/static-assets/resourceDocuments/MVP-White-Paper-report-for-Kyriba_2026.pdf"
+     ],
+     "beat": "ai_agentic",
+     "summary": "QKS Group positioned Kyriba as the Most Valuable Pioneer in cash management systems, citing its Trusted AI strategy and agentic execution. Kyriba's embedded AI spans forecasting, liquidity, payment investigations, fraud detection and execution, with governance-first design and human-in-the-loop controls for treasurers.",
+     "sources": [
+      {
+       "name": "Kyriba MVP White Paper",
+       "url": "https://www.kyriba.com/static-assets/resourceDocuments/MVP-White-Paper-report-for-Kyriba_2026.pdf"
+      }
+     ]
+    },
+    {
+     "headline": "MongoDB says Treasury agents need fresh context and governance checks before acting",
+     "urls": [
+      "https://www.mongodb.com/company/blog/innovation/agentic-treasury-how-ai-agents-turn-cash-blind-spots-into-real-time-governed-action"
+     ],
+     "beat": "ai_agentic",
+     "summary": "MongoDB frames agentic Treasury as a continuous cycle of sense, plan, propose, check and act, with agents monitoring balances and markets but executing only when authorised within defined mandates. Its data layer supports fresh context and audit-trail controls behind each action.",
+     "sources": [
+      {
+       "name": "MongoDB Blog",
+       "url": "https://www.mongodb.com/company/blog/innovation/agentic-treasury-how-ai-agents-turn-cash-blind-spots-into-real-time-governed-action"
+      }
+     ]
+    },
+    {
+     "headline": "APIs replace batch reconciliation with real-time data across TMS, ERP and banks",
+     "urls": [
+      "https://riskandregulation.tabinsights.com/article/api-integration-and-ai-drive-transformation-in-corporate-cash-management"
      ],
      "beat": "treasury_tech",
-     "summary": "Deutsche Bank's 2027 outlook shows real-time Treasury is still immature: 23% have real-time visibility, 30% intraday access and 45% depend on same-day or next-day reporting. With 45% prioritising cash forecasting, liquidity management and visibility over the next 12 months, data investment comes first.",
+     "summary": "APIs now link TMS, ERP platforms and banks, delivering real-time balances and transactions in place of file-based reconciliation. Treasurers use them to automate information flows, cut latency and run rules-based automation on complex workflows, tightening cash visibility.",
      "sources": [
       {
-       "name": "Deutsche Bank",
-       "url": "https://flow.db.com/Topics/cash-management/five-treasury-trends-for-2027"
+       "name": "Risk and Regulation",
+       "url": "https://riskandregulation.tabinsights.com/article/api-integration-and-ai-drive-transformation-in-corporate-cash-management"
       }
      ]
     },
     {
-     "headline": "Philips pools 24 currencies notionally with JPMorgan and SAP S/4HANA",
+     "headline": "Atlar sets out who owns what between TMS and ERP",
      "urls": [
-      "https://www.jpmorgan.com/insights/treasury/liquidity-management/philips-multi-currency-notional-pooling"
+      "https://www.atlar.com/blog/treasury-management-system-vs-erp"
+     ],
+     "beat": "treasury_tech",
+     "summary": "Atlar says the TMS owns bank connections, cash visibility, payment approvals and forecasting, while the ERP owns accounting and payables. Linked by APIs, standardised statements reach the ERP daily and approved bills go to the bank without files; newer platforms embed TMS capabilities within ERPs.",
+     "sources": [
+      {
+       "name": "Atlar Blog",
+       "url": "https://www.atlar.com/blog/treasury-management-system-vs-erp"
+      }
+     ]
+    },
+    {
+     "headline": "Hyundai Mobis wins first approval under China's Tianjin cross-border cash-pooling pilot",
+     "urls": [
+      "https://asianomist.com/article/hyundai-mobis-wins-first-approval-under-tianjin-cross-border-cash-pooling-pilot"
      ],
      "beat": "cash",
-     "summary": "Philips has deployed single-entity notional pooling through JPMorgan, offsetting credit and debit balances across 24 currencies without moving cash physically. Integration with SAP S/4HANA gives consolidated cash management and visibility, showing Treasury teams how offset and oversight can sit in one structure.",
+     "summary": "Hyundai Mobis is the first multinational approved under the Tianjin pilot, allowing centralised management of renminbi and foreign currency across its Chinese subsidiaries. The People's Bank of China and State Administration of Foreign Exchange revised the framework in 2026 to cut idle balances.",
      "sources": [
       {
-       "name": "JPMorgan",
-       "url": "https://www.jpmorgan.com/insights/treasury/liquidity-management/philips-multi-currency-notional-pooling"
+       "name": "Asianomist",
+       "url": "https://asianomist.com/article/hyundai-mobis-wins-first-approval-under-tianjin-cross-border-cash-pooling-pilot"
       }
      ]
     },
     {
-     "headline": "PCAOB narrows 2026 inspection reports after guidance on super intelligence audits",
+     "headline": "EuroFinance finds 90% of firms with in-house banks use them for pooling",
      "urls": [
-      "https://accountingquant.com/news/pcaob-dec-2026-part-ib-inspection-overhaul-ai-as-2810-guidance/"
+      "https://www.eurofinance.com/news/what-12-months-of-eurofinance-polling-reveals-about-corporate-treasury/"
+     ],
+     "beat": "cash",
+     "summary": "EuroFinance's year-long polling at 2026 Treasury conferences shows treasurers favouring cash-flow forecasting and centralisation over unsupervised AI. Among firms with in-house banks, 90% use them for cash pooling and 83% for netting, as geopolitical and FX volatility keeps liquidity concentration central.",
+     "sources": [
+      {
+       "name": "EuroFinance",
+       "url": "https://www.eurofinance.com/news/what-12-months-of-eurofinance-polling-reveals-about-corporate-treasury/"
+      }
+     ]
+    },
+    {
+     "headline": "First TReDS receivables securitisation executes on India's RXIL platform",
+     "urls": [
+      "https://www.theweek.in/wire-updates/business/2026/12/29/transactions-of-asset-backed-securities-of-treds-receivables-go-live-first-deal-executed-on-rxil.html"
+     ],
+     "beat": "cash",
+     "summary": "On 29 December 2026 the first co-originated asset-backed securities deal using Trade Receivables Discounting System receivables executed on RXIL. AP Factors and Unity Small Finance Bank pooled MSME trade receivables and Neo Wealth's AIF subscribed, adding secondary-market liquidity for trapped working capital.",
+     "sources": [
+      {
+       "name": "The Week",
+       "url": "https://www.theweek.in/wire-updates/business/2026/12/29/transactions-of-asset-backed-securities-of-treds-receivables-go-live-first-deal-executed-on-rxil.html"
+      }
+     ]
+    },
+    {
+     "headline": "Swift pushes unstructured address removal to November 2027",
+     "urls": [
+      "https://www.swift.com/sites/default/files/files/cbpr-phase2_roadmap_detailed_0.pdf"
+     ],
+     "beat": "payments",
+     "summary": "Swift moved the postal-address migration deadline from May 2027 to November 2027 after industry requests. Since 14 November 2026 CBPR+ has rejected unstructured addresses at network level, accepting only fully structured or hybrid formats with town and country in dedicated fields.",
+     "sources": [
+      {
+       "name": "Swift CBPR+ Roadmap",
+       "url": "https://www.swift.com/sites/default/files/files/cbpr-phase2_roadmap_detailed_0.pdf"
+      }
+     ]
+    },
+    {
+     "headline": "Swift splits Standards Release 2027 into June and November deliveries",
+     "urls": [
+      "https://www.swift.com/swift-resource/252629/download"
+     ],
+     "beat": "payments",
+     "summary": "Swift announced in December 2026 that June 2027 brings deferred changes and mandatory receipt of camt.110 investigation requests, starting ISO 20022 Case Management coexistence until June 2028. November 2027 delivers the pacs base upgrade and mandatory pain.001/pain.002 migration, completing the move from MT101.",
+     "sources": [
+      {
+       "name": "Swift PMPG Payment Insights",
+       "url": "https://www.swift.com/swift-resource/252629/download"
+      }
+     ]
+    },
+    {
+     "headline": "SEC Chief Accountant says AI does not shift accountability for financial statements",
+     "urls": [
+      "https://www.sec.gov/newsroom/speeches-statements/hohl-statement-aicpa-conference-120726"
      ],
      "beat": "regulation",
-     "summary": "On 29 December 2026 the PCAOB limited Part I.B of its 2026 inspection reports to more significant instances of noncompliance. The change follows its 17 December guidance on auditing super intelligence in financial reporting, so controllers should expect auditors to probe AI-driven reporting processes.",
+     "summary": "SEC Chief Accountant Kurt Hohl said in December 2026 that reporting principles apply regardless of AI, so management stays accountable for fair presentation and internal controls. Audit committees have a critical governance role; execution needs visibility of where AI is used and proportionate risk responses.",
      "sources": [
       {
-       "name": "AccountingQuant",
-       "url": "https://accountingquant.com/news/pcaob-dec-2026-part-ib-inspection-overhaul-ai-as-2810-guidance/"
+       "name": "SEC",
+       "url": "https://www.sec.gov/newsroom/speeches-statements/hohl-statement-aicpa-conference-120726"
       }
      ]
     },
     {
-     "headline": "DOJ compliance framework now covers super intelligence authority and controls",
+     "headline": "AICPA's Mark Koziel names AI regulation the top 2027 issue",
      "urls": [
-      "https://www.paulhastings.com/thought-leadership/doj-brings-super-intelligence-into-the-corporate-compliance-framework"
+      "https://fortune.com/2026/12/14/ai-can-crunch-the-numbers-it-cant-own-the-outcome-cfo"
      ],
      "beat": "regulation",
-     "summary": "On 28 December 2026 the Department of Justice brought super intelligence into its corporate compliance framework. Its focus is design: how AI authority is delegated and whether material changes in capabilities could bypass human controls, questions Treasury and Finance should answer before deploying.",
+     "summary": "AICPA President and CEO Mark Koziel identified AI legislation and regulation as the top 2027 issue. He urged fast-growing companies to keep strong management controls, active audit committees and regular auditor contact: management designs frameworks, audit committees govern, auditors assure control application.",
      "sources": [
       {
-       "name": "Paul Hastings LLP",
-       "url": "https://www.paulhastings.com/thought-leadership/doj-brings-super-intelligence-into-the-corporate-compliance-framework"
+       "name": "Fortune",
+       "url": "https://fortune.com/2026/12/14/ai-can-crunch-the-numbers-it-cant-own-the-outcome-cfo"
       }
      ]
     },
     {
-     "headline": "US 10-year Treasury yield rises to 5.07% on geopolitics and debt concerns",
+     "headline": "UK corporates hedge 90% of forecastable FX risk as costs rise 69%",
      "urls": [
-      "https://www.interactivebrokers.com/campus/traders-insight/ibkr-economic-landscape/yields-jump-as-havana-uncertainty-lifts-deficit-concerns-dollar-hits-21-month-high/",
-      "https://www.goodman-macro.com/en/articles/20261230-main/"
+      "https://thefullfx.com/uk-corporate-hedging-hits-five-year-high-survey/"
      ],
      "beat": "risk",
-     "summary": "The US 10-year Treasury yield rose to 5.07% on 29 December 2026, pushed by geopolitical uncertainty after an airstrike on Havana and growing debt-load concerns. Higher term premiums point to dearer refinancing and working-capital costs for corporates into 2027.",
+     "summary": "MillTech's December 2026 UK CFO FX Report shows 90% of UK corporates hedging forecastable currency risk, the highest in the five-year series, while hedging costs rose 69% on average. Hedge ratios held at 53% and average tenor shortened to 5.39 months from 5.52 months.",
      "sources": [
       {
-       "name": "Interactive Brokers – IBKR Economic Landscape",
-       "url": "https://www.interactivebrokers.com/campus/traders-insight/ibkr-economic-landscape/yields-jump-as-havana-uncertainty-lifts-deficit-concerns-dollar-hits-21-month-high/"
-      },
-      {
-       "name": "Goodman Macro – Global Financial Markets Daily",
-       "url": "https://www.goodman-macro.com/en/articles/20261230-main/"
+       "name": "The Full FX / MillTech",
+       "url": "https://thefullfx.com/uk-corporate-hedging-hits-five-year-high-survey/"
       }
      ]
     },
     {
-     "headline": "FDIC rule gives tokenised deposits standard insurance but excludes stablecoins",
+     "headline": "India's USD/INR 1-year forward premium tops 4.5%, deterring offshore borrowing",
      "urls": [
-      "https://www.aba.com/news-research/analysis-guides/tokenized-money-intelligence-update-121826"
+      "https://www.reuters.com/world/india/indias-high-fx-hedging-costs-weigh-overseas-borrowing-foreign-inflows-2026-12-29/"
      ],
-     "beat": "digital",
-     "summary": "The FDIC Board approved a final GENIUS Act rule, effective 18 January 2027, giving tokenised deposits that meet statutory definitions full insurance parity with conventional deposits. Stablecoins and stablecoin reserve deposits stay uninsured, a distinction that matters for counterparty and investment policies.",
+     "beat": "risk",
+     "summary": "Dollar-rupee forward premiums rose sharply in December, taking the USD/INR 1-year forward yield to multi-year highs over 4.5%, well above the 2–2.5% implied by US-India rate differentials. Elevated hedging costs are discouraging offshore corporate borrowing and foreign portfolio inflows.",
      "sources": [
       {
-       "name": "American Bankers Association",
-       "url": "https://www.aba.com/news-research/analysis-guides/tokenized-money-intelligence-update-121826"
+       "name": "Reuters",
+       "url": "https://www.reuters.com/world/india/indias-high-fx-hedging-costs-weigh-overseas-borrowing-foreign-inflows-2026-12-29/"
+      }
+     ]
+    },
+    {
+     "headline": "FCA and Bank of England publish tokenisation roadmap with 18 commitments",
+     "urls": [
+      "https://www.fca.org.uk/publication/corporate/tokenisation-roadmap-our-plan-wholesale-markets.pdf"
+     ],
+     "beat": "digital",
+     "summary": "The FCA and Bank of England's December 2026 Tokenisation Roadmap sets 18 commitments across 2027–2029: settlement and cash-leg readiness by November 2027, extended RTGS/CHAPS settlement hours in H1 2028, and synchronised tokenised-asset settlement in central-bank money by mid-2028, aiding collateral mobility.",
+     "sources": [
+      {
+       "name": "FCA",
+       "url": "https://www.fca.org.uk/publication/corporate/tokenisation-roadmap-our-plan-wholesale-markets.pdf"
+      }
+     ]
+    },
+    {
+     "headline": "OCC opens licence applications for payment stablecoin issuers ahead of 18 January 2027",
+     "urls": [
+      "https://decentralisedfinance.tabinsights.com/article/future-bank-council-briefing---14-december-2026"
+     ],
+     "beat": "digital",
+     "summary": "The Office of the Comptroller of the Currency has opened licence applications and waiver requests for payment stablecoin issuers, with the governing legislation effective 18 January 2027. Rules on reserve backing, redemption and risk management give non-banks regulated payment routes, threatening bank deposit revenues.",
+     "sources": [
+      {
+       "name": "TABInsights Future Bank Council Briefing",
+       "url": "https://decentralisedfinance.tabinsights.com/article/future-bank-council-briefing---14-december-2026"
+      }
+     ]
+    },
+    {
+     "headline": "US 10-year Treasury yield climbs to 5.07% as auctions draw weak demand",
+     "urls": [
+      "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
+      "https://www.polarisinsights.us/news/markets/treasury-yields-rise-leaving-10-year-yield-above-5-as-52a7bf76"
+     ],
+     "beat": "markets_macro",
+     "summary": "The US 10-year Treasury yield climbed to 5.07% on 29 December 2026, its highest since early December, as markets priced Fed minutes due the next day. Weak demand at 2-year, 5-year and 7-year note auctions points to rising refinancing and working-capital pressure.",
+     "sources": [
+      {
+       "name": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html"
+      },
+      {
+       "name": "Polaris Insights",
+       "url": "https://www.polarisinsights.us/news/markets/treasury-yields-rise-leaving-10-year-yield-above-5-as-52a7bf76"
       }
      ]
     }
