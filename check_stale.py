@@ -9,7 +9,8 @@ red and GitHub emails the owner, and the pipeline monitor reports it.
   python check_stale.py --markets  Markets checks only (figures refresh; no briefing or top story date check)
 
 What it checks, by tab:
-  Briefing   today's edition file exists and the home page carries today's date
+  Briefing   today's edition file exists, the home page carries today's date, and no story in it is more than
+             MAX_STORY_DAYS (7) days old (owner, 30 Dec 2026; story_dates.py)
   Markets    top story is dated today and is not a story that already led (same group and data date) unless it
              grew; no central bank move is missing its announcement date; figures file under 30 hours old; no row
              flagged stale; money market rates and FX no more than 5 days old (weekends and holidays); policy rows
@@ -23,6 +24,8 @@ import json
 import os
 import re
 import sys
+
+from story_dates import MAX_STORY_DAYS, is_old
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 D = os.path.join(HERE, "data")
@@ -68,6 +71,28 @@ def briefing():
             PROBLEMS.append("Briefing: the home page does not carry today's date (%s)" % want)
     except Exception as e:
         PROBLEMS.append("Briefing: index.html cannot be read (%s)" % e)
+    story_ages()
+
+
+def _text(h):
+    import html as _h
+    return _h.unescape(re.sub(r"<[^>]+>", "", h or "")).strip()
+
+
+def story_ages():
+    """Every Briefing story on today's edition is from the last MAX_STORY_DAYS days."""
+    path = os.path.join(HERE, "editions", TODAY.isoformat() + ".html")
+    if not os.path.exists(path):
+        return
+    page = open(path, encoding="utf-8").read()
+    for m in re.finditer(r'<div class="item" id="s-([a-z_]+)-\d+"><h4>(.*?)</h4><p>(.*?)</p>', page, re.S):
+        head, summ = _text(m.group(2)), _text(m.group(3))
+        old, d = is_old(head, summ, TODAY)
+        if old:
+            PROBLEMS.append("Briefing: story '%s' (%s) is dated %s, more than %d days old"
+                            % (head[:70], m.group(1), d.strftime("%-d %b %Y"), MAX_STORY_DAYS))
+        elif d is None:
+            NOTES.append("Briefing: story '%s' states no date" % head[:70])
 
 
 def top_story():

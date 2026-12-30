@@ -19,6 +19,7 @@ no paywalled reproduction, not investment advice, exclude anything negative to
 Qatar/QatarEnergy/Woqod.
 """
 import os, sys, re, json, time, html, datetime, shutil, argparse
+from story_dates import MAX_STORY_DAYS, is_old as _story_is_old
 
 try:
     import requests
@@ -437,9 +438,31 @@ def _carry_forward(k, history, res):
     return []
 
 
+def _today_qatar():
+    return (datetime.datetime.utcnow() + datetime.timedelta(hours=TZ_OFFSET)).date()
+
+
+def drop_old(res, label=""):
+    """Owner, 30 Dec 2026: no Briefing story older than MAX_STORY_DAYS. A section left with nothing that recent
+    says so on the page ('No new developments in the last 7 days') rather than reuse an older story."""
+    today = _today_qatar()
+    for k in BEAT_KEYS:
+        keep = []
+        for it in res["beats"].get(k) or []:
+            old, d = _story_is_old(it.get("headline", ""), it.get("summary", ""), today)
+            if old:
+                print("drop_old%s: %s dropped '%s' (dated %s, over %d days old)" % (label, k, it.get("headline", "")[:70], d, MAX_STORY_DAYS))
+            else:
+                keep.append(it)
+        res["beats"][k] = keep
+    return res
+
+
 def fill_empty(res, date_human, history):
-    """No section is ever published empty: for any beat left with no items, run a focused search with a longer
-    look-back (60 days, then 180), accept the freshest verified item, and say the date in the summary."""
+    """For any beat left with no items, run one focused search of the last MAX_STORY_DAYS days and accept the
+    freshest verified item. If nothing that recent exists, the section stays empty and the page says so
+    (owner, 30 Dec 2026: older stories are no longer used to fill a quiet section)."""
+    today = _today_qatar()
     spec = {k: (t, d) for k, t, d in BEATS}
     seen_urls, seen_heads = set(), []
     for dday in (history or {}).get("days", []):
@@ -455,14 +478,14 @@ def fill_empty(res, date_human, history):
             continue
         t, d = spec[k]
         got, raw_last = [], []
-        for days in (60, 180):
+        for days in (MAX_STORY_DAYS,):
             prompt = (
                 "You are the research desk for The AI Treasurer. Today is %s. Search the web for the most recent "
                 "material developments, up to the last %d days, for this section of a briefing for CFOs and corporate "
                 "treasurers: %s - %s.\nReturn STRICT JSON only: {\"items\": [{\"headline\": \"...\", \"summary\": \"...\", "
                 "\"sources\": [{\"name\": \"Publication\", \"url\": \"https://...\"}]}]} with 1-2 items, newest first. "
                 "summary = 30-45 words, original wording, and it must state the date of the development (for example "
-                "'On 17 June ...'). Never return an empty list: choose the most relevant development you can verify.\n"
+                "'On 17 June ...'). Only developments from that window; if nothing material happened in it, return {\"items\": []}.\n"
                 "NO REPEATS: these stories already ran; do not return them unless something materially new has happened, "
                 "and then the headline must say what is new.\n%s\n%s"
                 % (date_human, days, t, d, covered_txt, GUARD))
@@ -480,26 +503,18 @@ def fill_empty(res, date_human, history):
                      and not any(_similar(it.get("headline", ""), x) for x in seen_heads)]
             if len(fresh) < len(got):
                 print("fill_empty: %s dropped %d repeat(s)" % (k, len(got) - len(fresh)))
-            got = fresh
+            got = [it for it in fresh if not _story_is_old(it.get("headline", ""), it.get("summary", ""), today)[0]]
+            if len(got) < len(fresh):
+                print("fill_empty: %s dropped %d story(ies) older than %d days" % (k, len(fresh) - len(got), MAX_STORY_DAYS))
             if got:
                 break
-        if not got and k in fallbacks:
-            got = [fallbacks[k]]  # last resort, so no section is empty: a recent story, never a same-day duplicate
-            print("fill_empty: %s found nothing new; reusing a recent story" % k)
-        if not got and raw_last:
-            today_urls = set()
-            for kk in BEAT_KEYS:
-                for it in res["beats"].get(kk) or []:
-                    today_urls.update(x.get("url") for x in it.get("sources") or [] if x.get("url"))
-            got = [it for it in raw_last if not (set(x.get("url") for x in it.get("sources") or [] if x.get("url")) & today_urls)][:1]
-            if got:
-                print("fill_empty: %s found nothing new; using the deeper search's recent story rather than leave it empty" % k)
+        if not got and k in fallbacks and not _story_is_old(fallbacks[k].get("headline", ""), fallbacks[k].get("summary", ""), today)[0]:
+            got = [fallbacks[k]]  # a story from the last few days that already ran, never a same-day duplicate
+            print("fill_empty: %s found nothing new; reusing a story from the last %d days" % (k, MAX_STORY_DAYS))
         if not got:
-            got = _carry_forward(k, history, res)
-            if got:
-                print("fill_empty: %s found nothing; carrying forward the most recent story for this section" % k)
-        if not got:
-            raise ValueError("research: section '%s' is empty even after a 180-day search; not publishing an empty section" % k)
+            res["beats"][k] = []
+            print("fill_empty: %s has nothing from the last %d days; the section will say so" % (k, MAX_STORY_DAYS))
+            continue
         res["beats"][k] = got[:2]
         print("fill_empty: filled '%s' with %d item(s)" % (k, len(res["beats"][k])))
     return res
@@ -1217,7 +1232,7 @@ def _take_html(t):
 
 def _items_html(items, beat=""):
     if not items:
-        return '<p class="pillar-sub" style="margin:0;">No material developments today.</p>'
+        return '<p class="pillar-sub" style="margin:0;">No new developments in the last %d days.</p>' % MAX_STORY_DAYS
     out = []
     for i, it in enumerate(items):
         out.append('<div class="item" id="s-%s-%d"><h4>%s</h4><p>%s</p>%s<div class="cite">%s</div></div>'
@@ -1928,7 +1943,7 @@ def main():
     else:
         history = load_history()
         history["days"] = [d for d in history.get("days", []) if d.get("date") != date_iso]  # a rebuild must not dedupe against itself
-        res = fill_events(fill_empty(dedupe(research(date_human, history), history), date_human, history), date_human)
+        res = fill_events(drop_old(fill_empty(drop_old(dedupe(research(date_human, history), history)), date_human, history), " (final)"), date_human)
         ed = editorial(res, date_human, history)
         content = dict(res); content.update(ed)
         content, tlog = takes(content, date_iso)

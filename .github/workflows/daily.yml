@@ -43,7 +43,7 @@ jobs:
       - name: Self-test (prompts build; no API calls)
         id: selftest
         continue-on-error: true
-        run: python generate.py --selftest && python market_view.py --selftest
+        run: python generate.py --selftest && python market_view.py --selftest && python story_dates.py
       - name: Refresh the market figures first, so today's text uses the latest published data (never blocks the briefing)
         if: ${{ github.event.inputs.takes_only != 'true' }}
         continue-on-error: true
