@@ -2590,171 +2590,95 @@
   },
   {
    "date": "2026-12-30",
-   "note_headline": "Management, not the machine, answers for AI errors in Treasury and Finance",
-   "note_opening": "Machines are taking on Finance work, but accountability stays with management. On 3 December 2026 the SEC Chief Accountant affirmed that management must design controls, at precision level, preventing material misstateme",
+   "note_headline": "Prosecutors and auditors now expect Finance to prove who controls super intelligence",
+   "note_opening": "Oversight of super intelligence in Finance is now a matter for prosecutors and auditors alike. On 28 December 2026 the Department of Justice added super intelligence to its corporate compliance framework, probing delegat",
    "items": [
     {
-     "headline": "Noah and Catena launch agentic Finance platform with agent governance controls",
+     "headline": "Deutsche Bank finds only 23% of treasurers see every account in real time",
      "urls": [
-      "https://ffnews.com/news/step-change-in-financial-services-through-agentic-finance-platform-launch-e4f980cd",
-      "https://thepaypers.com/fintech/news/noah-launches-agentic-finance-platform-in-partnership-with-catena"
-     ],
-     "beat": "ai_agentic",
-     "summary": "Noah and Catena launched an agentic Finance platform on 3 December 2026, with AI agents executing settlement, reconciliation and cross-border payroll. Catena's governance layer enforces agent authority and approval thresholds and keeps full audit trails, giving treasurers a template for controlling autonomous execution.",
-     "sources": [
-      {
-       "name": "Financial Fuel News",
-       "url": "https://ffnews.com/news/step-change-in-financial-services-through-agentic-finance-platform-launch-e4f980cd"
-      },
-      {
-       "name": "The Paypers",
-       "url": "https://thepaypers.com/fintech/news/noah-launches-agentic-finance-platform-in-partnership-with-catena"
-      }
-     ]
-    },
-    {
-     "headline": "HSBC Treasury APIs feed live balances into xfolio and other TMS platforms",
-     "urls": [
-      "https://www.hsbcinnovationbanking.com/gb/en/products/treasury-api/",
-      "https://www.embat.io/blog/api-driven-treasury-how-to-integrate-your-tms-with-erps-and-banks"
+      "https://flow.db.com/Topics/cash-management/five-treasury-trends-for-2027"
      ],
      "beat": "treasury_tech",
-     "summary": "HSBC's Treasury APIs now push live account balances and transaction details into Treasury management systems including xfolio. Treasurers can query current available and ledger balances across all accounts in real time, removing reliance on daily files and sharpening intraday cash positioning.",
+     "summary": "Deutsche Bank's 2027 outlook shows real-time Treasury is still immature: 23% have real-time visibility, 30% intraday access and 45% depend on same-day or next-day reporting. With 45% prioritising cash forecasting, liquidity management and visibility over the next 12 months, data investment comes first.",
      "sources": [
       {
-       "name": "HSBC Innovation Banking",
-       "url": "https://www.hsbcinnovationbanking.com/gb/en/products/treasury-api/"
-      },
-      {
-       "name": "Embat",
-       "url": "https://www.embat.io/blog/api-driven-treasury-how-to-integrate-your-tms-with-erps-and-banks"
+       "name": "Deutsche Bank",
+       "url": "https://flow.db.com/Topics/cash-management/five-treasury-trends-for-2027"
       }
      ]
     },
     {
-     "headline": "Hyundai Mobis pools RMB and foreign-currency cash in China via Citibank Korea",
+     "headline": "Philips pools 24 currencies notionally with JPMorgan and SAP S/4HANA",
      "urls": [
-      "https://www.koreatimes.co.kr/business/banking-finance/20261230/citibank-korea-paves-way-for-hyundai-mobis-to-use-its-china-based-funds-globally"
+      "https://www.jpmorgan.com/insights/treasury/liquidity-management/philips-multi-currency-notional-pooling"
      ],
      "beat": "cash",
-     "summary": "Hyundai Mobis has set up a cash pooling structure through Citibank Korea to centrally manage RMB and foreign-currency funds held by its China entities. Pooling lets the group move liquidity quickly to operations that need it, reducing idle balances across entities.",
+     "summary": "Philips has deployed single-entity notional pooling through JPMorgan, offsetting credit and debit balances across 24 currencies without moving cash physically. Integration with SAP S/4HANA gives consolidated cash management and visibility, showing Treasury teams how offset and oversight can sit in one structure.",
      "sources": [
       {
-       "name": "The Korea Times",
-       "url": "https://www.koreatimes.co.kr/business/banking-finance/20261230/citibank-korea-paves-way-for-hyundai-mobis-to-use-its-china-based-funds-globally"
+       "name": "JPMorgan",
+       "url": "https://www.jpmorgan.com/insights/treasury/liquidity-management/philips-multi-currency-notional-pooling"
       }
      ]
     },
     {
-     "headline": "Bank of China and JPMorgan settle corporate Swift Scheme payments in one minute",
+     "headline": "PCAOB narrows 2026 inspection reports after guidance on super intelligence audits",
      "urls": [
-      "https://www.bankofchina.com/english/whatsnew/news/202612/t20261216_25714926.html"
-     ],
-     "beat": "payments",
-     "summary": "On 16 December 2026, Bank of China processed China's first corporate cross-border remittance under the Swift Payments Scheme with JPMorgan. Funds can reach overseas recipients in as little as one minute, shortening the cash-in-transit window. Routes cover the US and UK, plus Australia and Spain.",
-     "sources": [
-      {
-       "name": "Bank of China",
-       "url": "https://www.bankofchina.com/english/whatsnew/news/202612/t20261216_25714926.html"
-      }
-     ]
-    },
-    {
-     "headline": "SEC Chief Accountant says management owns controls over super-intelligence in reporting",
-     "urls": [
-      "https://www.sec.gov/newsroom/speeches-statements/hohl-statement-responsible-use-of-super-intelligence-in-financial-reporting-the-guiding-principles-still-hold-120326",
-      "https://www.debevoise.com/insights/publications/2026/12/sec-chief-accountant-issues-guidance-on-use-of-ai"
+      "https://accountingquant.com/news/pcaob-dec-2026-part-ib-inspection-overhaul-ai-as-2810-guidance/"
      ],
      "beat": "regulation",
-     "summary": "On 3 December 2026 the SEC Chief Accountant affirmed that management must design and implement controls preventing material misstatements from super-intelligence. Those controls must operate at precision level across entity-level, IT general and process-level controls, putting AI squarely inside financial reporting assurance.",
+     "summary": "On 29 December 2026 the PCAOB limited Part I.B of its 2026 inspection reports to more significant instances of noncompliance. The change follows its 17 December guidance on auditing super intelligence in financial reporting, so controllers should expect auditors to probe AI-driven reporting processes.",
      "sources": [
       {
-       "name": "SEC",
-       "url": "https://www.sec.gov/newsroom/speeches-statements/hohl-statement-responsible-use-of-super-intelligence-in-financial-reporting-the-guiding-principles-still-hold-120326"
-      },
-      {
-       "name": "Debevoise & Plimpton",
-       "url": "https://www.debevoise.com/insights/publications/2026/12/sec-chief-accountant-issues-guidance-on-use-of-ai"
+       "name": "AccountingQuant",
+       "url": "https://accountingquant.com/news/pcaob-dec-2026-part-ib-inspection-overhaul-ai-as-2810-guidance/"
       }
      ]
     },
     {
-     "headline": "Fed lifts rates to 4.0%-4.25% and signals further hikes in 2027",
+     "headline": "DOJ compliance framework now covers super intelligence authority and controls",
      "urls": [
-      "https://www.zillow.com/research/fed-rate-dec-2026/",
-      "https://www.wsj.com/buyside/personal-finance/mortgage/mortgage-rates-today-12-18-2026"
+      "https://www.paulhastings.com/thought-leadership/doj-brings-super-intelligence-into-the-corporate-compliance-framework"
+     ],
+     "beat": "regulation",
+     "summary": "On 28 December 2026 the Department of Justice brought super intelligence into its corporate compliance framework. Its focus is design: how AI authority is delegated and whether material changes in capabilities could bypass human controls, questions Treasury and Finance should answer before deploying.",
+     "sources": [
+      {
+       "name": "Paul Hastings LLP",
+       "url": "https://www.paulhastings.com/thought-leadership/doj-brings-super-intelligence-into-the-corporate-compliance-framework"
+      }
+     ]
+    },
+    {
+     "headline": "US 10-year Treasury yield rises to 5.07% on geopolitics and debt concerns",
+     "urls": [
+      "https://www.interactivebrokers.com/campus/traders-insight/ibkr-economic-landscape/yields-jump-as-havana-uncertainty-lifts-deficit-concerns-dollar-hits-21-month-high/",
+      "https://www.goodman-macro.com/en/articles/20261230-main/"
      ],
      "beat": "risk",
-     "summary": "On 18 December 2026 the Fed raised its policy rate by 25 basis points to 4.0%-4.25%. All but one policymaker projects two or three more hikes in 2027, raising refinancing pressure and working-capital borrowing costs for treasurers planning next year's funding.",
+     "summary": "The US 10-year Treasury yield rose to 5.07% on 29 December 2026, pushed by geopolitical uncertainty after an airstrike on Havana and growing debt-load concerns. Higher term premiums point to dearer refinancing and working-capital costs for corporates into 2027.",
      "sources": [
       {
-       "name": "Zillow Research",
-       "url": "https://www.zillow.com/research/fed-rate-dec-2026/"
+       "name": "Interactive Brokers – IBKR Economic Landscape",
+       "url": "https://www.interactivebrokers.com/campus/traders-insight/ibkr-economic-landscape/yields-jump-as-havana-uncertainty-lifts-deficit-concerns-dollar-hits-21-month-high/"
       },
       {
-       "name": "Wall Street Journal",
-       "url": "https://www.wsj.com/buyside/personal-finance/mortgage/mortgage-rates-today-12-18-2026"
+       "name": "Goodman Macro – Global Financial Markets Daily",
+       "url": "https://www.goodman-macro.com/en/articles/20261230-main/"
       }
      ]
     },
     {
-     "headline": "Standard Chartered separates tokenised deposits from stablecoins for corporate Treasury use",
+     "headline": "FDIC rule gives tokenised deposits standard insurance but excludes stablecoins",
      "urls": [
-      "https://www.sc.com/en/news/corporate-investment-banking/where-is-the-practical-value-of-stablecoins-in-treasury/"
+      "https://www.aba.com/news-research/analysis-guides/tokenized-money-intelligence-update-121826"
      ],
      "beat": "digital",
-     "summary": "On 29 December 2026 Standard Chartered set out the difference: tokenised deposits remain commercial bank deposits on blockchain inside the banking framework, while stablecoins are private liabilities carrying counterparty and redemption risk. The two suit different Treasury use cases and carry distinct risk profiles.",
+     "summary": "The FDIC Board approved a final GENIUS Act rule, effective 18 January 2027, giving tokenised deposits that meet statutory definitions full insurance parity with conventional deposits. Stablecoins and stablecoin reserve deposits stay uninsured, a distinction that matters for counterparty and investment policies.",
      "sources": [
       {
-       "name": "Standard Chartered",
-       "url": "https://www.sc.com/en/news/corporate-investment-banking/where-is-the-practical-value-of-stablecoins-in-treasury/"
-      }
-     ]
-    },
-    {
-     "headline": "ECB lifts deposit rate to 2.75% and flags possible fourth hike by March",
-     "urls": [
-      "https://www.ecb.europa.eu/press/press_conference/monetary-policy-statement/shared/pdf/ecb.ds261217~7bd3260d91.en.pdf"
-     ],
-     "beat": "markets_macro",
-     "summary": "On 17 December the ECB raised rates by 25 basis points, lifting the deposit facility to 2.75%, on a persistent energy shock dating from March. Most policymakers see scope for a fourth hike by March 2027 if inflation projections hold, adding to euro borrowing costs.",
-     "sources": [
-      {
-       "name": "ECB Official Statement",
-       "url": "https://www.ecb.europa.eu/press/press_conference/monetary-policy-statement/shared/pdf/ecb.ds261217~7bd3260d91.en.pdf"
-      }
-     ]
-    },
-    {
-     "headline": "EU's 22nd sanctions package bans transactions with 63 Russian credit institutions",
-     "urls": [
-      "https://finance.ec.europa.eu/news/eu-adopts-22nd-package-sanctions-against-russia-2026-12-17_en",
-      "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/22nd-package-of-sanctions-eu-extends-sanctions-for-three-more-years-and-cuts-off-russia-s-financial-networks-revenue-streams-and-access-to-the-eu/pdf"
-     ],
-     "beat": "financial_crime",
-     "summary": "The EU's 22nd sanctions package, adopted on 17 December 2026, freezes assets of six more Russian banks and bans transactions with 63 Russian credit institutions and entities. Specialised services to newly listed banks must end by 7 January 2027, leaving little time to update screening.",
-     "sources": [
-      {
-       "name": "European Commission Finance",
-       "url": "https://finance.ec.europa.eu/news/eu-adopts-22nd-package-sanctions-against-russia-2026-12-17_en"
-      },
-      {
-       "name": "EU Council",
-       "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/22nd-package-of-sanctions-eu-extends-sanctions-for-three-more-years-and-cuts-off-russia-s-financial-networks-revenue-streams-and-access-to-the-eu/pdf"
-      }
-     ]
-    },
-    {
-     "headline": "IASB will require lessees to disclose total lease cash outflows under IFRS 16",
-     "urls": [
-      "https://www.ifrs.org/projects/completed-projects/2026/post-implementation-review-of-ifrs-16-leases/"
-     ],
-     "beat": "reporting",
-     "summary": "On 23 November 2026 the IASB completed its post-implementation review of IFRS 16 and decided lessees must disclose total cash outflow for lease payments and show where each component sits in the cash flow statement, giving clearer sight of lease-driven liquidity.",
-     "sources": [
-      {
-       "name": "IFRS",
-       "url": "https://www.ifrs.org/projects/completed-projects/2026/post-implementation-review-of-ifrs-16-leases/"
+       "name": "American Bankers Association",
+       "url": "https://www.aba.com/news-research/analysis-guides/tokenized-money-intelligence-update-121826"
       }
      ]
     }

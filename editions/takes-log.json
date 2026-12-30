@@ -4079,63 +4079,45 @@
    "date": "2026-12-30",
    "items": [
     {
-     "headline": "Noah and Catena launch agentic Finance platform with agent governance controls",
+     "headline": "DOJ compliance framework now covers super intelligence authority and controls",
      "status": "no source text",
      "reasons": "source not readable"
     },
     {
-     "headline": "Standard Chartered separates tokenised deposits from stablecoins for corporate Treasury use",
-     "status": "no source text",
-     "reasons": "source not readable"
+     "headline": "Deutsche Bank finds only 23% of treasurers see every account in real time",
+     "status": "dropped",
+     "lens": "Cash & liquidity",
+     "reasons": "Overstated: 'matters less than what it contains' is not what the source says. The Iberdrola quote says information must arrive early enough and carry the correct entity, currency and value date. Both conditions matter, and speed is not downgraded."
     },
     {
-     "headline": "ECB lifts deposit rate to 2.75% and flags possible fourth hike by March",
-     "status": "no source text",
-     "reasons": "source not readable"
-    },
-    {
-     "headline": "EU's 22nd sanctions package bans transactions with 63 Russian credit institutions",
-     "status": "no source text",
-     "reasons": "source not readable"
-    },
-    {
-     "headline": "HSBC Treasury APIs feed live balances into xfolio and other TMS platforms",
+     "headline": "Philips pools 24 currencies notionally with JPMorgan and SAP S/4HANA",
      "status": "published",
      "lens": "Cash & liquidity"
     },
     {
-     "headline": "Hyundai Mobis pools RMB and foreign-currency cash in China via Citibank Korea",
-     "status": "published",
-     "lens": "Regulation & compliance"
+     "headline": "PCAOB narrows 2026 inspection reports after guidance on super intelligence audits",
+     "status": "dropped",
+     "lens": "Controls & audit",
+     "reasons": "'Under Govern' is unexplained jargon and does not appear in the source, so it is unsupported. It also makes the position unclear, because it is not obvious what 'Govern' refers to."
     },
     {
-     "headline": "Bank of China and JPMorgan settle corporate Swift Scheme payments in one minute",
-     "status": "published",
-     "lens": "Payments & operations"
+     "headline": "US 10-year Treasury yield rises to 5.07% on geopolitics and debt concerns",
+     "status": "dropped",
+     "lens": "Risk",
+     "reasons": "no verdict from checker"
     },
     {
-     "headline": "SEC Chief Accountant says management owns controls over super-intelligence in reporting",
-     "status": "published",
-     "lens": "Controls & audit"
-    },
-    {
-     "headline": "Fed lifts rates to 4.0%-4.25% and signals further hikes in 2027",
+     "headline": "FDIC rule gives tokenised deposits standard insurance but excludes stablecoins",
      "status": "published",
      "lens": "Risk"
-    },
-    {
-     "headline": "IASB will require lessees to disclose total lease cash outflows under IFRS 16",
-     "status": "dropped",
-     "lens": "Accounting & reporting",
-     "reasons": "The source only says some aspects 'require further action' and does not say what that action is. The take says those aspects are 'open to change' and that lease accounting 'is not being reopened wholesale'. That claims standard changes the source never states. The source also does not list the flagg"
     }
    ],
-   "cost_usd": 0.3211,
+   "cost_usd": 0.3082,
    "market_view": {
     "status": "off",
     "reasons": ""
    },
-   "edition_cost_usd": 1.4371
+   "edition_cost_usd": 1.1724
   }
  ]
 }
