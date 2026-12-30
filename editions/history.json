@@ -2590,9 +2590,59 @@
   },
   {
    "date": "2026-12-30",
-   "note_headline": "Cash is getting easier to move just as borrowing gets dearer",
-   "note_opening": "Companies are finding new ways to free cash while the cost of debt climbs. Hyundai Mobis won the first approval under Tianjin's cross-border cash-pooling pilot, and India's RXIL platform completed its first securitisatio",
+   "note_headline": "New stablecoin and minimum tax rules give Finance teams firmer ground to plan on",
+   "note_opening": "Regulators closed the year with rules that shape how companies pay and are taxed. The US Treasury finalised how states can regulate smaller stablecoin issuers, the UAE added new safe harbours to its minimum top-up tax fo",
    "items": [
+    {
+     "date": "2026-12-23",
+     "headline": "US Treasury finalises how states can regulate smaller stablecoin issuers",
+     "summary": "On 23 December 2026, the US Treasury published a final GENIUS Act rule on when a state's stablecoin regime counts as substantially similar to the federal one. Issuers with up to $10 billion outstanding may opt for state regulation, and existing state-licensed issuers can keep operating for up to twelve months.",
+     "sources": [
+      {
+       "name": "US Department of the Treasury",
+       "url": "https://home.treasury.gov/news/press-releases/sb0721"
+      }
+     ],
+     "beat": "digital",
+     "urls": [
+      "https://home.treasury.gov/news/press-releases/sb0721"
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "headline": "Bank of Japan steps up work on settling central bank money on blockchain platforms",
+     "summary": "On 24 December 2026, a Bank of Japan executive director said it is stepping up efforts to allow central bank money transactions on blockchain platforms. It could tokenise that money directly or link its settlement system to outside platforms, with cross-border payments among the uses studied.",
+     "sources": [
+      {
+       "name": "The Business Times",
+       "url": "https://www.businesstimes.com.sg/companies-markets/banking-finance/japan-moving-new-phase-digital-finance-boj-executive-says"
+      }
+     ],
+     "beat": "digital",
+     "urls": [
+      "https://www.businesstimes.com.sg/companies-markets/banking-finance/japan-moving-new-phase-digital-finance-boj-executive-says"
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "headline": "UAE adds new safe harbours to its minimum top-up tax for multinationals",
+     "summary": "On 23 December 2026, the UAE Ministry of Finance announced Cabinet Decision No. 194 of 2026, which brings the OECD/G20 Side-by-Side Package into its domestic minimum top-up tax. It adds a simplified safe harbour and one for tax incentives tied to real activity, easing compliance for in-scope groups.",
+     "sources": [
+      {
+       "name": "UAE Ministry of Finance",
+       "url": "https://mof.gov.ae/en/news/ministry-of-finance-announces-amendments-to-cabinet-decision-on-top-up-tax-for-multinational-enterprises/"
+      },
+      {
+       "name": "Economy Middle East",
+       "url": "https://economymiddleeast.com/news/uae-simplifies-top-up-tax-rules-for-multinational-enterprises-to-ease-compliance/"
+      }
+     ],
+     "beat": "regulation",
+     "urls": [
+      "https://mof.gov.ae/en/news/ministry-of-finance-announces-amendments-to-cabinet-decision-on-top-up-tax-for-multinational-enterprises/",
+      "https://economymiddleeast.com/news/uae-simplifies-top-up-tax-rules-for-multinational-enterprises-to-ease-compliance/"
+     ]
+    },
     {
      "date": "2026-12-09",
      "headline": "Mbank selects Temenos SaaS and adds its FCM AI Agent",

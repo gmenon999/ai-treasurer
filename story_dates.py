@@ -95,7 +95,8 @@ def url_date(url, today):
 
 _PAGE = [r'"datePublished"\s*:\s*"(\d{4}-\d\d-\d\d)',
          r'(?:article:published_time|datePublished|dcterms\.date|parsely-pub-date)["\'][^>]*content=["\'](\d{4}-\d\d-\d\d)',
-         r'content=["\'](\d{4}-\d\d-\d\d)[^>]*(?:article:published_time|datePublished)']
+         r'content=["\'](\d{4}-\d\d-\d\d)[^>]*(?:article:published_time|datePublished)',
+         r'<time[^>]*datetime=["\']?(\d{4}-\d\d-\d\d)']  # last resort: government press pages carry only this
 
 
 def html_date(page, today):
@@ -116,18 +117,34 @@ def is_marketing(url):
     return bool(_MARKETING.search(url or "")) and not _OFFICIAL.search(url or "")
 
 
+def is_index(url):
+    """A home, section or digest page (.../insights/, .../latest): it lists many stories, so it cannot confirm one."""
+    m = re.match(r"https?://[^/?#]+([^?#]*)(\?.+)?", url or "")
+    if not m or m.group(2):
+        return False
+    if re.search(r"/20\d\d/\d", m.group(1)):
+        return False  # dated article link
+    last = m.group(1).rstrip("/").rsplit("/", 1)[-1]
+    return not re.search(r"\d|_|\.|-.*-", last)
+
+
+def page_date(urls, today, fetch=None):
+    """First date shown by the links or, failing that, by the pages themselves. None if neither shows one."""
+    for u in urls:
+        d = url_date(u, today) or (html_date(fetch(u), today) if fetch else None)
+        if d:
+            return d
+    return None
+
+
 def check_item(it, today, fetch=None, max_days=MAX_STORY_DAYS):
     """(reason to drop or None, date). fetch(url) returns a page's HTML or ''."""
     urls = [x.get("url") for x in it.get("sources") or [] if x.get("url")]
     if urls and all(is_marketing(u) for u in urls):
         return "vendor marketing or explainer page", None
-    seen = None
-    for u in urls:
-        seen = url_date(u, today)
-        if not seen and fetch:
-            seen = html_date(fetch(u), today)
-        if seen:
-            break
+    if urls and all(is_index(u) for u in urls):
+        return "source is a list or digest page", None
+    seen = page_date(urls, today, fetch)
     said = _iso(it.get("date"))
     if said and said > today:
         said = None
@@ -157,12 +174,14 @@ if __name__ == "__main__":
     assert html_date('{"datePublished":"2026-11-17T10:00Z"}', t) == datetime.date(2026, 11, 17)
     def _i(u, d="", s=""):
         return {"headline": "h", "summary": s, "date": d, "sources": [{"url": u}]}
-    assert check_item(_i("https://x.com/a"), t)[0] == "no date"
+    assert check_item(_i("https://x.com/a1"), t)[0] == "no date"
     assert check_item(_i("https://fortune.com/2026/12/14/x", "2026-12-29"), t)[0]            # the link beats the claimed date
-    assert check_item(_i("https://x.com/a", "2026-12-29"), t, lambda u: '"datePublished":"2026-12-03"')[0]
+    assert check_item(_i("https://x.com/a1", "2026-12-29"), t, lambda u: '"datePublished":"2026-12-03"')[0]
     assert check_item(_i("https://x.com/2026/12/29/a", "", "On 3 December 2026 the SEC ..."), t)[0]  # new recap of an old event
     assert check_item(_i("https://x.com/2026/12/29/a"), t) == (None, datetime.date(2026, 12, 29))
     assert check_item(_i("https://vendor.com/blog/why-tms", "2026-12-29"), t)[0]
-    assert check_item(_i("https://www.fdic.gov/blog/x", "2026-12-29"), t)[0] is None
-    assert check_item(_i("https://x.com/a", "2026-12-31"), t)[0] == "no date"  # a future date is not a date
+    assert check_item(_i("https://www.fdic.gov/blog/new-bank-rule", "2026-12-29"), t)[0] is None
+    assert check_item(_i("https://x.com/a1", "2026-12-31"), t)[0] == "no date"  # a future date is not a date
+    assert is_index("https://clearingpost.com/insights/") and is_index("https://www.risk.net/latest") and is_index("https://x.com")
+    assert not any(is_index(u) for u in ("https://home.treasury.gov/news/press-releases/sb0721", "https://x.com/2026/12/29/a-b-c", "https://x.com/show?id=4"))
     print("story_dates selftest ok")
