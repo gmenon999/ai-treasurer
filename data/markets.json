@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-30T14:51:59Z",
+ "generated_utc": "2026-12-30T16:59:18Z",
  "policy": [
   {
    "bank": "Fed",
@@ -154,9 +154,9 @@
  "fx": [
   {
    "name": "EUR/USD",
-   "value": "1.0662",
-   "change_pct": -0.14,
-   "asof": "2026-12-29",
+   "value": "1.0597",
+   "change_pct": -0.61,
+   "asof": "2026-12-30",
    "source_name": "ECB reference rates (USD crosses derived)",
    "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
    "id": "eurusd",
@@ -164,9 +164,9 @@
   },
   {
    "name": "GBP/USD",
-   "value": "1.2782",
-   "change_pct": 0.01,
-   "asof": "2026-12-29",
+   "value": "1.2699",
+   "change_pct": -0.65,
+   "asof": "2026-12-30",
    "source_name": "ECB reference rates (USD crosses derived)",
    "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
    "id": "gbpusd",
@@ -174,9 +174,9 @@
   },
   {
    "name": "USD/JPY",
-   "value": "162.79",
-   "change_pct": 0.13,
-   "asof": "2026-12-29",
+   "value": "162.53",
+   "change_pct": -0.16,
+   "asof": "2026-12-30",
    "source_name": "ECB reference rates (USD crosses derived)",
    "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
    "id": "usdjpy",
@@ -184,9 +184,9 @@
   },
   {
    "name": "USD/INR",
-   "value": "93.57",
-   "change_pct": 0.08,
-   "asof": "2026-12-29",
+   "value": "93.68",
+   "change_pct": 0.11,
+   "asof": "2026-12-30",
    "source_name": "ECB reference rates (USD crosses derived)",
    "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
    "id": "usdinr",
@@ -194,9 +194,9 @@
   },
   {
    "name": "USD/CNY",
-   "value": "6.6726",
+   "value": "6.6621",
    "change_pct": -0.16,
-   "asof": "2026-12-29",
+   "asof": "2026-12-30",
    "source_name": "ECB reference rates (USD crosses derived)",
    "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
    "id": "usdcny",
@@ -204,9 +204,9 @@
   },
   {
    "name": "AUD/USD",
-   "value": "0.6507",
-   "change_pct": 0.1,
-   "asof": "2026-12-29",
+   "value": "0.6473",
+   "change_pct": -0.52,
+   "asof": "2026-12-30",
    "source_name": "ECB reference rates (USD crosses derived)",
    "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
    "id": "audusd",
