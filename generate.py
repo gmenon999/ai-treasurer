@@ -1284,6 +1284,20 @@ def _group_quiet(s, beats):
             s = s[:m.start()] + s[m.end():]
     if names:
         print("render: sections with no story, not shown: " + "; ".join(names))
+    return _hide_empty_tabs(s)
+
+
+def _hide_empty_tabs(s):
+    """Owner, 30 Dec 2026: a Briefing tab whose sections are all empty is left off; the first tab left opens."""
+    for t in ("ai", "treasury", "markets", "regulation"):
+        m = re.search(r'[ \t]*<section class="panel[^"]*" id="p-%s".*?</section>\n' % t, s, re.S)
+        if m and 'class="beat"' not in m.group(0):
+            s = s[:m.start()] + s[m.end():]
+            s = re.sub(r'[ \t]*<button role="tab"[^>]*id="t-%s">.*?</button>\n' % t, "", s, count=1)
+            print("render: tab not shown today (no story): " + t)
+    if '<section class="panel active"' not in s:
+        s = s.replace('<section class="panel" id="p-', '<section class="panel active" id="p-', 1)
+        s = re.sub(r'(<button role="tab" aria-selected=)"false"( aria-controls="p-)', r'\1"true"\2', s, count=1)
     return s
 
 

@@ -2919,32 +2919,15 @@
     <div class="brief-body">
       <div class="tabs" id="briefing-tabs" role="tablist" aria-label="Briefing sections">
         <div class="wrap tabrow">
-          <button role="tab" aria-selected="true" aria-controls="p-ai" id="t-ai">AI &amp; Technology</button>
-          <button role="tab" aria-selected="false" aria-controls="p-treasury" id="t-treasury">Treasury &amp; Payments</button>
+          <button role="tab" aria-selected="true" aria-controls="p-treasury" id="t-treasury">Treasury &amp; Payments</button>
           <button role="tab" aria-selected="false" aria-controls="p-markets" id="t-markets">Risk &amp; Markets</button>
-          <button role="tab" aria-selected="false" aria-controls="p-regulation" id="t-regulation">Regulation &amp; Compliance</button>
           <button role="tab" aria-selected="false" aria-controls="p-events" id="t-events">Events Radar</button>
         </div>
       </div>
 
       <div class="wrap panels">
-        <section class="panel active" id="p-ai" role="tabpanel" aria-labelledby="t-ai">
-          <div class="pillar-hero">
-            <div class="ph-copy">
-              <h2 class="pillar-intro">AI &amp; Technology</h2>
-              <p class="pillar-sub">Where agents, models and the Treasury technology stack actually touch the numbers.</p>
-            </div>
-            <svg class="ph-art" viewBox="0 0 380 220" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-              <rect width="380" height="220" fill="#1B3150"/>
-              <g fill="none" stroke="#2E6AF0" stroke-width="1.5" opacity="0.8"><circle cx="190" cy="110" r="34"/><circle cx="190" cy="110" r="64"/><circle cx="190" cy="110" r="98"/><circle cx="190" cy="110" r="136"/></g>
-              <polygon points="190,92 214,112 214,121 190,101 166,121 166,112" fill="#FFFFFF"/>
-              <polygon points="190,112 214,132 214,141 190,121 166,141 166,132" fill="#2E6AF0"/>
-              <g fill="#D9B867"><circle cx="254" cy="110" r="4"/><circle cx="130" cy="70" r="3"/><circle cx="288" cy="40" r="2.5"/><circle cx="92" cy="160" r="2.5"/></g>
-            </svg>
-          </div>
-        </section>
 
-        <section class="panel" id="p-treasury" role="tabpanel" aria-labelledby="t-treasury">
+        <section class="panel active" id="p-treasury" role="tabpanel" aria-labelledby="t-treasury">
           <div class="pillar-hero">
             <div class="ph-copy">
               <h2 class="pillar-intro">Treasury &amp; Payments</h2>
@@ -2984,20 +2967,6 @@
           </div><a class="to-sections" href="#briefing-tabs">All sections</a></div>
         </section>
 
-        <section class="panel" id="p-regulation" role="tabpanel" aria-labelledby="t-regulation">
-          <div class="pillar-hero">
-            <div class="ph-copy">
-              <h2 class="pillar-intro">Regulation &amp; Compliance</h2>
-              <p class="pillar-sub">The rules, reporting standards and controls that decide how far Treasury automation can go.</p>
-            </div>
-            <svg class="ph-art" viewBox="0 0 380 220" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-              <rect width="380" height="220" fill="#1B3150"/>
-              <g fill="none" stroke="#2E6AF0" stroke-width="1.5" opacity="0.7"><rect x="40" y="40" width="300" height="140"/><line x1="40" y1="75" x2="340" y2="75"/><line x1="40" y1="110" x2="340" y2="110"/><line x1="40" y1="145" x2="340" y2="145"/><line x1="150" y1="40" x2="150" y2="180"/></g>
-              <path d="M190 58 L222 70 L222 104 C222 128 206 144 190 152 C174 144 158 128 158 104 L158 70 Z" fill="#1B3150" stroke="#FFFFFF" stroke-width="3"/>
-              <polyline points="174,104 186,116 207,92" fill="none" stroke="#D9B867" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-            </svg>
-          </div>
-        </section>
 
         <section class="panel" id="p-events" role="tabpanel" aria-labelledby="t-events">
           <h2 class="pillar-intro">Events &amp; Conference Radar</h2>
@@ -3607,7 +3576,8 @@
   var tabs = document.querySelectorAll('.tabs button');
   var panels = document.querySelectorAll('.panel');
   function showTab(key, itemId) {
-    if (key === 'front') key = 'ai';
+    // a tab with no story today is not on the page: open the first one that is
+    if (!document.getElementById('p-' + key) && tabs.length) key = tabs[0].id.replace('t-', '');
     if (window.showView) window.showView('briefing');
     tabs.forEach(function(b){ b.setAttribute('aria-selected', b.id === 't-'+key ? 'true':'false'); });
     panels.forEach(function(p){ p.classList.toggle('active', p.id === 'p-'+key); });

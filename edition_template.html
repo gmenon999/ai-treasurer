@@ -3621,7 +3621,8 @@
   var tabs = document.querySelectorAll('.tabs button');
   var panels = document.querySelectorAll('.panel');
   function showTab(key, itemId) {
-    if (key === 'front') key = 'ai';
+    // a tab with no story today is not on the page: open the first one that is
+    if (!document.getElementById('p-' + key) && tabs.length) key = tabs[0].id.replace('t-', '');
     if (window.showView) window.showView('briefing');
     tabs.forEach(function(b){ b.setAttribute('aria-selected', b.id === 't-'+key ? 'true':'false'); });
     panels.forEach(function(p){ p.classList.toggle('active', p.id === 'p-'+key); });
