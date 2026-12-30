@@ -62,6 +62,9 @@ def last_trading_day(before):
 
 
 def briefing():
+    if quiet_today():
+        NOTES.append("Briefing: quiet day, nothing new found; the last edition stays up")
+        return
     if not os.path.exists(os.path.join(HERE, "editions", TODAY.isoformat() + ".html")):
         PROBLEMS.append("Briefing: editions/%s.html is missing (today's edition not built)" % TODAY.isoformat())
     try:
@@ -79,41 +82,61 @@ def _text(h):
     return _h.unescape(re.sub(r"<[^>]+>", "", h or "")).strip()
 
 
-def story_ages():
-    """Every Briefing story on today's edition is from the last MAX_STORY_DAYS days."""
-    path = os.path.join(HERE, "editions", TODAY.isoformat() + ".html")
-    if not os.path.exists(path):
-        return
-    page = open(path, encoding="utf-8").read()
-    seen = set()
+def page_problems(page, today, notes=None):
+    """Problems with the stories on a Briefing page. generate.py runs this before it writes anything."""
+    out, seen, kept_heads = [], set(), set()
+    notes = [] if notes is None else notes
     for m in re.finditer(r'<div class="item" id="s-([a-z_]+)-\d+"(?: data-date="([^"]*)")?>(<p class="kept"[^>]*>[^<]*</p>)?<h4>(.*?)</h4><p>(.*?)</p>', page, re.S):
         head, summ = _text(m.group(4)), _text(m.group(5))
         seen.add(m.group(1))
-        old, d = is_old(head, summ, TODAY)
+        old, d = is_old(head, summ, today)
         try:
             sd = datetime.date.fromisoformat(m.group(2) or "")
         except ValueError:
             sd = None
         if m.group(3):  # kept until a newer one appears (owner, 30 Dec 2026): any age, but its date must be shown
             if not sd or "%d %s %d" % (sd.day, sd.strftime("%B"), sd.year) not in m.group(3):
-                PROBLEMS.append("Briefing: kept story '%s' does not show its date" % head[:70])
+                out.append("Briefing: kept story '%s' does not show its date" % head[:70])
             else:
-                NOTES.append("Briefing: %s keeps its last article, dated %s" % (m.group(1), sd.isoformat()))
+                notes.append("Briefing: %s keeps its last article, dated %s" % (m.group(1), sd.isoformat()))
+            kept_heads.add(head)
             continue
         if sd and not old:
-            old, d = (TODAY - sd).days > MAX_STORY_DAYS, sd
+            old, d = (today - sd).days > MAX_STORY_DAYS, sd
         if old:
-            PROBLEMS.append("Briefing: story '%s' (%s) is dated %s, more than %d days old"
+            out.append("Briefing: story '%s' (%s) is dated %s, more than %d days old"
                             % (head[:70], m.group(1), d.strftime("%-d %b %Y"), MAX_STORY_DAYS))
         elif d is None:
-            PROBLEMS.append("Briefing: story '%s' (%s) has no date" % (head[:70], m.group(1)))
+            out.append("Briefing: story '%s' (%s) has no date" % (head[:70], m.group(1)))
     try:
         want = re.findall(r"<!--BEAT_([a-z_]+)-->", open(os.path.join(HERE, "edition_template.html"), encoding="utf-8").read())
     except OSError:
         want = []
     for k in want:
         if k not in seen:
-            PROBLEMS.append("Briefing: section %s shows no story (it should keep its last article)" % k)
+            out.append("Briefing: section %s shows no story (it should keep its last article)" % k)
+    leads = [_text(x) for x in re.findall(r'<a class="lead-link"[^>]*>(.*?)</a>', page, re.S)]
+    if not leads:
+        out.append("Briefing: no top stories on the page")
+    for h in leads:
+        if h in kept_heads:
+            out.append("Briefing: kept story '%s' is a top story" % h[:70])
+    return out
+
+
+def quiet_today():
+    """True when today's build searched every section and found nothing new, so the last edition stays up on purpose."""
+    try:
+        s = json.load(open(os.path.join(D, "briefing_status.json"), encoding="utf-8"))
+        return s.get("state") == "quiet" and s.get("checked") == TODAY.isoformat()
+    except Exception:
+        return False
+
+
+def story_ages():
+    path = os.path.join(HERE, "editions", TODAY.isoformat() + ".html")
+    if os.path.exists(path):
+        PROBLEMS.extend(page_problems(open(path, encoding="utf-8").read(), TODAY, NOTES))
 
 
 def top_story():

@@ -90,7 +90,7 @@ def url_date(url, today):
     m = re.search(r"sec\.gov/.*-(\d{2})(\d{2})(\d{2})$", u.rstrip("/"))
     if m and not out:
         out = _iso("20%s-%s-%s" % (m.group(3), m.group(1), m.group(2)))
-    return out if out and out <= today + datetime.timedelta(days=1) else None
+    return out if out and out <= today else None
 
 
 _PAGE = [r'"datePublished"\s*:\s*"(\d{4}-\d\d-\d\d)',
@@ -103,7 +103,7 @@ def html_date(page, today):
     for pat in _PAGE:
         m = re.search(pat, page or "")
         d = _iso(m.group(1)) if m else None
-        if d and d <= today + datetime.timedelta(days=1):
+        if d and d <= today:
             return d
     return None
 
@@ -129,7 +129,7 @@ def check_item(it, today, fetch=None, max_days=MAX_STORY_DAYS):
         if seen:
             break
     said = _iso(it.get("date"))
-    if said and said > today + datetime.timedelta(days=1):
+    if said and said > today:
         said = None
     text = story_date(it.get("headline", ""), it.get("summary", ""), today)
     known = [d for d in (seen, said, text) if d]
@@ -164,4 +164,5 @@ if __name__ == "__main__":
     assert check_item(_i("https://x.com/2026/12/29/a"), t) == (None, datetime.date(2026, 12, 29))
     assert check_item(_i("https://vendor.com/blog/why-tms", "2026-12-29"), t)[0]
     assert check_item(_i("https://www.fdic.gov/blog/x", "2026-12-29"), t)[0] is None
+    assert check_item(_i("https://x.com/a", "2026-12-31"), t)[0] == "no date"  # a future date is not a date
     print("story_dates selftest ok")

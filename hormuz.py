@@ -168,7 +168,7 @@ def check_events(cands, last, now, have):
            "Be strict: if the text does not say it, answer false.\n\n" + rows +
            '\n\nReturn JSON only: {"ok":[true or false for each item, in order]}')
     try:
-        ok = g._json(g._ask(ask, g.CHECK_MODEL, max_tokens=800, search=False), "hormuz check").get("ok") or []
+        ok = g._json(g._ask(ask, g.CHECK_MODEL, max_tokens=800, search=False, label="hormuz check"), "hormuz check").get("ok") or []
     except Exception as exc:  # noqa
         print("hormuz: checker failed (%s); no events added" % exc)
         return []
@@ -214,7 +214,7 @@ def main():
         print("hormuz: chart already covers today; nothing to do")
         return
     try:
-        res = g._json(g._ask(prompt(h, last, now), g.RESEARCH_MODEL, max_tokens=4000, search=True), "hormuz research")
+        res = g._json(g._ask(prompt(h, last, now), g.HORMUZ_MODEL, max_tokens=4000, search=True, label="hormuz search"), "hormuz research")
     except Exception as exc:  # noqa
         print("hormuz: research failed (%s); chart left as it is" % exc)
         return

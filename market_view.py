@@ -624,7 +624,7 @@ def model_check(v, fx):
          "[fxdir_...] facts: a currency down against the dollar makes payments in it cheaper in riyal.\n"
          "Return STRICT JSON only: {\"checks\": [{\"n\": 1, \"pass\": true, \"reasons\": \"\"}]}, one entry per line, "
          "with a short specific reason for every fail.\n\nFACTS:\n%s\n\nLINES:\n%s" % (lst, body))
-    data = g._json(g._ask(p, CHECK_MODEL, max_tokens=4000, search=False), "markets top check")
+    data = g._json(g._ask(p, CHECK_MODEL, max_tokens=4000, search=False, label="markets check"), "markets top check")
     got = {}
     for c in data.get("checks") or []:
         try:
@@ -718,7 +718,7 @@ def build(date_human, cands=None, extra=None):
     bad = None    # its failing lines
     for attempt in range(1, DRAFTS + 1):
         raw = g._ask(prompt(fx, date_human, fixes, cands, prev if bad is not None else None), DRAFT_MODEL,
-                     max_tokens=8000, search=False)
+                     max_tokens=8000, search=False, label="markets text")
         try:
             data = g._json(raw, "markets top")
         except ValueError:

@@ -33,7 +33,7 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 26
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -41,9 +41,12 @@ jobs:
           python-version: "3.12"
       - run: pip install --quiet requests
       - name: Self-test (prompts build; no API calls)
+        # The Briefing's own checks block the build; the Markets one only turns the job red (30 Dec 2026).
+        run: python generate.py --selftest && python story_dates.py
+      - name: Self-test, Markets text
         id: selftest
         continue-on-error: true
-        run: python generate.py --selftest && python market_view.py --selftest && python story_dates.py
+        run: python market_view.py --selftest
       - name: Refresh the market figures first, so today's text uses the latest published data (never blocks the briefing)
         if: ${{ github.event.inputs.takes_only != 'true' }}
         continue-on-error: true
@@ -86,7 +89,7 @@ jobs:
           git checkout -B preview-takes
           git add -A
           git add -f build.log 2>/dev/null || true
-          git commit -m "Preview build $(date -u +'%d %B %Y %H:%M UTC')" || true
+          git commit -m "Preview build $(date -u +'%d %B %Y %H:%M UTC') [skip netlify]" || true
           git push -f origin preview-takes
       - name: Commit and push
         if: ${{ github.event.inputs.preview != 'true' }}
