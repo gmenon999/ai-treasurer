@@ -39,7 +39,7 @@ RESEARCH_MODEL = os.environ.get("BRIEF_RESEARCH_MODEL", "anthropic/claude-haiku-
 EDITORIAL_MODEL = os.environ.get("BRIEF_EDITORIAL_MODEL", "anthropic/claude-opus-5.5")
 SEARCH_ENGINE = os.environ.get("BRIEF_SEARCH_ENGINE", "perplexity")  # owner, 30 Dec 2026 (was exa)
 BACKUP_ENGINE = "exa"  # used on the last attempt only, so a search outage never costs an edition
-MAX_SEARCHES = int(os.environ.get("BRIEF_MAX_SEARCHES", "25"))
+MAX_SEARCHES = int(os.environ.get("BRIEF_MAX_SEARCHES", "40"))
 TZ_OFFSET = int(os.environ.get("BRIEF_TZ_OFFSET_HOURS", "3"))  # Qatar = UTC+3
 CHECK_MODEL = os.environ.get("BRIEF_CHECK_MODEL", "anthropic/claude-sonnet-5.5")  # independent checker: never the drafting model
 TAKES_ON = (os.environ.get("BRIEF_TAKES") or "on").strip().lower() not in ("off", "false", "0", "no")
@@ -59,27 +59,28 @@ PREFERRED = ["tradefinanceglobal.com", "tradetreasurypayments.com", "treasury-ma
              "treasurytoday.com", "gtnews.com", "cfodive.com", "thebanker.com", "risk.net", "centralbanking.com", "reuters.com", "ft.com"]  # Trade Finance Global, Trade Treasury Payments, TMI, Finextra
 EXCLUDED = ["reddit.com", "quora.com", "medium.com", "substack.com"]
 
+# Widened at the owner's instruction (30 Dec 2026): one expanded search, no second pass for empty sections.
 BEATS = [
     ("ai_agentic",   "AI & Agentic Automation in Treasury",
-     "autonomous/agentic AI inside corporate treasury and cash management; AI copilots for treasurers; named vendor or bank deployments"),
+     "autonomous/agentic AI and copilots in corporate Treasury, cash management and finance; AI launches and live use at banks, corporates, ERP vendors (SAP, Oracle, Microsoft, Workday) and payment firms; named deployments with results"),
     ("treasury_tech","Treasury Technology, Data & Connectivity",
-     "treasury management systems (TMS), ERP-treasury, APIs/connectivity, real-time data, cash-forecasting tech"),
+     "treasury management systems (TMS), ERP-treasury (SAP, Oracle), bank API launches and open banking, real-time data, cash-forecasting tech; mergers, funding and partnerships of Treasury system providers"),
     ("cash",         "Cash, Liquidity & Working Capital",
-     "corporate liquidity, cash visibility and pooling, working-capital and trapped-cash trends, money-market/investment of corporate cash"),
+     "corporate liquidity, cash visibility, pooling and trapped cash, cash pooling rules by country, money-market funds and investment of corporate cash, supply chain finance, receivables finance and securitisation, working-capital trends"),
     ("payments",     "Payments & Transaction Banking",
-     "ISO 20022, real-time/instant and cross-border payments, transaction-banking product launches from major banks"),
+     "ISO 20022, Swift, FedNow, RTP, SEPA and EU instant payments, Gulf and Indian payment systems, real-time and cross-border payments, transaction-banking launches from major banks, fee and interchange rules, payment fraud"),
     ("regulation",   "Regulation, Controls & the CFO Agenda",
-     "AI governance and controls in finance, ICFR/audit, SEC/PCAOB, EU AI Act, CFO-office compliance"),
+     "AI governance and controls in finance, ICFR/audit, SEC/PCAOB, EU AI Act, Basel and bank capital rules, FCA, ECB, QCB and other Gulf central bank rules, corporate tax rules (Pillar Two), CFO surveys, CFO-office compliance"),
     ("risk",         "Treasury Risk: FX, Rates & Commodities",
-     "corporate FX and interest-rate hedging, commodity exposure, funding and counterparty risk for treasurers"),
+     "corporate FX and interest-rate hedging and hedging rules, emerging-market currencies, oil, gas and metals exposure, credit ratings, corporate bond and loan issuance, funding and counterparty risk for treasurers"),
     ("digital",      "Digital Assets, Tokenisation & Settlement",
-     "stablecoins and tokenised deposits for corporate payments/treasury, on-chain settlement, bank digital-asset infrastructure"),
+     "stablecoins and tokenised deposits for corporate payments/treasury, stablecoin licensing and rules, central bank digital currencies, tokenised funds and bonds, on-chain settlement, bank digital-asset infrastructure"),
     ("markets_macro","Markets & Macro for Treasurers",
-     "central-bank rate decisions and outlook, government bond yields, major FX moves - framed for a corporate treasurer"),
+     "central-bank rate decisions, minutes and outlook including Gulf central banks, inflation and jobs data, government bond yields and auctions, major FX moves - framed for a corporate treasurer"),
     ("financial_crime","Sanctions, AML & KYC",
-     "sanctions regime changes (OFAC, UN, EU, UK), AML/KYC rules, FATF updates and enforcement that affect corporate payments, bank onboarding and counterparty screening"),
+     "sanctions actions (OFAC, UN, EU, UK), export controls, FinCEN, AMLA, FATF and FCA rules and guidance, AML/KYC and beneficial ownership rules, bank fines and enforcement that affect corporate payments, bank onboarding and counterparty screening"),
     ("reporting",    "Accounting & Reporting Standards",
-     "IFRS / US GAAP developments relevant to treasury (IFRS 9 hedge accounting, IAS 7 supplier-finance disclosures, IFRS 18, IFRS 16), ISSB sustainability reporting, audit-regulator actions"),
+     "IASB, FASB, IFRIC and ISSB decisions relevant to treasury (IFRS 9 hedge accounting, IAS 7 cash flows and supplier finance, IFRS 18, IFRS 16), PCAOB, SEC, FRC and ESMA statements on reporting and audit, sustainability reporting"),
 ]
 # Newer, narrower sections: if research finds nothing material, show a quiet note instead of failing the edition.
 OPTIONAL_BEATS = {"financial_crime", "reporting"}
@@ -189,7 +190,7 @@ def _ask(prompt, model, max_tokens=9000, search=True, attempts=3, searches=None)
             body["tools"] = [_search_tool(engine, searches)]
             print("_ask: search engine %s (attempt %d)" % (engine, attempt))
         try:
-            r = requests.post(API_URL, headers=headers, json=body, timeout=300)
+            r = requests.post(API_URL, headers=headers, json=body, timeout=480 if search else 300)
             if r.status_code == 200:
                 data = r.json()
                 if "choices" not in data:
@@ -299,7 +300,9 @@ def research(date_human, history=None):
         '  "events": [ {"when":"16-18 Sep 2026","place":"City - status","title":"...","blurb":"...",'
         '"source":{"name":"...","url":"https://..."}} ]\n'
         "}\n\n"
-        "BEATS (up to 3 items each, newest/most material first; fewer or none if the last 7 days were quiet):\n%s\n\n"
+        "BEATS (up to 3 items each, newest/most material first; fewer or none if the last 7 days were quiet). This is the only "
+        "search of the day: run at least three separate searches for EVERY beat below, covering different parts of its description, "
+        "before you answer, and do not spend the searches on the first beats only:\n%s\n\n"
         "events: 2-3 real treasury conferences/deadlines (e.g. Sibos, EuroFinance, AFP, ISO 20022 "
         "dates), with a real source url.\n\n"
         "PREFERRED SOURCES: check these specialist outlets first in every relevant beat (e.g. a site: search), "
@@ -329,8 +332,7 @@ def research(date_human, history=None):
     for k in BEAT_KEYS:
         items = beats.get(k) or []
         items = [it for it in items if it.get("headline") and it.get("summary") and (it.get("sources"))]
-        # An empty beat is not fatal here: fill_empty() runs a longer, focused search for it and fails
-        # the build only if that search also comes back empty.
+        # An empty beat is not fatal: keep_last() shows that section's last article until a new one appears.
         beats[k] = items[:3]
     data["beats"] = beats
     data["events"] = [e for e in (data.get("events") or []) if e.get("title")][:3]
@@ -383,9 +385,11 @@ def save_history(h, date_iso, content):
     for k in BEAT_KEYS:
         for it in content["beats"].get(k) or []:
             urls = [x.get("url") for x in it.get("sources") or [] if x.get("url")]
-            # beat, summary and sources are kept so fill_empty() can carry a story forward (30 Oct 2026)
-            day["items"].append({"headline": it.get("headline", ""), "urls": urls, "beat": k,
-                                 "summary": it.get("summary", ""), "sources": it.get("sources") or []})
+            # everything keep_last() needs to show the story again (30 Dec 2026)
+            row = {"headline": it.get("headline", ""), "urls": urls, "beat": k,
+                   "summary": it.get("summary", ""), "sources": it.get("sources") or []}
+            row.update({x: it[x] for x in ("date", "take", "kept") if it.get(x)})
+            day["items"].append(row)
     days = [d for d in h.get("days", []) if d.get("date") != date_iso] + [day]
     cutoff = (datetime.date.fromisoformat(date_iso) - datetime.timedelta(days=HISTORY_DAYS)).isoformat()
     h = {"days": [d for d in days if d.get("date", "") >= cutoff]}
@@ -403,14 +407,14 @@ def _similar(a, b):
 
 def dedupe(res, history):
     """Drop repeats: the same story twice today, or a story already run in the last two weeks.
-    A required beat always keeps at least one item."""
+    A beat left empty shows its last article (keep_last)."""
     seen_urls, seen_heads = set(), []
     for d in history.get("days", []):
         for it in d.get("items", []):
             seen_urls.update(it.get("urls") or []); seen_heads.append(it.get("headline", ""))
     today_urls, today_heads, dropped = set(), [], []
     for k in BEAT_KEYS:
-        kept, fallback = [], []
+        kept = []
         for it in res["beats"].get(k) or []:
             urls = set(x.get("url") for x in it.get("sources") or [] if x.get("url"))
             h = it.get("headline", "")
@@ -418,32 +422,41 @@ def dedupe(res, history):
             repeat_past = bool(urls & seen_urls) or any(_similar(h, x) for x in seen_heads)
             if repeat_today or repeat_past:
                 dropped.append(h)
-                if not repeat_today:
-                    fallback.append((it, urls, h))
                 continue
             kept.append(it); today_urls |= urls; today_heads.append(h)
-        if not kept and fallback:
-            # Do not reuse a repeat yet: leave the beat empty so fill_empty() runs a focused, wider search first.
-            # The repeat is kept aside and used only if that search finds nothing new.
-            res.setdefault("_fallback", {})[k] = fallback[0][0]
         res["beats"][k] = kept
     if dropped:
         print("dedupe: dropped %d repeat(s): %s" % (len(dropped), "; ".join(dropped)[:400]))
     return res
 
 
-def _carry_forward(k, history, res):
-    """Last resort so a section is never empty: the newest earlier story for this beat, saved in history,
-    provided it is not already on today's page."""
-    today_urls = set()
-    for kk in BEAT_KEYS:
-        for it in res["beats"].get(kk) or []:
-            today_urls.update(x.get("url") for x in it.get("sources") or [] if x.get("url"))
-    for d in reversed((history or {}).get("days", [])):
-        for it in d.get("items", []):
-            if it.get("beat") == k and it.get("summary") and it.get("sources") and not (set(it.get("urls") or []) & today_urls):
-                return [{"headline": it["headline"], "summary": it["summary"], "sources": it["sources"]}]
-    return []
+def keep_last(content, history):
+    """A section with no new story keeps its last article until a newer one appears (owner, 30 Dec 2026).
+    Takes the newest dated story saved for that section, marks it kept, and never repeats one already on the page.
+    Called just before rendering, so kept articles never reach the lead note, the top stories or the AI prompts."""
+    on_page = [it for k in BEAT_KEYS for it in content["beats"].get(k) or []]
+    urls = set(x.get("url") for it in on_page for x in it.get("sources") or [])
+    for k in BEAT_KEYS:
+        if content["beats"].get(k):
+            continue
+        best = None
+        for d in (history or {}).get("days", []):
+            for it in d.get("items", []):
+                if it.get("beat") != k or not (it.get("date") and it.get("summary") and it.get("sources")):
+                    continue
+                if set(it.get("urls") or []) & urls:
+                    continue
+                if best is None or (it["date"], d.get("date", "")) >= best[0]:
+                    best = ((it["date"], d.get("date", "")), it)
+        if not best:
+            print("keep_last: %s has no earlier article to keep" % k)
+            continue
+        it = {x: best[1][x] for x in ("headline", "summary", "sources", "date", "take") if best[1].get(x)}
+        it["kept"] = True
+        content["beats"][k] = [it]
+        urls |= set(x.get("url") for x in it["sources"])
+        print("keep_last: %s keeps '%s' (%s)" % (k, it["headline"][:70], it["date"]))
+    return content
 
 
 def _today_qatar():
@@ -484,65 +497,6 @@ def drop_old(res, label=""):
     is left off the page (see _group_quiet) rather than reuse an older story."""
     for k in BEAT_KEYS:
         res["beats"][k] = _recent(res["beats"].get(k) or [], k, "drop_old" + label)
-    return res
-
-
-def fill_empty(res, date_human, history):
-    """For any beat left with no items, run one focused search of the last MAX_STORY_DAYS days and accept the
-    freshest verified item. If nothing that recent exists, the section stays empty and the page says so
-    (owner, 30 Dec 2026: older stories are no longer used to fill a quiet section)."""
-    spec = {k: (t, d) for k, t, d in BEATS}
-    seen_urls, seen_heads = set(), []
-    for dday in (history or {}).get("days", []):
-        for it in dday.get("items", []):
-            seen_urls.update(it.get("urls") or []); seen_heads.append(it.get("headline", ""))
-    for k in BEAT_KEYS:
-        for it in res["beats"].get(k) or []:
-            seen_urls.update(x.get("url") for x in it.get("sources") or [] if x.get("url")); seen_heads.append(it.get("headline", ""))
-    covered_txt = "\n".join("- " + h for h in seen_heads[-80:]) or "- (none yet)"
-    fallbacks = res.pop("_fallback", {}) or {}
-    for k in BEAT_KEYS:
-        if res["beats"].get(k):
-            continue
-        t, d = spec[k]
-        got, raw_last = [], []
-        for days in (MAX_STORY_DAYS,):
-            prompt = (
-                "You are the research desk for The AI Treasurer. Today is %s. Search the web for the most recent "
-                "material developments, up to the last %d days, for this section of a briefing for CFOs and corporate "
-                "treasurers: %s - %s.\nReturn STRICT JSON only: {\"items\": [{\"headline\": \"...\", \"date\": \"YYYY-MM-DD\", \"summary\": \"...\", "
-                "\"sources\": [{\"name\": \"Publication\", \"url\": \"https://...\"}]}]} with 1-2 items, newest first. "
-                "summary = 30-45 words, original wording, and it must state the date of the development (for example "
-                "'On 17 June ...'). Only developments from that window; if nothing material happened in it, return {\"items\": []}.\n"
-                "NO REPEATS: these stories already ran; do not return them unless something materially new has happened, "
-                "and then the headline must say what is new.\n%s\n%s"
-                % (date_human, days, t, d, covered_txt, GUARD))
-            try:
-                data = _json(_ask(prompt, RESEARCH_MODEL, search=True, searches=8), "fill %s" % k)
-            except CreditError:
-                raise
-            except Exception as e:
-                print("fill_empty: %s attempt failed (%s)" % (k, e))
-                continue
-            got = [it for it in (data.get("items") or []) if it.get("headline") and it.get("summary") and it.get("sources")]
-            raw_last = got or raw_last
-            fresh = [it for it in got
-                     if not (set(x.get("url") for x in it.get("sources") or [] if x.get("url")) & seen_urls)
-                     and not any(_similar(it.get("headline", ""), x) for x in seen_heads)]
-            if len(fresh) < len(got):
-                print("fill_empty: %s dropped %d repeat(s)" % (k, len(got) - len(fresh)))
-            got = _recent(fresh, k, "fill_empty")
-            if got:
-                break
-        if not got and k in fallbacks and _recent([fallbacks[k]], k, "fill_empty reuse"):
-            got = [fallbacks[k]]  # a story from the last few days that already ran, never a same-day duplicate
-            print("fill_empty: %s found nothing new; reusing a story from the last %d days" % (k, MAX_STORY_DAYS))
-        if not got:
-            res["beats"][k] = []
-            print("fill_empty: %s has nothing from the last %d days; the section will say so" % (k, MAX_STORY_DAYS))
-            continue
-        res["beats"][k] = got[:2]
-        print("fill_empty: filled '%s' with %d item(s)" % (k, len(res["beats"][k])))
     return res
 
 
@@ -622,8 +576,8 @@ def editorial(res, date_human, history=None):
         for i, it in enumerate(res["beats"][k]):
             slots.append((k, i))
             flat.append('%d. [%s] %s - %s' % (len(slots), t, it["headline"], it["summary"]))
-    if not slots:
-        raise ValueError("editorial: no story from the last %d days in any section; nothing to publish" % MAX_STORY_DAYS)
+    if not slots:  # kept articles cannot carry the lead note
+        raise ValueError("editorial: no new story from the last %d days in any section; nothing to publish" % MAX_STORY_DAYS)
     n_leads = min(3, len(slots))
     base = (
         "You are the editor of The AI Treasurer, a controls-first daily read for CFOs and corporate "
@@ -1259,13 +1213,22 @@ def _take_html(t):
             % (lens, esc(t.get("focus")), esc(t.get("view"))))
 
 
+def _kept_html(it):
+    """Date line on an article kept from an earlier day because its section has nothing newer."""
+    if not it.get("kept"):
+        return ""
+    d = datetime.date.fromisoformat(it["date"])
+    return ('<p class="kept" style="margin:0 0 6px;font-size:14px;font-weight:600;color:var(--navy-soft);">Latest update: %d %s %d</p>'
+            % (d.day, d.strftime("%B"), d.year))
+
+
 def _items_html(items, beat=""):
     if not items:
         return '<p style="margin:0;color:var(--navy);">No major developments in the last %d days.</p>' % MAX_STORY_DAYS
     out = []
     for i, it in enumerate(items):
-        out.append('<div class="item" id="s-%s-%d"%s><h4>%s</h4><p>%s</p>%s<div class="cite">%s</div></div>'
-                   % (beat, i, ' data-date="%s"' % esc(it["date"]) if it.get("date") else "", esc(it["headline"]), esc(it["summary"]), _take_html(it.get("take")),
+        out.append('<div class="item" id="s-%s-%d"%s>%s<h4>%s</h4><p>%s</p>%s<div class="cite">%s</div></div>'
+                   % (beat, i, ' data-date="%s"' % esc(it["date"]) if it.get("date") else "", _kept_html(it), esc(it["headline"]), esc(it["summary"]), _take_html(it.get("take")),
                       _sources_html(it.get("sources", []))))
     return "\n        ".join(out)
 
@@ -1429,7 +1392,7 @@ def mock_content():
     }
 
 
-ITEM_RE = re.compile(r'(<div class="item" id="s-([a-z_]+)-(\d+)"(?: data-date="[^"]*")?><h4>(.*?)</h4><p>(.*?)</p>)(<div class="take">.*?</div></div>)?(<div class="cite">(.*?)</div></div>)', re.S)
+ITEM_RE = re.compile(r'(<div class="item" id="s-([a-z_]+)-(\d+)"(?: data-date="[^"]*")?>(?:<p class="kept"[^>]*>[^<]*</p>)?<h4>(.*?)</h4><p>(.*?)</p>)(<div class="take">.*?</div>)?(<div class="cite">(.*?)</div></div>)', re.S)
 
 
 def takes_only(date_iso):
@@ -1841,8 +1804,13 @@ def selftest():
             problems.append("%s built no prompt" % name)
             return
         seen[name] = pr
+    h = {"days": [{"date": "2026-10-14", "items": [
+        {"beat": "reporting", "headline": "Old", "date": "2026-10-01", "summary": "s", "urls": ["u1"], "sources": [{"name": "n", "url": "u1"}]},
+        {"beat": "reporting", "headline": "Newer", "date": "2026-10-09", "summary": "s", "urls": ["u2"], "sources": [{"name": "n", "url": "u2"}]}]}]}
+    c = keep_last({"beats": {"cash": [{"headline": "New", "sources": []}]}}, h)["beats"]
+    if [x["headline"] for x in c.get("reporting") or []] != ["Newer"] or c["cash"][0].get("kept") or "9 October 2026" not in _items_html(c["reporting"], "reporting"):
+        problems.append("keep_last did not keep the newest dated article")
     prompt_of("research prompt", lambda: research("Thursday, 15 October 2026", {"days": []}))
-    prompt_of("fill_empty prompt", lambda: fill_empty({"beats": {}, "events": []}, "Thursday, 15 October 2026", {"days": []}))
     prompt_of("fill_events prompt", lambda: fill_events({"beats": {}, "events": []}, "Thursday, 15 October 2026"))
     prompt_of("editorial prompt", lambda: editorial(dict(full_res), "Thursday, 15 October 2026", {"days": []}))
     _mv_was = globals()["MV_ON"]; globals()["MV_ON"] = True  # still check the prompt builds while the block is off
@@ -2010,7 +1978,7 @@ def main():
     else:
         history = load_history()
         history["days"] = [d for d in history.get("days", []) if d.get("date") != date_iso]  # a rebuild must not dedupe against itself
-        res = fill_events(drop_old(fill_empty(drop_old(dedupe(research(date_human, history), history)), date_human, history), " (final)"), date_human)
+        res = fill_events(drop_old(dedupe(research(date_human, history), history)), date_human)
         ed = editorial(res, date_human, history)
         content = dict(res); content.update(ed)
         content, tlog = takes(content, date_iso)
@@ -2053,6 +2021,8 @@ def main():
             print("BLOCKED: " + pr)
         print("Edition NOT published: %d consistency problem(s). Fix them in the source and re-run." % len(problems))
         return 3
+    if not args.mock:
+        content = keep_last(content, load_history())  # includes today's earlier build on a rebuild
     page = render(content, date_human, edition_n, entries)
 
     if args.mock:

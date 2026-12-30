@@ -2594,6 +2594,183 @@
    "note_opening": "Companies are finding new ways to free cash while the cost of debt climbs. Hyundai Mobis won the first approval under Tianjin's cross-border cash-pooling pilot, and India's RXIL platform completed its first securitisatio",
    "items": [
     {
+     "date": "2026-12-09",
+     "headline": "Mbank selects Temenos SaaS and adds its FCM AI Agent",
+     "summary": "On 9 December 2026, Temenos said Abu Dhabi's Al Maryah Community Bank (Mbank) will replace its core and digital banking technology with Temenos SaaS. The package covers payments, Treasury and regulatory reporting, plus explainable and agentic AI tools including the Temenos FCM AI Agent.",
+     "sources": [
+      {
+       "name": "Temenos",
+       "url": "https://www.temenos.com/press_release/abu-dhabis-mbank-selects-temenos-saas-to-accelerate-digital-banking-growth/"
+      }
+     ],
+     "kept": true,
+     "beat": "ai_agentic",
+     "urls": [
+      "https://www.temenos.com/press_release/abu-dhabis-mbank-selects-temenos-saas-to-accelerate-digital-banking-growth/"
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "headline": "xfolio adds HSBC account data to its Treasury platform",
+     "summary": "On 23 December 2026, The Paypers reported that France-based xfolio has connected to HSBC's Account Information API. Eligible users can see HSBC balances and transaction history inside its Treasury management system, with transactions returned in ISO 20022 format, reducing manual imports of bank data.",
+     "sources": [
+      {
+       "name": "The Paypers",
+       "url": "https://thepaypers.com/fintech/news/xfolio-integrates-hsbc-account-data-into-its-treasury-platform"
+      }
+     ],
+     "kept": true,
+     "beat": "treasury_tech",
+     "urls": [
+      "https://thepaypers.com/fintech/news/xfolio-integrates-hsbc-account-data-into-its-treasury-platform"
+     ]
+    },
+    {
+     "headline": "Hyundai Mobis wins first approval under China's Tianjin cross-border cash-pooling pilot",
+     "summary": "Hyundai Mobis is the first multinational approved under the Tianjin pilot, allowing centralised management of renminbi and foreign currency across its Chinese subsidiaries. The People's Bank of China and State Administration of Foreign Exchange revised the framework in 2026 to cut idle balances.",
+     "sources": [
+      {
+       "name": "Asianomist",
+       "url": "https://asianomist.com/article/hyundai-mobis-wins-first-approval-under-tianjin-cross-border-cash-pooling-pilot"
+      }
+     ],
+     "date": "2026-12-30",
+     "beat": "cash",
+     "urls": [
+      "https://asianomist.com/article/hyundai-mobis-wins-first-approval-under-tianjin-cross-border-cash-pooling-pilot"
+     ]
+    },
+    {
+     "headline": "First TReDS receivables securitisation executes on India's RXIL platform",
+     "summary": "On 29 December 2026 the first co-originated asset-backed securities deal using Trade Receivables Discounting System receivables executed on RXIL. AP Factors and Unity Small Finance Bank pooled MSME trade receivables and Neo Wealth's AIF subscribed, adding secondary-market liquidity for trapped working capital.",
+     "sources": [
+      {
+       "name": "The Week",
+       "url": "https://www.theweek.in/wire-updates/business/2026/12/29/transactions-of-asset-backed-securities-of-treds-receivables-go-live-first-deal-executed-on-rxil.html"
+      }
+     ],
+     "date": "2026-12-29",
+     "beat": "cash",
+     "urls": [
+      "https://www.theweek.in/wire-updates/business/2026/12/29/transactions-of-asset-backed-securities-of-treds-receivables-go-live-first-deal-executed-on-rxil.html"
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "headline": "Santander starts instant cross-border payments via Iberpay One-Leg Out",
+     "summary": "On 17 December 2026, Banco Santander began offering companies and individuals instant international transfers between accounts in different currency areas, using Iberpay's One-Leg Out service. It can also act as intermediary for foreign institutions sending transfers into Spain.",
+     "sources": [
+      {
+       "name": "Europa Press",
+       "url": "https://www.europapress.es/economia/finanzas-00340/noticia-santander-comienza-ofrecer-pagos-internacionales-instantaneos-traves-iberpay-20261217162925.html"
+      }
+     ],
+     "kept": true,
+     "beat": "payments",
+     "urls": [
+      "https://www.europapress.es/economia/finanzas-00340/noticia-santander-comienza-ofrecer-pagos-internacionales-instantaneos-traves-iberpay-20261217162925.html"
+     ]
+    },
+    {
+     "headline": "India's USD/INR 1-year forward premium tops 4.5%, deterring offshore borrowing",
+     "summary": "Dollar-rupee forward premiums rose sharply in December, taking the USD/INR 1-year forward yield to multi-year highs over 4.5%, well above the 2–2.5% implied by US-India rate differentials. Elevated hedging costs are discouraging offshore corporate borrowing and foreign portfolio inflows.",
+     "sources": [
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/world/india/indias-high-fx-hedging-costs-weigh-overseas-borrowing-foreign-inflows-2026-12-29/"
+      }
+     ],
+     "date": "2026-12-29",
+     "beat": "risk",
+     "urls": [
+      "https://www.reuters.com/world/india/indias-high-fx-hedging-costs-weigh-overseas-borrowing-foreign-inflows-2026-12-29/"
+     ]
+    },
+    {
+     "date": "2026-12-22",
+     "headline": "French group urges a European clearing mechanism for tokenised deposits",
+     "summary": "On 22 December 2026, the Banque de France, the AMF and the French Treasury published 17 recommendations from the Strategic Group on Innovation and Tokenisation. One is a European clearing mechanism so tokenised deposits can move between banks, with final settlement in digital central bank money.",
+     "sources": [
+      {
+       "name": "Banque de France",
+       "url": "https://www.banque-france.fr/en/press-release/strategic-group-innovation-and-tokenisation-publishes-its-recommendations-aimed-strengthening"
+      }
+     ],
+     "kept": true,
+     "beat": "digital",
+     "urls": [
+      "https://www.banque-france.fr/en/press-release/strategic-group-innovation-and-tokenisation-publishes-its-recommendations-aimed-strengthening"
+     ]
+    },
+    {
+     "headline": "US 10-year Treasury yield climbs to 5.07% as auctions draw weak demand",
+     "summary": "The US 10-year Treasury yield climbed to 5.07% on 29 December 2026, its highest since early December, as markets priced Fed minutes due the next day. Weak demand at 2-year, 5-year and 7-year note auctions points to rising refinancing and working-capital pressure.",
+     "sources": [
+      {
+       "name": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html"
+      },
+      {
+       "name": "Polaris Insights",
+       "url": "https://www.polarisinsights.us/news/markets/treasury-yields-rise-leaving-10-year-yield-above-5-as-52a7bf76"
+      }
+     ],
+     "date": "2026-12-29",
+     "beat": "markets_macro",
+     "urls": [
+      "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
+      "https://www.polarisinsights.us/news/markets/treasury-yields-rise-leaving-10-year-yield-above-5-as-52a7bf76"
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "headline": "PCAOB staff guidance covers audits of companies using AI in financial reporting",
+     "summary": "On 17 December 2026, the PCAOB published staff guidance for auditors where a company uses AI, which it calls super intelligence, in financial reporting. It includes how to judge the reliability of AI-generated outputs used as audit evidence under the existing AS 1105 standard.",
+     "sources": [
+      {
+       "name": "PCAOB",
+       "url": "https://pcaobus.org/news-events/news-releases/news-release-detail/pcaob-publishes-staff-guidance-for-auditors-regarding-companies--use-of-super-intelligence-in-financial-reporting"
+      }
+     ],
+     "kept": true,
+     "beat": "regulation",
+     "urls": [
+      "https://pcaobus.org/news-events/news-releases/news-release-detail/pcaob-publishes-staff-guidance-for-auditors-regarding-companies--use-of-super-intelligence-in-financial-reporting"
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "headline": "EU's 22nd sanctions package bans transactions with 64 more Russian institutions",
+     "summary": "The EU adopted its 22nd sanctions package against Russia on 17 December 2026, adding transaction bans on 64 Russian financial institutions and taking the total excluded from the EU market above 160. The measure also bars them from financial messaging services.",
+     "sources": [
+      {
+       "name": "European Commission",
+       "url": "https://finance.ec.europa.eu/news/eu-adopts-22nd-package-sanctions-against-russia-2026-12-17_en"
+      }
+     ],
+     "kept": true,
+     "beat": "financial_crime",
+     "urls": [
+      "https://finance.ec.europa.eu/news/eu-adopts-22nd-package-sanctions-against-russia-2026-12-17_en"
+     ]
+    },
+    {
+     "date": "2026-12-08",
+     "headline": "IASB plans IFRS 9 guidance on changes to cash flows at amortised cost",
+     "summary": "On 8 December 2026, the IASB tentatively decided to propose application guidance for IFRS 9. It would clarify the order of steps when the cash flows of a financial asset held at amortised cost change, starting with an adjustment to the gross carrying amount.",
+     "sources": [
+      {
+       "name": "IFRS Foundation",
+       "url": "https://www.ifrs.org/news-and-events/updates/iasb/2026/iasb-update-december-2026/"
+      }
+     ],
+     "kept": true,
+     "beat": "reporting",
+     "urls": [
+      "https://www.ifrs.org/news-and-events/updates/iasb/2026/iasb-update-december-2026/"
+     ]
+    },
+    {
      "headline": "QKS Group names Kyriba Most Valuable Pioneer in AI-first cash management",
      "urls": [
       "https://www.kyriba.com/static-assets/resourceDocuments/MVP-White-Paper-report-for-Kyriba_2026.pdf"
@@ -2650,20 +2827,6 @@
      ]
     },
     {
-     "headline": "Hyundai Mobis wins first approval under China's Tianjin cross-border cash-pooling pilot",
-     "urls": [
-      "https://asianomist.com/article/hyundai-mobis-wins-first-approval-under-tianjin-cross-border-cash-pooling-pilot"
-     ],
-     "beat": "cash",
-     "summary": "Hyundai Mobis is the first multinational approved under the Tianjin pilot, allowing centralised management of renminbi and foreign currency across its Chinese subsidiaries. The People's Bank of China and State Administration of Foreign Exchange revised the framework in 2026 to cut idle balances.",
-     "sources": [
-      {
-       "name": "Asianomist",
-       "url": "https://asianomist.com/article/hyundai-mobis-wins-first-approval-under-tianjin-cross-border-cash-pooling-pilot"
-      }
-     ]
-    },
-    {
      "headline": "EuroFinance finds 90% of firms with in-house banks use them for pooling",
      "urls": [
       "https://www.eurofinance.com/news/what-12-months-of-eurofinance-polling-reveals-about-corporate-treasury/"
@@ -2674,20 +2837,6 @@
       {
        "name": "EuroFinance",
        "url": "https://www.eurofinance.com/news/what-12-months-of-eurofinance-polling-reveals-about-corporate-treasury/"
-      }
-     ]
-    },
-    {
-     "headline": "First TReDS receivables securitisation executes on India's RXIL platform",
-     "urls": [
-      "https://www.theweek.in/wire-updates/business/2026/12/29/transactions-of-asset-backed-securities-of-treds-receivables-go-live-first-deal-executed-on-rxil.html"
-     ],
-     "beat": "cash",
-     "summary": "On 29 December 2026 the first co-originated asset-backed securities deal using Trade Receivables Discounting System receivables executed on RXIL. AP Factors and Unity Small Finance Bank pooled MSME trade receivables and Neo Wealth's AIF subscribed, adding secondary-market liquidity for trapped working capital.",
-     "sources": [
-      {
-       "name": "The Week",
-       "url": "https://www.theweek.in/wire-updates/business/2026/12/29/transactions-of-asset-backed-securities-of-treds-receivables-go-live-first-deal-executed-on-rxil.html"
       }
      ]
     },
@@ -2762,20 +2911,6 @@
      ]
     },
     {
-     "headline": "India's USD/INR 1-year forward premium tops 4.5%, deterring offshore borrowing",
-     "urls": [
-      "https://www.reuters.com/world/india/indias-high-fx-hedging-costs-weigh-overseas-borrowing-foreign-inflows-2026-12-29/"
-     ],
-     "beat": "risk",
-     "summary": "Dollar-rupee forward premiums rose sharply in December, taking the USD/INR 1-year forward yield to multi-year highs over 4.5%, well above the 2–2.5% implied by US-India rate differentials. Elevated hedging costs are discouraging offshore corporate borrowing and foreign portfolio inflows.",
-     "sources": [
-      {
-       "name": "Reuters",
-       "url": "https://www.reuters.com/world/india/indias-high-fx-hedging-costs-weigh-overseas-borrowing-foreign-inflows-2026-12-29/"
-      }
-     ]
-    },
-    {
      "headline": "FCA and Bank of England publish tokenisation roadmap with 18 commitments",
      "urls": [
       "https://www.fca.org.uk/publication/corporate/tokenisation-roadmap-our-plan-wholesale-markets.pdf"
@@ -2800,25 +2935,6 @@
       {
        "name": "TABInsights Future Bank Council Briefing",
        "url": "https://decentralisedfinance.tabinsights.com/article/future-bank-council-briefing---14-december-2026"
-      }
-     ]
-    },
-    {
-     "headline": "US 10-year Treasury yield climbs to 5.07% as auctions draw weak demand",
-     "urls": [
-      "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
-      "https://www.polarisinsights.us/news/markets/treasury-yields-rise-leaving-10-year-yield-above-5-as-52a7bf76"
-     ],
-     "beat": "markets_macro",
-     "summary": "The US 10-year Treasury yield climbed to 5.07% on 29 December 2026, its highest since early December, as markets priced Fed minutes due the next day. Weak demand at 2-year, 5-year and 7-year note auctions points to rising refinancing and working-capital pressure.",
-     "sources": [
-      {
-       "name": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html"
-      },
-      {
-       "name": "Polaris Insights",
-       "url": "https://www.polarisinsights.us/news/markets/treasury-yields-rise-leaving-10-year-yield-above-5-as-52a7bf76"
       }
      ]
     }

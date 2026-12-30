@@ -85,13 +85,21 @@ def story_ages():
     if not os.path.exists(path):
         return
     page = open(path, encoding="utf-8").read()
-    for m in re.finditer(r'<div class="item" id="s-([a-z_]+)-\d+"(?: data-date="([^"]*)")?><h4>(.*?)</h4><p>(.*?)</p>', page, re.S):
-        head, summ = _text(m.group(3)), _text(m.group(4))
+    seen = set()
+    for m in re.finditer(r'<div class="item" id="s-([a-z_]+)-\d+"(?: data-date="([^"]*)")?>(<p class="kept"[^>]*>[^<]*</p>)?<h4>(.*?)</h4><p>(.*?)</p>', page, re.S):
+        head, summ = _text(m.group(4)), _text(m.group(5))
+        seen.add(m.group(1))
         old, d = is_old(head, summ, TODAY)
         try:
             sd = datetime.date.fromisoformat(m.group(2) or "")
         except ValueError:
             sd = None
+        if m.group(3):  # kept until a newer one appears (owner, 30 Dec 2026): any age, but its date must be shown
+            if not sd or "%d %s %d" % (sd.day, sd.strftime("%B"), sd.year) not in m.group(3):
+                PROBLEMS.append("Briefing: kept story '%s' does not show its date" % head[:70])
+            else:
+                NOTES.append("Briefing: %s keeps its last article, dated %s" % (m.group(1), sd.isoformat()))
+            continue
         if sd and not old:
             old, d = (TODAY - sd).days > MAX_STORY_DAYS, sd
         if old:
@@ -99,6 +107,13 @@ def story_ages():
                             % (head[:70], m.group(1), d.strftime("%-d %b %Y"), MAX_STORY_DAYS))
         elif d is None:
             PROBLEMS.append("Briefing: story '%s' (%s) has no date" % (head[:70], m.group(1)))
+    try:
+        want = re.findall(r"<!--BEAT_([a-z_]+)-->", open(os.path.join(HERE, "edition_template.html"), encoding="utf-8").read())
+    except OSError:
+        want = []
+    for k in want:
+        if k not in seen:
+            PROBLEMS.append("Briefing: section %s shows no story (it should keep its last article)" % k)
 
 
 def top_story():
