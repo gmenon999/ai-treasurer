@@ -1,6 +1,13 @@
 {
- "checked_utc": "2026-12-30T03:41:41Z",
+ "checked_utc": "2026-12-30T14:52:04Z",
  "items": [
+  {
+   "source": "Qatar equities",
+   "title": "QE index closes down 0.81% at 10,505.31",
+   "url": "https://al-sharq.com/article/30/12/2026/%D9%85%D8%A4%D8%B4%D8%B1-%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D9%82%D8%B7%D8%B1-%D9%8A%D8%BA%D9%84%D9%82-%D8%AA%D8%AF%D8%A7%D9%88%D9%84%D8%A7%D8%AA%D9%87-%D8%B9%D9%84%D9%89-%D8%A7%D9%86%D8%AE%D9%81%D8%A7%D8%B6-2",
+   "date": "2026-12-30",
+   "own": true
+  },
   {
    "source": "Rates",
    "title": "US Treasury 10 year yield up 3 bp to 5.07%",
@@ -19,13 +26,6 @@
    "source": "Currencies",
    "title": "USD/INR up 0.08% to 93.57",
    "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
-   "date": "2026-12-29",
-   "own": true
-  },
-  {
-   "source": "Qatar equities",
-   "title": "QE index closes up 0.28% at 10,591.42",
-   "url": "https://al-sharq.com/article/29/12/2026/%D9%85%D8%A4%D8%B4%D8%B1-%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D9%82%D8%B7%D8%B1-%D9%8A%D8%BA%D9%84%D9%82-%D8%AA%D8%AF%D8%A7%D9%88%D9%84%D8%A7%D8%AA%D9%87-%D8%B9%D9%84%D9%89-%D8%A7%D8%B1%D8%AA%D9%81%D8%A7%D8%B9-37",
    "date": "2026-12-29",
    "own": true
   },
