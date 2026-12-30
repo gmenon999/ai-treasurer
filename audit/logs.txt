@@ -1,0 +1,102 @@
+=== run 52664977143
+2026-12-30T02:42:20Z 2026-12-30T02:49:04Z success
+02:47:07.3065267Z dedupe: dropped 3 repeat(s): Deutsche Bank survey: only 23% of treasurers see all accounts in real time; 45% prioritize cash forecasting; Philips implements multi-currency notional pooling across 24 currencies with JPMorgan and SAP S/4HANA; Lloyds launches corporate digi
+02:47:07.3068059Z fill_empty: ai_agentic has nothing from the last 7 days; the section will say so
+02:47:07.3068889Z fill_empty: treasury_tech dropped 1 repeat(s)
+02:47:07.3069764Z fill_empty: treasury_tech found nothing new; reusing a story from the last 7 days
+02:47:07.3070621Z fill_empty: filled 'treasury_tech' with 1 item(s)
+02:47:07.3071388Z fill_empty: cash found nothing new; reusing a story from the last 7 days
+02:47:07.3072186Z fill_empty: filled 'cash' with 1 item(s)
+02:47:07.3072618Z fill_empty: payments has nothing from the last 7 days; the section will say so
+02:47:07.3073119Z fill_empty: filled 'regulation' with 2 item(s)
+02:47:07.3073761Z fill_empty: risk dropped 1 story(ies) older than 7 days
+02:47:07.3074292Z fill_empty: filled 'risk' with 1 item(s)
+02:47:07.3074799Z fill_empty: markets_macro has nothing from the last 7 days; the section will say so
+02:47:07.3075256Z fill_empty: financial_crime dropped 2 repeat(s)
+02:47:07.3075705Z fill_empty: financial_crime has nothing from the last 7 days; the section will say so
+02:47:07.3076238Z fill_empty: reporting dropped 1 repeat(s)
+02:47:07.3076624Z fill_empty: reporting dropped 1 story(ies) older than 7 days
+02:47:07.3077131Z fill_empty: reporting has nothing from the last 7 days; the section will say so
+02:47:07.3077617Z takes: 2 published of 6 items; cost $0.3082
+02:48:59.6411168Z credit check: key cap left = $36.49; account balance = $18.36.
+=== run 52672141974
+2026-12-30T03:35:13Z 2026-12-30T03:41:50Z success
+03:40:40.3203741Z _ask: search engine perplexity (attempt 1)
+03:40:40.3205846Z dedupe: dropped 6 repeat(s): Leading treasurers moving from AI insight to autonomous agentic workflows; payment routing, liquidity and hedging agents executing within policy guardrails; Deutsche Bank finds only 23% of treasurers have real-time visibility across substanti
+03:40:40.3207083Z _ask: search engine perplexity (attempt 1)
+03:40:40.3207404Z fill_empty: markets_macro dropped 1 story(ies) older than 7 days
+03:40:40.3207712Z fill_empty: filled 'markets_macro' with 1 item(s)
+03:40:40.3207970Z _ask: search engine perplexity (attempt 1)
+03:40:40.3208239Z fill_empty: financial_crime dropped 1 repeat(s)
+03:40:40.3208576Z fill_empty: financial_crime has nothing from the last 7 days; the section will say so
+03:40:40.3209169Z _ask: search engine perplexity (attempt 1)
+03:40:40.3209418Z fill_empty: reporting dropped 2 repeat(s)
+03:40:40.3209722Z fill_empty: reporting has nothing from the last 7 days; the section will say so
+03:40:40.3210050Z takes: 8 published of 16 items; cost $0.4044
+03:40:40.3210455Z WARN: item 'US 10-year Treasury yield climbs to 5.07% as auctions draw w': 10-year yield 5.06% has no date; cannot check
+03:40:46.7302891Z _ask: search engine perplexity (attempt 1)
+03:41:45.9393781Z credit check: key cap left = $35.34; account balance = $17.21.
+=== run 52673482924
+2026-12-30T03:45:14Z 2026-12-30T03:49:57Z failure
+03:49:52.9662302Z _ask: search engine perplexity (attempt 1)
+03:49:52.9663757Z dedupe: dropped 1 repeat(s): PCAOB staff publishes guidance on auditing super intelligence in financial reporting, emphasising existing standards apply
+03:49:52.9665621Z drop_old: ai_agentic dropped 'Amazon Treasury deploys five AI agents on AgentCore for bank account o' (dated 2026-12-15, over 7 days old)
+03:49:52.9667364Z drop_old: treasury_tech dropped 'Sage Intacct and Embat integration approved in UK marketplace, connect' (dated 2026-12-19, over 7 days old)
+03:49:52.9669096Z drop_old: payments dropped 'FedNow cross-border payments go live January 4, 2027 using ISO 20022 v' (dated 2026-12-17, over 7 days old)
+03:49:52.9670844Z drop_old: digital dropped 'EBA December report shows stablecoins expanding into cross-border paym' (dated 2026-12-01, over 7 days old)
+03:49:52.9672855Z _ask: search engine perplexity (attempt 1)
+03:49:52.9673285Z fill_empty: ai_agentic dropped 1 repeat(s)
+03:49:52.9673938Z fill_empty: ai_agentic dropped 'Amazon Treasury deploys five AI agents on Bedrock AgentCore for bank a' (dated 2026-12-15, over 7 days old)
+03:49:52.9674719Z fill_empty: ai_agentic has nothing from the last 7 days; the section will say so
+03:49:52.9675225Z _ask: search engine perplexity (attempt 1)
+03:49:52.9675874Z fill_empty: treasury_tech dropped 'Philips automates SAP S/4HANA treasury with JPMorgan APIs, saving 700 ' (dated 2026-12-21, over 7 days old)
+03:49:52.9677017Z fill_empty: treasury_tech has nothing from the last 7 days; the section will say so
+03:49:52.9677562Z _ask: search engine perplexity (attempt 1)
+03:49:52.9678009Z fill_empty: cash has nothing from the last 7 days; the section will say so
+03:49:52.9678482Z _ask: search engine perplexity (attempt 1)
+03:49:52.9678954Z fill_empty: payments has nothing from the last 7 days; the section will say so
+03:49:52.9679428Z _ask: search engine perplexity (attempt 1)
+03:49:52.9680034Z fill_empty: regulation dropped 2 repeat(s)
+03:49:52.9680755Z fill_empty reuse: regulation dropped 'PCAOB staff publishes guidance on auditing super intelligence in finan' (dated 2026-12-17, over 7 days old)
+03:49:52.9682107Z fill_empty: regulation has nothing from the last 7 days; the section will say so
+03:49:52.9682574Z _ask: search engine perplexity (attempt 1)
+03:49:52.9682982Z fill_empty: risk has nothing from the last 7 days; the section will say so
+03:49:52.9683433Z _ask: search engine perplexity (attempt 1)
+03:49:52.9683790Z fill_empty: digital dropped 1 repeat(s)
+03:49:52.9684154Z fill_empty: filled 'digital' with 1 item(s)
+03:49:52.9684532Z _ask: search engine perplexity (attempt 1)
+03:49:52.9684913Z fill_empty: markets_macro dropped 1 repeat(s)
+03:49:52.9685331Z fill_empty: filled 'markets_macro' with 1 item(s)
+03:49:52.9685723Z _ask: search engine perplexity (attempt 1)
+03:49:52.9686209Z fill_empty: financial_crime has nothing from the last 7 days; the section will say so
+03:49:52.9686920Z _ask: search engine perplexity (attempt 1)
+03:49:52.9687306Z fill_empty: reporting dropped 2 repeat(s)
+03:49:52.9687793Z fill_empty: reporting has nothing from the last 7 days; the section will say so
+03:49:52.9688275Z takes: 1 published of 2 items; cost $0.1286
+03:49:52.9688904Z ALIGNED: item 'USD/JPY hits 162.79 as Fed and Bank of Japan policy paths di': 10-year yield 5.064% on 2026-12-29 changed to the official 5.07%
+03:49:52.9689553Z REPAIRING: 10-year yield: conflicting values 5.06%, 5.07% for 2026-12-29
+03:49:52.9690103Z REPAIRING: note: 10-year yield 5.06% on 2026-12-29, but the stored series says 5.07%
+03:49:52.9690688Z BLOCKED: 10-year yield: conflicting values 5.06%, 5.07% for 2026-12-29
+03:49:52.9691424Z BLOCKED: note: 10-year yield 5.06% on 2026-12-29, but the stored series says 5.07%
+03:49:53.1877416Z credit check: key cap left = $34.14; account balance = $16.02.
+=== run 52703897013
+2026-12-30T07:33:05Z 2026-12-30T07:33:56Z failure
+07:33:17.6135890Z keep_last: ai_agentic has no earlier article to keep
+07:33:17.6136334Z keep_last: treasury_tech has no earlier article to keep
+07:33:17.6136611Z keep_last: payments has no earlier article to keep
+07:33:17.6137148Z keep_last: regulation has no earlier article to keep
+07:33:17.6137409Z keep_last: risk has no earlier article to keep
+07:33:17.6137673Z keep_last: digital has no earlier article to keep
+07:33:17.6138128Z keep_last: markets_macro has no earlier article to keep
+07:33:17.6138384Z keep_last: financial_crime has no earlier article to keep
+07:33:17.6138630Z keep_last: reporting keeps 'Newer' (2026-10-09)
+07:33:53.3075286Z _ask: search engine perplexity (attempt 1)
+07:33:53.3076335Z research: no events returned; fill_events() will run a focused search
+07:33:53.3076969Z _ask: search engine perplexity (attempt 1)
+07:33:53.3077278Z fill_events: nothing found; Events publishes empty
+07:33:53.3077607Z Traceback (most recent call last):
+07:33:53.3088244Z     ed = editorial(res, date_human, history)
+07:33:53.3088742Z   File "/home/runner/work/ai-treasurer/ai-treasurer/generate.py", line 580, in editorial
+07:33:53.3089195Z     raise ValueError("editorial: no new story from the last %d days in any section; nothing to publish" % MAX_STORY_DAYS)
+07:33:53.3089890Z ValueError: editorial: no new story from the last 7 days in any section; nothing to publish
+07:33:53.5596384Z credit check: key cap left = $34.08; account balance = $15.96.
