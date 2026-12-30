@@ -1594,6 +1594,12 @@ def align_ten_year(content, history_path=None):
     for p in content.get("market_view") or []:
         for key in ("text", "view", "effect"):
             fix(p, key, "market view")
+    # the lead note too: on 30 Dec 2026 it kept 5.06% after the item was aligned to 5.07%, and that blocked the edition
+    fix(content, "note_headline", "note headline")
+    for i, para in enumerate(content.get("editor_note") or []):
+        box = {"t": para}
+        fix(box, "t", "note")
+        content["editor_note"][i] = box["t"]
     return done
 
 
