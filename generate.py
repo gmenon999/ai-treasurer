@@ -9,7 +9,7 @@ voice, saves a dated archive copy, updates index.html (the live landing page),
 and prints the edition number for the commit step. Pushing is done by the
 workflow; Netlify publishes on push.
 
-ONE SECRET: OPENROUTER_API_KEY  (search runs through OpenRouter; no Exa key).
+ONE SECRET: OPENROUTER_API_KEY  (search runs through OpenRouter; no Perplexity or Exa key).
 Optional env: BRIEF_RESEARCH_MODEL, BRIEF_EDITORIAL_MODEL, BRIEF_SEARCH_ENGINE,
 BRIEF_MAX_SEARCHES, BRIEF_TZ_OFFSET_HOURS (default 3 = Qatar).
 
@@ -37,7 +37,8 @@ HISTORY_DAYS = 14
 API_URL = "https://openrouter.ai/api/v1/chat/completions"
 RESEARCH_MODEL = os.environ.get("BRIEF_RESEARCH_MODEL", "anthropic/claude-haiku-4.5")
 EDITORIAL_MODEL = os.environ.get("BRIEF_EDITORIAL_MODEL", "anthropic/claude-opus-5.5")
-SEARCH_ENGINE = os.environ.get("BRIEF_SEARCH_ENGINE", "exa")
+SEARCH_ENGINE = os.environ.get("BRIEF_SEARCH_ENGINE", "perplexity")  # owner, 30 Dec 2026 (was exa)
+BACKUP_ENGINE = "exa"  # used on the last attempt only, so a search outage never costs an edition
 MAX_SEARCHES = int(os.environ.get("BRIEF_MAX_SEARCHES", "25"))
 TZ_OFFSET = int(os.environ.get("BRIEF_TZ_OFFSET_HOURS", "3"))  # Qatar = UTC+3
 CHECK_MODEL = os.environ.get("BRIEF_CHECK_MODEL", "anthropic/claude-sonnet-5.5")  # independent checker: never the drafting model
@@ -167,8 +168,8 @@ def _key():
     return k
 
 
-def _search_tool():
-    p = {"engine": SEARCH_ENGINE, "max_uses": MAX_SEARCHES, "max_results": 8,
+def _search_tool(engine=None):
+    p = {"engine": engine or SEARCH_ENGINE, "max_uses": MAX_SEARCHES, "max_results": 8,
          "max_characters": 2500, "excluded_domains": EXCLUDED}
     return {"type": "openrouter:web_search", "parameters": p}
 
@@ -183,6 +184,10 @@ def _ask(prompt, model, max_tokens=9000, search=True, attempts=3):
                "HTTP-Referer": "https://theaitreasurer.com", "X-Title": "The AI Treasurer"}
     last = None
     for attempt in range(1, attempts + 1):
+        if search:
+            engine = BACKUP_ENGINE if attempt == attempts and attempts > 1 else SEARCH_ENGINE
+            body["tools"] = [_search_tool(engine)]
+            print("_ask: search engine %s (attempt %d)" % (engine, attempt))
         try:
             r = requests.post(API_URL, headers=headers, json=body, timeout=300)
             if r.status_code == 200:
