@@ -19,7 +19,7 @@ no paywalled reproduction, not investment advice, exclude anything negative to
 Qatar/QatarEnergy/Woqod.
 """
 import os, sys, re, json, time, html, datetime, shutil, argparse
-from story_dates import MAX_STORY_DAYS, is_old as _story_is_old
+from story_dates import MAX_STORY_DAYS, check_item as _check_item
 
 try:
     import requests
@@ -168,25 +168,25 @@ def _key():
     return k
 
 
-def _search_tool(engine=None):
-    p = {"engine": engine or SEARCH_ENGINE, "max_uses": MAX_SEARCHES, "max_results": 8,
+def _search_tool(engine=None, searches=None):
+    p = {"engine": engine or SEARCH_ENGINE, "max_uses": searches or MAX_SEARCHES, "max_results": 8,
          "max_characters": 2500, "excluded_domains": EXCLUDED}
     return {"type": "openrouter:web_search", "parameters": p}
 
 
-def _ask(prompt, model, max_tokens=9000, search=True, attempts=3):
+def _ask(prompt, model, max_tokens=9000, search=True, attempts=3, searches=None):
     body = {"model": model, "messages": [{"role": "user", "content": prompt}], "max_tokens": max_tokens,
             "usage": {"include": True}}
     if search:
         body["tools"] = [_search_tool()]
-        body["max_tool_calls"] = MAX_SEARCHES
+        body["max_tool_calls"] = searches or MAX_SEARCHES
     headers = {"Authorization": "Bearer " + _key(), "Content-Type": "application/json",
                "HTTP-Referer": "https://theaitreasurer.com", "X-Title": "The AI Treasurer"}
     last = None
     for attempt in range(1, attempts + 1):
         if search:
             engine = BACKUP_ENGINE if attempt == attempts and attempts > 1 else SEARCH_ENGINE
-            body["tools"] = [_search_tool(engine)]
+            body["tools"] = [_search_tool(engine, searches)]
             print("_ask: search engine %s (attempt %d)" % (engine, attempt))
         try:
             r = requests.post(API_URL, headers=headers, json=body, timeout=300)
@@ -273,8 +273,11 @@ GUARD = (
     "sentences from the source); at most one short quoted phrase under 20 words "
     "if essential. Every item needs a REAL url you actually found via search - "
     "never invent a url; if you cannot verify one, drop the item. Neutral, "
-    "factual tone with concrete names, numbers and dates. Prefer the last 7 "
-    "days; for the narrower sections (sanctions and accounting standards) look back up to 30 days and always return at least one item with its date in the summary. "
+    "factual tone with concrete names, numbers and dates. "
+    "DATES: only developments that happened in the last 7 days. Every item needs \"date\": \"YYYY-MM-DD\", the day the "
+    "development happened as shown by the source (not today's date, not a guess). If you cannot confirm the date, or it is "
+    "older, leave the item out. A new article about an older event is still old. An empty list is a correct answer. "
+    "NOT NEWS: vendor blogs, white papers, product pages, awards and rankings, explainers and opinion pieces. "
     "No investment advice. Exclude anything negative toward Qatar, "
     "QatarEnergy or Woqod."
 )
@@ -291,12 +294,12 @@ def research(date_human, history=None):
         "treasurers. Today is %s. Search the web for the most important recent developments and "
         "return STRICT JSON only (no prose) with this exact shape:\n"
         "{\n"
-        '  "beats": { "<key>": [ {"headline": "...", "summary": "...", '
+        '  "beats": { "<key>": [ {"headline": "...", "date": "YYYY-MM-DD", "summary": "...", '
         '"sources": [{"name":"Publication","url":"https://..."}] } ] },\n'
         '  "events": [ {"when":"16-18 Sep 2026","place":"City - status","title":"...","blurb":"...",'
         '"source":{"name":"...","url":"https://..."}} ]\n'
         "}\n\n"
-        "BEATS (produce 2-3 items each, newest/most material first):\n%s\n\n"
+        "BEATS (up to 3 items each, newest/most material first; fewer or none if the last 7 days were quiet):\n%s\n\n"
         "events: 2-3 real treasury conferences/deadlines (e.g. Sibos, EuroFinance, AFP, ISO 20022 "
         "dates), with a real source url.\n\n"
         "PREFERRED SOURCES: check these specialist outlets first in every relevant beat (e.g. a site: search), "
@@ -306,7 +309,7 @@ def research(date_human, history=None):
         "CFO Dive (cfodive.com), The Banker (thebanker.com), Risk.net (risk.net), Central Banking (centralbanking.com), "
         "Reuters (reuters.com), the Financial Times (ft.com), S&P Global Ratings (spglobal.com/ratings) and "
         "Moody's (moodys.com, ratings and outlooks). Search widely: use several different outlets across the beats "
-        "rather than the same few, and prefer developments from the last seven days. Other credible sources are still allowed.\n\n"
+        "rather than the same few, and put the month and year in your searches to find the newest news. Other credible sources are still allowed.\n\n"
         "NO REPEATS: the stories below already ran in the last two weeks. Do not return them again. "
         "Only include a follow-up if something materially new has happened, and then the headline must "
         "say what is new.\n%s\n\n"
@@ -447,19 +450,40 @@ def _today_qatar():
     return (datetime.datetime.utcnow() + datetime.timedelta(hours=TZ_OFFSET)).date()
 
 
+_PAGES = {}
+
+
+def _raw_page(url):
+    """HTML of a source page, or '' (blocked, PDF, error). Read once per run."""
+    if url not in _PAGES:
+        _PAGES[url] = ""
+        try:
+            r = requests.get(url, timeout=12, headers={"User-Agent": "Mozilla/5.0 (compatible; TheAITreasurerBot/1.0; +https://theaitreasurer.com)"})
+            if r.status_code == 200 and "html" in (r.headers.get("content-type") or "").lower():
+                _PAGES[url] = r.text[:2000000]
+        except Exception:
+            pass
+    return _PAGES[url]
+
+
+def _recent(items, k, label):
+    """Keep stories with a confirmed date in the last MAX_STORY_DAYS days; store that date on the story."""
+    today, keep = _today_qatar(), []
+    for it in items:
+        why, d = _check_item(it, today, _raw_page)
+        if why:
+            print("%s: %s dropped '%s' (%s)" % (label, k, it.get("headline", "")[:70], why))
+        else:
+            it["date"] = d.isoformat()
+            keep.append(it)
+    return keep
+
+
 def drop_old(res, label=""):
     """Owner, 30 Dec 2026: no Briefing story older than MAX_STORY_DAYS. A section left with nothing that recent
     says so on the page (one 'No major developments in the last 7 days' line, see _group_quiet) rather than reuse an older story."""
-    today = _today_qatar()
     for k in BEAT_KEYS:
-        keep = []
-        for it in res["beats"].get(k) or []:
-            old, d = _story_is_old(it.get("headline", ""), it.get("summary", ""), today)
-            if old:
-                print("drop_old%s: %s dropped '%s' (dated %s, over %d days old)" % (label, k, it.get("headline", "")[:70], d, MAX_STORY_DAYS))
-            else:
-                keep.append(it)
-        res["beats"][k] = keep
+        res["beats"][k] = _recent(res["beats"].get(k) or [], k, "drop_old" + label)
     return res
 
 
@@ -467,7 +491,6 @@ def fill_empty(res, date_human, history):
     """For any beat left with no items, run one focused search of the last MAX_STORY_DAYS days and accept the
     freshest verified item. If nothing that recent exists, the section stays empty and the page says so
     (owner, 30 Dec 2026: older stories are no longer used to fill a quiet section)."""
-    today = _today_qatar()
     spec = {k: (t, d) for k, t, d in BEATS}
     seen_urls, seen_heads = set(), []
     for dday in (history or {}).get("days", []):
@@ -487,7 +510,7 @@ def fill_empty(res, date_human, history):
             prompt = (
                 "You are the research desk for The AI Treasurer. Today is %s. Search the web for the most recent "
                 "material developments, up to the last %d days, for this section of a briefing for CFOs and corporate "
-                "treasurers: %s - %s.\nReturn STRICT JSON only: {\"items\": [{\"headline\": \"...\", \"summary\": \"...\", "
+                "treasurers: %s - %s.\nReturn STRICT JSON only: {\"items\": [{\"headline\": \"...\", \"date\": \"YYYY-MM-DD\", \"summary\": \"...\", "
                 "\"sources\": [{\"name\": \"Publication\", \"url\": \"https://...\"}]}]} with 1-2 items, newest first. "
                 "summary = 30-45 words, original wording, and it must state the date of the development (for example "
                 "'On 17 June ...'). Only developments from that window; if nothing material happened in it, return {\"items\": []}.\n"
@@ -495,7 +518,7 @@ def fill_empty(res, date_human, history):
                 "and then the headline must say what is new.\n%s\n%s"
                 % (date_human, days, t, d, covered_txt, GUARD))
             try:
-                data = _json(_ask(prompt, RESEARCH_MODEL, search=True), "fill %s" % k)
+                data = _json(_ask(prompt, RESEARCH_MODEL, search=True, searches=8), "fill %s" % k)
             except CreditError:
                 raise
             except Exception as e:
@@ -508,12 +531,10 @@ def fill_empty(res, date_human, history):
                      and not any(_similar(it.get("headline", ""), x) for x in seen_heads)]
             if len(fresh) < len(got):
                 print("fill_empty: %s dropped %d repeat(s)" % (k, len(got) - len(fresh)))
-            got = [it for it in fresh if not _story_is_old(it.get("headline", ""), it.get("summary", ""), today)[0]]
-            if len(got) < len(fresh):
-                print("fill_empty: %s dropped %d story(ies) older than %d days" % (k, len(fresh) - len(got), MAX_STORY_DAYS))
+            got = _recent(fresh, k, "fill_empty")
             if got:
                 break
-        if not got and k in fallbacks and not _story_is_old(fallbacks[k].get("headline", ""), fallbacks[k].get("summary", ""), today)[0]:
+        if not got and k in fallbacks and _recent([fallbacks[k]], k, "fill_empty reuse"):
             got = [fallbacks[k]]  # a story from the last few days that already ran, never a same-day duplicate
             print("fill_empty: %s found nothing new; reusing a story from the last %d days" % (k, MAX_STORY_DAYS))
         if not got:
@@ -601,6 +622,9 @@ def editorial(res, date_human, history=None):
         for i, it in enumerate(res["beats"][k]):
             slots.append((k, i))
             flat.append('%d. [%s] %s - %s' % (len(slots), t, it["headline"], it["summary"]))
+    if not slots:
+        raise ValueError("editorial: no story from the last %d days in any section; nothing to publish" % MAX_STORY_DAYS)
+    n_leads = min(3, len(slots))
     base = (
         "You are the editor of The AI Treasurer, a controls-first daily read for CFOs and corporate "
         "treasurers. Today is %s. Using ONLY the facts in the numbered items below (add nothing new, "
@@ -626,7 +650,7 @@ def editorial(res, date_human, history=None):
         "with one for accounting, reporting, audit or the wider finance team, and make the so-what "
         "apply to Finance as a whole. Prefer 'Treasury and Finance' over 'Treasury' when framing.\n"
         "Recent notes (do NOT reuse their angle, headline wording or opening):\n%s\n"
-        "lead_stories: exactly 3, the most material items, each pointing to the tab where the detail sits "
+        "lead_stories: exactly %d, the most material items, each pointing to the tab where the detail sits "
         "(tab is one of ai, treasury, markets, regulation). topic: 2-4 words, title case (e.g. 'Agentic "
         "Treasury Controls', 'ISO 20022 Migration'); never 'Lead story'.\n"
         "items: rewrite EVERY numbered item (same n). headline: under 14 words, specific, no clickbait, no "
@@ -634,7 +658,7 @@ def editorial(res, date_human, history=None):
         "must also appear in the summary, written the same way. summary: 30-45 words, what happened, the key "
         "number, and why a treasurer should care. Any 10-year yield quoted must give its date, for example "
         "'closed at 5.19%% on 14 October 2026', and must match the source. Do not copy the source wording.\n\n"
-        "%s\n\nITEMS:\n%s" % (date_human, recent_notes, STYLE, "\n".join(flat))
+        "%s\n\nITEMS:\n%s" % (date_human, recent_notes, n_leads, STYLE, "\n".join(flat))
     )
     prompt, data = base, None
     for attempt in range(3):
@@ -648,7 +672,7 @@ def editorial(res, date_human, history=None):
             continue
         note = data.get("editor_note") or []
         leads = data.get("lead_stories") or []
-        if len(note) < 2 or len(leads) < 3:
+        if len(note) < 2 or len(leads) < n_leads:
             raise ValueError("editorial: note/leads incomplete")
         texts = list(note[:2]) + [L.get("blurb", "") + " " + L.get("headline", "") for L in leads[:3]]
         texts += [(x.get("headline", "") + " " + x.get("summary", "")) for x in (data.get("items") or [])]
@@ -1240,8 +1264,8 @@ def _items_html(items, beat=""):
         return '<p style="margin:0;color:var(--navy);">No major developments in the last %d days.</p>' % MAX_STORY_DAYS
     out = []
     for i, it in enumerate(items):
-        out.append('<div class="item" id="s-%s-%d"><h4>%s</h4><p>%s</p>%s<div class="cite">%s</div></div>'
-                   % (beat, i, esc(it["headline"]), esc(it["summary"]), _take_html(it.get("take")),
+        out.append('<div class="item" id="s-%s-%d"%s><h4>%s</h4><p>%s</p>%s<div class="cite">%s</div></div>'
+                   % (beat, i, ' data-date="%s"' % esc(it["date"]) if it.get("date") else "", esc(it["headline"]), esc(it["summary"]), _take_html(it.get("take")),
                       _sources_html(it.get("sources", []))))
     return "\n        ".join(out)
 
@@ -1393,7 +1417,7 @@ def mock_content():
     }
 
 
-ITEM_RE = re.compile(r'(<div class="item" id="s-([a-z_]+)-(\d+)"><h4>(.*?)</h4><p>(.*?)</p>)(<div class="take">.*?</div></div>)?(<div class="cite">(.*?)</div></div>)', re.S)
+ITEM_RE = re.compile(r'(<div class="item" id="s-([a-z_]+)-(\d+)"(?: data-date="[^"]*")?><h4>(.*?)</h4><p>(.*?)</p>)(<div class="take">.*?</div></div>)?(<div class="cite">(.*?)</div></div>)', re.S)
 
 
 def takes_only(date_iso):

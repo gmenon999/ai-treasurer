@@ -85,14 +85,20 @@ def story_ages():
     if not os.path.exists(path):
         return
     page = open(path, encoding="utf-8").read()
-    for m in re.finditer(r'<div class="item" id="s-([a-z_]+)-\d+"><h4>(.*?)</h4><p>(.*?)</p>', page, re.S):
-        head, summ = _text(m.group(2)), _text(m.group(3))
+    for m in re.finditer(r'<div class="item" id="s-([a-z_]+)-\d+"(?: data-date="([^"]*)")?><h4>(.*?)</h4><p>(.*?)</p>', page, re.S):
+        head, summ = _text(m.group(3)), _text(m.group(4))
         old, d = is_old(head, summ, TODAY)
+        try:
+            sd = datetime.date.fromisoformat(m.group(2) or "")
+        except ValueError:
+            sd = None
+        if sd and not old:
+            old, d = (TODAY - sd).days > MAX_STORY_DAYS, sd
         if old:
             PROBLEMS.append("Briefing: story '%s' (%s) is dated %s, more than %d days old"
                             % (head[:70], m.group(1), d.strftime("%-d %b %Y"), MAX_STORY_DAYS))
         elif d is None:
-            NOTES.append("Briefing: story '%s' states no date" % head[:70])
+            PROBLEMS.append("Briefing: story '%s' (%s) has no date" % (head[:70], m.group(1)))
 
 
 def top_story():
