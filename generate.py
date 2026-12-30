@@ -1477,6 +1477,87 @@ def _num(x):
         return None
 
 
+def _align_text(text, known):
+    """Replace each dated US 10-year yield figure in text that differs from the stored US Treasury series with
+    the official figure. Returns (new_text, list of (old, new, date))."""
+    if not text:
+        return text, []
+    parts, changes = re.split(r"((?<=[.!?])\s+)", text), []
+    for n, sent in enumerate(parts):
+        if n % 2:
+            continue  # separator
+        edits = []
+        for m in re.finditer(r"(?:10-year|10Y|ten-year)([^%.;]{0,60}?)(\d+\.\d+)%", sent):
+            if _OTHER_TENOR.search(m.group(1)) or _NON_US.search(sent[max(0, m.start() - 40):m.start(2)]):
+                continue
+            date = _sentence_dates(sent, m.start(2))
+            if date and date in known and abs(known[date] - float(m.group(2))) > 0.005:
+                edits.append((m.start(2), m.end(2), "%.2f" % known[date], date))
+        for a, b, new, date in reversed(edits):
+            changes.append((sent[a:b], new, date))
+            sent = sent[:a] + new + sent[b:]
+        parts[n] = sent
+    return "".join(parts), changes
+
+
+def align_ten_year(content, history_path=None):
+    """Before the gate: news reports often quote a 10-year close that differs from the official US Treasury
+    daily curve the site uses (29 and 30 Dec 2026 editions were blocked for 5.02% vs 5.07% and 5.03% vs 4.98%).
+    Use the official figure in the reader-visible text. Returns the list of changes made."""
+    try:
+        series = json.load(open(history_path or MARKET_HISTORY, encoding="utf-8"))["series"]["ust10y"]["points"]
+        known = {d: v for d, v in series}
+    except Exception:
+        return []
+    done = []
+    def fix(obj, key, where):
+        if isinstance(obj, dict) and isinstance(obj.get(key), str):
+            obj[key], ch = _align_text(obj[key], known)
+            done.extend("%s: 10-year yield %s%% on %s changed to the official %s%%" % (where, o, d, nw) for o, nw, d in ch)
+    for k in BEAT_KEYS:
+        for it in content.get("beats", {}).get(k) or []:
+            where = "item '%s'" % it.get("headline", "")[:60]
+            for key in ("headline", "summary"):
+                fix(it, key, where)
+            for key in ("focus", "view"):
+                fix(it.get("take"), key, where)
+    for e in content.get("events") or []:
+        for key in ("title", "blurb"):
+            fix(e, key, "event")
+    for L in content.get("lead_stories") or []:
+        for key in ("headline", "blurb"):
+            fix(L, key, "lead")
+    for p in content.get("market_view") or []:
+        for key in ("text", "view", "effect"):
+            fix(p, key, "market view")
+    return done
+
+
+def drop_ten_year_items(content, problems):
+    """Last resort: an item whose 10-year figure still disagrees with the official series is left out,
+    instead of blocking the whole edition. Returns the headlines dropped."""
+    heads = set()
+    for p in problems:
+        m = re.match(r"(?:item|lead) '(.*?)': 10-year yield", p)
+        if m:
+            heads.add(m.group(1))
+    if not heads:
+        return []
+    dropped = []
+    for k in BEAT_KEYS:
+        keep = []
+        for it in content.get("beats", {}).get(k) or []:
+            if it.get("headline", "")[:60] in heads:
+                dropped.append(it.get("headline", ""))
+            else:
+                keep.append(it)
+        if k in content.get("beats", {}):
+            content["beats"][k] = keep
+    if content.get("lead_stories"):
+        content["lead_stories"] = [L for L in content["lead_stories"] if L.get("headline", "")[:60] not in heads]
+    return dropped
+
+
 def repair_items(content, problems, date_human):
     """One targeted fix of the items the gate flagged, before deciding to block. Facts stay the same;
     only the wording is aligned. Flagged commentary is dropped, not rewritten. True if anything changed."""
@@ -1862,12 +1943,18 @@ def main():
         e = dict(e); e["current"] = False
         entries.append(e)
 
+    for ch in align_ten_year(content):
+        print("ALIGNED: " + ch)
     problems, warnings = consistency_problems(content)
     if problems and not args.mock:
         for pr in problems:
             print("REPAIRING: " + pr)
         if repair_items(content, problems, date_human):
             problems, warnings = consistency_problems(content)
+    if problems and not args.mock:
+        for h in drop_ten_year_items(content, problems):
+            print("DROPPED (10-year figure still disagrees with the US Treasury series): " + h)
+        problems, warnings = consistency_problems(content)
     if problems and content.get("market_view") and not args.mock:
         # The Market view is optional by design (it is dropped when its own check fails). If dropping it clears
         # every problem, publish without it; the workflow's "Flag a missing Market view" step still alerts.
