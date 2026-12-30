@@ -481,7 +481,7 @@ def _recent(items, k, label):
 
 def drop_old(res, label=""):
     """Owner, 30 Dec 2026: no Briefing story older than MAX_STORY_DAYS. A section left with nothing that recent
-    says so on the page (one 'No major developments in the last 7 days' line, see _group_quiet) rather than reuse an older story."""
+    is left off the page (see _group_quiet) rather than reuse an older story."""
     for k in BEAT_KEYS:
         res["beats"][k] = _recent(res["beats"].get(k) or [], k, "drop_old" + label)
     return res
@@ -1271,8 +1271,8 @@ def _items_html(items, beat=""):
 
 
 def _group_quiet(s, beats):
-    """Owner, 30 Dec 2026: sections with no story are not shown as empty blocks; one line at the end of the
-    Briefing names them."""
+    """Owner, 30 Dec 2026: sections with no story are left off the page, with no message about them.
+    The build log names them."""
     names = []
     for k in BEAT_KEYS:
         if beats.get(k):
@@ -1282,11 +1282,9 @@ def _group_quiet(s, beats):
         if m:
             names.append(m.group(1).strip())
             s = s[:m.start()] + s[m.end():]
-    line = ""
     if names:
-        line = ('<p class="quiet-line" style="margin:0;padding:24px 0 36px;color:var(--navy);font-size:16px;line-height:1.6;">'
-                '<b>No major developments in the last %d days:</b> %s.</p>' % (MAX_STORY_DAYS, "; ".join(names)))
-    return s.replace("<!--QUIET-->", line)
+        print("render: sections with no story, not shown: " + "; ".join(names))
+    return s
 
 
 def masthead_dateline(date_iso, date_human):
