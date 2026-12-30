@@ -449,7 +449,7 @@ def _today_qatar():
 
 def drop_old(res, label=""):
     """Owner, 30 Dec 2026: no Briefing story older than MAX_STORY_DAYS. A section left with nothing that recent
-    says so on the page ('No new developments in the last 7 days') rather than reuse an older story."""
+    says so on the page (one 'No major developments in the last 7 days' line, see _group_quiet) rather than reuse an older story."""
     today = _today_qatar()
     for k in BEAT_KEYS:
         keep = []
@@ -1237,13 +1237,32 @@ def _take_html(t):
 
 def _items_html(items, beat=""):
     if not items:
-        return '<p class="pillar-sub" style="margin:0;">No new developments in the last %d days.</p>' % MAX_STORY_DAYS
+        return '<p style="margin:0;color:var(--navy);">No major developments in the last %d days.</p>' % MAX_STORY_DAYS
     out = []
     for i, it in enumerate(items):
         out.append('<div class="item" id="s-%s-%d"><h4>%s</h4><p>%s</p>%s<div class="cite">%s</div></div>'
                    % (beat, i, esc(it["headline"]), esc(it["summary"]), _take_html(it.get("take")),
                       _sources_html(it.get("sources", []))))
     return "\n        ".join(out)
+
+
+def _group_quiet(s, beats):
+    """Owner, 30 Dec 2026: sections with no story are not shown as empty blocks; one line at the end of the
+    Briefing names them."""
+    names = []
+    for k in BEAT_KEYS:
+        if beats.get(k):
+            continue
+        m = re.search(r'[ \t]*<div class="beat"><h3>((?:(?!</h3>).)*?)<span class="chev"[^>]*></span></h3><div class="beat-items">\s*'
+                      r'<!--BEAT_%s-->\s*</div><a class="to-sections"[^>]*>[^<]*</a></div>\n' % re.escape(k), s, re.S)
+        if m:
+            names.append(m.group(1).strip())
+            s = s[:m.start()] + s[m.end():]
+    line = ""
+    if names:
+        line = ('<p class="quiet-line" style="margin:0;padding:24px 0 36px;color:var(--navy);font-size:16px;line-height:1.6;">'
+                '<b>No major developments in the last %d days:</b> %s.</p>' % (MAX_STORY_DAYS, "; ".join(names)))
+    return s.replace("<!--QUIET-->", line)
 
 
 def masthead_dateline(date_iso, date_human):
@@ -1292,6 +1311,7 @@ def render(content, date_human, edition_n, archive_entries):
                      % (esc(topic), go, esc(L["headline"]), go, label))
     s = s.replace("<!--LEAD-->", "\n      ".join(leads))
     # beats
+    s = _group_quiet(s, content["beats"])
     for k in BEAT_KEYS:
         s = s.replace("<!--BEAT_%s-->" % k, _items_html(content["beats"][k], k))
     # events
