@@ -1,0 +1,52 @@
+/home/runner/work/ai-treasurer/ai-treasurer/generate.py:2139: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now = datetime.datetime.utcnow() + datetime.timedelta(hours=TZ_OFFSET)
+/home/runner/work/ai-treasurer/ai-treasurer/generate.py:550: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  return (datetime.datetime.utcnow() + datetime.timedelta(hours=TZ_OFFSET)).date()
+Rebuilding edition for 2026-12-30
+_ask: treasury_tech | claude-haiku-5.5 + perplexity, 4 lookup(s) | tokens in 20968, out 1515 | $0.0231
+_ask: payments | claude-haiku-5.5 + perplexity, 4 lookup(s) | tokens in 22335, out 2391 | $0.0237
+_ask: cash | claude-haiku-5.5 + perplexity, 4 lookup(s) | tokens in 22560, out 3246 | $0.0242
+_ask: regulation | claude-haiku-5.5 + perplexity, 4 lookup(s) | tokens in 22800, out 2065 | $0.0236
+_ask: ai_agentic | claude-haiku-5.5 + perplexity, 4 lookup(s) | tokens in 22714, out 4108 | $0.0246
+_ask: risk | claude-haiku-5.5 + perplexity, 4 lookup(s) | tokens in 23513, out 2269 | $0.0238
+_ask: digital | claude-haiku-5.5 + perplexity, 4 lookup(s) | tokens in 22068, out 2487 | $0.0237
+_ask: financial_crime | claude-haiku-5.5 + perplexity, 4 lookup(s) | tokens in 22601, out 1637 | $0.0234
+_ask: reporting | claude-haiku-5.5 + perplexity, 4 lookup(s) | tokens in 21003, out 1346 | $0.0230
+_ask: events | claude-haiku-5.5 + perplexity, 2 lookup(s) | tokens in 9843, out 1581 | $0.0119
+_ask: markets_macro | claude-haiku-5.5 + perplexity, 4 lookup(s) | tokens in 23793, out 4456 | $0.0249
+_ask: reply CUT OFF at max_tokens=4000 (model anthropic/claude-haiku-5.5); raise the limit
+--- markets_macro: unparseable JSON (1627 chars). Raw model output ---
+```json
+{"items": [{"headline": "US Treasury 7-year note auction on 29 December draws soft demand after weak 2- and 5-year sales", "date": "2026-12-29", "summary": "On 29 December 2026, the US Treasury sold $44 billion of 7-year notes at a 4.985% high yield, above the 4.971% when-issued level. It followed weak 2-year and 5-year auctions on 28 December, signalling subdued demand during thin holiday trading.", "sources": [{"name": "CNBC", "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html"}, {"name": "Morningstar (Dow Jones)", "url": "https://www.morningstar.com/news/dow-jones/202612284529/us-treasury-yields-steady-amid-us-strike-on-cuba"}]}, {"headline": "Dollar index reaches 22-month high of 106.76 ahead of Fed minutes as yen nears intervention zone", "date": "2026-12-29", "summary": "On 29 December 2026, the dollar index rose to 106.76, a 22-month high, ahead of Fed minutes due 30 December. The euro fell to about $1.063 and sterling eased to $1.2729. The yen held near 162.7 per dollar, close to levels that prompted July intervention.", "sources": [{"name": "Reuters", "url": "https://www.reuters.com/world/africa/dollar-stands-strong-strikes-cuba-lift-safe-haven-demand-yen-lingers-2026-12-29/"}]}, {"headline": "Bank of Japan December meeting summary shows board debated inflation impact of weak yen", "date": "2026-12-28", "summary": "Published 28 December 2026, the Bank of Japan's summary of opinions from its December meeting showed policymakers debating the inflation impact of a weak yen. They called currency moves among the most important factors for domestic prices, with the y
+[...tail...] t of weak yen", "date": "2026-12-28", "summary": "Published 28 December 2026, the Bank of Japan's summary of opinions from its December meeting showed policymakers debating the inflation impact of a weak yen. They called currency moves among the most important factors for domestic prices, with the y
+--- end ---
+research: markets_macro FAILED (markets_macro: unparseable JSON)
+research: ai_agentic 1, treasury_tech 0, cash 2, payments 1, regulation 1, risk 2, digital 3, markets_macro 0, financial_crime 1, reporting 1
+_ask: fact check | claude-sonnet-5.5 | tokens in 13641, out 3813 | $0.0654
+verify: ai_agentic dropped 'Microsoft bundles its ERP with Copilot at $95 per user, starting Frida' (not supported: Source is only a list of story slugs; no Microsoft ERP–Copilot $95 bundle, report date or start date appears.)
+verify: cash confirmed 'RXIL completes India's first co-originated TReDS receivables securitis' (2026-12-29, importance 3)
+verify: cash dropped 'Conduent secures US$225m committed receivables facility with Sound Poi' (importance 2 of 5: Facility size, replaced US$60m programme, December 2029 maturity, completion on 23 Dec and announcement on 28 Dec all match.)
+verify: payments confirmed 'ECB confirms EU Instant Payments Regulation receiving duty extends to ' (2026-12-28, importance 3)
+verify: regulation confirmed 'UAE amends domestic top-up tax rules to add OECD Side-by-Side Package ' (2026-12-23, importance 4)
+verify: risk dropped 'Bank Negara Malaysia loosens FX administration rules, allowing wider h' (not supported: Measures match, but the text gives no announcement date; 29 December 2026 is not in the source.)
+verify: risk dropped 'US natural gas drops more than 8% on 28 December as crude holds up on ' (importance 2 of 5: Natural gas down 8.19% to about $3.16, WTI $81.14, Brent $90.74, dollar index above 106, dated 28 Dec.)
+verify: digital dropped 'US Treasury finalises GENIUS Act rule on state-level stablecoin regime' (not supported: Text says only 'today'; the 23 December issue date and 18 January 2027 start of relief are not in the source.)
+verify: digital dropped 'Ant International and HSBC develop real-time tokenised deposit product' (not supported: Content matches, but the text has no 30 December 2026 date for the report.)
+verify: digital confirmed 'Bank of Japan steps up plans to let central bank money settle on block' (2026-12-24, importance 3)
+verify: financial_crime dropped 'MAS fines six major payment institutions S$1.32 million for AML/CFT la' (importance 2 of 5: MAS dated 23 Dec 2026: S$1.32m composition penalties on six MPIs, breaches from March 2020 onward.)
+verify: reporting dropped 'Kuwait's CMA lets Boursa Kuwait-listed companies voluntarily adopt ISS' (not supported: Source says issued 24/12/2026 and gives no Circular No. 21 or 27 December date.)
+verify: 4 of 12 stories confirmed
+_ask: lead note | claude-opus-5.5 | tokens in 2455, out 4653 | $0.1029
+_ask: implications | claude-sonnet-5.6 | tokens in 6979, out 1732 | $0.0313
+_ask: implications check | claude-sonnet-5.5 | tokens in 6301, out 1897 | $0.0316
+_ask: implications | claude-sonnet-5.6 | tokens in 2551, out 936 | $0.0145
+_ask: implications check | claude-sonnet-5.5 | tokens in 1532, out 642 | $0.0095
+takes: 3 published of 4 items; cost $0.0868
+keep_last: ai_agentic keeps 'Mbank selects Temenos SaaS and adds its FCM AI Agent' (2026-12-09)
+keep_last: treasury_tech keeps 'xfolio adds HSBC account data to its Treasury platform' (2026-12-23)
+keep_last: risk keeps 'India's USD/INR 1-year forward premium tops 4.5%, deterring offshore b' (2026-12-29)
+keep_last: markets_macro keeps 'US 10-year Treasury yield climbs to 5.07% as auctions draw weak demand' (2026-12-29)
+keep_last: financial_crime keeps 'EU's 22nd sanctions package bans transactions with 64 more Russian ins' (2026-12-17)
+keep_last: reporting keeps 'IASB plans IFRS 9 guidance on changes to cash flows at amortised cost' (2026-12-08)
+Edition 75 - Wednesday, 30 December 2026
+cost: generate.py $0.5051; run so far $0.5051 of $2.00 limit

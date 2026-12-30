@@ -2590,12 +2590,15 @@
   },
   {
    "date": "2026-12-30",
-   "note_headline": "Cash is getting easier to move just as borrowing gets dearer",
-   "note_opening": "Companies are finding new ways to free cash while the cost of debt climbs. Hyundai Mobis won the first approval under Tianjin's cross-border cash-pooling pilot, and India's RXIL platform completed its first securitisatio",
+   "note_headline": "Tax and payment rule changes now land on fixed dates Finance cannot defer",
+   "note_opening": "Compliance obligations for Treasury and Finance are being reset on fixed dates. The UAE Ministry of Finance issued Cabinet Decision No. 194 of 2026 on 23 December 2026, bringing the OECD/G20 Side-by-Side Package into its",
    "items": [
     {
-     "date": "2026-12-09",
      "headline": "Mbank selects Temenos SaaS and adds its FCM AI Agent",
+     "urls": [
+      "https://www.temenos.com/press_release/abu-dhabis-mbank-selects-temenos-saas-to-accelerate-digital-banking-growth/"
+     ],
+     "beat": "ai_agentic",
      "summary": "On 9 December 2026, Temenos said Abu Dhabi's Al Maryah Community Bank (Mbank) will replace its core and digital banking technology with Temenos SaaS. The package covers payments, Treasury and regulatory reporting, plus explainable and agentic AI tools including the Temenos FCM AI Agent.",
      "sources": [
       {
@@ -2603,15 +2606,15 @@
        "url": "https://www.temenos.com/press_release/abu-dhabis-mbank-selects-temenos-saas-to-accelerate-digital-banking-growth/"
       }
      ],
-     "kept": true,
-     "beat": "ai_agentic",
-     "urls": [
-      "https://www.temenos.com/press_release/abu-dhabis-mbank-selects-temenos-saas-to-accelerate-digital-banking-growth/"
-     ]
+     "date": "2026-12-09",
+     "kept": true
     },
     {
-     "date": "2026-12-23",
      "headline": "xfolio adds HSBC account data to its Treasury platform",
+     "urls": [
+      "https://thepaypers.com/fintech/news/xfolio-integrates-hsbc-account-data-into-its-treasury-platform"
+     ],
+     "beat": "treasury_tech",
      "summary": "On 23 December 2026, The Paypers reported that France-based xfolio has connected to HSBC's Account Information API. Eligible users can see HSBC balances and transaction history inside its Treasury management system, with transactions returned in ISO 20022 format, reducing manual imports of bank data.",
      "sources": [
       {
@@ -2619,60 +2622,75 @@
        "url": "https://thepaypers.com/fintech/news/xfolio-integrates-hsbc-account-data-into-its-treasury-platform"
       }
      ],
-     "kept": true,
-     "beat": "treasury_tech",
-     "urls": [
-      "https://thepaypers.com/fintech/news/xfolio-integrates-hsbc-account-data-into-its-treasury-platform"
-     ]
+     "date": "2026-12-23",
+     "kept": true
     },
     {
-     "headline": "Hyundai Mobis wins first approval under China's Tianjin cross-border cash-pooling pilot",
-     "summary": "Hyundai Mobis is the first multinational approved under the Tianjin pilot, allowing centralised management of renminbi and foreign currency across its Chinese subsidiaries. The People's Bank of China and State Administration of Foreign Exchange revised the framework in 2026 to cut idle balances.",
-     "sources": [
-      {
-       "name": "Asianomist",
-       "url": "https://asianomist.com/article/hyundai-mobis-wins-first-approval-under-tianjin-cross-border-cash-pooling-pilot"
-      }
+     "headline": "RXIL completes India's first co-originated TReDS receivables securitisation",
+     "urls": [
+      "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2356379&lang=2&reg=48",
+      "https://www.theweek.in/wire-updates/business/2026/12/29/transactions-of-asset-backed-securities-of-treds-receivables-go-live-first-deal-executed-on-rxil.html"
      ],
-     "date": "2026-12-30",
      "beat": "cash",
-     "urls": [
-      "https://asianomist.com/article/hyundai-mobis-wins-first-approval-under-tianjin-cross-border-cash-pooling-pilot"
-     ]
-    },
-    {
-     "headline": "First TReDS receivables securitisation executes on India's RXIL platform",
-     "summary": "On 29 December 2026 the first co-originated asset-backed securities deal using Trade Receivables Discounting System receivables executed on RXIL. AP Factors and Unity Small Finance Bank pooled MSME trade receivables and Neo Wealth's AIF subscribed, adding secondary-market liquidity for trapped working capital.",
+     "summary": "RXIL completed a co-originated securitisation of TReDS receivables on 29 December 2026, the first under the Union Budget 2026–27 measure treating them as asset-backed securities. AP Factors and Unity Small Finance Bank pooled MSME invoices; Neo Wealth's AIF invested, a new investor route for receivables.",
      "sources": [
       {
-       "name": "The Week",
+       "name": "Press Information Bureau (Government of India)",
+       "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2356379&lang=2&reg=48"
+      },
+      {
+       "name": "The Week (PTI)",
        "url": "https://www.theweek.in/wire-updates/business/2026/12/29/transactions-of-asset-backed-securities-of-treds-receivables-go-live-first-deal-executed-on-rxil.html"
       }
      ],
      "date": "2026-12-29",
-     "beat": "cash",
-     "urls": [
-      "https://www.theweek.in/wire-updates/business/2026/12/29/transactions-of-asset-backed-securities-of-treds-receivables-go-live-first-deal-executed-on-rxil.html"
-     ]
+     "take": {
+      "lens": "Cash & liquidity",
+      "focus": "Selling pooled invoices to investors lets banks and factors free capital for fresh invoices, which could widen early-payment funding for smaller suppliers in India.",
+      "view": "Before your next quarterly working capital review, list your Indian small and medium suppliers and mark which can get early payment on your invoices through TReDS, India's online invoice discounting system."
+     }
     },
     {
-     "date": "2026-12-17",
-     "headline": "Santander starts instant cross-border payments via Iberpay One-Leg Out",
-     "summary": "On 17 December 2026, Banco Santander began offering companies and individuals instant international transfers between accounts in different currency areas, using Iberpay's One-Leg Out service. It can also act as intermediary for foreign institutions sending transfers into Spain.",
+     "headline": "EU instant-payment receiving duty reaches non-euro states on 9 January 2027",
+     "urls": [
+      "https://clearingpost.com/insights/"
+     ],
+     "beat": "payments",
+     "summary": "The ECB confirmed on 28 December 2026 that the Instant Payments Regulation receiving duty reaches non-euro member states on 9 January 2027. Payment and e-money institutions must receive from 9 April 2027; sending and payee verification for non-euro providers follow on 9 July 2027.",
      "sources": [
       {
-       "name": "Europa Press",
-       "url": "https://www.europapress.es/economia/finanzas-00340/noticia-santander-comienza-ofrecer-pagos-internacionales-instantaneos-traves-iberpay-20261217162925.html"
+       "name": "ClearingPost",
+       "url": "https://clearingpost.com/insights/"
       }
      ],
-     "kept": true,
-     "beat": "payments",
+     "date": "2026-12-28",
+     "take": {
+      "lens": "Regulation & compliance",
+      "focus": "Receiving comes first: for providers outside the euro area, sending and checking the payee's name follow on 9 July 2027. Finance Teams should plan incoming and outgoing instant payments as two separate changes.",
+      "view": "Before 9 January 2027, ask each bank or payment provider you use in non-euro EU states to confirm its receiving, sending and name-checking dates."
+     }
+    },
+    {
+     "headline": "UAE folds OECD Side-by-Side Package into its Pillar Two top-up tax rules",
      "urls": [
-      "https://www.europapress.es/economia/finanzas-00340/noticia-santander-comienza-ofrecer-pagos-internacionales-instantaneos-traves-iberpay-20261217162925.html"
-     ]
+      "https://mof.gov.ae/en/news/ministry-of-finance-announces-amendments-to-cabinet-decision-on-top-up-tax-for-multinational-enterprises/"
+     ],
+     "beat": "regulation",
+     "summary": "The UAE Ministry of Finance issued Cabinet Decision No. 194 of 2026 on 23 December 2026, amending its 2024 domestic top-up tax rules for multinationals. Adding the OECD/G20 Side-by-Side Package eases compliance for in-scope groups and their tax reporting.",
+     "sources": [
+      {
+       "name": "UAE Ministry of Finance",
+       "url": "https://mof.gov.ae/en/news/ministry-of-finance-announces-amendments-to-cabinet-decision-on-top-up-tax-for-multinational-enterprises/"
+      }
+     ],
+     "date": "2026-12-23"
     },
     {
      "headline": "India's USD/INR 1-year forward premium tops 4.5%, deterring offshore borrowing",
+     "urls": [
+      "https://www.reuters.com/world/india/indias-high-fx-hedging-costs-weigh-overseas-borrowing-foreign-inflows-2026-12-29/"
+     ],
+     "beat": "risk",
      "summary": "Dollar-rupee forward premiums rose sharply in December, taking the USD/INR 1-year forward yield to multi-year highs over 4.5%, well above the 2–2.5% implied by US-India rate differentials. Elevated hedging costs are discouraging offshore corporate borrowing and foreign portfolio inflows.",
      "sources": [
       {
@@ -2681,29 +2699,35 @@
       }
      ],
      "date": "2026-12-29",
-     "beat": "risk",
-     "urls": [
-      "https://www.reuters.com/world/india/indias-high-fx-hedging-costs-weigh-overseas-borrowing-foreign-inflows-2026-12-29/"
-     ]
+     "kept": true
     },
     {
-     "date": "2026-12-22",
-     "headline": "French group urges a European clearing mechanism for tokenised deposits",
-     "summary": "On 22 December 2026, the Banque de France, the AMF and the French Treasury published 17 recommendations from the Strategic Group on Innovation and Tokenisation. One is a European clearing mechanism so tokenised deposits can move between banks, with final settlement in digital central bank money.",
+     "headline": "Bank of Japan moves towards settling central bank money on blockchain platforms",
+     "urls": [
+      "https://www.businesstimes.com.sg/companies-markets/banking-finance/japan-moving-new-phase-digital-finance-boj-executive-says"
+     ],
+     "beat": "digital",
+     "summary": "A BOJ executive director said on 24 December 2026 that the central bank is moving towards central bank money transactions on blockchain platforms, through tokenisation or links to external DLT platforms. Retail CBDC pilot tests continue alongside, shaping future settlement options.",
      "sources": [
       {
-       "name": "Banque de France",
-       "url": "https://www.banque-france.fr/en/press-release/strategic-group-innovation-and-tokenisation-publishes-its-recommendations-aimed-strengthening"
+       "name": "Business Times",
+       "url": "https://www.businesstimes.com.sg/companies-markets/banking-finance/japan-moving-new-phase-digital-finance-boj-executive-says"
       }
      ],
-     "kept": true,
-     "beat": "digital",
-     "urls": [
-      "https://www.banque-france.fr/en/press-release/strategic-group-innovation-and-tokenisation-publishes-its-recommendations-aimed-strengthening"
-     ]
+     "date": "2026-12-24",
+     "take": {
+      "lens": "Payments & operations",
+      "focus": "The settlement design remains open: the Bank of Japan could create a blockchain form of central bank money or connect its existing system to outside platforms. Treasury system plans should not yet assume either route.",
+      "view": "Before approving any blockchain payment project involving yen, document how it would work under both options."
+     }
     },
     {
      "headline": "US 10-year Treasury yield climbs to 5.07% as auctions draw weak demand",
+     "urls": [
+      "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
+      "https://www.polarisinsights.us/news/markets/treasury-yields-rise-leaving-10-year-yield-above-5-as-52a7bf76"
+     ],
+     "beat": "markets_macro",
      "summary": "The US 10-year Treasury yield climbed to 5.07% on 29 December 2026, its highest since early December, as markets priced Fed minutes due the next day. Weak demand at 2-year, 5-year and 7-year note auctions points to rising refinancing and working-capital pressure.",
      "sources": [
       {
@@ -2716,31 +2740,14 @@
       }
      ],
      "date": "2026-12-29",
-     "beat": "markets_macro",
-     "urls": [
-      "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
-      "https://www.polarisinsights.us/news/markets/treasury-yields-rise-leaving-10-year-yield-above-5-as-52a7bf76"
-     ]
+     "kept": true
     },
     {
-     "date": "2026-12-17",
-     "headline": "PCAOB staff guidance covers audits of companies using AI in financial reporting",
-     "summary": "On 17 December 2026, the PCAOB published staff guidance for auditors where a company uses AI, which it calls super intelligence, in financial reporting. It includes how to judge the reliability of AI-generated outputs used as audit evidence under the existing AS 1105 standard.",
-     "sources": [
-      {
-       "name": "PCAOB",
-       "url": "https://pcaobus.org/news-events/news-releases/news-release-detail/pcaob-publishes-staff-guidance-for-auditors-regarding-companies--use-of-super-intelligence-in-financial-reporting"
-      }
-     ],
-     "kept": true,
-     "beat": "regulation",
-     "urls": [
-      "https://pcaobus.org/news-events/news-releases/news-release-detail/pcaob-publishes-staff-guidance-for-auditors-regarding-companies--use-of-super-intelligence-in-financial-reporting"
-     ]
-    },
-    {
-     "date": "2026-12-17",
      "headline": "EU's 22nd sanctions package bans transactions with 64 more Russian institutions",
+     "urls": [
+      "https://finance.ec.europa.eu/news/eu-adopts-22nd-package-sanctions-against-russia-2026-12-17_en"
+     ],
+     "beat": "financial_crime",
      "summary": "The EU adopted its 22nd sanctions package against Russia on 17 December 2026, adding transaction bans on 64 Russian financial institutions and taking the total excluded from the EU market above 160. The measure also bars them from financial messaging services.",
      "sources": [
       {
@@ -2748,15 +2755,15 @@
        "url": "https://finance.ec.europa.eu/news/eu-adopts-22nd-package-sanctions-against-russia-2026-12-17_en"
       }
      ],
-     "kept": true,
-     "beat": "financial_crime",
-     "urls": [
-      "https://finance.ec.europa.eu/news/eu-adopts-22nd-package-sanctions-against-russia-2026-12-17_en"
-     ]
+     "date": "2026-12-17",
+     "kept": true
     },
     {
-     "date": "2026-12-08",
      "headline": "IASB plans IFRS 9 guidance on changes to cash flows at amortised cost",
+     "urls": [
+      "https://www.ifrs.org/news-and-events/updates/iasb/2026/iasb-update-december-2026/"
+     ],
+     "beat": "reporting",
      "summary": "On 8 December 2026, the IASB tentatively decided to propose application guidance for IFRS 9. It would clarify the order of steps when the cash flows of a financial asset held at amortised cost change, starting with an adjustment to the gross carrying amount.",
      "sources": [
       {
@@ -2764,179 +2771,8 @@
        "url": "https://www.ifrs.org/news-and-events/updates/iasb/2026/iasb-update-december-2026/"
       }
      ],
-     "kept": true,
-     "beat": "reporting",
-     "urls": [
-      "https://www.ifrs.org/news-and-events/updates/iasb/2026/iasb-update-december-2026/"
-     ]
-    },
-    {
-     "headline": "QKS Group names Kyriba Most Valuable Pioneer in AI-first cash management",
-     "urls": [
-      "https://www.kyriba.com/static-assets/resourceDocuments/MVP-White-Paper-report-for-Kyriba_2026.pdf"
-     ],
-     "beat": "ai_agentic",
-     "summary": "QKS Group positioned Kyriba as the Most Valuable Pioneer in cash management systems, citing its Trusted AI strategy and agentic execution. Kyriba's embedded AI spans forecasting, liquidity, payment investigations, fraud detection and execution, with governance-first design and human-in-the-loop controls for treasurers.",
-     "sources": [
-      {
-       "name": "Kyriba MVP White Paper",
-       "url": "https://www.kyriba.com/static-assets/resourceDocuments/MVP-White-Paper-report-for-Kyriba_2026.pdf"
-      }
-     ]
-    },
-    {
-     "headline": "MongoDB says Treasury agents need fresh context and governance checks before acting",
-     "urls": [
-      "https://www.mongodb.com/company/blog/innovation/agentic-treasury-how-ai-agents-turn-cash-blind-spots-into-real-time-governed-action"
-     ],
-     "beat": "ai_agentic",
-     "summary": "MongoDB frames agentic Treasury as a continuous cycle of sense, plan, propose, check and act, with agents monitoring balances and markets but executing only when authorised within defined mandates. Its data layer supports fresh context and audit-trail controls behind each action.",
-     "sources": [
-      {
-       "name": "MongoDB Blog",
-       "url": "https://www.mongodb.com/company/blog/innovation/agentic-treasury-how-ai-agents-turn-cash-blind-spots-into-real-time-governed-action"
-      }
-     ]
-    },
-    {
-     "headline": "APIs replace batch reconciliation with real-time data across TMS, ERP and banks",
-     "urls": [
-      "https://riskandregulation.tabinsights.com/article/api-integration-and-ai-drive-transformation-in-corporate-cash-management"
-     ],
-     "beat": "treasury_tech",
-     "summary": "APIs now link TMS, ERP platforms and banks, delivering real-time balances and transactions in place of file-based reconciliation. Treasurers use them to automate information flows, cut latency and run rules-based automation on complex workflows, tightening cash visibility.",
-     "sources": [
-      {
-       "name": "Risk and Regulation",
-       "url": "https://riskandregulation.tabinsights.com/article/api-integration-and-ai-drive-transformation-in-corporate-cash-management"
-      }
-     ]
-    },
-    {
-     "headline": "Atlar sets out who owns what between TMS and ERP",
-     "urls": [
-      "https://www.atlar.com/blog/treasury-management-system-vs-erp"
-     ],
-     "beat": "treasury_tech",
-     "summary": "Atlar says the TMS owns bank connections, cash visibility, payment approvals and forecasting, while the ERP owns accounting and payables. Linked by APIs, standardised statements reach the ERP daily and approved bills go to the bank without files; newer platforms embed TMS capabilities within ERPs.",
-     "sources": [
-      {
-       "name": "Atlar Blog",
-       "url": "https://www.atlar.com/blog/treasury-management-system-vs-erp"
-      }
-     ]
-    },
-    {
-     "headline": "EuroFinance finds 90% of firms with in-house banks use them for pooling",
-     "urls": [
-      "https://www.eurofinance.com/news/what-12-months-of-eurofinance-polling-reveals-about-corporate-treasury/"
-     ],
-     "beat": "cash",
-     "summary": "EuroFinance's year-long polling at 2026 Treasury conferences shows treasurers favouring cash-flow forecasting and centralisation over unsupervised AI. Among firms with in-house banks, 90% use them for cash pooling and 83% for netting, as geopolitical and FX volatility keeps liquidity concentration central.",
-     "sources": [
-      {
-       "name": "EuroFinance",
-       "url": "https://www.eurofinance.com/news/what-12-months-of-eurofinance-polling-reveals-about-corporate-treasury/"
-      }
-     ]
-    },
-    {
-     "headline": "Swift pushes unstructured address removal to November 2027",
-     "urls": [
-      "https://www.swift.com/sites/default/files/files/cbpr-phase2_roadmap_detailed_0.pdf"
-     ],
-     "beat": "payments",
-     "summary": "Swift moved the postal-address migration deadline from May 2027 to November 2027 after industry requests. Since 14 November 2026 CBPR+ has rejected unstructured addresses at network level, accepting only fully structured or hybrid formats with town and country in dedicated fields.",
-     "sources": [
-      {
-       "name": "Swift CBPR+ Roadmap",
-       "url": "https://www.swift.com/sites/default/files/files/cbpr-phase2_roadmap_detailed_0.pdf"
-      }
-     ]
-    },
-    {
-     "headline": "Swift splits Standards Release 2027 into June and November deliveries",
-     "urls": [
-      "https://www.swift.com/swift-resource/252629/download"
-     ],
-     "beat": "payments",
-     "summary": "Swift announced in December 2026 that June 2027 brings deferred changes and mandatory receipt of camt.110 investigation requests, starting ISO 20022 Case Management coexistence until June 2028. November 2027 delivers the pacs base upgrade and mandatory pain.001/pain.002 migration, completing the move from MT101.",
-     "sources": [
-      {
-       "name": "Swift PMPG Payment Insights",
-       "url": "https://www.swift.com/swift-resource/252629/download"
-      }
-     ]
-    },
-    {
-     "headline": "SEC Chief Accountant says AI does not shift accountability for financial statements",
-     "urls": [
-      "https://www.sec.gov/newsroom/speeches-statements/hohl-statement-aicpa-conference-120726"
-     ],
-     "beat": "regulation",
-     "summary": "SEC Chief Accountant Kurt Hohl said in December 2026 that reporting principles apply regardless of AI, so management stays accountable for fair presentation and internal controls. Audit committees have a critical governance role; execution needs visibility of where AI is used and proportionate risk responses.",
-     "sources": [
-      {
-       "name": "SEC",
-       "url": "https://www.sec.gov/newsroom/speeches-statements/hohl-statement-aicpa-conference-120726"
-      }
-     ]
-    },
-    {
-     "headline": "AICPA's Mark Koziel names AI regulation the top 2027 issue",
-     "urls": [
-      "https://fortune.com/2026/12/14/ai-can-crunch-the-numbers-it-cant-own-the-outcome-cfo"
-     ],
-     "beat": "regulation",
-     "summary": "AICPA President and CEO Mark Koziel identified AI legislation and regulation as the top 2027 issue. He urged fast-growing companies to keep strong management controls, active audit committees and regular auditor contact: management designs frameworks, audit committees govern, auditors assure control application.",
-     "sources": [
-      {
-       "name": "Fortune",
-       "url": "https://fortune.com/2026/12/14/ai-can-crunch-the-numbers-it-cant-own-the-outcome-cfo"
-      }
-     ]
-    },
-    {
-     "headline": "UK corporates hedge 90% of forecastable FX risk as costs rise 69%",
-     "urls": [
-      "https://thefullfx.com/uk-corporate-hedging-hits-five-year-high-survey/"
-     ],
-     "beat": "risk",
-     "summary": "MillTech's December 2026 UK CFO FX Report shows 90% of UK corporates hedging forecastable currency risk, the highest in the five-year series, while hedging costs rose 69% on average. Hedge ratios held at 53% and average tenor shortened to 5.39 months from 5.52 months.",
-     "sources": [
-      {
-       "name": "The Full FX / MillTech",
-       "url": "https://thefullfx.com/uk-corporate-hedging-hits-five-year-high-survey/"
-      }
-     ]
-    },
-    {
-     "headline": "FCA and Bank of England publish tokenisation roadmap with 18 commitments",
-     "urls": [
-      "https://www.fca.org.uk/publication/corporate/tokenisation-roadmap-our-plan-wholesale-markets.pdf"
-     ],
-     "beat": "digital",
-     "summary": "The FCA and Bank of England's December 2026 Tokenisation Roadmap sets 18 commitments across 2027–2029: settlement and cash-leg readiness by November 2027, extended RTGS/CHAPS settlement hours in H1 2028, and synchronised tokenised-asset settlement in central-bank money by mid-2028, aiding collateral mobility.",
-     "sources": [
-      {
-       "name": "FCA",
-       "url": "https://www.fca.org.uk/publication/corporate/tokenisation-roadmap-our-plan-wholesale-markets.pdf"
-      }
-     ]
-    },
-    {
-     "headline": "OCC opens licence applications for payment stablecoin issuers ahead of 18 January 2027",
-     "urls": [
-      "https://decentralisedfinance.tabinsights.com/article/future-bank-council-briefing---14-december-2026"
-     ],
-     "beat": "digital",
-     "summary": "The Office of the Comptroller of the Currency has opened licence applications and waiver requests for payment stablecoin issuers, with the governing legislation effective 18 January 2027. Rules on reserve backing, redemption and risk management give non-banks regulated payment routes, threatening bank deposit revenues.",
-     "sources": [
-      {
-       "name": "TABInsights Future Bank Council Briefing",
-       "url": "https://decentralisedfinance.tabinsights.com/article/future-bank-council-briefing---14-december-2026"
-      }
-     ]
+     "date": "2026-12-08",
+     "kept": true
     }
    ]
   }
