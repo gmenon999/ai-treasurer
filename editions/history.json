@@ -1,435 +1,6 @@
 {
  "days": [
   {
-   "date": "2026-12-14",
-   "note_headline": "Cash now moves around the clock, and Finance controls must run continuously too",
-   "note_opening": "Liquidity is becoming a continuous, always-on resource, and the banks are building the rails. Deutsche Bank deployed its 24/7 Balance API on 24 November 2026, HSBC's tokenised deposit service lets corporates fund operati",
-   "items": [
-    {
-     "headline": "Microsoft's Treasury agents cut collections call preparation time by 40%",
-     "urls": [
-      "https://jurelist.com/news/microsoft-reports-40-cut-in-collections-call-preparation-time-after-ai-workflow-eeca3e16",
-      "https://www.microsoft.com/insidetrack/blog/streamlining-finance-cash-collection-at-microsoft-with-ai/"
-     ],
-     "beat": "ai_agentic",
-     "summary": "Microsoft's Treasury Global Collections team redesigned its workflows around AI agents on 2 December 2026, cutting call preparation time by 40% and resolving customer enquiries 2.5 times faster. Agents gather data and route cases while humans keep approval, a usable template for receivables.",
-     "sources": [
-      {
-       "name": "Jurelist",
-       "url": "https://jurelist.com/news/microsoft-reports-40-cut-in-collections-call-preparation-time-after-ai-workflow-eeca3e16"
-      },
-      {
-       "name": "Microsoft Inside Track Blog",
-       "url": "https://www.microsoft.com/insidetrack/blog/streamlining-finance-cash-collection-at-microsoft-with-ai/"
-      }
-     ]
-    },
-    {
-     "headline": "BNY and Microsoft agents negotiate first US Treasury trade within set limits",
-     "urls": [
-      "https://www.bny.com/corporate/global/en/about-us/newsroom/press-release/bny-and-microsoft-complete-first-agentic-negotiation-of-a-us-treasury-trade.html",
-      "https://capitalpioneer.co.uk/news/bny-and-microsoft-complete-treasury-trade-negotiation"
-     ],
-     "beat": "ai_agentic",
-     "summary": "BNY and Microsoft completed the first agentic negotiation of a US Treasury trade on 17 November 2026. AI agents negotiated prices within authorised limits, then human traders reviewed and approved terms through existing systems, showing how delegated authority can be bounded.",
-     "sources": [
-      {
-       "name": "BNY Press Release",
-       "url": "https://www.bny.com/corporate/global/en/about-us/newsroom/press-release/bny-and-microsoft-complete-first-agentic-negotiation-of-a-us-treasury-trade.html"
-      },
-      {
-       "name": "Capital Pioneer",
-       "url": "https://capitalpioneer.co.uk/news/bny-and-microsoft-complete-treasury-trade-negotiation"
-      }
-     ]
-    },
-    {
-     "headline": "Deutsche Bank launches 24/7 Balance API for live Treasury and ERP data",
-     "urls": [
-      "https://theaitreasurer.com/",
-      "https://developer.db.com/products/balance-api"
-     ],
-     "beat": "treasury_tech",
-     "summary": "Deutsche Bank deployed its 24/7 Balance API on 24 November 2026, pushing live account balances and transaction data into ERP and Treasury systems through a secure JSON-based API. Treasurers can automate liquidity management without waiting on batch files.",
-     "sources": [
-      {
-       "name": "The AI Treasurer",
-       "url": "https://theaitreasurer.com/"
-      },
-      {
-       "name": "Deutsche Bank Developer Portal",
-       "url": "https://developer.db.com/products/balance-api"
-      }
-     ]
-    },
-    {
-     "headline": "HSBC tokenised deposits give corporates 24/7 liquidity beyond banking hours",
-     "urls": [
-      "https://www.theasianbanker.com/updates-and-articles/hsbc-tokenises-deposits-to-solve-the-24-7-treasury-problem",
-      "https://www.business.hsbc.com/en-gb/insights/digital-currencies-an-institutional-payments-toolkit"
-     ],
-     "beat": "cash",
-     "summary": "HSBC has deployed a tokenised deposit service giving corporates 24/7 liquidity outside banking hours. Live implementations let companies fund operational accounts on demand instead of forecasting pre-funding, cutting idle buffer cash and hedging costs, with API links into Treasury systems and AI-powered payment initiation.",
-     "sources": [
-      {
-       "name": "The Asian Banker",
-       "url": "https://www.theasianbanker.com/updates-and-articles/hsbc-tokenises-deposits-to-solve-the-24-7-treasury-problem"
-      },
-      {
-       "name": "HSBC",
-       "url": "https://www.business.hsbc.com/en-gb/insights/digital-currencies-an-institutional-payments-toolkit"
-      }
-     ]
-    },
-    {
-     "headline": "FedNow adds cross-border payment support from 4 January 2027",
-     "urls": [
-      "https://www.frbservices.org/news/press-releases/fednow-enables-cross-border-capabilities/"
-     ],
-     "beat": "payments",
-     "summary": "The Federal Reserve announced on 4 December 2026 that FedNow Service will support cross-border payments from 4 January 2027. Participants can use enhanced ISO 20022 formats for the domestic USD leg, giving Treasury richer transaction data and better traceability through correspondent banking.",
-     "sources": [
-      {
-       "name": "Federal Reserve Financial Services",
-       "url": "https://www.frbservices.org/news/press-releases/fednow-enables-cross-border-capabilities/"
-      }
-     ]
-    },
-    {
-     "headline": "EU AI Act Article 12 logging duty stands despite deadline moving to 2027",
-     "urls": [
-      "https://iapp.org/news/a/the-eu-ai-act-deadline-moved-the-record-keeping-obligation-did-not",
-      "https://www.bafin.de/EN/unternehmen-maerkte/aufsicht/alle-unternehmen/ki-marktueberwachung/ki-marktueberwachung_node_en.html"
-     ],
-     "beat": "regulation",
-     "summary": "Regulators clarified on 9 December 2026 that the EU AI Act high-risk compliance deadline moved from 2 August 2026 to 2 December 2027, but Article 12 automatic event logging still applies. Reconstructed records will not satisfy it, so in-scope Finance systems need logging built in.",
-     "sources": [
-      {
-       "name": "International Association of Privacy Professionals",
-       "url": "https://iapp.org/news/a/the-eu-ai-act-deadline-moved-the-record-keeping-obligation-did-not"
-      },
-      {
-       "name": "BaFin",
-       "url": "https://www.bafin.de/EN/unternehmen-maerkte/aufsicht/alle-unternehmen/ki-marktueberwachung/ki-marktueberwachung_node_en.html"
-      }
-     ]
-    },
-    {
-     "headline": "Fed raises rates 25bp to 4.00%-4.25% and signals more hikes in 2027",
-     "urls": [
-      "https://www.streetinsider.com/Reuters/Fed+unanimously+raises+rates%3B+Treasury+yields+pull+back/27456514.html",
-      "https://treasurybonds.com/news/2026-12-09-fed-hikes-and-promises-two-more/"
-     ],
-     "beat": "risk",
-     "summary": "The Federal Reserve raised the funds rate 25bp to 4.00%-4.25% on 9 December 2026 by unanimous vote. Projections show at least another 50bp of hikes in 2027, with eight of 18 officials seeing three quarter-point increases, keeping corporate borrowing costs high.",
-     "sources": [
-      {
-       "name": "Reuters/StreetInsider",
-       "url": "https://www.streetinsider.com/Reuters/Fed+unanimously+raises+rates%3B+Treasury+yields+pull+back/27456514.html"
-      },
-      {
-       "name": "TreasuryBonds.com",
-       "url": "https://treasurybonds.com/news/2026-12-09-fed-hikes-and-promises-two-more/"
-      }
-     ]
-    },
-    {
-     "headline": "Bank of Japan sets tokenised deposit trials with 41 banks for 2027",
-     "urls": [
-      "https://asia.nikkei.com/business/finance/boj-and-japan-banks-race-to-catch-up-on-tokenized-deposits",
-      "https://paymentexpert.com/2026/12/09/tokenised-deposits-japan-bank-pilot/"
-     ],
-     "beat": "digital",
-     "summary": "The Bank of Japan confirmed on 9 December 2026 that 41 Japanese banks will start live tokenised deposit trials in January 2027, testing blockchain-based domestic interbank settlement, international payments and tokenised Japanese government bond transactions. Yen settlement is the test case.",
-     "sources": [
-      {
-       "name": "Nikkei Asia",
-       "url": "https://asia.nikkei.com/business/finance/boj-and-japan-banks-race-to-catch-up-on-tokenized-deposits"
-      },
-      {
-       "name": "Payment Expert",
-       "url": "https://paymentexpert.com/2026/12/09/tokenised-deposits-japan-bank-pilot/"
-      }
-     ]
-    },
-    {
-     "headline": "Bank of Japan set to lift policy rate to 1.5% on 17-18 December",
-     "urls": [
-      "https://asia.nikkei.com/economy/bank-of-japan/boj-to-raise-its-policy-rate-to-1-5-next-week",
-      "https://www.investing.com/news/economy-news/boj-set-to-raise-rates-in-december-cautious-of-backtoback-hike-sources-say-5070070"
-     ],
-     "beat": "markets_macro",
-     "summary": "Sources said on 10 December that the Bank of Japan will raise its policy rate by 25 basis points to 1.5% at its 17-18 December meeting, the third hike of 2026. Further increases are signalled for 2027 as yen weakness feeds inflation concerns.",
-     "sources": [
-      {
-       "name": "Nikkei Asia",
-       "url": "https://asia.nikkei.com/economy/bank-of-japan/boj-to-raise-its-policy-rate-to-1-5-next-week"
-      },
-      {
-       "name": "Reuters/Investing.com",
-       "url": "https://www.investing.com/news/economy-news/boj-set-to-raise-rates-in-december-cautious-of-backtoback-hike-sources-say-5070070"
-      }
-     ]
-    },
-    {
-     "headline": "UK OFSI removes criminal test so all suspected breaches must be reported",
-     "urls": [
-      "https://ofsi.blog.gov.uk/2024/11/14/changes-to-sanctions-legislation-introduced-through-the-sanctions-eu-exit-miscellaneous-amendments-no-2-regulations-2024/",
-      "https://www.worldecr.com/news/uk-expands-sanctions-enforcement-powers-with-overhaul-of-financial-sanctions-guidance/"
-     ],
-     "beat": "financial_crime",
-     "summary": "On 5 December 2024, the UK Office of Financial Sanctions Implementation overhauled its financial sanctions guidance, removing the criminal test from reporting obligations. Every suspected breach must now be notified, and stronger enforcement intelligence and powers raise the bar for payment screening.",
-     "sources": [
-      {
-       "name": "Office of Financial Sanctions Implementation Blog",
-       "url": "https://ofsi.blog.gov.uk/2024/11/14/changes-to-sanctions-legislation-introduced-through-the-sanctions-eu-exit-miscellaneous-amendments-no-2-regulations-2024/"
-      },
-      {
-       "name": "WorldECR",
-       "url": "https://www.worldecr.com/news/uk-expands-sanctions-enforcement-powers-with-overhaul-of-financial-sanctions-guidance/"
-      }
-     ]
-    },
-    {
-     "headline": "EU adopts 15th sanctions package with 84 listings and hybrid threats regime",
-     "urls": [
-      "https://www.consilium.europa.eu/en/press/press-releases/2024/12/16/russian-hybrid-threats-eu-agrees-first-listings-in-response-to-destabilising-activities-against-the-eu-its-member-states-and-partners/",
-      "https://www.consilium.europa.eu/en/press/press-releases/2024/12/16/russia-s-war-of-aggression-against-ukraine-eu-adopts-15th-package-of-restrictive-measures/"
-     ],
-     "beat": "financial_crime",
-     "summary": "On 16 December 2024, the EU Council designated 16 individuals under a new Russian hybrid threats regime and adopted its 15th restrictive measures package with 84 listings. Russian defence and shipping entities are targeted, alongside Chinese drone and microelectronics suppliers for the first time.",
-     "sources": [
-      {
-       "name": "European Council Press Release",
-       "url": "https://www.consilium.europa.eu/en/press/press-releases/2024/12/16/russian-hybrid-threats-eu-agrees-first-listings-in-response-to-destabilising-activities-against-the-eu-its-member-states-and-partners/"
-      },
-      {
-       "name": "European Council on Ukraine Sanctions",
-       "url": "https://www.consilium.europa.eu/en/press/press-releases/2024/12/16/russia-s-war-of-aggression-against-ukraine-eu-adopts-15th-package-of-restrictive-measures/"
-      }
-     ]
-    },
-    {
-     "headline": "SEC Chief Accountant says management owns reporting produced with super-intelligence",
-     "urls": [
-      "https://www.sec.gov/newsroom/speeches-statements/hohl-statement-responsible-use-of-super-intelligence-in-financial-reporting-the-guiding-principles-still-hold-120326"
-     ],
-     "beat": "reporting",
-     "summary": "SEC Chief Accountant Kurt Hohl issued guidance on 3 December 2026 confirming management stays responsible for financial reporting produced with super-intelligence systems. Human accountability cannot be outsourced, and controls must address SI-specific risks such as erroneous outputs that look plausible.",
-     "sources": [
-      {
-       "name": "SEC",
-       "url": "https://www.sec.gov/newsroom/speeches-statements/hohl-statement-responsible-use-of-super-intelligence-in-financial-reporting-the-guiding-principles-still-hold-120326"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-15",
-   "note_headline": "Banks are opening their data to machines, so Finance must own the permissions",
-   "note_opening": "Bank data is being rebuilt for software to consume directly, and Finance owns the consequences. Sparkasse Bank Malta launched its Speedbird banking API on 2 December 2026, and Rho made a read-only API and Model Context P",
-   "items": [
-    {
-     "headline": "Trovata agents on Amazon Bedrock cut TMS costs by 77%",
-     "urls": [
-      "https://trovata.io/blog/trovata-trendline-november-2026"
-     ],
-     "beat": "ai_agentic",
-     "summary": "AWS and Trovata detailed autonomous agents built on Amazon Bedrock that run on schedules and rules. Customers report $1M+ annualised savings, a 77% TMS cost reduction and reporting cut from hours to under 60 seconds, a benchmark for Treasury automation business cases.",
-     "sources": [
-      {
-       "name": "Trovata",
-       "url": "https://trovata.io/blog/trovata-trendline-november-2026"
-      }
-     ]
-    },
-    {
-     "headline": "Airwallex launches agentic business accounts for 24/7 liquidity management",
-     "urls": [
-      "https://www.airwallex.com/global/blog/preparing-cfos-for-the-agentic-banking-era"
-     ],
-     "beat": "ai_agentic",
-     "summary": "Airwallex released Agentic Business Accounts and its AgentOS platform for autonomous liquidity management across global subsidiaries. Its Kai agent combines multi-entity Finance views to execute real-time Treasury decisions outside banking hours, enabling 24/7 deployment but raising questions over approval limits.",
-     "sources": [
-      {
-       "name": "Airwallex",
-       "url": "https://www.airwallex.com/global/blog/preparing-cfos-for-the-agentic-banking-era"
-      }
-     ]
-    },
-    {
-     "headline": "Sparkasse Bank Malta launches Speedbird API for direct payment automation",
-     "urls": [
-      "https://maltainvest.mt/sparkasse-bank-malta-strenghens-treasury-and-liquidity-management-offering-with-new-banking-api/",
-      "https://maltabusinessreport.com/sparkasse-bank-malta-launches-banking-api/"
-     ],
-     "beat": "treasury_tech",
-     "summary": "On 2 December 2026, Sparkasse Bank Malta introduced Speedbird, a banking API that lets businesses automate payment instructions and pull account and transaction data straight into their own Treasury and accounting systems, removing manual steps but widening system access.",
-     "sources": [
-      {
-       "name": "Malta Invest",
-       "url": "https://maltainvest.mt/sparkasse-bank-malta-strenghens-treasury-and-liquidity-management-offering-with-new-banking-api/"
-      },
-      {
-       "name": "Malta Business Report",
-       "url": "https://maltabusinessreport.com/sparkasse-bank-malta-launches-banking-api/"
-      }
-     ]
-    },
-    {
-     "headline": "Rho opens read-only API and Model Context Protocol for live Treasury data",
-     "urls": [
-      "https://www.rho.co/blog/introducing-rho-api"
-     ],
-     "beat": "treasury_tech",
-     "summary": "On 8 December 2026, Rho made live a read-only API giving Treasury Teams balances, account details and full transaction data across all accounts. Payments and cards sit alongside ACH and wires, plus Treasury operations, in one real-time interface, sharpening daily cash visibility.",
-     "sources": [
-      {
-       "name": "Rho",
-       "url": "https://www.rho.co/blog/introducing-rho-api"
-      }
-     ]
-    },
-    {
-     "headline": "Ant International settles tokenised deposit transfers in five minutes on EnsembleTX",
-     "urls": [
-      "https://thepaypers.com/fintech/news/ant-international-uses-tokenised-deposits-for-real-time-bank-liquidity"
-     ],
-     "beat": "cash",
-     "summary": "On 3 November 2026, Ant International settled cross-bank Hong Kong dollar transfers with HSBC and China Construction Bank in HKMA central bank money under EnsembleTX, in five minutes. It plans agentic Treasury on automated AI decision-making, shrinking the window to fund positions.",
-     "sources": [
-      {
-       "name": "The Paypers",
-       "url": "https://thepaypers.com/fintech/news/ant-international-uses-tokenised-deposits-for-real-time-bank-liquidity"
-      }
-     ]
-    },
-    {
-     "headline": "FedNow adds cross-border payments from 4 January 2027 using ISO 20022",
-     "urls": [
-      "https://www.frbservices.org/news/press-releases/fednow-enables-cross-border-capabilities/"
-     ],
-     "beat": "payments",
-     "summary": "The Federal Reserve will extend FedNow to cross-border transactions from 4 January 2027, processing the US domestic leg on FedNow and routing the international portion through correspondent banks. Enhanced ISO 20022 formats carry richer transaction data, improving traceability for Treasury Teams.",
-     "sources": [
-      {
-       "name": "Federal Reserve Financial Services",
-       "url": "https://www.frbservices.org/news/press-releases/fednow-enables-cross-border-capabilities/"
-      }
-     ]
-    },
-    {
-     "headline": "SEC Chief Accountant says humans stay central to AI-driven reporting controls",
-     "urls": [
-      "https://www.sec.gov/newsroom/speeches-statements/hohl-statement-responsible-use-of-super-intelligence-in-financial-reporting-the-guiding-principles-still-hold-120326"
-     ],
-     "beat": "regulation",
-     "summary": "SEC Chief Accountant Kurt Hohl said management stays responsible for designing controls that prevent material misstatements, even with super-intelligence deployed. He called for a top-down, risk-based approach across entity, IT and process controls, keeping human involvement central to AI-generated reporting.",
-     "sources": [
-      {
-       "name": "SEC",
-       "url": "https://www.sec.gov/newsroom/speeches-statements/hohl-statement-responsible-use-of-super-intelligence-in-financial-reporting-the-guiding-principles-still-hold-120326"
-      }
-     ]
-    },
-    {
-     "headline": "Milltech finds record-low corporate hedge ratios despite 88% reporting FX losses",
-     "urls": [
-      "https://treasurytoday.com/cash-liquidity-management/forwards-still-a-strong-option-for-hedging-fx-risk/"
-     ],
-     "beat": "risk",
-     "summary": "Milltech's Q3 2026 hedging monitor found US and UK corporates at record-low hedge ratios and lengths as forward costs rise, even though 88% reported FX losses on unhedged exposures. Treasurers are favouring tranched hedging that builds near-term coverage over 12-month forward locking.",
-     "sources": [
-      {
-       "name": "Treasury Today",
-       "url": "https://treasurytoday.com/cash-liquidity-management/forwards-still-a-strong-option-for-hedging-fx-risk/"
-      }
-     ]
-    },
-    {
-     "headline": "DBS and Circle offer 24/7 USD-USDC settlement to Asian institutions",
-     "urls": [
-      "https://www.dbs.com/newsroom/DBS_and_Circle_expand_institutional_access_to_USDC_in_Asia"
-     ],
-     "beat": "digital",
-     "summary": "On 18 November 2026, DBS partnered with Circle to give institutional clients direct, round-the-clock USDC access, with 24/7 USD-USDC settlement through minting and redemption. The service targets Treasury, settlement and liquidity management, extending funding options beyond banking hours.",
-     "sources": [
-      {
-       "name": "DBS Newsroom",
-       "url": "https://www.dbs.com/newsroom/DBS_and_Circle_expand_institutional_access_to_USDC_in_Asia"
-      }
-     ]
-    },
-    {
-     "headline": "Swift blockchain ledger enters controlled phase with 17 banks piloting tokenised deposits",
-     "urls": [
-      "https://swiftuk.org.uk/blog/swift-blockchain-ledger-digital-payment-stack-uk/"
-     ],
-     "beat": "digital",
-     "summary": "By 2 December 2026, Swift's ledger was ready for initial use, with 17 global banks piloting live tokenised deposit transactions across six continents. It acts as a secure orchestration layer for 24/7 cross-border transfers, with final settlement still through existing systems.",
-     "sources": [
-      {
-       "name": "SWIFT UK",
-       "url": "https://swiftuk.org.uk/blog/swift-blockchain-ledger-digital-payment-stack-uk/"
-      }
-     ]
-    },
-    {
-     "headline": "Dollar index hits 21-month high of 105.93 on hawkish Fed outlook",
-     "urls": [
-      "https://www.investing.com/news/forex-news/asia-fx-muted-as-dollar-holds-near-21mth-high-ahead-of-cbankpacked-week-5084273",
-      "https://www.fxstreet.com/news/us-dollar-index-dxy-sits-near-march-2025-high-around-10550-amid-fed-bets-iran-risks-202612140306"
-     ],
-     "beat": "markets_macro",
-     "summary": "The dollar index rose to 105.93 on 14 December, a 21-month high and its strongest since March 2025, as the Fed's hawkish outlook and rising rate differential drew capital. USD/JPY reached 161.6 as the yen weakened amid BoJ rate-hike expectations, sharpening translation exposure.",
-     "sources": [
-      {
-       "name": "Investing.com",
-       "url": "https://www.investing.com/news/forex-news/asia-fx-muted-as-dollar-holds-near-21mth-high-ahead-of-cbankpacked-week-5084273"
-      },
-      {
-       "name": "FXStreet",
-       "url": "https://www.fxstreet.com/news/us-dollar-index-dxy-sits-near-march-2025-high-around-10550-amid-fed-bets-iran-risks-202612140306"
-      }
-     ]
-    },
-    {
-     "headline": "EU agrees 22nd Russia sanctions package, cutting 60 more banks from SWIFT",
-     "urls": [
-      "https://www.reuters.com/3fec1b0a85a0/world/eu-countries-politically-agree-22nd-package-russia-sanctions-diplomats-say-2026-12-14/",
-      "https://agenceurope.eu/en/bulletin/article/14003/6/european-foreign-ministers-approve-22nd-sanctions-package"
-     ],
-     "beat": "financial_crime",
-     "summary": "On 14 December 2026, EU member states reached political agreement on a 22nd sanctions package: 160 targeted designations, sectoral sanctions extended from six to 36 months, 60 more Russian banks excluded from SWIFT and bans on crypto transactions with Kyrgyzstan platforms. Payment screening must follow.",
-     "sources": [
-      {
-       "name": "Reuters",
-       "url": "https://www.reuters.com/3fec1b0a85a0/world/eu-countries-politically-agree-22nd-package-russia-sanctions-diplomats-say-2026-12-14/"
-      },
-      {
-       "name": "AGENCE EUROPE",
-       "url": "https://agenceurope.eu/en/bulletin/article/14003/6/european-foreign-ministers-approve-22nd-sanctions-package"
-      }
-     ]
-    },
-    {
-     "headline": "IASB proposes IFRS 18 change to separate taxes that substitute for income tax",
-     "urls": [
-      "https://www.ifrs.org/news-and-events/news/2026/12/iasb-proposes-amendments-ifrs-18-presentation-tax-charges/"
-     ],
-     "beat": "reporting",
-     "summary": "In December 2026, the IASB proposed amending IFRS 18 to require a separate line item for tax charges that substitute for income taxes. Keeping them out of operating income should improve investor comparability, answering stakeholder concerns that boilerplate presentation would reduce usefulness.",
-     "sources": [
-      {
-       "name": "IFRS",
-       "url": "https://www.ifrs.org/news-and-events/news/2026/12/iasb-proposes-amendments-ifrs-18-presentation-tax-charges/"
-      }
-     ]
-    }
-   ]
-  },
-  {
    "date": "2026-12-16",
    "note_headline": "Regulators now expect Finance to replay every agent decision, not just approve it",
    "note_opening": "AI governance is shifting from policy to auditable evidence. The Financial Stability Board now requires institutions to reconstruct agent activity: which agent acted, what triggered it, what oversight applied and which t",
@@ -3012,6 +2583,178 @@
       {
        "name": "IFRS December 2026 ISSB Update",
        "url": "https://www.ifrs.org/news-and-events/news/2026/12/december-2026-issb-update-and-podcast-now-available/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "note_headline": "Management, not the machine, answers for AI errors in Treasury and Finance",
+   "note_opening": "Machines are taking on Finance work, but accountability stays with management. On 3 December 2026 the SEC Chief Accountant affirmed that management must design controls, at precision level, preventing material misstateme",
+   "items": [
+    {
+     "headline": "Noah and Catena launch agentic Finance platform with agent governance controls",
+     "urls": [
+      "https://ffnews.com/news/step-change-in-financial-services-through-agentic-finance-platform-launch-e4f980cd",
+      "https://thepaypers.com/fintech/news/noah-launches-agentic-finance-platform-in-partnership-with-catena"
+     ],
+     "beat": "ai_agentic",
+     "summary": "Noah and Catena launched an agentic Finance platform on 3 December 2026, with AI agents executing settlement, reconciliation and cross-border payroll. Catena's governance layer enforces agent authority and approval thresholds and keeps full audit trails, giving treasurers a template for controlling autonomous execution.",
+     "sources": [
+      {
+       "name": "Financial Fuel News",
+       "url": "https://ffnews.com/news/step-change-in-financial-services-through-agentic-finance-platform-launch-e4f980cd"
+      },
+      {
+       "name": "The Paypers",
+       "url": "https://thepaypers.com/fintech/news/noah-launches-agentic-finance-platform-in-partnership-with-catena"
+      }
+     ]
+    },
+    {
+     "headline": "HSBC Treasury APIs feed live balances into xfolio and other TMS platforms",
+     "urls": [
+      "https://www.hsbcinnovationbanking.com/gb/en/products/treasury-api/",
+      "https://www.embat.io/blog/api-driven-treasury-how-to-integrate-your-tms-with-erps-and-banks"
+     ],
+     "beat": "treasury_tech",
+     "summary": "HSBC's Treasury APIs now push live account balances and transaction details into Treasury management systems including xfolio. Treasurers can query current available and ledger balances across all accounts in real time, removing reliance on daily files and sharpening intraday cash positioning.",
+     "sources": [
+      {
+       "name": "HSBC Innovation Banking",
+       "url": "https://www.hsbcinnovationbanking.com/gb/en/products/treasury-api/"
+      },
+      {
+       "name": "Embat",
+       "url": "https://www.embat.io/blog/api-driven-treasury-how-to-integrate-your-tms-with-erps-and-banks"
+      }
+     ]
+    },
+    {
+     "headline": "Hyundai Mobis pools RMB and foreign-currency cash in China via Citibank Korea",
+     "urls": [
+      "https://www.koreatimes.co.kr/business/banking-finance/20261230/citibank-korea-paves-way-for-hyundai-mobis-to-use-its-china-based-funds-globally"
+     ],
+     "beat": "cash",
+     "summary": "Hyundai Mobis has set up a cash pooling structure through Citibank Korea to centrally manage RMB and foreign-currency funds held by its China entities. Pooling lets the group move liquidity quickly to operations that need it, reducing idle balances across entities.",
+     "sources": [
+      {
+       "name": "The Korea Times",
+       "url": "https://www.koreatimes.co.kr/business/banking-finance/20261230/citibank-korea-paves-way-for-hyundai-mobis-to-use-its-china-based-funds-globally"
+      }
+     ]
+    },
+    {
+     "headline": "Bank of China and JPMorgan settle corporate Swift Scheme payments in one minute",
+     "urls": [
+      "https://www.bankofchina.com/english/whatsnew/news/202612/t20261216_25714926.html"
+     ],
+     "beat": "payments",
+     "summary": "On 16 December 2026, Bank of China processed China's first corporate cross-border remittance under the Swift Payments Scheme with JPMorgan. Funds can reach overseas recipients in as little as one minute, shortening the cash-in-transit window. Routes cover the US and UK, plus Australia and Spain.",
+     "sources": [
+      {
+       "name": "Bank of China",
+       "url": "https://www.bankofchina.com/english/whatsnew/news/202612/t20261216_25714926.html"
+      }
+     ]
+    },
+    {
+     "headline": "SEC Chief Accountant says management owns controls over super-intelligence in reporting",
+     "urls": [
+      "https://www.sec.gov/newsroom/speeches-statements/hohl-statement-responsible-use-of-super-intelligence-in-financial-reporting-the-guiding-principles-still-hold-120326",
+      "https://www.debevoise.com/insights/publications/2026/12/sec-chief-accountant-issues-guidance-on-use-of-ai"
+     ],
+     "beat": "regulation",
+     "summary": "On 3 December 2026 the SEC Chief Accountant affirmed that management must design and implement controls preventing material misstatements from super-intelligence. Those controls must operate at precision level across entity-level, IT general and process-level controls, putting AI squarely inside financial reporting assurance.",
+     "sources": [
+      {
+       "name": "SEC",
+       "url": "https://www.sec.gov/newsroom/speeches-statements/hohl-statement-responsible-use-of-super-intelligence-in-financial-reporting-the-guiding-principles-still-hold-120326"
+      },
+      {
+       "name": "Debevoise & Plimpton",
+       "url": "https://www.debevoise.com/insights/publications/2026/12/sec-chief-accountant-issues-guidance-on-use-of-ai"
+      }
+     ]
+    },
+    {
+     "headline": "Fed lifts rates to 4.0%-4.25% and signals further hikes in 2027",
+     "urls": [
+      "https://www.zillow.com/research/fed-rate-dec-2026/",
+      "https://www.wsj.com/buyside/personal-finance/mortgage/mortgage-rates-today-12-18-2026"
+     ],
+     "beat": "risk",
+     "summary": "On 18 December 2026 the Fed raised its policy rate by 25 basis points to 4.0%-4.25%. All but one policymaker projects two or three more hikes in 2027, raising refinancing pressure and working-capital borrowing costs for treasurers planning next year's funding.",
+     "sources": [
+      {
+       "name": "Zillow Research",
+       "url": "https://www.zillow.com/research/fed-rate-dec-2026/"
+      },
+      {
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/buyside/personal-finance/mortgage/mortgage-rates-today-12-18-2026"
+      }
+     ]
+    },
+    {
+     "headline": "Standard Chartered separates tokenised deposits from stablecoins for corporate Treasury use",
+     "urls": [
+      "https://www.sc.com/en/news/corporate-investment-banking/where-is-the-practical-value-of-stablecoins-in-treasury/"
+     ],
+     "beat": "digital",
+     "summary": "On 29 December 2026 Standard Chartered set out the difference: tokenised deposits remain commercial bank deposits on blockchain inside the banking framework, while stablecoins are private liabilities carrying counterparty and redemption risk. The two suit different Treasury use cases and carry distinct risk profiles.",
+     "sources": [
+      {
+       "name": "Standard Chartered",
+       "url": "https://www.sc.com/en/news/corporate-investment-banking/where-is-the-practical-value-of-stablecoins-in-treasury/"
+      }
+     ]
+    },
+    {
+     "headline": "ECB lifts deposit rate to 2.75% and flags possible fourth hike by March",
+     "urls": [
+      "https://www.ecb.europa.eu/press/press_conference/monetary-policy-statement/shared/pdf/ecb.ds261217~7bd3260d91.en.pdf"
+     ],
+     "beat": "markets_macro",
+     "summary": "On 17 December the ECB raised rates by 25 basis points, lifting the deposit facility to 2.75%, on a persistent energy shock dating from March. Most policymakers see scope for a fourth hike by March 2027 if inflation projections hold, adding to euro borrowing costs.",
+     "sources": [
+      {
+       "name": "ECB Official Statement",
+       "url": "https://www.ecb.europa.eu/press/press_conference/monetary-policy-statement/shared/pdf/ecb.ds261217~7bd3260d91.en.pdf"
+      }
+     ]
+    },
+    {
+     "headline": "EU's 22nd sanctions package bans transactions with 63 Russian credit institutions",
+     "urls": [
+      "https://finance.ec.europa.eu/news/eu-adopts-22nd-package-sanctions-against-russia-2026-12-17_en",
+      "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/22nd-package-of-sanctions-eu-extends-sanctions-for-three-more-years-and-cuts-off-russia-s-financial-networks-revenue-streams-and-access-to-the-eu/pdf"
+     ],
+     "beat": "financial_crime",
+     "summary": "The EU's 22nd sanctions package, adopted on 17 December 2026, freezes assets of six more Russian banks and bans transactions with 63 Russian credit institutions and entities. Specialised services to newly listed banks must end by 7 January 2027, leaving little time to update screening.",
+     "sources": [
+      {
+       "name": "European Commission Finance",
+       "url": "https://finance.ec.europa.eu/news/eu-adopts-22nd-package-sanctions-against-russia-2026-12-17_en"
+      },
+      {
+       "name": "EU Council",
+       "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/22nd-package-of-sanctions-eu-extends-sanctions-for-three-more-years-and-cuts-off-russia-s-financial-networks-revenue-streams-and-access-to-the-eu/pdf"
+      }
+     ]
+    },
+    {
+     "headline": "IASB will require lessees to disclose total lease cash outflows under IFRS 16",
+     "urls": [
+      "https://www.ifrs.org/projects/completed-projects/2026/post-implementation-review-of-ifrs-16-leases/"
+     ],
+     "beat": "reporting",
+     "summary": "On 23 November 2026 the IASB completed its post-implementation review of IFRS 16 and decided lessees must disclose total cash outflow for lease payments and show where each component sits in the cash flow statement, giving clearer sight of lease-driven liquidity.",
+     "sources": [
+      {
+       "name": "IFRS",
+       "url": "https://www.ifrs.org/projects/completed-projects/2026/post-implementation-review-of-ifrs-16-leases/"
       }
      ]
     }

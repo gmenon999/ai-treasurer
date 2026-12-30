@@ -219,9 +219,9 @@
   "synced_from": "markets.json (QCB, Fed, SOFR) and qatar_equities.json (QE Index); rebuilt by qatar_sync.py"
  },
  "hormuz": {
-  "title": "Crude has followed Hormuz headlines: about $72 before the war, under $75 at the June reopening, about $91 on 23 December",
+  "title": "Crude has followed Hormuz headlines: about $72 before the war, under $75 at the June reopening, about $89 on 29 December",
   "note": "Selected Brent prices as reported on the dates shown, from different sources and contracts (futures or intraday). Not a daily series and not a forecast. Shipping status is as reported; sources differ on whether the strait is fully closed today.",
-  "asof": "2026-12-27",
+  "asof": "2026-12-30",
   "view": "Budget crude-linked costs as a range that depends on whether ships can pass through the Strait of Hormuz, not as one price, and review the plan when the strait's status changes as well as when the price moves.",
   "points": [
    {
@@ -509,6 +509,15 @@
      "name": "CNBC",
      "url": "https://www.cnbc.com/2026/12/23/oil-price-today-wti-brent-hormuz.html"
     }
+   },
+   {
+    "d": "2026-12-29",
+    "v": 89.37,
+    "label": "Brent falls on Hormuz attacks despite early gains",
+    "src": {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/29/oil-price-today-wti-brent-hormuz.html"
+    }
    }
   ],
   "events": [
@@ -709,6 +718,15 @@
      "name": "Xinhua",
      "url": "https://english.news.cn/20261226/11a01865df3f403b90aa827825c5e127/c.html"
     }
+   },
+   {
+    "d": "2026-12-29",
+    "t": "IRGC reports three tankers struck mines in strait",
+    "kind": "war",
+    "src": {
+     "name": "Anadolu Agency",
+     "url": "https://aa.com.tr/en/middle-east/iran-s-revolutionary-guard-navy-says-3-tankers-hit-sea-mines-in-strait-of-hormuz/4174120"
+    }
    }
   ],
   "bands": [
@@ -734,7 +752,7 @@
    },
    {
     "from": "2026-07-14",
-    "to": "2026-12-27",
+    "to": "2026-12-30",
     "state": "closed"
    }
   ]

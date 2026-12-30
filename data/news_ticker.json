@@ -1,5 +1,5 @@
 {
- "checked_utc": "2026-12-29T23:35:42Z",
+ "checked_utc": "2026-12-30T02:21:43Z",
  "items": [
   {
    "source": "Rates",
@@ -46,12 +46,6 @@
    "title": "GDP, (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income, 3rd Quarter 2026",
    "url": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
    "date": "2026-12-23"
-  },
-  {
-   "source": "UK Office for National Statistics",
-   "title": "GDP quarterly national accounts, UK: July to September 2026",
-   "url": "https://www.ons.gov.uk/releases/gdpquarterlynationalaccountsukjulytoseptember2026",
-   "date": "2026-12-22"
   }
  ],
  "errors": []
