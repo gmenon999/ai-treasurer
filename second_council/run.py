@@ -13,9 +13,9 @@ pr = next((m["pricing"] for m in requests.get(B + "models", timeout=30).json()["
 if not pr:
     sys.exit("Stopped before spending: model or price not found.")
 pin, pout = float(pr["prompt"]), float(pr["completion"])
-# worst case: 40k input tokens in total (draft plus search text, resent per step) and $0.08 of search fees
-room = LIMIT_USD - 0.08 - 40000 * pin
-max_out = min(9000, int(room / pout)) if pout else 9000
+# worst case: draft about 2k tokens plus at most 12k characters of search text, resent over 3 steps: under 16k; $0.08 search fees
+room = LIMIT_USD - 0.08 - 16000 * pin
+max_out = min(6000, int(room / pout)) if pout else 9000
 print(f"price in={pin*1e6:.2f} out={pout*1e6:.2f} per million; max_tokens={max_out}")
 if max_out < 3000:
     sys.exit("Stopped before spending: the limit is too low for a useful answer.")
