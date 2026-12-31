@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-31T17:10:19Z",
+ "generated_utc": "2026-12-31T23:35:29Z",
  "policy": [
   {
    "bank": "Fed",
@@ -123,8 +123,8 @@
   {
    "name": "US Treasury 3M",
    "value": "4.46%",
-   "change_bp": -1,
-   "asof": "2026-12-30",
+   "change_bp": 0,
+   "asof": "2026-12-31",
    "source_name": "US Treasury",
    "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
    "id": "ust3m",
@@ -132,9 +132,9 @@
   },
   {
    "name": "US Treasury 2Y",
-   "value": "4.83%",
-   "change_bp": -2,
-   "asof": "2026-12-30",
+   "value": "4.98%",
+   "change_bp": 15,
+   "asof": "2026-12-31",
    "source_name": "US Treasury",
    "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
    "id": "ust2y",
@@ -142,9 +142,9 @@
   },
   {
    "name": "US Treasury 10Y",
-   "value": "5.06%",
-   "change_bp": -1,
-   "asof": "2026-12-30",
+   "value": "5.21%",
+   "change_bp": 15,
+   "asof": "2026-12-31",
    "source_name": "US Treasury",
    "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
    "id": "ust10y",
