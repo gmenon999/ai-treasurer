@@ -1,6 +1,20 @@
 {
- "checked_utc": "2026-12-31T14:51:57Z",
+ "checked_utc": "2026-12-31T17:10:26Z",
  "items": [
+  {
+   "source": "Currencies",
+   "title": "EUR/USD down 0.11% to 1.0585",
+   "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
+   "date": "2026-12-31",
+   "own": true
+  },
+  {
+   "source": "Currencies",
+   "title": "USD/INR down 0.16% to 93.53",
+   "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
+   "date": "2026-12-31",
+   "own": true
+  },
   {
    "source": "Qatar equities",
    "title": "QE index closes down 0.92% at 10,408.34",
@@ -12,20 +26,6 @@
    "source": "Rates",
    "title": "US Treasury 10 year yield down 1 bp to 5.06%",
    "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
-   "date": "2026-12-30",
-   "own": true
-  },
-  {
-   "source": "Currencies",
-   "title": "EUR/USD down 0.61% to 1.0597",
-   "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
-   "date": "2026-12-30",
-   "own": true
-  },
-  {
-   "source": "Currencies",
-   "title": "USD/INR up 0.11% to 93.68",
-   "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
    "date": "2026-12-30",
    "own": true
   },
