@@ -1,9 +1,9 @@
 {
  "_note": "QE index view on the Markets tab (Qatar section and the 'QE equities' action). Maintained after every trading day's close (QSE trades Sunday to Thursday) by the 'Policy rates and QE index tracker' scheduled task. 'close' and 'asof' are the latest daily close; 'day_change_pct' is that day's reported % change. 'series' holds daily closes, oldest first (about the last 60 trading days), and MUST include every Thursday close and the last close of every month it spans: 'this week' is worked out from the last Thursday close before 'asof', and month to date from the last point before the month of 'asof'. Year to date uses 'year_open' (the prior year's last close). 'week_change_pct' is the reported % change for the week ending on the latest Thursday (fallback only). 'sectors' are the week to 'sectors_asof' (the latest Thursday): [name, percent or null, 'up' or 'down']; use null with a direction when the source gives only the direction. Every figure must come from a page actually opened, listed in 'sources'.",
- "asof": "2026-12-30",
- "close": 10505.31,
+ "asof": "2026-12-31",
+ "close": 10408.34,
  "week_change_pct": 0.54,
- "day_change_pct": -0.81,
+ "day_change_pct": -0.92,
  "year_open": ["2025-12-31", 10762],
  "series": [
   ["2026-09-24", 9477.68],
@@ -31,7 +31,8 @@
   ["2026-12-27", 10479.13],
   ["2026-12-28", 10562.12],
   ["2026-12-29", 10591.42],
-  ["2026-12-30", 10505.31]
+  ["2026-12-30", 10505.31],
+  ["2026-12-31", 10408.34]
  ],
  "sectors": [
   ["Insurance", 1.88, "up"],
@@ -42,9 +43,12 @@
   ["Real estate", null, "up"],
   ["Transportation", null, "up"]
  ],
- "market_cap_bn": 641.5,
- "market_cap_date": "2026-12-30",
+ "market_cap_bn": 637.0,
+ "market_cap_date": "2026-12-31",
  "sources": [
+  {"name": "QNA via Marsal Qatar (Arabic), close, day change and market cap 31 Dec 2026", "url": "https://marsalqatar.qa/post/94832/%D9%85%D8%A4%D8%B4%D8%B1-%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D9%82%D8%B7%D8%B1-%D9%8A%D8%BA%D9%84%D9%82-%D8%B9%D9%84%D9%89-%D8%A7%D9%86%D8%AE%D9%81%D8%A7%D8%B6"},
+  {"name": "Elbalad (Arabic), close, day change and market cap 31 Dec 2026", "url": "https://www.elbalad.news/7238678"},
+  {"name": "UrduPoint (Arabic), close and day change 31 Dec 2026", "url": "https://www.urdupoint.com/arabic/story/2323968.html"},
   {"name": "QNA via Al Sharq (Arabic), close, day change and market cap 30 Dec 2026", "url": "https://al-sharq.com/article/30/12/2026/%D9%85%D8%A4%D8%B4%D8%B1-%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D9%82%D8%B7%D8%B1-%D9%8A%D8%BA%D9%84%D9%82-%D8%AA%D8%AF%D8%A7%D9%88%D9%84%D8%A7%D8%AA%D9%87-%D8%B9%D9%84%D9%89-%D8%A7%D9%86%D8%AE%D9%81%D8%A7%D8%B6-2"},
   {"name": "QNA via Elbalad (Arabic), close, day change and market cap 30 Dec 2026", "url": "https://www.elbalad.news/7237458"},
   {"name": "QNA via Al Sharq (Arabic), close, day change and market cap 29 Dec 2026", "url": "https://al-sharq.com/article/29/12/2026/%D9%85%D8%A4%D8%B4%D8%B1-%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D9%82%D8%B7%D8%B1-%D9%8A%D8%BA%D9%84%D9%82-%D8%AA%D8%AF%D8%A7%D9%88%D9%84%D8%A7%D8%AA%D9%87-%D8%B9%D9%84%D9%89-%D8%A7%D8%B1%D8%AA%D9%81%D8%A7%D8%B9-37"},
