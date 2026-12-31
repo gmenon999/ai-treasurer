@@ -1,78 +1,78 @@
 {
- "headline": "Rates higher, the dollar firmer, Brent near $89.",
+ "headline": "Rates higher after December hikes, the dollar firmer, crude near $89.",
  "rows": {
-  "rates": "Fed and QCB raised 25 bp on 9 Dec; Fed range 4.00 to 4.25%. ECB raised 25 bp on 17 Dec, BoE 25 bp on 5 Nov, RBI 50 bp on 4 Dec.",
-  "currencies": "Since 4 Dec the dollar rose 1.1% against JPY and 0.6% against INR; EUR down 1.3%, GBP down 1.3%, AUD down 0.9%, USD/CNY unchanged at +0.0%.",
+  "rates": "Fed raised 25 bp to 4.00 to 4.25% on 9 Dec, as did the QCB. ECB raised 25 bp on 17 Dec, BoE 25 bp on 5 Nov, RBI 50 bp on 4 Dec.",
+  "currencies": "Since 4 Dec the dollar firmed against most: EUR down 1.9%, GBP down 1.9%, AUD down 1.4%; it rose 0.9% against JPY and 0.8% against INR, and slipped 0.1% against CNY.",
   "crude": "Brent was $89.37 on 29 Dec, $28.27 (24%) below the $117.64 peak of 30 Oct and $17.37 (24%) above the pre war level of about $72.",
-  "qatar": "The QCB repo rate of 4.60% is +38 bp above SOFR at 4.22% on 28 Dec; the QCB deposit rate of 4.35% is +13 bp above SOFR."
+  "qatar": "The QCB repo rate of 4.60% minus SOFR at 4.21% (29 Dec) gives +39 bp, so repo sits above SOFR. At 4.35%, the deposit rate is +14 bp above SOFR."
  },
  "profiles": {
   "cash": {
-   "a": "Compare deposit offers in riyal and dollars against SOFR at 4.22% before renewing any deposit maturing in January.",
+   "a": "Compare riyal deposit rates offered by your banks with SOFR before renewing any deposit maturing in January.",
    "pts": [
-    "The QCB deposit rate is 4.35%, +13 bp above SOFR as of 28 Dec.",
-    "The Fed and the QCB each raised 25 bp on 9 Dec, lifting deposit income.",
-    "US Treasury 3M stood at 4.47% on 29 Dec, against 4.22% for SOFR."
+    "QCB deposit rate is 4.35%, +14 bp above SOFR at 4.21% on 29 Dec.",
+    "Fed and QCB both raised 25 bp on 9 Dec, lifting deposit income.",
+    "US Treasury 3M yield was 4.46% on 30 Dec, unchanged since 24 Dec."
    ]
   },
   "exp": {
-   "a": "Recalculate expected crude export revenue at Brent $89.37, the 29 Dec price.",
+   "a": "Check how much crude export revenue changes with Brent at $89.37 on 29 Dec against the $117.64 peak.",
    "pts": [
-    "Brent is $28.27 (24%) below the $117.64 peak of 30 Oct.",
-    "The price remains $17.37 (24%) above the pre war level of about $72.",
-    "Since 23 Dec, Brent fell 1.4% from $90.65 to $89.37."
+    "Brent fell 1.4% from $90.65 on 23 Dec to $89.37 on 29 Dec.",
+    "Brent remains $17.37 (24%) above the pre war level of about $72.",
+    "The riyal is fixed at 3.64 to the dollar, so dollar crude receipts convert at a fixed rate."
    ]
   },
   "imp": {
-   "a": "List January payments in EUR, GBP and JPY with their riyal cost at current exchange rates.",
+   "a": "List foreign currency payments due in January and confirm their riyal cost at current exchange rates.",
    "pts": [
-    "EUR payments got cheaper in riyal, with EUR down 1.3% vs USD since 4 Dec.",
-    "JPY payments got cheaper in riyal, with the dollar up 1.1% against JPY since 4 Dec.",
-    "INR payments also got cheaper in riyal, with the dollar up 0.6% against INR."
+    "EUR and GBP payments got cheaper in riyal, each down 1.9% vs USD since 4 Dec.",
+    "CNY payments got dearer in riyal, with the dollar down 0.1% against CNY.",
+    "JPY and INR payments got cheaper, the dollar up 0.9% and 0.8% respectively."
    ]
   }
  },
  "highlights": [
   {
    "tag": "Money markets",
-   "date": "2026-12-28",
-   "score": 2.6,
-   "group": "eur",
-   "headline": "€STR at 2.705% on 28 Dec, up 26 bp since 4 Dec",
-   "why": "Euro funding costs and deposit income are higher; check euro floating rate loans and deposits resetting in January."
-  },
-  {
-   "tag": "Money markets",
    "date": "2026-12-29",
-   "score": 1.3,
-   "group": "ust",
-   "headline": "US Treasury 3M at 4.47% on 29 Dec, up 13 bp since 4 Dec",
-   "why": "Dollar deposit income on short maturities is higher; compare bank deposit offers with the 4.47% three month Treasury yield."
+   "score": 2.53,
+   "group": "eur",
+   "headline": "€STR at 2.698% on 29 Dec, up 25 bp since 4 Dec",
+   "why": "Euro funding costs and deposit income stay higher; check euro floating rate loans and deposit renewals against €STR."
+  },
+  {
+   "tag": "FX",
+   "date": "2026-12-30",
+   "score": 1.29,
+   "group": "fx",
+   "headline": "GBP down 0.65% against the dollar on 30 Dec; EUR down 0.61%",
+   "why": "Sterling and euro payments cost fewer riyal; check upcoming GBP and EUR invoices and recalculate their riyal cost."
   },
   {
    "tag": "Money markets",
-   "date": "2026-12-28",
-   "score": 3.1,
-   "group": "usd",
-   "headline": "SOFR up 31 bp since 4 Dec to 4.22% on 28 Dec",
-   "why": "Dollar borrowing costs are higher; check which floating rate loans are priced on SOFR and their next reset date."
+   "date": "2026-12-30",
+   "score": 1.2,
+   "group": "ust",
+   "headline": "US Treasury 3M yield at 4.46% on 30 Dec, up 12 bp since 4 Dec",
+   "why": "Dollar deposit income on short maturities stays higher; compare bank deposit offers against the 4.46% three month yield."
   }
  ],
  "notes": {
-  "currencies": "Payments got cheaper in riyal since 4 Dec: EUR and GBP down 1.3%, AUD down 0.9%, and the dollar up 1.1% against JPY and 0.6% against INR.",
-  "payments": "Invoices in euros and sterling cost less in riyal than on 4 Dec, as both fell 1.3% against the dollar; yen, rupee and Australian dollar invoices are cheaper too."
+  "currencies": "Since 4 Dec, EUR and GBP payments got cheaper in riyal, each down 1.9% vs USD, and AUD down 1.4%. JPY and INR payments also got cheaper; CNY payments got dearer.",
+  "payments": "Most foreign bills now cost fewer riyal than on 4 Dec, with the euro and sterling each down 1.9% against the dollar. Chinese yuan bills cost slightly more."
  },
  "quiet": false,
  "highlight_scores": [
   {
    "id": "sofr",
-   "score": 3.1,
-   "basis": "1 week +0 bp, 4 weeks +31 bp (typical move 10 bp)"
+   "score": 3.0,
+   "basis": "1 week -1 bp, 4 weeks +30 bp (typical move 10 bp)"
   },
   {
    "id": "estr",
-   "score": 2.6,
-   "basis": "1 week +0 bp, 4 weeks +26 bp (typical move 10 bp)"
+   "score": 2.53,
+   "basis": "1 week -1 bp, 4 weeks +25 bp (typical move 10 bp)"
   },
   {
    "id": "effr",
@@ -80,44 +80,44 @@
    "basis": "1 week +0 bp, 4 weeks +25 bp (typical move 10 bp)"
   },
   {
-   "id": "ust3m",
-   "score": 1.3,
-   "basis": "1 week +1 bp, 4 weeks +13 bp (typical move 10 bp)"
+   "id": "gbpusd",
+   "score": 1.29,
+   "basis": "4 weeks -1.9% (typical move 1.5%)"
   },
   {
    "id": "eurusd",
-   "score": 0.86,
-   "basis": "4 weeks -1.3% (typical move 1.5%)"
+   "score": 1.26,
+   "basis": "4 weeks -1.9% (typical move 1.5%)"
   },
   {
-   "id": "gbpusd",
-   "score": 0.86,
-   "basis": "4 weeks -1.3% (typical move 1.5%)"
-  },
-  {
-   "id": "usdjpy",
-   "score": 0.72,
-   "basis": "4 weeks +1.1% (typical move 1.5%)"
+   "id": "ust3m",
+   "score": 1.2,
+   "basis": "1 week +0 bp, 4 weeks +12 bp (typical move 10 bp)"
   },
   {
    "id": "audusd",
-   "score": 0.62,
-   "basis": "4 weeks -0.9% (typical move 1.5%)"
+   "score": 0.96,
+   "basis": "4 weeks -1.4% (typical move 1.5%)"
   },
   {
-   "id": "ust2y",
-   "score": 0.6,
-   "basis": "1 week +0 bp, 4 weeks +6 bp (typical move 10 bp)"
+   "id": "usdjpy",
+   "score": 0.61,
+   "basis": "4 weeks +0.9% (typical move 1.5%)"
   },
   {
    "id": "ust10y",
-   "score": 0.6,
-   "basis": "1 week +3 bp, 4 weeks +6 bp (typical move 10 bp)"
+   "score": 0.5,
+   "basis": "1 week +2 bp, 4 weeks +5 bp (typical move 10 bp)"
   },
   {
    "id": "usdinr",
-   "score": 0.43,
-   "basis": "4 weeks +0.6% (typical move 1.5%)"
+   "score": 0.5,
+   "basis": "4 weeks +0.8% (typical move 1.5%)"
+  },
+  {
+   "id": "ust2y",
+   "score": 0.4,
+   "basis": "1 week -2 bp, 4 weeks +4 bp (typical move 10 bp)"
   },
   {
    "id": "brent",
@@ -126,38 +126,38 @@
   },
   {
    "id": "usdcny",
-   "score": 0.02,
-   "basis": "4 weeks +0.0% (typical move 1.5%)"
+   "score": 0.09,
+   "basis": "4 weeks -0.1% (typical move 1.5%)"
   },
   {
    "id": "p_fed",
    "score": 0.0,
-   "basis": "+25 bp announced 2026-12-09 (21 days ago)"
+   "basis": "+25 bp announced 2026-12-09 (22 days ago)"
   },
   {
    "id": "p_ecb",
    "score": 0.0,
-   "basis": "+25 bp announced 2026-12-17 (13 days ago)"
+   "basis": "+25 bp announced 2026-12-17 (14 days ago)"
   },
   {
    "id": "p_boe",
    "score": 0.0,
-   "basis": "+25 bp announced 2026-11-05 (55 days ago)"
+   "basis": "+25 bp announced 2026-11-05 (56 days ago)"
   },
   {
    "id": "p_rbi",
    "score": 0.0,
-   "basis": "+50 bp announced 2026-12-04 (26 days ago)"
+   "basis": "+50 bp announced 2026-12-04 (27 days ago)"
   },
   {
    "id": "p_pboc",
    "score": 0.0,
-   "basis": "+0 bp announced 2026-12-21 (9 days ago)"
+   "basis": "+0 bp announced 2026-12-21 (10 days ago)"
   },
   {
    "id": "p_qcb",
    "score": 0.0,
-   "basis": "+25 bp announced 2026-12-09 (21 days ago)"
+   "basis": "+25 bp announced 2026-12-09 (22 days ago)"
   }
  ],
  "lead_log": [
@@ -264,11 +264,18 @@
    "score": 2.6,
    "policy_date": "",
    "data_date": "2026-12-28"
+  },
+  {
+   "date": "2026-12-31",
+   "group": "eur",
+   "score": 2.53,
+   "policy_date": "",
+   "data_date": "2026-12-29"
   }
  ],
- "date": "2026-12-30",
- "written_from": "Wednesday 30 December 2026",
- "generated_utc": "2026-12-30T03:41:41Z",
- "data_asof_utc": "2026-12-30T02:14:48Z",
+ "date": "2026-12-31",
+ "written_from": "Thursday 31 December 2026",
+ "generated_utc": "2026-12-31T01:04:02Z",
+ "data_asof_utc": "2026-12-31T01:00:25Z",
  "note": "AI generated from the official figures on the Markets page, checked by a second model, not reviewed by hand. Not investment advice."
 }

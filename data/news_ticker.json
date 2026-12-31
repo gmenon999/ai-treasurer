@@ -1,5 +1,5 @@
 {
- "checked_utc": "2026-12-30T23:37:25Z",
+ "checked_utc": "2026-12-31T01:04:02Z",
  "items": [
   {
    "source": "Rates",
@@ -40,18 +40,6 @@
    "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
    "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
    "date": "2026-12-29"
-  },
-  {
-   "source": "US Bureau of Economic Analysis",
-   "title": "Personal Income and Outlays, November 2026",
-   "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
-   "date": "2026-12-23"
-  },
-  {
-   "source": "US Bureau of Economic Analysis",
-   "title": "GDP, (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income, 3rd Quarter 2026",
-   "url": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
-   "date": "2026-12-23"
   }
  ],
  "errors": []
