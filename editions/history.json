@@ -1,192 +1,6 @@
 {
  "days": [
   {
-   "date": "2026-12-17",
-   "note_headline": "Finance must build the off switch before AI agents touch cash",
-   "note_opening": "Guardrails now come before autonomy, and AI agents must earn access to cash. India's Reserve Bank on 10 December 2026 required kill switches, defined permission boundaries and reconstructable activity logs, with independ",
-   "items": [
-    {
-     "headline": "Finextra says Treasury AI agents need guardrails before touching cash",
-     "urls": [
-      "https://www.finextra.com/blogposting/33761/from-spreadsheets-to-conversations-how-ai-is-rewriting-the-treasury-playbook"
-     ],
-     "beat": "ai_agentic",
-     "summary": "Finextra's December 2026 analysis of control frameworks argues that Treasury Teams must set defined guardrails, role-based access controls and full audit logging before AI agents reach cash or payments. Sequencing matters: controls bolted on after go-live leave payment authority exposed.",
-     "sources": [
-      {
-       "name": "Finextra",
-       "url": "https://www.finextra.com/blogposting/33761/from-spreadsheets-to-conversations-how-ai-is-rewriting-the-treasury-playbook"
-      }
-     ]
-    },
-    {
-     "headline": "MCP connectors give AI assistants live access to cash and forecasts",
-     "urls": [
-      "https://treasurytoday.com/technology/treasury-intelligence-is-key-to-an-agentic-ai-future/"
-     ],
-     "beat": "treasury_tech",
-     "summary": "Treasury Today reports that connected Treasury platforms are replacing file-based bank connectivity with event-driven APIs and Model Context Protocol (MCP) connectors. AI assistants can now query live cash, transactions and forecasts from ERPs and banking systems, so role-based permissions become the main control.",
-     "sources": [
-      {
-       "name": "Treasury Today",
-       "url": "https://treasurytoday.com/technology/treasury-intelligence-is-key-to-an-agentic-ai-future/"
-      }
-     ]
-    },
-    {
-     "headline": "68% of treasurers prioritise automated reconciliation and real-time reporting",
-     "urls": [
-      "https://treasury-management.com/news/treasury-professionals-put-a-premium-on-automation-and-real-time-information-td-survey-finds"
-     ],
-     "beat": "treasury_tech",
-     "summary": "A TD Bank survey of 187 Treasury professionals at AFP's 2026 conference on 10 December found 68% ranked automated reconciliation and real-time reporting as top technology priorities, per Treasury Management International. Manual matching is now the gap treasurers want closed by 2027.",
-     "sources": [
-      {
-       "name": "Treasury Management International",
-       "url": "https://treasury-management.com/news/treasury-professionals-put-a-premium-on-automation-and-real-time-information-td-survey-finds"
-      }
-     ]
-    },
-    {
-     "headline": "HSBC extends tokenised deposits to eight markets for 24/7 corporate liquidity",
-     "urls": [
-      "https://paymentexpert.com/2026/12/16/hsbc-strategy-for-tokenised-deposits/",
-      "https://www.about.us.hsbc.com/newsroom/press-releases/hsbc-expands-tokenized-deposit-service-to-the-united-states"
-     ],
-     "beat": "cash",
-     "summary": "On 16 December, HSBC expanded its tokenised deposit service, letting corporates move funds instantly 24/7 across eight markets, including the US, UK and Singapore, in six currencies. Treasurers gain just-in-time cross-border funding and fewer cash flow forecasting constraints.",
-     "sources": [
-      {
-       "name": "Payment Expert",
-       "url": "https://paymentexpert.com/2026/12/16/hsbc-strategy-for-tokenised-deposits/"
-      },
-      {
-       "name": "HSBC USA",
-       "url": "https://www.about.us.hsbc.com/newsroom/press-releases/hsbc-expands-tokenized-deposit-service-to-the-united-states"
-      }
-     ]
-    },
-    {
-     "headline": "Swift puts ISO 20022 migration at 98%, shifting focus to data quality",
-     "urls": [
-      "https://treasurytoday.com/cash-liquidity-management/iso-20022-address-field-delay-debated/"
-     ],
-     "beat": "payments",
-     "summary": "Over 98% of Swift payment messages now use ISO 20022, so the industry's task has moved from adoption to data quality, including standardised address fields. For treasurers, end-to-end payment transparency now depends on how clean and structured their own payment data is.",
-     "sources": [
-      {
-       "name": "Treasury Today",
-       "url": "https://treasurytoday.com/cash-liquidity-management/iso-20022-address-field-delay-debated/"
-      }
-     ]
-    },
-    {
-     "headline": "RBI requires kill switches and audit assurance for autonomous AI agents",
-     "urls": [
-      "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13782",
-      "https://www.moneycontrol.com/news/business/banks/rbi-asks-financial-entities-to-put-kill-switches-in-place-for-autonomous-ai-systems-14100910.html"
-     ],
-     "beat": "regulation",
-     "summary": "On 10 December 2026, India's Reserve Bank told financial entities to build kill switches, defined permission boundaries and reconstructable activity logs for autonomous AI agents, backed by independent internal audit assurance on AI governance and controls frameworks. It sets a template for agent controls.",
-     "sources": [
-      {
-       "name": "Reserve Bank of India - Guidance on Responsible Adoption of Artificial Intelligence (RAAI Guidance) in the Financial Sector, 2026",
-       "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13782"
-      },
-      {
-       "name": "Moneycontrol - RBI asks financial entities to put kill switches in place for autonomous AI systems",
-       "url": "https://www.moneycontrol.com/news/business/banks/rbi-asks-financial-entities-to-put-kill-switches-in-place-for-autonomous-ai-systems-14100910.html"
-      }
-     ]
-    },
-    {
-     "headline": "FX hedge ratios fall to record-low 43% as 94% of firms report losses",
-     "urls": [
-      "https://milltech.com/resources/blog/hedge-ratios-hit-new-low-as-unhedged-fx-losses-rise"
-     ],
-     "beat": "risk",
-     "summary": "Milltech's 1 December 2026 survey of 250 Finance leaders found Q3 2026 hedge ratios averaged 43% (US: 41%), the lowest since tracking began in Q1 2024. Yet 94% reported FX losses, with averages rising to £750,000, and the share losing over £1 million doubled versus Q2.",
-     "sources": [
-      {
-       "name": "MillTech",
-       "url": "https://milltech.com/resources/blog/hedge-ratios-hit-new-low-as-unhedged-fx-losses-rise"
-      }
-     ]
-    },
-    {
-     "headline": "DCP and OpenAssets link DCJPY tokenised deposits for cross-border settlement",
-     "urls": [
-      "https://www.dcjpy.com/en/pressrelease/pr-20261216.html"
-     ],
-     "beat": "digital",
-     "summary": "On 16 December 2026, DCP and OpenAssets announced a partnership to use DCJPY tokenised bank deposits for cross-border payments, trade and investment, including settlement between stablecoins and tokenised deposits. Commercial release is targeted for 2027, giving treasurers time to assess the model.",
-     "sources": [
-      {
-       "name": "DCP",
-       "url": "https://www.dcjpy.com/en/pressrelease/pr-20261216.html"
-      }
-     ]
-    },
-    {
-     "headline": "Dollar index hits 106.38 and USD/JPY nears 162 on hawkish Fed",
-     "urls": [
-      "https://www.cnbc.com/2026/12/16/dollar-price-today-euro-federal-reserve.html",
-      "https://www.mufgresearch.com/fx/jpy-weekly-14-december-2026/"
-     ],
-     "beat": "markets_macro",
-     "summary": "The US dollar index rose to 106.38 on 16 December, its highest since March 2025 and up 1.5% since the Fed meeting. USD/JPY touched 161.74, close to 162, after the December CPI release, while Bessent and Katayama had discussed coordinated vigilance on 3 December.",
-     "sources": [
-      {
-       "name": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/16/dollar-price-today-euro-federal-reserve.html"
-      },
-      {
-       "name": "MUFG Research",
-       "url": "https://www.mufgresearch.com/fx/jpy-weekly-14-december-2026/"
-      }
-     ]
-    },
-    {
-     "headline": "FATF puts US in enhanced follow-up over beneficial ownership gaps",
-     "urls": [
-      "https://www.fatf-gafi.org/content/dam/fatf-gafi/mer/us-mer-2026.pdf",
-      "https://infobytes.orrick.com/2026-12-11/fatf-places-u-s-in-enhanced-follow-up-over-beneficial-ownership-and-gatekeeper-gaps/"
-     ],
-     "beat": "financial_crime",
-     "summary": "In December 2026, the Financial Action Task Force placed the US in enhanced follow-up, with key recommended actions due within three years. It cited beneficial ownership transparency gaps after the Corporate Transparency Act was narrowed to foreign-owned companies, complicating KYC on US entities.",
-     "sources": [
-      {
-       "name": "FATF Mutual Evaluation Report of the United States 2026",
-       "url": "https://www.fatf-gafi.org/content/dam/fatf-gafi/mer/us-mer-2026.pdf"
-      },
-      {
-       "name": "Orrick Infobytes",
-       "url": "https://infobytes.orrick.com/2026-12-11/fatf-places-u-s-in-enhanced-follow-up-over-beneficial-ownership-and-gatekeeper-gaps/"
-      }
-     ]
-    },
-    {
-     "headline": "IASB reviews IFRS 9 hedge accounting, seeking views on effectiveness tests",
-     "urls": [
-      "https://www.ifrs.org/news-and-events/news/2026/09/iasb-stakeholder-feedback-hedge-accounting-ifrs9-ifrs7/",
-      "https://www.ifrs.org/projects/work-plan/post-implementation-review-of-ifrs-9-hedge-accounting/"
-     ],
-     "beat": "reporting",
-     "summary": "In September 2026, the IASB published a request for information on IFRS 9 and IFRS 7 hedge accounting, testing whether the rules deliver expected benefits and work as intended. Effectiveness tests, rebalancing and economic relationships are in scope, giving treasurers and controllers a direct say.",
-     "sources": [
-      {
-       "name": "IFRS",
-       "url": "https://www.ifrs.org/news-and-events/news/2026/09/iasb-stakeholder-feedback-hedge-accounting-ifrs9-ifrs7/"
-      },
-      {
-       "name": "IFRS",
-       "url": "https://www.ifrs.org/projects/work-plan/post-implementation-review-of-ifrs-9-hedge-accounting/"
-      }
-     ]
-    }
-   ]
-  },
-  {
    "date": "2026-12-18",
    "note_headline": "Finance can delegate work to AI agents, but never the accountability",
    "note_opening": "AI agents are moving into Finance faster than accountability can be handed to them. A survey of 300 senior Finance leaders found 91% expect agents to lift margins, yet only 3% would delegate any task without strict guard",
@@ -2937,6 +2751,255 @@
       "focus": "A system alert protects nobody without proper review. At the Flag step, where unusual payments are identified, an auditor will ask who cleared each alert and on what evidence.",
       "view": "This quarter, check a sample of your own flagged payments for a named reviewer, a written reason for clearance and supporting evidence."
      }
+    },
+    {
+     "headline": "IASB plans IFRS 9 guidance on changes to cash flows at amortised cost",
+     "urls": [
+      "https://www.ifrs.org/news-and-events/updates/iasb/2026/iasb-update-december-2026/"
+     ],
+     "beat": "reporting",
+     "summary": "On 8 December 2026, the IASB tentatively decided to propose application guidance for IFRS 9. It would clarify the order of steps when the cash flows of a financial asset held at amortised cost change, starting with an adjustment to the gross carrying amount.",
+     "sources": [
+      {
+       "name": "IFRS Foundation",
+       "url": "https://www.ifrs.org/news-and-events/updates/iasb/2026/iasb-update-december-2026/"
+      }
+     ],
+     "date": "2026-12-08",
+     "kept": true
+    }
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "note_headline": "Dollar strength and further Fed hikes put Finance's budget assumptions under strain",
+   "note_opening": "Currency and funding risk are now rising together. On 31 December the dollar index was on track for its strongest annual gain since 2015, while the euro headed for a loss near 9.9%. Federal Reserve minutes published on 3",
+   "items": [
+    {
+     "headline": "Mbank selects Temenos SaaS and adds its FCM AI Agent",
+     "urls": [
+      "https://www.temenos.com/press_release/abu-dhabis-mbank-selects-temenos-saas-to-accelerate-digital-banking-growth/"
+     ],
+     "beat": "ai_agentic",
+     "summary": "On 9 December 2026, Temenos said Abu Dhabi's Al Maryah Community Bank (Mbank) will replace its core and digital banking technology with Temenos SaaS. The package covers payments, Treasury and regulatory reporting, plus explainable and agentic AI tools including the Temenos FCM AI Agent.",
+     "sources": [
+      {
+       "name": "Temenos",
+       "url": "https://www.temenos.com/press_release/abu-dhabis-mbank-selects-temenos-saas-to-accelerate-digital-banking-growth/"
+      }
+     ],
+     "date": "2026-12-09",
+     "kept": true
+    },
+    {
+     "headline": "xfolio adds HSBC account data to its Treasury platform",
+     "urls": [
+      "https://thepaypers.com/fintech/news/xfolio-integrates-hsbc-account-data-into-its-treasury-platform"
+     ],
+     "beat": "treasury_tech",
+     "summary": "On 23 December 2026, The Paypers reported that France-based xfolio has connected to HSBC's Account Information API. Eligible users can see HSBC balances and transaction history inside its Treasury management system, with transactions returned in ISO 20022 format, reducing manual imports of bank data.",
+     "sources": [
+      {
+       "name": "The Paypers",
+       "url": "https://thepaypers.com/fintech/news/xfolio-integrates-hsbc-account-data-into-its-treasury-platform"
+      }
+     ],
+     "date": "2026-12-23",
+     "kept": true
+    },
+    {
+     "headline": "Hyundai Mobis wins first approval under China's Tianjin cross-border cash-pooling pilot",
+     "urls": [
+      "https://asianomist.com/article/hyundai-mobis-wins-first-approval-under-tianjin-cross-border-cash-pooling-pilot"
+     ],
+     "beat": "cash",
+     "summary": "Hyundai Mobis is the first multinational approved under the Tianjin pilot, allowing centralised management of renminbi and foreign currency across its Chinese subsidiaries. The People's Bank of China and State Administration of Foreign Exchange revised the framework in 2026 to cut idle balances.",
+     "sources": [
+      {
+       "name": "Asianomist",
+       "url": "https://asianomist.com/article/hyundai-mobis-wins-first-approval-under-tianjin-cross-border-cash-pooling-pilot"
+      }
+     ],
+     "date": "2026-12-30",
+     "kept": true
+    },
+    {
+     "headline": "RBI fraud-liability rules give digital fraud victims 85% of net loss",
+     "urls": [
+      "https://ians.in/english-wire-detail/new-financial-rules-from-jan-2027-changes-in-bank-alerts-fraud-compensation-and-credit-cards--20261231163000/",
+      "https://www.ndtvprofit.com/personal-finance/from-banking-to-upi-financial-changes-coming-into-effect-from-january-1-2027-12525257"
+     ],
+     "beat": "payments",
+     "summary": "The RBI's rules took effect on 1 January 2027. Banks may skip SMS alerts on electronic payments under Rs 500, and eligible victims of unauthorised digital transactions can recover 85% of net loss, capped at Rs 25,000. Small payments may now go unflagged.",
+     "sources": [
+      {
+       "name": "IANS",
+       "url": "https://ians.in/english-wire-detail/new-financial-rules-from-jan-2027-changes-in-bank-alerts-fraud-compensation-and-credit-cards--20261231163000/"
+      },
+      {
+       "name": "NDTV Profit",
+       "url": "https://www.ndtvprofit.com/personal-finance/from-banking-to-upi-financial-changes-coming-into-effect-from-january-1-2027-12525257"
+      }
+     ],
+     "date": "2027-01-01"
+    },
+    {
+     "headline": "UAE adds new safe harbours to its minimum top-up tax for multinationals",
+     "urls": [
+      "https://mof.gov.ae/en/news/ministry-of-finance-announces-amendments-to-cabinet-decision-on-top-up-tax-for-multinational-enterprises/",
+      "https://economymiddleeast.com/news/uae-simplifies-top-up-tax-rules-for-multinational-enterprises-to-ease-compliance/"
+     ],
+     "beat": "regulation",
+     "summary": "On 23 December 2026, the UAE Ministry of Finance announced Cabinet Decision No. 194 of 2026, which brings the OECD/G20 Side-by-Side Package into its domestic minimum top-up tax. It adds a simplified safe harbour and one for tax incentives tied to real activity, easing compliance for in-scope groups.",
+     "sources": [
+      {
+       "name": "UAE Ministry of Finance",
+       "url": "https://mof.gov.ae/en/news/ministry-of-finance-announces-amendments-to-cabinet-decision-on-top-up-tax-for-multinational-enterprises/"
+      },
+      {
+       "name": "Economy Middle East",
+       "url": "https://economymiddleeast.com/news/uae-simplifies-top-up-tax-rules-for-multinational-enterprises-to-ease-compliance/"
+      }
+     ],
+     "date": "2026-12-23",
+     "kept": true
+    },
+    {
+     "headline": "Fed minutes point to 2027 hikes as peso falls over 11% this year",
+     "urls": [
+      "https://www.fidelity.com/news/article/us-markets/202612301600RTRSNEWSCOMBINED_L6N4850MI_1"
+     ],
+     "beat": "risk",
+     "summary": "Reuters reported on 30 December 2026 that Fed December minutes showed a solid majority expecting more 2027 hikes. The dollar hit a roughly 22-month high as most Latin American currencies fell, Mexico's peso by over 11% this year, testing hedge programmes.",
+     "sources": [
+      {
+       "name": "Reuters (via Fidelity)",
+       "url": "https://www.fidelity.com/news/article/us-markets/202612301600RTRSNEWSCOMBINED_L6N4850MI_1"
+      }
+     ],
+     "date": "2026-12-30",
+     "kept": true
+    },
+    {
+     "headline": "New York DFS adopts stablecoin rule aligned with federal GENIUS Act",
+     "urls": [
+      "https://www.dfs.ny.gov/reports_and_publications/press_releases/pr20261230"
+     ],
+     "beat": "digital",
+     "summary": "New York's Department of Financial Services announced on 30 December 2026 that it had adopted a stablecoin regulation aligned with the GENIUS Act. It codifies dollar-backed stablecoin guidance and matches Treasury's substantial-similarity principles, letting issuers stay under state supervision, which steadies counterparty choices.",
+     "sources": [
+      {
+       "name": "New York State Department of Financial Services",
+       "url": "https://www.dfs.ny.gov/reports_and_publications/press_releases/pr20261230"
+      }
+     ],
+     "date": "2026-12-30",
+     "take": {
+      "lens": "Regulation & compliance",
+      "focus": "A New York licence will not by itself show that an existing issuer already meets the new standard. The rule takes effect on 18 January 2027, but those issuers have a further year to comply fully.",
+      "view": "Ask each New York-licensed stablecoin issuer you use to confirm in writing which new requirements it already meets and when it will meet the rest."
+     }
+    },
+    {
+     "headline": "RBI explores cross-border wholesale digital rupee settlement with foreign central banks",
+     "urls": [
+      "https://www.moneycontrol.com/news/business/economy/digital-rupee-india-in-talks-with-other-central-banks-on-cross-border-settlement-design-14112558.html",
+      "https://ianslive.in/rbi-in-talks-with-foreign-central-banks-on-cross-border-digital-rupee-settlements-govt--20261228191542"
+     ],
+     "beat": "digital",
+     "summary": "On 28 December 2026 the Indian government told Parliament that the Reserve Bank of India is discussing bilateral cross-border wholesale digital rupee settlement designs with other central banks. No operational framework has been finalised, so it offers Treasury teams nothing usable yet.",
+     "sources": [
+      {
+       "name": "Moneycontrol",
+       "url": "https://www.moneycontrol.com/news/business/economy/digital-rupee-india-in-talks-with-other-central-banks-on-cross-border-settlement-design-14112558.html"
+      },
+      {
+       "name": "IANS",
+       "url": "https://ianslive.in/rbi-in-talks-with-foreign-central-banks-on-cross-border-digital-rupee-settlements-govt--20261228191542"
+      }
+     ],
+     "date": "2026-12-28",
+     "take": {
+      "lens": "Payments & operations",
+      "focus": "Cross-border payments to and from India need no process change today. Any digital rupee route would depend on agreements between central banks, and the wholesale version mainly serves large transactions between financial institutions.",
+      "view": "Keep current India payment plans on existing banking channels until a central bank agreement and a finalised operating design are announced."
+     }
+    },
+    {
+     "headline": "Fed minutes show almost all officials expect further rate hikes",
+     "urls": [
+      "https://timetrade.uk/almost-all-us-fed-officials-see-more-interest-rate-increases-needed-minutes-show-the-national/",
+      "https://news.nakoda.ai/article/fed-minutes-almost-all-officials-see-more-rate-increases"
+     ],
+     "beat": "markets_macro",
+     "summary": "The Federal Reserve published minutes on 30 December from its 8-9 December meeting. Almost all policymakers saw further rate increases as likely, and a couple said moves larger than 25 basis points may be needed if inflation does not ease, lifting floating-rate borrowing costs.",
+     "sources": [
+      {
+       "name": "Time Trade UK",
+       "url": "https://timetrade.uk/almost-all-us-fed-officials-see-more-interest-rate-increases-needed-minutes-show-the-national/"
+      },
+      {
+       "name": "Nakoda News",
+       "url": "https://news.nakoda.ai/article/fed-minutes-almost-all-officials-see-more-rate-increases"
+      }
+     ],
+     "date": "2026-12-30",
+     "take": {
+      "lens": "Risk",
+      "focus": "Floating-rate borrowers should not budget for December's rise being the last. Gulf exposure matters too, because most central banks there matched the Federal Reserve's move owing to their dollar currency pegs.",
+      "view": "Before the 26-27 January meeting, recalculate 2027 interest costs on floating-rate debt assuming two and then three further quarter-point rises."
+     }
+    },
+    {
+     "headline": "Dollar set for best year since 2015 as euro falls near 9.9%",
+     "urls": [
+      "https://www.reuters.com/business/global-forex-global-forex-2026-12-31/?link_source=ta_bluesky_link"
+     ],
+     "beat": "markets_macro",
+     "summary": "On 31 December the dollar index was on track for its strongest annual gain since 2015, while the euro headed for a loss near 9.9%. Thin holiday trading and Fed hike bets supported the dollar, with USD/JPY near 162.7, a shift that hits translated earnings.",
+     "sources": [
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/business/global-forex-global-forex-2026-12-31/?link_source=ta_bluesky_link"
+      }
+     ],
+     "date": "2026-12-31"
+    },
+    {
+     "headline": "$44 billion seven-year US note sale meets lukewarm demand",
+     "urls": [
+      "https://www.fidelity.com/news/article/default/202612291331RTRSNEWSCOMBINED_L1N4840G3_1"
+     ],
+     "beat": "markets_macro",
+     "summary": "The US Treasury sold $44 billion of seven-year notes on 29 December to lukewarm demand, with yields near 4.97% afterwards. The 10-year yield rose to 5.07% on 29 December as investors weighed 2027 rate increases and the 2027 budget deficit, raising dollar funding costs.",
+     "sources": [
+      {
+       "name": "Reuters via Fidelity",
+       "url": "https://www.fidelity.com/news/article/default/202612291331RTRSNEWSCOMBINED_L1N4840G3_1"
+      }
+     ],
+     "date": "2026-12-29"
+    },
+    {
+     "headline": "MAS imposes S$5.5 million AML penalties on CIMB branch and two firms",
+     "urls": [
+      "https://www.mas.gov.sg/regulation/enforcement/enforcement-actions/2026/mas-imposes-composition-penalty-on-3-financial-institutions-for-amlcft-breaches"
+     ],
+     "beat": "financial_crime",
+     "summary": "On 30 December 2026, the Monetary Authority of Singapore published composition penalties totalling S$5.5 million on CIMB Bank's Singapore branch, CGS International Securities and Raffles Family Office for AML/CFT breaches. CIMB's share was S$2.2 million, covering lapses from 2019 to 2023, relevant to bank due diligence.",
+     "sources": [
+      {
+       "name": "Monetary Authority of Singapore",
+       "url": "https://www.mas.gov.sg/regulation/enforcement/enforcement-actions/2026/mas-imposes-composition-penalty-on-3-financial-institutions-for-amlcft-breaches"
+      }
+     ],
+     "date": "2026-12-30",
+     "take": {
+      "lens": "Controls & audit",
+      "focus": "A system alert protects nobody without proper review. At the Flag step, where unusual payments are identified, an auditor will ask who cleared each alert and on what evidence.",
+      "view": "This quarter, check a sample of your own flagged payments for a named reviewer, a written reason for clearance and supporting evidence."
+     },
+     "kept": true
     },
     {
      "headline": "IASB plans IFRS 9 guidance on changes to cash flows at amortised cost",
