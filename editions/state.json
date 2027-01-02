@@ -538,7 +538,14 @@
       "human": "Friday, 1 January 2027",
       "month": "January 2027",
       "file": "/editions/2027-01-01.html"
+    },
+    {
+      "n": 78,
+      "date": "2027-01-02",
+      "human": "Saturday, 2 January 2027",
+      "month": "January 2027",
+      "file": "/editions/2027-01-02.html"
     }
   ],
-  "last_n": 77
+  "last_n": 78
 }
