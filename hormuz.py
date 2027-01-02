@@ -214,7 +214,8 @@ def main():
         print("hormuz: chart already covers today; nothing to do")
         return
     try:
-        res = g._json(g._ask(prompt(h, last, now), g.HORMUZ_MODEL, max_tokens=4000, search=True, label="hormuz search"), "hormuz research")
+        res = g._json(g._ask(prompt(h, last, now), g.HORMUZ_MODEL, max_tokens=4000, search=True,
+                              searches=g.SECTION_SEARCHES, chars=1200, label="hormuz search"), "hormuz research")
     except Exception as exc:  # noqa
         print("hormuz: research failed (%s); chart left as it is" % exc)
         return

@@ -2854,6 +2854,31 @@
      "kept": true
     },
     {
+     "headline": "US and Israel resume strikes on Iran, putting oil and Gulf shipping back at risk",
+     "urls": [
+      "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
+      "https://www.thenationalnews.com/business/energy/2027/01/02/oil-prices-expected-to-surge-further-after-latest-strikes-on-iran/",
+      "https://www.coindesk.com/markets/2027/01/02/oil-surges-10-in-weekend-trading-on-hyperliquid-as-u-s-israel-attack-iran"
+     ],
+     "beat": "risk",
+     "summary": "The United States and Israel launched new strikes on Iran on 2 January 2027, and Iran retaliated. Analysts expect oil prices to surge when markets open on Monday. Gulf oil exports had been recovering before the strikes. Brent closed at $90.33 a barrel on 31 December. Weekend trading on Hyperliquid, outside the main exchanges, pointed to about $99 on 2 January.",
+     "sources": [
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran"
+      },
+      {
+       "name": "The National",
+       "url": "https://www.thenationalnews.com/business/energy/2027/01/02/oil-prices-expected-to-surge-further-after-latest-strikes-on-iran/"
+      },
+      {
+       "name": "CoinDesk",
+       "url": "https://www.coindesk.com/markets/2027/01/02/oil-surges-10-in-weekend-trading-on-hyperliquid-as-u-s-israel-attack-iran"
+      }
+     ],
+     "date": "2027-01-02"
+    },
+    {
      "headline": "Brent and WTI head for biggest annual gains since 2021 on Iran war",
      "urls": [
       "https://www.reuters.com/business/energy/oil-top-gainer-among-commodities-2026-precious-metals-take-beating-2026-12-31/"

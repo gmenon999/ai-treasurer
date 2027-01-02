@@ -37,7 +37,7 @@ HISTORY_DAYS = 14
 
 API_URL = "https://openrouter.ai/api/v1/chat/completions"
 RESEARCH_MODEL = os.environ.get("BRIEF_RESEARCH_MODEL", "anthropic/claude-haiku-5.5")
-HORMUZ_MODEL = os.environ.get("BRIEF_HORMUZ_MODEL", "anthropic/claude-haiku-4.5")  # Hormuz chart search: unchanged until its cost is traced
+HORMUZ_MODEL = os.environ.get("BRIEF_HORMUZ_MODEL", RESEARCH_MODEL)  # owner, 2 Jan 2027: same low cost setup as the Briefing
 EDITORIAL_MODEL = os.environ.get("BRIEF_EDITORIAL_MODEL", "anthropic/claude-opus-5.5")
 SEARCH_ENGINE = os.environ.get("BRIEF_SEARCH_ENGINE", "perplexity")  # owner, 30 Dec 2026 (was exa)
 BACKUP_ENGINE = "exa"  # used on the last attempt only, so a search outage never costs an edition
